@@ -1,0 +1,50 @@
+maker,model,form,launched,price,ram,storage,battery,screen,weight,camera,notes
+Apple,iPhone 16,bar,2024-09,79900,,128,,6.1,170,48,Price from India newsroom release of 2024-09-09. Launch on 2024-09-20 per India newsroom. Apple publishes no RAM or battery mAh
+Apple,iPhone 16 Plus,bar,2024-09,89900,,128,,6.7,199,48,Price from India newsroom release of 2024-09-09. Apple publishes no RAM or battery mAh
+Apple,iPhone 16 Pro,bar,2024-09,119900,,128,,6.3,199,48,Price from India newsroom release of 2024-09-09. Apple publishes no RAM or battery mAh
+Apple,iPhone 16 Pro Max,bar,2024-09,144900,,256,,6.9,227,48,Price from India newsroom release of 2024-09-09; base storage is 256GB. Apple publishes no RAM or battery mAh
+Apple,iPhone 16e,bar,2025-02,59900,,128,,6.1,167,48,Price from India newsroom release of 2025-02-19; available in India 2025-02-28. Apple publishes no RAM or battery mAh
+Apple,iPhone 17,bar,2025-09,82900,,256,,6.3,177,48,Price from India newsroom release of 2025-09-09; available 2025-09-19. Apple publishes no RAM or battery mAh
+Apple,iPhone 17 Air,bar,2025-09,119900,,256,,6.5,165,48,Apple names it iPhone Air. Price from India newsroom release of 2025-09-09. Apple publishes no RAM or battery mAh
+Apple,iPhone 17 Pro,bar,2025-09,134900,,256,,6.3,204,48,Price from India newsroom release of 2025-09-09. Apple publishes no RAM or battery mAh
+Apple,iPhone 17 Pro Max,bar,2025-09,149900,,256,,6.9,231,48,Price from India newsroom release of 2025-09-09. Apple publishes no RAM or battery mAh
+Apple,iPhone 17e,bar,2026-03,64900,,256,,6.1,170,48,Price from India newsroom release of 2026-03-02; available 2026-03-11. Apple publishes no RAM or battery mAh
+Apple,iPhone 18 Pro,bar,2026-09,164900,,256,,6.3,211,48,Price from India newsroom release of 2026-09-09; available 2026-09-18. Apple publishes no RAM or battery mAh
+Apple,iPhone 18 Pro Max,bar,2026-09,179900,,256,,6.9,249,48,Price from India newsroom release of 2026-09-09; available 2026-09-18. Apple publishes no RAM or battery mAh
+Apple,iPhone Duo,fold,2026-09,299900,,256,,7.6,254,48,Inner screen 7.6 in. Price from India newsroom release of 2026-09-09; available 2026-10-23. Apple publishes no RAM or battery mAh
+Google,Pixel 8a,bar,2024-05,52999,8,128,4492,6.1,189,64,"Base 128GB. Price from India blog post of 7 May 2024 (pre-orders opened that day, sale 14 May)."
+Google,Pixel 9,bar,2024-08,79999,12,256,4700,6.3,198,50,Only 256GB in India. Price from India blog post of 13 Aug 2024; on shelf 22 Aug.
+Google,Pixel 9 Pro XL,bar,2024-08,124999,16,256,5060,6.8,221,50,Base 256GB (256/512GB offered). Price from India blog post of 13 Aug 2024; on shelf 22 Aug.
+Google,Pixel 9 Pro,bar,2024-08,109999,16,256,4700,6.3,199,50,Launched date is the India announcement (13 Aug 2024); on-shelf dates were staggered later in 2024. Price from the same post.
+Google,Pixel 9 Pro Fold,fold,2024-08,172999,16,256,4650,8,257,48,Launched date is the India announcement (13 Aug 2024); on-shelf later in 2024. Screen is the inner display. Price from the same post.
+Google,Pixel 9a,bar,2025-03,49999,8,256,5100,6.3,186,48,Launched date is the India announcement (19 Mar 2025); on sale from 16 April 2025. Only 256GB in India.
+Google,Pixel 10,bar,2025-08,79999,12,256,4970,6.3,204,48,Only 256GB in India. Price from India blog post of 20 Aug 2025 (pre-order); on shelf 28 Aug.
+Google,Pixel 10 Pro,bar,2025-08,109999,16,256,4870,6.3,207,50,Price from India blog post of 20 Aug 2025 (pre-order); on shelf 28 Aug.
+Google,Pixel 10 Pro XL,bar,2025-08,124999,16,256,5200,6.8,232,50,Price from India blog post of 20 Aug 2025 (pre-order); on shelf 28 Aug.
+Google,Pixel 10 Pro Fold,fold,2025-10,172999,16,256,5015,8,258,48,Announced 20 Aug 2025; on sale in India 9 Oct 2025. Screen is the inner display. Moonstone only.
+Google,Pixel 10a,bar,2026-02,49999,8,256,5100,6.3,183,48,Launched date is the India announcement (18 Feb 2026); on sale from 6 March 2026.
+Google,Pixel 11,bar,2026-08,89999,12,256,4985,6.3,197,48,Launched date is the India announcement (12 Aug 2026); on shelves 20 Aug 2026. Price is the pre-order price from the launch post.
+Google,Pixel 11 Pro,bar,2026-08,119999,12,256,4850,6.3,204,50,Launched date is the India announcement (12 Aug 2026); on shelves 20 Aug 2026. Price is the pre-order price from the launch post.
+Google,Pixel 11 Pro Fold,fold,2026-08,186999,16,512,4806,8,239,48,Launched date is the India announcement (12 Aug 2026); on shelves 20 Aug 2026. Only 512GB offered. Screen is the inner display. Price is the pre-order price from the launch post.
+Google,Pixel 11 Pro XL,bar,2026-08,134999,12,256,5115,6.8,226,50,Launched date is the India announcement (12 Aug 2026); on shelves 20 Aug 2026. Price is the pre-order price from the launch post.
+Samsung,Galaxy S24,bar,2024-01,79999,8,256,4000,6.2,167,50,Base is 8GB/256GB at launch; price from India newsroom release of 2024-01-18; weight is the Sub6 figure; launch date from the S24+ store page (pre-booking opened 2024-01-18)
+Samsung,Galaxy S24 Ultra,bar,2024-01,129999,12,256,5000,6.8,232,200,Price from India newsroom release of 2024-01-18; weight is the Sub6 figure; launch date from the S24+ store page
+Samsung,Galaxy S24+,bar,2024-01,99999,12,256,4900,6.7,196,50,Maker calls it Galaxy S24 Plus in the price table; price from India newsroom release of 2024-01-18; weight is the Sub6 figure; launch date from the S24+ store page
+Samsung,Galaxy S24 FE,bar,2024-09,59999,8,128,4700,6.7,213,50,Price from India newsroom release of 2024-09-30
+Samsung,Galaxy S25,bar,2025-01,80999,12,256,4000,6.2,162,50,Base is 12GB/256GB at launch; price from India newsroom release of 2025-01-23; launch date from the S25 store page (pre-order opened 2025-01-23)
+Samsung,Galaxy S25 Ultra,bar,2025-01,129999,12,256,5000,6.9,218,200,Price from India newsroom release of 2025-01-23; launch date from the S25 store page
+Samsung,Galaxy S25+,bar,2025-01,99999,12,256,4900,6.7,190,50,Price from India newsroom release of 2025-01-23; launch date from the S25 store page
+Samsung,Galaxy S25 Edge,bar,2025-05,109999,12,256,3900,6.7,163,200,Price from India newsroom release of 2025-05-13
+Samsung,Galaxy S25 FE,bar,2025-09,59999,8,128,4900,6.7,190,50,Price from India newsroom release of 2025-09; launch date from the S25 FE store page
+Samsung,Galaxy S26,bar,2026-02,87999,12,256,4300,6.3,167,50,Pre-order opened in India 2026-02-25 (sales from March); price from India newsroom release of 2026-02-26; specs from Samsung global newsroom table
+Samsung,Galaxy S26 Ultra,bar,2026-02,139999,12,256,5000,6.9,214,200,Pre-order opened in India 2026-02-25; price from India newsroom release; specs from Samsung global newsroom table
+Samsung,Galaxy S26+,bar,2026-02,119999,12,256,4900,6.7,190,50,Pre-order opened in India 2026-02-25; price from India newsroom release; specs from Samsung global newsroom table
+Samsung,Galaxy S26 FE,bar,2026-09,79999,8,256,4900,6.7,193,50,India newsroom lists only 8/256GB (store page also shows 8/128GB); price from India newsroom release of 2026-09-14
+Samsung,Galaxy Z Flip6,flip,2024-07,109999,12,256,4000,6.7,187,50,price from the India newsroom release of 2024-07-10; battery is the typical value (rated 3887)
+Samsung,Galaxy Z Fold6,fold,2024-07,164999,12,256,4400,7.6,239,50,price from the India newsroom release of 2024-07-10; battery is the typical value (rated 4273)
+Samsung,Galaxy Z Fold7,fold,2025-07,174999,12,256,4400,8.0,215,200,price from the India newsroom release of 2025-07-09 (pre-order); battery is the typical value (rated 4272)
+Samsung,Galaxy Z Flip7,flip,2025-07,109999,12,256,4300,6.9,188,50,price from the India newsroom release of 2025-07-09 (pre-order); battery is the typical value (rated 4174)
+Samsung,Galaxy Z Flip7 FE,flip,2025-07,89999,8,128,4000,6.7,187,50,price from the India newsroom release of 2025-07-09 (pre-order); battery is the typical value (rated 3887)
+Samsung,Galaxy Z Fold8 Ultra,fold,2026-07,199999,12,256,5000,8,215,200,"price from the India newsroom release of 2026-07-22 (pre-order); battery as the release states it, typical vs rated not given"
+Samsung,Galaxy Z Fold8,fold,2026-07,179999,12,256,4800,7.6,201,50,price from the India newsroom release of 2026-07-22 (pre-order); battery as the release states it; screen from the global newsroom spec table
+Samsung,Galaxy Z Flip8,flip,2026-07,124999,12,256,4300,6.9,180,50,price from the India newsroom release of 2026-07-22 (pre-order); battery as the India product page states it; screen from the global newsroom spec table

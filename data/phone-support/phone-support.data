@@ -1,0 +1,19 @@
+DATA phone-support
+  SOURCE data
+  LABEL "Phone support"
+  ABOUT "How long each phone of six makers gets Android upgrades and security updates, from its release, as endoflife.date records it."
+  CREDIT "endoflife.date contributors, MIT licence" at https://github.com/endoflife-date/endoflife.date/tree/2770fbdd2ef5ec84ae3bbbc462223675a8b66f21/products
+  LICENCE MIT
+  FIELD maker is categorical nominal in Apple, Google, Motorola, OnePlus, Samsung, Sony
+    ABOUT "The phone's maker."
+  FIELD model is categorical nominal
+    ABOUT "The model, by the name endoflife.date gives it."
+  FIELD released is temporal instant
+    ABOUT "The day it was first released, anywhere."
+  FIELD upgrades_end is temporal instant
+    ABOUT "The day its Android upgrades end. Empty where the maker states no day, as Apple and Motorola don't."
+  FIELD security_end is temporal instant
+    ABOUT "The day its security updates end. Empty where the source says they ended or continue without a day."
+  FIELD supported is categorical nominal in yes, no
+    ABOUT "Whether security updates still came on 13 December 2026, the day of the pinned commit."
+  KEY maker model

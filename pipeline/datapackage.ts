@@ -63,7 +63,9 @@ function fieldOf(field: Field): Record<string, Json> {
     out.categoriesOrdered = true;
   }
   const semantics: Record<string, Json> = { family: field.family, meaning: field.meaning };
-  if (field.qualifier.length > 0) semantics.qualifier = field.qualifier;
+  const [first, ...values] = field.qualifier;
+  if (field.family === "categorical" && first === "in") out.constraints = { enum: values };
+  else if (field.qualifier.length > 0) semantics.qualifier = field.qualifier;
   out.semantics = {
     ...semantics,
     ...rest(statements, ["LABEL", "ABOUT", "PLACEHOLDER", "DATATYPE", "ORDER"]),

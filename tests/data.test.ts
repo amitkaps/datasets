@@ -6,8 +6,8 @@
  * committed bytes.
  *
  * Its files are there, and its descriptor names it and makes every required statement. Its CSV is
- * written to the rules, with the descriptor's fields as its header. An ordered field holds only
- * the values its `ORDER` lists.
+ * written to the rules, with the descriptor's fields as its header. A category holds only the
+ * values its `ORDER` or its `in` lists.
  */
 import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -44,11 +44,12 @@ describe.each(slugs())("%s", (slug) => {
     expect(csvProblems(readFileSync(files.csv), fields)).toEqual([]);
   });
 
-  test("holds in each ordered field only the values its ORDER lists", () => {
+  test("holds in each category only the values its ORDER or in lists", () => {
     const { fields } = readDescriptor(files.data);
     const [header = [], ...rows] = readCsv(readFileSync(files.csv, "utf8"));
     const stray = fields.flatMap((field) => {
-      const order = field.statements.ORDER ?? [];
+      const [first, ...listed] = field.qualifier;
+      const order = field.statements.ORDER ?? (first === "in" ? listed : []);
       const column = header.indexOf(field.name);
       const values = order.length === 0 ? [] : rows.map((row) => row[column] ?? "");
       return values

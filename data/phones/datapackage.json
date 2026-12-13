@@ -1,0 +1,191 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "phones",
+  "title": "Phones",
+  "description": "Every iPhone, Pixel and Galaxy S and Z released from January 2024 and sold in India, each at its base variant, with its launch price and specifications as its maker published them.",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple, Google and Samsung, as sources/evidence.csv quotes their pages",
+      "path": "https://github.com/amitkaps/datasets/blob/main/data/phones/sources/evidence.csv"
+    }
+  ],
+  "resources": [
+    {
+      "name": "phones",
+      "path": "phones.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "maker",
+            "type": "string",
+            "description": "The phone's maker.",
+            "constraints": {
+              "enum": [
+                "Apple",
+                "Google",
+                "Samsung"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "model",
+            "type": "string",
+            "description": "The model, by the name phone-support gives it, so the two join on maker and model.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "form",
+            "type": "string",
+            "description": "Whether the phone is a single slab, folds open like a book, or folds shut like a compact.",
+            "constraints": {
+              "enum": [
+                "bar",
+                "fold",
+                "flip"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "launched",
+            "type": "date",
+            "description": "The month its maker announced it in India with its price, written as the month's first day. Sales may start the month after.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "month"
+              ]
+            }
+          },
+          {
+            "name": "price",
+            "type": "integer",
+            "description": "The launch price in India of the base variant, in rupees, before offers.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "rate",
+              "UNIT": [],
+              "INR": []
+            }
+          },
+          {
+            "name": "ram",
+            "type": "integer",
+            "description": "The base variant's memory, in GB. Empty for iPhones, since Apple doesn't publish it.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [],
+              "GB": [],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "storage",
+            "type": "integer",
+            "description": "The base variant's storage, in GB.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [],
+              "GB": [],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "battery",
+            "type": "integer",
+            "description": "The battery's typical capacity, in mAh. Empty for iPhones, since Apple doesn't publish it.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "mAh"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "screen",
+            "type": "number",
+            "description": "The main screen's diagonal, in inches, as the maker states it. A fold's is its inner screen.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "inch"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "weight",
+            "type": "integer",
+            "description": "The weight in grams, of the lightest colour where it differs.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "g"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "camera",
+            "type": "integer",
+            "description": "The main rear camera's resolution, in megapixels.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [],
+              "MP": [],
+              "SUMS": [
+                "none"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "maker",
+          "model"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}
