@@ -1,0 +1,30 @@
+# @prose
+# # Ignored
+#
+# What git leaves out. That is installed packages, what a build writes, the OS's own files and
+# secrets, which never belong in the repository.
+
+node_modules
+
+# Output
+dist
+.prose
+outline.md
+
+# Agents' worktrees
+.claude/worktrees
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+
+# Wrangler
+.dev.vars*
+.wrangler
+
+# Sources fetched by a dataset's script, kept out of git
+data/*/cache

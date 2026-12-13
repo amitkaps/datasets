@@ -1,0 +1,70 @@
+# @prose
+# # CI
+#
+# Checks every pull request with `pnpm run verify`, the script a site's deploy and a package's
+# release run first too. The job is named `ci`, the check that branch protection requires.
+#
+# It runs again on a push to `main`, only so the task cache it saves is there for the next pull
+# request. GitHub gives a pull request's run the caches saved on its own branch and on `main`, and
+# never another pull request's. So with no run on `main`, each pull request's first run started
+# cold, and replayed nothing. It doesn't deploy or release, and it's the same in every repository,
+# so what a repository adds goes in `verify`.
+#
+# The job and its `verify` step each have a time limit, where GitHub's own is six hours. A limit
+# guards against a hang, and it isn't `verify`'s target.
+# [The rules](https://craftz.amitkaps.com/docs/rules.md#ci) state both. A `verify` over the target
+# but under the limit passes, and `craftz status` notes it.
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+# A new push cancels the run before it.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        # A pull request's checkout is a merge commit, so its first parent is `main`.
+        with:
+          fetch-depth: 2
+      # Reads the pnpm version from package.json's `packageManager`.
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v6
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: package.json
+          cache: pnpm
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      # Vite+'s task cache, so a `test` or `build` whose files are unchanged replays, and Vitest's
+      # own, keyed by content, so a test run that misses doesn't transform every module again.
+      # The key is new each run and restores the latest, since a cache can't be overwritten. A pull
+      # request restores its own branch's latest, or else `main`'s.
+      - name: Task cache
+        uses: actions/cache@v6
+        with:
+          path: |
+            node_modules/.vite/task-cache
+            node_modules/.vite/vitest
+          key: vp-task-${{ runner.os }}-${{ runner.arch }}-${{ github.run_id }}
+          restore-keys: vp-task-${{ runner.os }}-${{ runner.arch }}-
+
+      - name: Verify
+        timeout-minutes: 8
+        run: pnpm run verify

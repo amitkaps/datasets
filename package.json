@@ -1,0 +1,66 @@
+{
+  "name": "@amitkaps/datasets",
+  "version": "0.0.0",
+  "description": "Datasets for visualisation, each made from its source by a script, with Indian datasets beside the global ones.",
+  "homepage": "https://datasets.amitkaps.com",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amitkaps/datasets.git"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "dev": "vp pack --watch",
+    "build": "vp pack",
+    "check": "vp check --continue-on-error && pnpm prose check && pnpm craftz check",
+    "test": "vp test --run",
+    "verify": "vp run --log grouped all",
+    "site": "prose build",
+    "ship": "craftz deploy .prose",
+    "data": "node pipeline/make.ts",
+    "fix": "vp check --fix",
+    "prose": "prose",
+    "outline": "prose outline",
+    "pr": "craftz pr",
+    "gone": "craftz gone",
+    "craftz": "craftz",
+    "prepack": "pnpm run build"
+  },
+  "devDependencies": {
+    "@amitkaps/craftz": "0.39.0",
+    "@amitkaps/prose": "0.15.0",
+    "@types/node": "26.6.12",
+    "publint": "0.3.25",
+    "read-excel-file": "^9.3.26",
+    "vite-plus": "1.10.0"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    },
+    "runtime": {
+      "name": "node",
+      "version": ">=26.15.0",
+      "onFail": "error"
+    }
+  },
+  "engines": {
+    "node": ">=26.15.0"
+  },
+  "packageManager": "pnpm@12.29.0"
+}
