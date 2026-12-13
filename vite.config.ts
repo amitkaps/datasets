@@ -85,5 +85,9 @@ export default defineConfig({
   },
 
   // A Data Package is made by `pnpm data` and checked byte for byte, so the formatter leaves it.
-  fmt: { proseWrap: "never", ignorePatterns: ["data/*/datapackage.json"] },
+  // A source snapshot stays as it came, so its bytes match its pinned sum.
+  fmt: {
+    proseWrap: "never",
+    ignorePatterns: ["data/*/datapackage.json", "data/*/sources/**", "!data/*/sources/README.md"],
+  },
 });

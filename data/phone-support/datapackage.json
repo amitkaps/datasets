@@ -1,0 +1,110 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "phone-support",
+  "title": "Phone support",
+  "description": "How long each phone of six makers gets Android upgrades and security updates, from its release, as endoflife.date records it.",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "sources": [
+    {
+      "title": "endoflife.date contributors, MIT licence",
+      "path": "https://github.com/endoflife-date/endoflife.date/tree/2770fbdd2ef5ec84ae3bbbc462223675a8b66f21/products"
+    }
+  ],
+  "resources": [
+    {
+      "name": "phone-support",
+      "path": "phone-support.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "maker",
+            "type": "string",
+            "description": "The phone's maker.",
+            "constraints": {
+              "enum": [
+                "Apple",
+                "Google",
+                "Motorola",
+                "OnePlus",
+                "Samsung",
+                "Sony"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "model",
+            "type": "string",
+            "description": "The model, by the name endoflife.date gives it.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "released",
+            "type": "date",
+            "description": "The day it was first released, anywhere.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant"
+            }
+          },
+          {
+            "name": "upgrades_end",
+            "type": "date",
+            "description": "The day its Android upgrades end. Empty where the maker states no day, as Apple and Motorola don't.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant"
+            }
+          },
+          {
+            "name": "security_end",
+            "type": "date",
+            "description": "The day its security updates end. Empty where the source says they ended or continue without a day.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant"
+            }
+          },
+          {
+            "name": "supported",
+            "type": "string",
+            "description": "Whether security updates still came on 13 December 2026, the day of the pinned commit.",
+            "constraints": {
+              "enum": [
+                "yes",
+                "no"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          }
+        ],
+        "primaryKey": [
+          "maker",
+          "model"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}

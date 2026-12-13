@@ -1,0 +1,50 @@
+maker,model,form,launched,price,ram,storage,battery,screen,weight,camera
+Apple,iPhone 16,bar,2024-09-01,79900,,128,,6.1,170,48
+Apple,iPhone 16 Plus,bar,2024-09-01,89900,,128,,6.7,199,48
+Apple,iPhone 16 Pro,bar,2024-09-01,119900,,128,,6.3,199,48
+Apple,iPhone 16 Pro Max,bar,2024-09-01,144900,,256,,6.9,227,48
+Apple,iPhone 16e,bar,2025-02-01,59900,,128,,6.1,167,48
+Apple,iPhone 17,bar,2025-09-01,82900,,256,,6.3,177,48
+Apple,iPhone 17 Air,bar,2025-09-01,119900,,256,,6.5,165,48
+Apple,iPhone 17 Pro,bar,2025-09-01,134900,,256,,6.3,204,48
+Apple,iPhone 17 Pro Max,bar,2025-09-01,149900,,256,,6.9,231,48
+Apple,iPhone 17e,bar,2026-03-01,64900,,256,,6.1,170,48
+Apple,iPhone 18 Pro,bar,2026-09-01,164900,,256,,6.3,211,48
+Apple,iPhone 18 Pro Max,bar,2026-09-01,179900,,256,,6.9,249,48
+Apple,iPhone Duo,fold,2026-09-01,299900,,256,,7.6,254,48
+Google,Pixel 8a,bar,2024-05-01,52999,8,128,4492,6.1,189,64
+Google,Pixel 9,bar,2024-08-01,79999,12,256,4700,6.3,198,50
+Google,Pixel 9 Pro,bar,2024-08-01,109999,16,256,4700,6.3,199,50
+Google,Pixel 9 Pro Fold,fold,2024-08-01,172999,16,256,4650,8,257,48
+Google,Pixel 9 Pro XL,bar,2024-08-01,124999,16,256,5060,6.8,221,50
+Google,Pixel 9a,bar,2025-03-01,49999,8,256,5100,6.3,186,48
+Google,Pixel 10,bar,2025-08-01,79999,12,256,4970,6.3,204,48
+Google,Pixel 10 Pro,bar,2025-08-01,109999,16,256,4870,6.3,207,50
+Google,Pixel 10 Pro XL,bar,2025-08-01,124999,16,256,5200,6.8,232,50
+Google,Pixel 10 Pro Fold,fold,2025-10-01,172999,16,256,5015,8,258,48
+Google,Pixel 10a,bar,2026-02-01,49999,8,256,5100,6.3,183,48
+Google,Pixel 11,bar,2026-08-01,89999,12,256,4985,6.3,197,48
+Google,Pixel 11 Pro,bar,2026-08-01,119999,12,256,4850,6.3,204,50
+Google,Pixel 11 Pro Fold,fold,2026-08-01,186999,16,512,4806,8,239,48
+Google,Pixel 11 Pro XL,bar,2026-08-01,134999,12,256,5115,6.8,226,50
+Samsung,Galaxy S24,bar,2024-01-01,79999,8,256,4000,6.2,167,50
+Samsung,Galaxy S24 Ultra,bar,2024-01-01,129999,12,256,5000,6.8,232,200
+Samsung,Galaxy S24+,bar,2024-01-01,99999,12,256,4900,6.7,196,50
+Samsung,Galaxy Z Flip6,flip,2024-07-01,109999,12,256,4000,6.7,187,50
+Samsung,Galaxy Z Fold6,fold,2024-07-01,164999,12,256,4400,7.6,239,50
+Samsung,Galaxy S24 FE,bar,2024-09-01,59999,8,128,4700,6.7,213,50
+Samsung,Galaxy S25,bar,2025-01-01,80999,12,256,4000,6.2,162,50
+Samsung,Galaxy S25 Ultra,bar,2025-01-01,129999,12,256,5000,6.9,218,200
+Samsung,Galaxy S25+,bar,2025-01-01,99999,12,256,4900,6.7,190,50
+Samsung,Galaxy S25 Edge,bar,2025-05-01,109999,12,256,3900,6.7,163,200
+Samsung,Galaxy Z Flip7,flip,2025-07-01,109999,12,256,4300,6.9,188,50
+Samsung,Galaxy Z Flip7 FE,flip,2025-07-01,89999,8,128,4000,6.7,187,50
+Samsung,Galaxy Z Fold7,fold,2025-07-01,174999,12,256,4400,8,215,200
+Samsung,Galaxy S25 FE,bar,2025-09-01,59999,8,128,4900,6.7,190,50
+Samsung,Galaxy S26,bar,2026-02-01,87999,12,256,4300,6.3,167,50
+Samsung,Galaxy S26 Ultra,bar,2026-02-01,139999,12,256,5000,6.9,214,200
+Samsung,Galaxy S26+,bar,2026-02-01,119999,12,256,4900,6.7,190,50
+Samsung,Galaxy Z Flip8,flip,2026-07-01,124999,12,256,4300,6.9,180,50
+Samsung,Galaxy Z Fold8,fold,2026-07-01,179999,12,256,4800,7.6,201,50
+Samsung,Galaxy Z Fold8 Ultra,fold,2026-07-01,199999,12,256,5000,8,215,200
+Samsung,Galaxy S26 FE,bar,2026-09-01,79999,8,256,4900,6.7,193,50

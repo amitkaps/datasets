@@ -83,3 +83,14 @@ test("maps the dataset's statements, and its credit to a source", () => {
     semantics: { ROLLUP: ["a", "to", "b"] },
   });
 });
+
+test("maps a field's valid values, stated with in, to an enum constraint", () => {
+  expect(fieldsOf("  FIELD f is categorical nominal in coin, note\n")).toEqual([
+    {
+      name: "f",
+      type: "string",
+      constraints: { enum: ["coin", "note"] },
+      semantics: { family: "categorical", meaning: "nominal" },
+    },
+  ]);
+});

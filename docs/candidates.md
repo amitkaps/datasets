@@ -30,7 +30,58 @@ Indian cars, from carzoom.in around 2016, kept in three stages. The raw scrape h
 - Publishing the scrape is a risk. Single facts aren't protected, but Indian courts have protected compilations as literary works, and the site's terms may forbid scraping. The raw and tidy stages stay out.
 - The prices are a decade old.
 
-**Proposed verdict:** host a small table only, about 50 cars, [compiled](design.md#compiled) afresh from makers' published specifications and prices. Each row names its source. It keeps the old columns, so the old examples still read it.
+Compiling it afresh failed in December 2026. Four passes over makers' websites found all of a car's price, engine, power and mileage for 9 of 40 models.
+
+- Makers give a starting price but rarely the variant or the engine it's for, and their variant tables need JavaScript.
+- Hyundai, Kia, Tata, Mahindra, Renault and Skoda publish no ARAI mileage on their sites or in their brochures.
+- SIAM's table of declared fuel efficiency by variant stops at 1 April 2020, has no price or power, and its terms forbid reuse without written consent.
+- BEE's CAFE reports give each maker's fleet average, not a model's.
+
+**Verdict:** not now. [phones](#phones) fills the many-measures cross-section in its place. Cars come back with a source that gives a variant's price, power and mileage together and can be shared again.
+
+{#phones}
+
+### phones
+
+Every Apple iPhone, Google Pixel and Samsung Galaxy S and Z released from January 2024 and sold in India, a new table [compiled](design.md#compiled) from makers' own pages. It fills the many-measures cross-section that cars once did, and more Indians use a phone than drive a car. These three makers publish each phone's specifications and its India launch price.
+
+- The three lines cover the same range. Each starts near ₹50,000, with the iPhone e, the Pixel a and the Galaxy S FE, and each has a fold, with the iPhone Duo, the Pixel Pro Fold and the Galaxy Z Fold. Samsung's A, M and F phones sit below that range, so they're left out.
+- Which phones belong is a rule, not a choice. [phone-support](#phone-support) lists every model each maker released, and the build fails on a listed model with neither a row nor a stated reason, like a phone sold only in Korea.
+- A model keeps phone-support's name, so the two datasets join on maker and model.
+- Each figure is checked against a short quote from its page, committed beside the rows with the page's archived copy. The pages themselves are the makers' copyright, so their text isn't committed.
+- A phone is described at its launch, so its rows never need updating. A lower store price later isn't its price.
+- A `form` column says whether a phone is a bar, a fold or a flip. Only Samsung makes a flip.
+- A fold's screen is its inner one, the one its maker leads with.
+- Price runs from about ₹50,000 to ₹1.8 lakh or more, with the folds at the top.
+- RAM and storage come in powers of two, so they're discrete.
+- Apple publishes neither RAM nor battery capacity, so those cells are empty for iPhones, a missing-value hazard with a known cause.
+
+A first pass compiled 40 phones by hand from 15 brands. Half had no launch price, since Xiaomi, Realme, Motorola, Nothing and iQOO don't publish one on pages that can be read. The hand-picked list also missed every phone of 2026.
+
+**Verdict:** host every iPhone, Pixel and Galaxy S and Z released from January 2024 and sold in India, each at its base variant, about 50 rows. The columns are `maker`, `model`, `form`, `launched`, `price`, `ram`, `storage`, `battery`, `screen`, `weight` and `camera`. Agreed.
+
+{#phone-support}
+
+### phone-support
+
+How long each phone gets software updates, from [endoflife.date](https://endoflife.date), whose [repository](https://github.com/endoflife-date/endoflife.date) keeps one file for each maker under the MIT licence. Each model has its release date, the end of its Android upgrades and the end of its security updates, most with a cited source. It fills intervals on a timeline, and support that grew from two years to seven.
+
+- It covers Samsung, Apple, Google, OnePlus, Motorola and Sony, 731 models. Nokia released nothing after 2023, and Fairphone has only six models, so both stay out.
+- The files are pinned to one commit of the repository and committed with its licence. They're read with a YAML parser.
+- An end date may be `true`, ended on a day not stated, or `false`, not ended or not announced. Neither is a date, so the cell is empty, and a `supported` column says whether security updates still came on the day the files were pinned.
+- Apple announces no end date for 34 iPhones, and Samsung gives none for 181 models. Apple, Motorola and Sony give no Android upgrade date at all.
+- Its OnePlus list has 9 phones and misses every Nord, a gap the dataset states.
+
+**Verdict:** host every phone of the six makers, with `maker`, `model`, `released`, `upgrades_end`, `security_end` and `supported`. Agreed.
+
+{#fuel-efficiency}
+
+### Fuel efficiency, proposed
+
+Two official tables found while compiling cars, each its own dataset.
+
+- **SIAM's declared fuel efficiency.** 303 car variants as on 1 April 2020, with kerb weight, engine size, fuel, km a litre and CO₂. Its CNG rows are in km a kilogram in the same column, a hazard. Its terms forbid reuse without SIAM's written consent, so it waits on asking.
+- **BEE's CAFE compliance.** Each maker's fleet-average CO₂ against its target, from 2017-18 to 2021-22, about 20 makers a year. It fits actual against target and a ranking that changes. BEE's terms are to be checked.
 
 {#money}
 

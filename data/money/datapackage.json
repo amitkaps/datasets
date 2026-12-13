@@ -40,14 +40,15 @@
             "name": "form",
             "type": "string",
             "description": "Whether the piece is a coin or a note.",
-            "semantics": {
-              "family": "categorical",
-              "meaning": "nominal",
-              "qualifier": [
-                "in",
+            "constraints": {
+              "enum": [
                 "coin",
                 "note"
               ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
             }
           },
           {
