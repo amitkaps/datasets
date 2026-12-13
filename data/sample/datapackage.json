@@ -1,0 +1,78 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "sample",
+  "title": "Sample",
+  "description": "Five zones of India, each with its sales and profit. The smallest dataset, for a first chart.",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "amitkaps/datasets",
+      "path": "https://github.com/amitkaps/datasets"
+    }
+  ],
+  "resources": [
+    {
+      "name": "sample",
+      "path": "sample.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "The country, India in every row.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "zone",
+            "type": "string",
+            "description": "A zone of India, a group of states.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "sales",
+            "type": "number",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount"
+            }
+          },
+          {
+            "name": "profit",
+            "type": "number",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "PART": [
+                "of",
+                "sales"
+              ],
+              "SIGNED": []
+            }
+          }
+        ],
+        "primaryKey": [
+          "zone"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}

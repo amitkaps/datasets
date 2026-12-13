@@ -1,0 +1,18 @@
+DATA money
+  SOURCE data
+  LABEL "Money"
+  ABOUT "The value of India's notes and coins in circulation, by denomination, each year from 1987-88. It covers the 1,000-rupee note's return and withdrawal, and the 2,000-rupee note's life."
+  CREDIT "Reserve Bank of India, Handbook of Statistics on the Indian Economy, Table 151" at https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=Handbook%20of%20Statistics%20on%20Indian%20Economy
+  LICENCE other-open
+  FIELD year is temporal instant GRAIN year
+    ABOUT "The financial year, named by the year it ends in on 31 March, so 2026 is 2025-26."
+  FIELD form is categorical nominal in coin, note
+    ABOUT "Whether the piece is a coin or a note."
+  FIELD denomination is categorical ordinal
+    ABOUT "The piece's face value in rupees. Small coins are those below a rupee, together."
+    ORDER small, 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000
+  FIELD value is quantitative amount
+    ABOUT "The value in circulation, in crore rupees. A 0 is a piece withdrawn but still counted. The 2- and 5-rupee coins count those minted."
+    DATATYPE integer
+    UNIT "₹ crore"
+  KEY form denomination by year

@@ -1,0 +1,13 @@
+DATA sample
+  SOURCE data
+  LABEL "Sample"
+  ABOUT "Five zones of India, each with its sales and profit. The smallest dataset, for a first chart."
+  CREDIT "amitkaps/datasets" at https://github.com/amitkaps/datasets
+  LICENCE CC0-1.0
+  FIELD country is categorical nominal
+    ABOUT "The country, India in every row."
+  FIELD zone is categorical nominal
+    ABOUT "A zone of India, a group of states."
+  FIELD sales is quantitative amount
+  FIELD profit is quantitative amount PART of sales SIGNED
+  KEY zone
