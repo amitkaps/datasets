@@ -4,7 +4,7 @@ What's next, in order, and what works now.
 
 ## Next, in order
 
-- [ ] Agree the verdict for `onion` in [the candidates](candidates.md#onion), then bring it in from data.gov.in.
+- [ ] Agree the verdict for `onion` in [the candidates](candidates.md#onion), then bring it in from data.gov.in. It waits on a data.gov.in key.
 - [ ] Draw the [coverage](design.md#coverage) matrix on the site, with a page for each dataset.
 - [ ] Review [the later batches](candidates.md#later), by shape.
 
