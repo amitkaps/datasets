@@ -41,7 +41,7 @@
     "prepack": "pnpm run build"
   },
   "devDependencies": {
-    "@amitkaps/craftz": "0.40.0",
+    "@amitkaps/craftz": "0.41.0",
     "@amitkaps/prose": "0.15.0",
     "@types/node": "26.6.12",
     "htmlparser2": "^12.0.0",
