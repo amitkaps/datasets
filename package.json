@@ -41,12 +41,12 @@
     "prepack": "pnpm run build"
   },
   "devDependencies": {
-    "@amitkaps/craftz": "0.41.0",
-    "@amitkaps/prose": "0.15.0",
+    "@amitkaps/craftz": "0.42.0",
+    "@amitkaps/prose": "0.16.0",
     "@types/node": "26.6.12",
     "htmlparser2": "^12.0.0",
     "publint": "0.3.25",
-    "read-excel-file": "^9.3.27",
+    "read-excel-file": "^9.3.28",
     "vite-plus": "1.10.0",
     "yaml": "^2.9.1"
   },
