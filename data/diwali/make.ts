@@ -10,7 +10,6 @@
  * twice or a gap between years stops the build. Years still to come are the dates almanacs give
  * ahead, not ones observed.
  */
-import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { readCsv, type Value, writeCsv } from "../../pipeline/csv.ts";
 import { type Pin, pinned } from "../../pipeline/source.ts";
@@ -45,7 +44,8 @@ function rowOf([year = "", month = "", day = ""]: string[]): Value[] {
 /** Writes `diwali.csv` into the folder `out`, from the pinned table. */
 export function build(out: string): void {
   const [header = [], ...rows] = readCsv(pinned(SOURCE).toString("utf8"));
-  if (header.join(",") !== "year,month,day") throw new Error(`the source's header is ${header}`);
+  if (header.join(",") !== "year,month,day")
+    throw new Error(`the source's header is ${header.join(",")}`);
   const table = rows.map(rowOf).toSorted((a, b) => Number(a[0]) - Number(b[0]));
   table.forEach((row, i) => {
     const before = table[i - 1];
