@@ -97,7 +97,7 @@ export function build(out: string): void {
     throw new Error(`the source's header is ${header.join(",")}`);
   const months = new Map<string, Day[]>();
   for (const day of rows.map(dayOf)) {
-    if (!MARKETS.includes(day.market as (typeof MARKETS)[number])) {
+    if (!MARKETS.includes(day.market)) {
       throw new Error(`${day.market} isn't a kept market`);
     }
     if (day.month > LAST) continue;
@@ -120,7 +120,7 @@ export function build(out: string): void {
       new Set(days.map((day) => day.date)).size,
     ];
   });
-  const order = (row: Value[]): number => MARKETS.indexOf(row[3] as (typeof MARKETS)[number]);
+  const order = (row: Value[]): number => MARKETS.indexOf(String(row[3]));
   table.sort((a, b) => order(a) - order(b) || String(a[0]).localeCompare(String(b[0])));
   writeCsv(join(out, "onion-monthly.csv"), HEADER, table);
 }

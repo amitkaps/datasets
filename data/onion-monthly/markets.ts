@@ -12,7 +12,7 @@ import { join } from "node:path";
 export const RESOURCE = "35985678-0d79-46b4-9ed6-6f13308a1d24";
 
 /** The kept markets, in the order the snapshot and the table list them. */
-export const MARKETS = [
+export const MARKETS: readonly string[] = [
   "Lasalgaon",
   "Pimpalgaon",
   "Pune",
@@ -26,7 +26,7 @@ export const MARKETS = [
   "Hubli (Amaragol)",
   "Kurnool",
   "Bowenpally",
-] as const;
+];
 
 /** Every onion record of the kept markets, as fetched. */
 export const SNAPSHOT = join(import.meta.dirname, "sources", "onion-daily.csv.gz");
