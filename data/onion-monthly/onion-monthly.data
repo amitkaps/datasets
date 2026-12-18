@@ -1,0 +1,27 @@
+DATA onion-monthly
+  SOURCE data
+  LABEL "Onion prices by month"
+  ABOUT "Onion's wholesale price in 13 large Indian markets each month, from 2001 to October 2025, with each market's state and district. Lasalgaon and Pimpalgaon, in Nashik, set the country's price."
+  CREDIT "Agmarknet, Directorate of Marketing and Inspection, via data.gov.in, Variety-wise Daily Market Prices Data of Commodity" at https://data.gov.in/catalog/variety-wise-daily-market-prices-data-commodity
+  LICENCE GODL-India
+  FIELD month is temporal instant GRAIN month
+    ABOUT "The month, written as its first day. A month a market didn't report has no row."
+  FIELD state is categorical nominal
+    ABOUT "The state the market lies in."
+  FIELD district is categorical nominal
+    ABOUT "The district the market lies in."
+  FIELD market is categorical nominal
+    ABOUT "The wholesale market, by the name Agmarknet gives it."
+  FIELD low is quantitative rate
+    ABOUT "The median of the month's daily lowest prices, over every variety and grade, in rupees a quintal. A daily low of 0 is one not reported, and is left out."
+    UNIT "₹/quintal"
+  FIELD modal is quantitative rate
+    ABOUT "The median of the month's daily modal prices, the price most lots sold at, over every variety and grade, in rupees a quintal."
+    UNIT "₹/quintal"
+  FIELD high is quantitative rate
+    ABOUT "The median of the month's daily highest prices, over every variety and grade, in rupees a quintal. A daily high of 0 is one not reported, and is left out."
+    UNIT "₹/quintal"
+  FIELD days is quantitative amount
+    ABOUT "How many days of the month the market reported a price."
+    DATATYPE integer
+  KEY market by month

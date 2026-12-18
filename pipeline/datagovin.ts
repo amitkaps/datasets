@@ -73,7 +73,8 @@ async function page(
   url.searchParams.set("format", "json");
   url.searchParams.set("limit", String(PAGE));
   url.searchParams.set("offset", String(offset));
-  for (const [name, value] of Object.entries(filters)) url.searchParams.set(`filters[${name}]`, value);
+  for (const [name, value] of Object.entries(filters))
+    url.searchParams.set(`filters[${name}]`, value);
   console.log(`asking for ${PAGE} records from ${offset}`);
   url.searchParams.set("api-key", key());
   const response = await fetch(url);

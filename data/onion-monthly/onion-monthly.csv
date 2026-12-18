@@ -1,0 +1,3084 @@
+month,state,district,market,low,modal,high,days
+2002-08-01,Maharashtra,Nashik,Lasalgaon,107,425,478,3
+2002-09-01,Maharashtra,Nashik,Lasalgaon,135,435,502,5
+2002-10-01,Maharashtra,Nashik,Lasalgaon,195,571,711,17
+2002-11-01,Maharashtra,Nashik,Lasalgaon,199.5,498,574,10
+2002-12-01,Maharashtra,Nashik,Lasalgaon,90,235,316,9
+2003-01-01,Maharashtra,Nashik,Lasalgaon,70,161,194,5
+2003-02-01,Maharashtra,Nashik,Lasalgaon,67,138,192.5,14
+2003-03-01,Maharashtra,Nashik,Lasalgaon,120,235,277,10
+2003-04-01,Maharashtra,Nashik,Lasalgaon,102,331,363,13
+2003-05-01,Maharashtra,Nashik,Lasalgaon,111,340,389,19
+2003-06-01,Maharashtra,Nashik,Lasalgaon,184,465,495,17
+2003-07-01,Maharashtra,Nashik,Lasalgaon,251,451,500,19
+2003-08-01,Maharashtra,Nashik,Lasalgaon,242,511,600,13
+2003-09-01,Maharashtra,Nashik,Lasalgaon,211,471,548,16
+2003-10-01,Maharashtra,Nashik,Lasalgaon,352,755,890,6
+2003-11-01,Maharashtra,Nashik,Lasalgaon,271,628,767.5,15
+2003-12-01,Maharashtra,Nashik,Lasalgaon,301,655,761,15
+2004-01-01,Maharashtra,Nashik,Lasalgaon,452,841,917,17
+2004-02-01,Maharashtra,Nashik,Lasalgaon,351,751,811,14
+2004-03-01,Maharashtra,Nashik,Lasalgaon,221,418,456,14
+2004-04-01,Maharashtra,Nashik,Lasalgaon,132,291,375.5,16
+2004-05-01,Maharashtra,Nashik,Lasalgaon,123,315,409.5,12
+2004-06-01,Maharashtra,Nashik,Lasalgaon,130,381,451,19
+2004-07-01,Maharashtra,Nashik,Lasalgaon,150,355,433,15
+2004-08-01,Maharashtra,Nashik,Lasalgaon,251,385,448,16
+2004-09-01,Maharashtra,Nashik,Lasalgaon,225,381,475,16
+2004-10-01,Maharashtra,Nashik,Lasalgaon,229.5,475,645.5,19
+2004-11-01,Maharashtra,Nashik,Lasalgaon,141,355,501,15
+2004-12-01,Maharashtra,Nashik,Lasalgaon,117,315,417.5,19
+2005-01-01,Maharashtra,Nashik,Lasalgaon,106,260,380,12
+2005-02-01,Maharashtra,Nashik,Lasalgaon,110.5,230,347,14
+2005-03-01,Maharashtra,Nashik,Lasalgaon,125,225,296,12
+2005-04-01,Maharashtra,Nashik,Lasalgaon,110,275,355,7
+2005-05-01,Maharashtra,Nashik,Lasalgaon,101,225,316,1
+2005-06-01,Maharashtra,Nashik,Lasalgaon,106,340.5,457,2
+2005-07-01,Maharashtra,Nashik,Lasalgaon,117.5,341,473.5,8
+2005-08-01,Maharashtra,Nashik,Lasalgaon,300,651,771,15
+2005-09-01,Maharashtra,Nashik,Lasalgaon,312,925,1111,15
+2005-10-01,Maharashtra,Nashik,Lasalgaon,522,1333,1455,19
+2005-11-01,Maharashtra,Nashik,Lasalgaon,702,1200,1351,17
+2005-12-01,Maharashtra,Nashik,Lasalgaon,333,425,531,15
+2006-01-01,Maharashtra,Nashik,Lasalgaon,260.5,330.5,421.5,12
+2006-02-01,Maharashtra,Nashik,Lasalgaon,206,231,263,4
+2006-04-01,Maharashtra,Nashik,Lasalgaon,208.5,270,317.5,12
+2006-05-01,Maharashtra,Nashik,Lasalgaon,235,255,327,1
+2006-06-01,Maharashtra,Nashik,Lasalgaon,230,290,370,3
+2006-08-01,Maharashtra,Nashik,Lasalgaon,251,380,485,1
+2006-09-01,Maharashtra,Nashik,Lasalgaon,200,345,534.5,2
+2006-10-01,Maharashtra,Nashik,Lasalgaon,204,500,698,2
+2006-12-01,Maharashtra,Nashik,Lasalgaon,471,701,905,13
+2007-01-01,Maharashtra,Nashik,Lasalgaon,601,900,1101,21
+2007-02-01,Maharashtra,Nashik,Lasalgaon,763,961,1075,19
+2007-03-01,Maharashtra,Nashik,Lasalgaon,570,651,740,14
+2007-04-01,Maharashtra,Nashik,Lasalgaon,333,441,541,17
+2007-05-01,Maharashtra,Nashik,Lasalgaon,290,451,612,19
+2007-06-01,Maharashtra,Nashik,Lasalgaon,474.5,787.5,901,12
+2007-07-01,Maharashtra,Nashik,Lasalgaon,700,850,900,19
+2007-08-01,Maharashtra,Nashik,Lasalgaon,892.5,1126,1230,18
+2007-09-01,Maharashtra,Nashik,Lasalgaon,788.5,1465.5,1554.5,16
+2007-10-01,Maharashtra,Nashik,Lasalgaon,725.5,1281,1429.5,19
+2007-11-01,Maharashtra,Nashik,Lasalgaon,532,851,951,14
+2007-12-01,Maharashtra,Nashik,Lasalgaon,366,431,594.5,20
+2008-01-01,Maharashtra,Nashik,Lasalgaon,218,311,500,7
+2008-02-01,Maharashtra,Nashik,Lasalgaon,227.5,265.5,397.5,4
+2008-04-01,Maharashtra,Nashik,Lasalgaon,246,285,371,10
+2008-05-01,Maharashtra,Nashik,Lasalgaon,250,260.5,323.5,4
+2008-06-01,Maharashtra,Nashik,Lasalgaon,300,421,454,9
+2008-07-01,Maharashtra,Nashik,Lasalgaon,220,431,542,1
+2008-09-01,Maharashtra,Nashik,Lasalgaon,326.5,566,715.5,4
+2008-10-01,Maharashtra,Nashik,Lasalgaon,353,571,851,7
+2008-11-01,Maharashtra,Nashik,Lasalgaon,600,951,1179,13
+2008-12-01,Maharashtra,Nashik,Lasalgaon,740,1051,1231,18
+2009-01-01,Maharashtra,Nashik,Lasalgaon,951,1251,1479,16
+2009-02-01,Maharashtra,Nashik,Lasalgaon,801,1151,1267,9
+2009-03-01,Maharashtra,Nashik,Lasalgaon,501,773,889,12
+2009-04-01,Maharashtra,Nashik,Lasalgaon,251,451,571.5,16
+2009-05-01,Maharashtra,Nashik,Lasalgaon,201,460.5,559.5,16
+2009-06-01,Maharashtra,Nashik,Lasalgaon,258.5,645.5,808,10
+2009-07-01,Maharashtra,Nashik,Lasalgaon,254,611,681,15
+2009-08-01,Maharashtra,Nashik,Lasalgaon,240,653.5,746.5,14
+2009-09-01,Maharashtra,Nashik,Lasalgaon,201,625,751,18
+2009-10-01,Maharashtra,Nashik,Lasalgaon,751,1401,1579,15
+2009-11-01,Maharashtra,Nashik,Lasalgaon,676,1506,2001.5,16
+2009-12-01,Maharashtra,Nashik,Lasalgaon,500,1301,1952,18
+2010-01-01,Maharashtra,Nashik,Lasalgaon,400,1301,1601,17
+2010-02-01,Maharashtra,Nashik,Lasalgaon,400,951,1140,18
+2010-03-01,Maharashtra,Nashik,Lasalgaon,218,627.5,751,15
+2010-04-01,Maharashtra,Nashik,Lasalgaon,251,523,629.5,12
+2010-05-01,Maharashtra,Nashik,Lasalgaon,200,551,745,17
+2010-06-01,Maharashtra,Nashik,Lasalgaon,201,575,782,13
+2010-07-01,Maharashtra,Nashik,Lasalgaon,200,631,794,18
+2010-08-01,Maharashtra,Nashik,Lasalgaon,200,831,966,16
+2010-09-01,Maharashtra,Nashik,Lasalgaon,280,1431,1591,11
+2010-10-01,Maharashtra,Nashik,Lasalgaon,401,1351,1599,18
+2010-11-01,Maharashtra,Nashik,Lasalgaon,400,1550,2801,16
+2010-12-01,Maharashtra,Nashik,Lasalgaon,300,2085.5,3550.5,20
+2011-01-01,Maharashtra,Nashik,Lasalgaon,400,2600,3351,19
+2011-02-01,Maharashtra,Nashik,Lasalgaon,327,851,988,14
+2011-03-01,Maharashtra,Nashik,Lasalgaon,200,475,561,15
+2011-04-01,Maharashtra,Nashik,Lasalgaon,140.5,468,597.5,16
+2011-05-01,Maharashtra,Nashik,Lasalgaon,202,550,660,18
+2011-06-01,Maharashtra,Nashik,Lasalgaon,241,750.5,860,20
+2011-07-01,Maharashtra,Nashik,Lasalgaon,300,851,920,17
+2011-08-01,Maharashtra,Nashik,Lasalgaon,371,1075,1158,17
+2011-09-01,Maharashtra,Nashik,Lasalgaon,331,1080.5,1217,10
+2011-10-01,Maharashtra,Nashik,Lasalgaon,511.5,835.5,1027,15
+2011-11-01,Maharashtra,Nashik,Lasalgaon,536,900.5,1095.5,19
+2011-12-01,Maharashtra,Nashik,Lasalgaon,224.5,470,659.5,20
+2012-01-01,Maharashtra,Nashik,Lasalgaon,201,357.5,467.5,19
+2012-02-01,Maharashtra,Nashik,Lasalgaon,170.5,340,412,16
+2012-03-01,Maharashtra,Nashik,Lasalgaon,171,320,395,15
+2012-04-01,Maharashtra,Nashik,Lasalgaon,151,390,492,18
+2012-05-01,Maharashtra,Nashik,Lasalgaon,145.5,375,533,22
+2012-06-01,Maharashtra,Nashik,Lasalgaon,160,472.5,616,20
+2012-07-01,Maharashtra,Nashik,Lasalgaon,151,531,657,19
+2012-08-01,Maharashtra,Nashik,Lasalgaon,160,590,753,15
+2012-09-01,Maharashtra,Nashik,Lasalgaon,150,477.5,730.5,16
+2012-10-01,Maharashtra,Nashik,Lasalgaon,226,792.5,901,25
+2012-11-01,Maharashtra,Nashik,Lasalgaon,501,987.5,1281.5,16
+2012-12-01,Maharashtra,Nashik,Lasalgaon,675.5,1082.5,1333,19
+2013-01-01,Maharashtra,Nashik,Lasalgaon,901,1260,1411,21
+2013-02-01,Maharashtra,Nashik,Lasalgaon,900,1355,1480.5,18
+2013-03-01,Maharashtra,Nashik,Lasalgaon,700,1000,1100,16
+2013-04-01,Maharashtra,Nashik,Lasalgaon,581,821,938,17
+2013-05-01,Maharashtra,Nashik,Lasalgaon,600,851,1017,20
+2013-06-01,Maharashtra,Nashik,Lasalgaon,800,1388,1540.5,20
+2013-07-01,Maharashtra,Nashik,Lasalgaon,1150,2217.5,2361,20
+2013-08-01,Maharashtra,Nashik,Lasalgaon,1900,3805.5,4046,20
+2013-09-01,Maharashtra,Nashik,Lasalgaon,2000.5,4381,4652,16
+2013-10-01,Maharashtra,Nashik,Lasalgaon,1801,3901,4701,18
+2013-11-01,Maharashtra,Nashik,Lasalgaon,1001,2775,3632,16
+2013-12-01,Maharashtra,Nashik,Lasalgaon,1000,1200,1401,21
+2014-01-01,Maharashtra,Nashik,Lasalgaon,700,940,1178,24
+2014-02-01,Maharashtra,Nashik,Lasalgaon,500,740,852.5,19
+2014-04-01,Maharashtra,Nashik,Lasalgaon,300,850,1202,14
+2014-05-01,Maharashtra,Nashik,Lasalgaon,300,1000,1482,19
+2014-06-01,Maharashtra,Nashik,Lasalgaon,400,1375,1795,15
+2014-07-01,Maharashtra,Nashik,Lasalgaon,1000,1851,2340,23
+2014-08-01,Maharashtra,Nashik,Lasalgaon,900,1725,2076,3
+2014-09-01,Maharashtra,Nashik,Lasalgaon,500,1475,1953.5,2
+2014-10-01,Maharashtra,Nashik,Lasalgaon,650,1675.5,1887,4
+2014-11-01,Maharashtra,Nashik,Lasalgaon,800,1425,1616,14
+2014-12-01,Maharashtra,Nashik,Lasalgaon,900,1400,1605,14
+2015-01-01,Maharashtra,Nashik,Lasalgaon,700,1300,1575,23
+2015-02-01,Maharashtra,Nashik,Lasalgaon,700,1450,1612,18
+2015-03-01,Maharashtra,Nashik,Lasalgaon,500,1250,1470,14
+2015-04-01,Maharashtra,Nashik,Lasalgaon,400,1050,1372,19
+2015-05-01,Maharashtra,Nashik,Lasalgaon,600,1175,1699,23
+2015-06-01,Maharashtra,Nashik,Lasalgaon,700,1550,1977.5,22
+2015-07-01,Maharashtra,Nashik,Lasalgaon,1300,1975,2210,23
+2015-08-01,Maharashtra,Nashik,Lasalgaon,2300,3605.5,4006.5,21
+2015-09-01,Maharashtra,Nashik,Lasalgaon,2500,4200,4570,20
+2015-10-01,Maharashtra,Nashik,Lasalgaon,1700,2975.5,3300.5,22
+2015-11-01,Maharashtra,Nashik,Lasalgaon,1700,2400,3081,17
+2015-12-01,Maharashtra,Nashik,Lasalgaon,900,1150,1575.5,22
+2016-01-01,Maharashtra,Nashik,Lasalgaon,700,1112.5,1446.5,23
+2016-02-01,Maharashtra,Nashik,Lasalgaon,451,751,994,21
+2016-03-01,Maharashtra,Nashik,Lasalgaon,400,725,832,16
+2016-04-01,Maharashtra,Nashik,Lasalgaon,350,760,900,17
+2016-05-01,Maharashtra,Nashik,Lasalgaon,300,750,918.5,22
+2016-06-01,Maharashtra,Nashik,Lasalgaon,350,850,961,21
+2016-07-01,Maharashtra,Nashik,Lasalgaon,400,825,943.5,10
+2016-08-01,Maharashtra,Nashik,Lasalgaon,300,707.5,873,20
+2016-09-01,Maharashtra,Nashik,Lasalgaon,100,425,654,10
+2016-10-01,Maharashtra,Nashik,Lasalgaon,200,590.5,856.5,17
+2016-11-01,Maharashtra,Nashik,Lasalgaon,475,813,994,12
+2016-12-01,Maharashtra,Nashik,Lasalgaon,300,650.5,848.5,19
+2017-01-01,Maharashtra,Nashik,Lasalgaon,200,620,740,16
+2017-02-01,Maharashtra,Nashik,Lasalgaon,150,481,686,17
+2017-03-01,Maharashtra,Nashik,Lasalgaon,350,530,640,16
+2017-04-01,Maharashtra,Nashik,Lasalgaon,300,515,614,10
+2017-05-01,Maharashtra,Nashik,Lasalgaon,250,460,628.5,20
+2017-06-01,Maharashtra,Nashik,Lasalgaon,250,550,679,14
+2017-07-01,Maharashtra,Nashik,Lasalgaon,250,615,762,20
+2017-08-01,Maharashtra,Nashik,Lasalgaon,650,1851,2172,18
+2017-09-01,Maharashtra,Nashik,Lasalgaon,600,1500,1774.5,16
+2017-10-01,Maharashtra,Nashik,Lasalgaon,920.5,2250,2719,17
+2017-11-01,Maharashtra,Nashik,Lasalgaon,1006,3012.5,3500,22
+2017-12-01,Maharashtra,Nashik,Lasalgaon,1025.5,2861,3310,20
+2018-01-01,Maharashtra,Nashik,Lasalgaon,1450.5,2851,3162,20
+2018-02-01,Maharashtra,Nashik,Lasalgaon,900,1551,1740,18
+2018-03-01,Maharashtra,Nashik,Lasalgaon,500,775,906.5,16
+2018-04-01,Maharashtra,Nashik,Lasalgaon,400,650,801,16
+2018-05-01,Maharashtra,Nashik,Lasalgaon,311,680,876,21
+2018-06-01,Maharashtra,Nashik,Lasalgaon,400.5,936,1103.5,20
+2018-07-01,Maharashtra,Nashik,Lasalgaon,500,1130,1310.5,18
+2018-08-01,Maharashtra,Nashik,Lasalgaon,400.5,955,1148,20
+2018-09-01,Maharashtra,Nashik,Lasalgaon,301,777.5,939,18
+2018-10-01,Maharashtra,Nashik,Lasalgaon,500,1251,1645,22
+2018-11-01,Maharashtra,Nashik,Lasalgaon,345.5,975.5,1323,13
+2018-12-01,Maharashtra,Nashik,Lasalgaon,251,485,723.5,22
+2019-01-01,Maharashtra,Nashik,Lasalgaon,197,363.5,547,20
+2019-02-01,Maharashtra,Nashik,Lasalgaon,251,401,620,20
+2019-03-01,Maharashtra,Nashik,Lasalgaon,400,625,786,15
+2019-04-01,Maharashtra,Nashik,Lasalgaon,500,851,1061,18
+2019-05-01,Maharashtra,Nashik,Lasalgaon,501,920,1158,19
+2019-06-01,Maharashtra,Nashik,Lasalgaon,600,1225,1400,21
+2019-07-01,Maharashtra,Nashik,Lasalgaon,600,1225,1380,22
+2019-08-01,Maharashtra,Nashik,Lasalgaon,775.5,1850.5,2023.5,18
+2019-09-01,Maharashtra,Nashik,Lasalgaon,1100,3201,3464,19
+2019-10-01,Maharashtra,Nashik,Lasalgaon,1201,3200,3600,18
+2019-11-01,Maharashtra,Nashik,Lasalgaon,2001,4626,5429.5,22
+2019-12-01,Maharashtra,Nashik,Lasalgaon,2000,6501,8082,24
+2020-01-01,Maharashtra,Nashik,Lasalgaon,1251,3500,4000,22
+2020-02-01,Maharashtra,Nashik,Lasalgaon,1000,1880,2181,23
+2020-03-01,Maharashtra,Nashik,Lasalgaon,800,1600,1780,19
+2020-04-01,Maharashtra,Nashik,Lasalgaon,450,787.5,946,5
+2020-05-01,Maharashtra,Nashik,Lasalgaon,400,705,935.5,14
+2020-06-01,Maharashtra,Nashik,Lasalgaon,400.5,790.5,1073,26
+2020-07-01,Maharashtra,Nashik,Lasalgaon,351,727.5,951,20
+2020-08-01,Maharashtra,Nashik,Lasalgaon,500.5,1035.5,1162.5,20
+2020-09-01,Maharashtra,Nashik,Lasalgaon,801,2501,3011.5,24
+2020-10-01,Maharashtra,Nashik,Lasalgaon,951,3501,4300,14
+2020-11-01,Maharashtra,Nashik,Lasalgaon,1200,3400,4400,19
+2020-12-01,Maharashtra,Nashik,Lasalgaon,901,2150,2569,25
+2021-01-01,Maharashtra,Nashik,Lasalgaon,1000,2560,3003,19
+2021-02-01,Maharashtra,Nashik,Lasalgaon,1190,3470,3900,23
+2021-03-01,Maharashtra,Nashik,Lasalgaon,700,1350.5,1651,17
+2021-04-01,Maharashtra,Nashik,Lasalgaon,575.5,900.5,1071,12
+2021-05-01,Maharashtra,Nashik,Lasalgaon,600,1200,1561,15
+2021-06-01,Maharashtra,Nashik,Lasalgaon,700,1851,2255,19
+2021-07-01,Maharashtra,Nashik,Lasalgaon,700,1700,1930,27
+2021-08-01,Maharashtra,Nashik,Lasalgaon,601,1660,1853,25
+2021-09-01,Maharashtra,Nashik,Lasalgaon,700,1540,1676,22
+2021-10-01,Maharashtra,Nashik,Lasalgaon,1000,2750,3231,23
+2021-11-01,Maharashtra,Nashik,Lasalgaon,900,2000,2635,19
+2021-12-01,Maharashtra,Nashik,Lasalgaon,701,2100,2500,27
+2022-01-01,Maharashtra,Nashik,Lasalgaon,700,2151,2499,23
+2022-02-01,Maharashtra,Nashik,Lasalgaon,800,2300,2690,23
+2022-03-01,Maharashtra,Nashik,Lasalgaon,650,1313,1658,21
+2022-04-01,Maharashtra,Nashik,Lasalgaon,400,950,1190,24
+2022-05-01,Maharashtra,Nashik,Lasalgaon,500,895.5,1376,25
+2022-06-01,Maharashtra,Nashik,Lasalgaon,600,1305.5,1663,26
+2022-07-01,Maharashtra,Nashik,Lasalgaon,501,1225,1501,25
+2022-08-01,Maharashtra,Nashik,Lasalgaon,500,1151,1441,23
+2022-09-01,Maharashtra,Nashik,Lasalgaon,526,1175,1476,22
+2022-10-01,Maharashtra,Nashik,Lasalgaon,700,1860,2351,17
+2022-11-01,Maharashtra,Nashik,Lasalgaon,750,1825,2533,22
+2022-12-01,Maharashtra,Nashik,Lasalgaon,700,1438,1804,25
+2023-01-01,Maharashtra,Nashik,Lasalgaon,600,1400,1669,20
+2023-02-01,Maharashtra,Nashik,Lasalgaon,400,780,1291,22
+2023-03-01,Maharashtra,Nashik,Lasalgaon,400,775,1141,25
+2023-04-01,Maharashtra,Nashik,Lasalgaon,301,651,980,21
+2023-05-01,Maharashtra,Nashik,Lasalgaon,350,765,1201,26
+2023-06-01,Maharashtra,Nashik,Lasalgaon,400,1001,1700,26
+2023-07-01,Maharashtra,Nashik,Lasalgaon,600,1320,2601,25
+2023-08-01,Maharashtra,Nashik,Lasalgaon,700,2051,2381,21
+2023-09-01,Maharashtra,Nashik,Lasalgaon,701,2051,2425,11
+2023-10-01,Maharashtra,Nashik,Lasalgaon,1200,3050,3565,24
+2023-11-01,Maharashtra,Nashik,Lasalgaon,1926,3725.5,4223.5,14
+2023-12-01,Maharashtra,Nashik,Lasalgaon,900,2000,2309.5,23
+2024-01-01,Maharashtra,Nashik,Lasalgaon,750,1710,1957.5,23
+2024-02-01,Maharashtra,Nashik,Lasalgaon,700,1260,1445,24
+2024-03-01,Maharashtra,Nashik,Lasalgaon,700,1580,1751,23
+2024-04-01,Maharashtra,Nashik,Lasalgaon,700,1350,1525,9
+2024-05-01,Maharashtra,Nashik,Lasalgaon,500,1500,1851,25
+2024-06-01,Maharashtra,Nashik,Lasalgaon,1000,2675.5,2869.5,23
+2024-07-01,Maharashtra,Nashik,Lasalgaon,1031.5,2825.5,3037,24
+2024-08-01,Maharashtra,Nashik,Lasalgaon,1400,3425,3546,24
+2024-09-01,Maharashtra,Nashik,Lasalgaon,3000,4251,4635,21
+2024-10-01,Maharashtra,Nashik,Lasalgaon,3076,4000,4395.5,20
+2024-11-01,Maharashtra,Nashik,Lasalgaon,2000.5,4500,5413,21
+2024-12-01,Maharashtra,Nashik,Lasalgaon,1000,2575.5,3573,25
+2025-01-01,Maharashtra,Nashik,Lasalgaon,1000,2351,2856,26
+2025-02-01,Maharashtra,Nashik,Lasalgaon,1000,2400,2771.5,21
+2025-03-01,Maharashtra,Nashik,Lasalgaon,800,1560.5,1815,19
+2025-04-01,Maharashtra,Nashik,Lasalgaon,600,1220,1541,23
+2025-05-01,Maharashtra,Nashik,Lasalgaon,500,1165,1621.5,24
+2025-06-01,Maharashtra,Nashik,Lasalgaon,600,1570,2111,25
+2025-07-01,Maharashtra,Nashik,Lasalgaon,551,1451,2100,26
+2025-08-01,Maharashtra,Nashik,Lasalgaon,600,1450,1758,17
+2025-09-01,Maharashtra,Nashik,Lasalgaon,500,1200,1670,23
+2025-10-01,Maharashtra,Nashik,Lasalgaon,500,1151,1560,17
+2002-08-01,Maharashtra,Nashik,Pimpalgaon,393.5,465,500,8
+2002-09-01,Maharashtra,Nashik,Pimpalgaon,375,455,490,11
+2002-10-01,Maharashtra,Nashik,Pimpalgaon,390,595,698.5,20
+2002-11-01,Maharashtra,Nashik,Pimpalgaon,290.5,370,448.5,12
+2002-12-01,Maharashtra,Nashik,Pimpalgaon,225,265,319,15
+2003-01-01,Maharashtra,Nashik,Pimpalgaon,125,165,195,13
+2003-02-01,Maharashtra,Nashik,Pimpalgaon,100,140,165.5,14
+2003-03-01,Maharashtra,Nashik,Pimpalgaon,146,250.5,285,10
+2003-04-01,Maharashtra,Nashik,Pimpalgaon,203,290,351,15
+2003-05-01,Maharashtra,Nashik,Pimpalgaon,211,340,382,17
+2003-06-01,Maharashtra,Nashik,Pimpalgaon,300,465,504,21
+2003-07-01,Maharashtra,Nashik,Pimpalgaon,325,460,491,21
+2003-08-01,Maharashtra,Nashik,Pimpalgaon,351,511,580,17
+2003-09-01,Maharashtra,Nashik,Pimpalgaon,325,475,540,17
+2003-10-01,Maharashtra,Nashik,Pimpalgaon,430,825,880,17
+2003-11-01,Maharashtra,Nashik,Pimpalgaon,351,640,751,19
+2003-12-01,Maharashtra,Nashik,Pimpalgaon,470,660,741,19
+2004-01-01,Maharashtra,Nashik,Pimpalgaon,650,842.5,917.5,18
+2004-02-01,Maharashtra,Nashik,Pimpalgaon,651,835,889,7
+2004-03-01,Maharashtra,Nashik,Pimpalgaon,351,440,500,9
+2004-04-01,Maharashtra,Nashik,Pimpalgaon,211,300,360,17
+2004-05-01,Maharashtra,Nashik,Pimpalgaon,185,320,401,14
+2004-06-01,Maharashtra,Nashik,Pimpalgaon,205.5,392.5,469.5,8
+2004-07-01,Maharashtra,Nashik,Pimpalgaon,270,367.5,428,16
+2004-08-01,Maharashtra,Nashik,Pimpalgaon,300,395,451,21
+2004-09-01,Maharashtra,Nashik,Pimpalgaon,300,411,485,15
+2004-10-01,Maharashtra,Nashik,Pimpalgaon,319,511,611,19
+2004-11-01,Maharashtra,Nashik,Pimpalgaon,240,407.5,517.5,12
+2004-12-01,Maharashtra,Nashik,Pimpalgaon,200,340.5,438.5,20
+2005-01-01,Maharashtra,Nashik,Pimpalgaon,197.5,275.5,339.5,12
+2005-02-01,Maharashtra,Nashik,Pimpalgaon,174.5,248,301,16
+2005-03-01,Maharashtra,Nashik,Pimpalgaon,130,216,300.5,8
+2005-04-01,Maharashtra,Nashik,Pimpalgaon,190,318,373.5,10
+2005-05-01,Maharashtra,Nashik,Pimpalgaon,111,215,352,9
+2005-06-01,Maharashtra,Nashik,Pimpalgaon,131,285,375,9
+2005-07-01,Maharashtra,Nashik,Pimpalgaon,251,360,456,7
+2005-08-01,Maharashtra,Nashik,Pimpalgaon,300,465,575,7
+2005-09-01,Maharashtra,Nashik,Pimpalgaon,650,951,1111,7
+2005-10-01,Maharashtra,Nashik,Pimpalgaon,721,975,1152,5
+2005-11-01,Maharashtra,Nashik,Pimpalgaon,900,1228,1370.5,4
+2005-12-01,Maharashtra,Nashik,Pimpalgaon,318,385,444,6
+2006-01-01,Maharashtra,Nashik,Pimpalgaon,265,330,379,15
+2006-02-01,Maharashtra,Nashik,Pimpalgaon,200,241,265,1
+2006-03-01,Maharashtra,Nashik,Pimpalgaon,201,221,251,1
+2006-04-01,Maharashtra,Nashik,Pimpalgaon,201,275,311,7
+2006-07-01,Maharashtra,Nashik,Pimpalgaon,200,315,365,3
+2006-08-01,Maharashtra,Nashik,Pimpalgaon,221,345,432.5,6
+2006-09-01,Maharashtra,Nashik,Pimpalgaon,200,365,500,5
+2006-10-01,Maharashtra,Nashik,Pimpalgaon,250.5,495.5,656,4
+2006-11-01,Maharashtra,Nashik,Pimpalgaon,255,611,753,15
+2006-12-01,Maharashtra,Nashik,Pimpalgaon,400,711,851,13
+2007-01-01,Maharashtra,Nashik,Pimpalgaon,611,911,1100,15
+2007-02-01,Maharashtra,Nashik,Pimpalgaon,781.5,1001,1077.5,8
+2007-03-01,Maharashtra,Nashik,Pimpalgaon,440,561,702,1
+2007-04-01,Maharashtra,Nashik,Pimpalgaon,340,425,474,11
+2007-05-01,Maharashtra,Nashik,Pimpalgaon,325,551,651,5
+2007-06-01,Maharashtra,Nashik,Pimpalgaon,537.5,818,901,18
+2007-07-01,Maharashtra,Nashik,Pimpalgaon,740,851,910,13
+2007-08-01,Maharashtra,Nashik,Pimpalgaon,900,1075,1151,19
+2007-09-01,Maharashtra,Nashik,Pimpalgaon,1151,1501,1575,17
+2007-10-01,Maharashtra,Nashik,Pimpalgaon,1081.5,1432.5,1552,8
+2007-11-01,Maharashtra,Nashik,Pimpalgaon,401,581,680,11
+2007-12-01,Maharashtra,Nashik,Pimpalgaon,351,441,501,11
+2008-01-01,Maharashtra,Nashik,Pimpalgaon,200,268,359,2
+2008-02-01,Maharashtra,Nashik,Pimpalgaon,201,275,318,3
+2008-04-01,Maharashtra,Nashik,Pimpalgaon,200,271,325,1
+2008-06-01,Maharashtra,Nashik,Pimpalgaon,275,371,432,7
+2008-09-01,Maharashtra,Nashik,Pimpalgaon,400,590,721,3
+2008-10-01,Maharashtra,Nashik,Pimpalgaon,438,688,808.5,6
+2008-11-01,Maharashtra,Nashik,Pimpalgaon,700,1111,1301,3
+2008-12-01,Maharashtra,Nashik,Pimpalgaon,796,1151,1337.5,8
+2009-01-01,Maharashtra,Nashik,Pimpalgaon,775.5,1001,1166,4
+2009-02-01,Maharashtra,Nashik,Pimpalgaon,926,1090,1234.5,18
+2009-03-01,Maharashtra,Nashik,Pimpalgaon,560,680,856,13
+2009-04-01,Maharashtra,Nashik,Pimpalgaon,311,381,525,7
+2009-05-01,Maharashtra,Nashik,Pimpalgaon,310,511,667,7
+2009-06-01,Maharashtra,Nashik,Pimpalgaon,400,630,800,7
+2009-07-01,Maharashtra,Nashik,Pimpalgaon,450,616,675,16
+2009-08-01,Maharashtra,Nashik,Pimpalgaon,500,651,772,9
+2009-09-01,Maharashtra,Nashik,Pimpalgaon,421,625,751,11
+2009-10-01,Maharashtra,Nashik,Pimpalgaon,495,1343,1525.5,4
+2009-11-01,Maharashtra,Nashik,Pimpalgaon,661,1411,1661,3
+2009-12-01,Maharashtra,Nashik,Pimpalgaon,675,1426,2000.5,10
+2010-01-01,Maharashtra,Nashik,Pimpalgaon,660,1300,1458,6
+2010-02-01,Maharashtra,Nashik,Pimpalgaon,600,775,976,9
+2010-03-01,Maharashtra,Nashik,Pimpalgaon,360.5,516,705.5,4
+2010-04-01,Maharashtra,Nashik,Pimpalgaon,365,501,621,5
+2010-05-01,Maharashtra,Nashik,Pimpalgaon,300,551,652,7
+2010-06-01,Maharashtra,Nashik,Pimpalgaon,305.5,623,755.5,4
+2010-07-01,Maharashtra,Nashik,Pimpalgaon,350,641,781,11
+2010-09-01,Maharashtra,Nashik,Pimpalgaon,450,1006,1190.5,2
+2010-11-01,Maharashtra,Nashik,Pimpalgaon,785,2325.5,3091.5,4
+2010-12-01,Maharashtra,Nashik,Pimpalgaon,1100,2300,4301,9
+2011-01-01,Maharashtra,Nashik,Pimpalgaon,900,2500,4251,7
+2011-02-01,Maharashtra,Nashik,Pimpalgaon,500,638,947.5,2
+2011-04-01,Maharashtra,Nashik,Pimpalgaon,300,628,773.5,4
+2011-05-01,Maharashtra,Nashik,Pimpalgaon,311,590,755,3
+2011-06-01,Maharashtra,Nashik,Pimpalgaon,325.5,726,915.5,14
+2011-07-01,Maharashtra,Nashik,Pimpalgaon,400,826,963.5,6
+2011-08-01,Maharashtra,Nashik,Pimpalgaon,500,1068,1261.5,16
+2011-09-01,Maharashtra,Nashik,Pimpalgaon,612.5,1060.5,1241,12
+2011-10-01,Maharashtra,Nashik,Pimpalgaon,536,865.5,1023,14
+2011-11-01,Maharashtra,Nashik,Pimpalgaon,400,901,1114,13
+2011-12-01,Maharashtra,Nashik,Pimpalgaon,200,301,390,11
+2012-01-01,Maharashtra,Nashik,Pimpalgaon,251,340,418,15
+2012-02-01,Maharashtra,Nashik,Pimpalgaon,211,321,407,11
+2012-03-01,Maharashtra,Nashik,Pimpalgaon,180,310,460,3
+2012-04-01,Maharashtra,Nashik,Pimpalgaon,265,410,551,9
+2012-05-01,Maharashtra,Nashik,Pimpalgaon,175.5,341,544.5,10
+2012-06-01,Maharashtra,Nashik,Pimpalgaon,251,460,656,9
+2012-07-01,Maharashtra,Nashik,Pimpalgaon,300,525,691,6
+2012-08-01,Maharashtra,Nashik,Pimpalgaon,300,590,771,5
+2012-09-01,Maharashtra,Nashik,Pimpalgaon,278,521,763.5,10
+2012-10-01,Maharashtra,Nashik,Pimpalgaon,380,825.5,1072,12
+2012-11-01,Maharashtra,Nashik,Pimpalgaon,686,1185,1482.5,6
+2012-12-01,Maharashtra,Nashik,Pimpalgaon,881,1170,1414,9
+2013-01-01,Maharashtra,Nashik,Pimpalgaon,1101,1551,1928,9
+2013-02-01,Maharashtra,Nashik,Pimpalgaon,900,1311,1450,5
+2013-03-01,Maharashtra,Nashik,Pimpalgaon,700,821,1136,1
+2013-04-01,Maharashtra,Nashik,Pimpalgaon,621,801,945,3
+2013-05-01,Maharashtra,Nashik,Pimpalgaon,650,805.5,1028.5,8
+2013-06-01,Maharashtra,Nashik,Pimpalgaon,800,1251,1540,16
+2013-07-01,Maharashtra,Nashik,Pimpalgaon,1500,1951,2381,15
+2013-08-01,Maharashtra,Nashik,Pimpalgaon,2700,3751,4000,13
+2013-09-01,Maharashtra,Nashik,Pimpalgaon,3180,4451,4825,7
+2013-10-01,Maharashtra,Nashik,Pimpalgaon,1775.5,5075.5,5860,2
+2013-11-01,Maharashtra,Nashik,Pimpalgaon,1500,3051,3701,1
+2014-01-01,Maharashtra,Nashik,Pimpalgaon,900,1126,1408,2
+2014-05-01,Maharashtra,Nashik,Pimpalgaon,400,1125.5,1859,8
+2014-06-01,Maharashtra,Nashik,Pimpalgaon,575.5,1276,1926,14
+2014-07-01,Maharashtra,Nashik,Pimpalgaon,800,1751,2405,19
+2014-08-01,Maharashtra,Nashik,Pimpalgaon,1000,1551,2276,1
+2014-10-01,Maharashtra,Nashik,Pimpalgaon,825,1506,1994.5,4
+2014-11-01,Maharashtra,Nashik,Pimpalgaon,880,1505.5,1972,2
+2014-12-01,Maharashtra,Nashik,Pimpalgaon,900,1411,1728,15
+2015-01-01,Maharashtra,Nashik,Pimpalgaon,500,1201,1537,12
+2015-02-01,Maharashtra,Nashik,Pimpalgaon,600.5,1336,1682.5,16
+2015-03-01,Maharashtra,Nashik,Pimpalgaon,500,1201,1502.5,14
+2015-04-01,Maharashtra,Nashik,Pimpalgaon,500,1051,1630,13
+2015-05-01,Maharashtra,Nashik,Pimpalgaon,550,1151,1953,23
+2015-06-01,Maharashtra,Nashik,Pimpalgaon,700,1251,2099,25
+2015-07-01,Maharashtra,Nashik,Pimpalgaon,800,1451,2344,25
+2015-08-01,Maharashtra,Nashik,Pimpalgaon,1950,4080.5,4540.5,22
+2015-09-01,Maharashtra,Nashik,Pimpalgaon,2000,3651,4111,20
+2015-10-01,Maharashtra,Nashik,Pimpalgaon,1600,2838,3560.5,26
+2015-11-01,Maharashtra,Nashik,Pimpalgaon,700,1911,2891,19
+2015-12-01,Maharashtra,Nashik,Pimpalgaon,400,1051,1601,25
+2016-01-01,Maharashtra,Nashik,Pimpalgaon,350,951,1400,23
+2016-02-01,Maharashtra,Nashik,Pimpalgaon,350,680,1016.5,21
+2016-03-01,Maharashtra,Nashik,Pimpalgaon,300,651,866,20
+2016-04-01,Maharashtra,Nashik,Pimpalgaon,400,675,968,19
+2016-05-01,Maharashtra,Nashik,Pimpalgaon,250,651,1025.5,24
+2016-06-01,Maharashtra,Nashik,Pimpalgaon,250,651,1071.5,26
+2016-07-01,Maharashtra,Nashik,Pimpalgaon,250,652.5,926.5,12
+2016-08-01,Maharashtra,Nashik,Pimpalgaon,250,611,875,23
+2016-09-01,Maharashtra,Nashik,Pimpalgaon,151,381,688,19
+2016-10-01,Maharashtra,Nashik,Pimpalgaon,200,565,949,22
+2016-11-01,Maharashtra,Nashik,Pimpalgaon,200,850,1155,16
+2016-12-01,Maharashtra,Nashik,Pimpalgaon,200,623,809,26
+2017-01-01,Maharashtra,Nashik,Pimpalgaon,250,570,752,21
+2017-02-01,Maharashtra,Nashik,Pimpalgaon,250,453,670,22
+2017-03-01,Maharashtra,Nashik,Pimpalgaon,291,531,665,20
+2017-04-01,Maharashtra,Nashik,Pimpalgaon,250,530.5,794.5,20
+2017-05-01,Maharashtra,Nashik,Pimpalgaon,151,401,890,25
+2017-06-01,Maharashtra,Nashik,Pimpalgaon,150,501,724,17
+2017-07-01,Maharashtra,Nashik,Pimpalgaon,200,551,820,25
+2017-08-01,Maharashtra,Nashik,Pimpalgaon,600,1807.5,2364,20
+2017-09-01,Maharashtra,Nashik,Pimpalgaon,500,1410,1874,21
+2017-10-01,Maharashtra,Nashik,Pimpalgaon,800,2231,2708.5,20
+2017-11-01,Maharashtra,Nashik,Pimpalgaon,826,2875.5,3501,25
+2017-12-01,Maharashtra,Nashik,Pimpalgaon,1000,2611,3301,25
+2018-01-01,Maharashtra,Nashik,Pimpalgaon,700,2676,3126,22
+2018-02-01,Maharashtra,Nashik,Pimpalgaon,625,1451,1739,21
+2018-03-01,Maharashtra,Nashik,Pimpalgaon,325,738,954,21
+2018-04-01,Maharashtra,Nashik,Pimpalgaon,251,631,870,21
+2018-05-01,Maharashtra,Nashik,Pimpalgaon,200,651,1003,25
+2018-06-01,Maharashtra,Nashik,Pimpalgaon,300,851,1241,25
+2018-07-01,Maharashtra,Nashik,Pimpalgaon,550,1095.5,1387.5,24
+2018-08-01,Maharashtra,Nashik,Pimpalgaon,500,993,1220.5,24
+2018-09-01,Maharashtra,Nashik,Pimpalgaon,351,791,1027.5,23
+2018-10-01,Maharashtra,Nashik,Pimpalgaon,470,1451,1835.5,26
+2018-11-01,Maharashtra,Nashik,Pimpalgaon,275,945.5,1516,19
+2018-12-01,Maharashtra,Nashik,Pimpalgaon,100,545.5,786,25
+2019-01-01,Maharashtra,Nashik,Pimpalgaon,100,490,767,23
+2019-02-01,Maharashtra,Nashik,Pimpalgaon,100,410,631,23
+2019-03-01,Maharashtra,Nashik,Pimpalgaon,250,606,797.5,19
+2019-04-01,Maharashtra,Nashik,Pimpalgaon,225,835,1160,22
+2019-05-01,Maharashtra,Nashik,Pimpalgaon,200,910,1260,23
+2019-06-01,Maharashtra,Nashik,Pimpalgaon,350,1175,1601,25
+2019-07-01,Maharashtra,Nashik,Pimpalgaon,400,1193,1461,26
+2019-08-01,Maharashtra,Nashik,Pimpalgaon,450,1725.5,2071.5,24
+2019-09-01,Maharashtra,Nashik,Pimpalgaon,626,3101,3447.5,20
+2019-10-01,Maharashtra,Nashik,Pimpalgaon,1000,3051,3671,19
+2019-11-01,Maharashtra,Nashik,Pimpalgaon,1000,5001,5821,26
+2019-12-01,Maharashtra,Nashik,Pimpalgaon,1500,7136,9050.5,26
+2020-01-01,Maharashtra,Nashik,Pimpalgaon,600,3061,3803,25
+2020-02-01,Maharashtra,Nashik,Pimpalgaon,400,1812.5,2188,24
+2020-03-01,Maharashtra,Nashik,Pimpalgaon,351,1511,1960,18
+2020-04-01,Maharashtra,Nashik,Pimpalgaon,275,976,1150.5,6
+2020-05-01,Maharashtra,Nashik,Pimpalgaon,275,705.5,919.5,22
+2020-06-01,Maharashtra,Nashik,Pimpalgaon,200,882.5,1177.5,26
+2020-07-01,Maharashtra,Nashik,Pimpalgaon,250,715,1071,27
+2020-08-01,Maharashtra,Nashik,Pimpalgaon,350,1011,1311,21
+2020-09-01,Maharashtra,Nashik,Pimpalgaon,800,2351,3530,25
+2020-10-01,Maharashtra,Nashik,Pimpalgaon,1275,3513,4750.5,13
+2020-11-01,Maharashtra,Nashik,Pimpalgaon,1000,3925.5,5601,18
+2020-12-01,Maharashtra,Nashik,Pimpalgaon,800,2136,2978.5,25
+2021-01-01,Maharashtra,Nashik,Pimpalgaon,700,2411,2981,19
+2021-02-01,Maharashtra,Nashik,Pimpalgaon,700,3401,4001,23
+2021-03-01,Maharashtra,Nashik,Pimpalgaon,400,1288,1664,19
+2021-04-01,Maharashtra,Nashik,Pimpalgaon,300,918,1173.5,20
+2021-05-01,Maharashtra,Nashik,Pimpalgaon,325,1290.5,1929,15
+2021-06-01,Maharashtra,Nashik,Pimpalgaon,500,1851,2616.5,26
+2021-07-01,Maharashtra,Nashik,Pimpalgaon,500,1621,2300,27
+2021-08-01,Maharashtra,Nashik,Pimpalgaon,500,1601,1971,26
+2021-09-01,Maharashtra,Nashik,Pimpalgaon,500,1530.5,1932,23
+2021-10-01,Maharashtra,Nashik,Pimpalgaon,800,3051,4030,23
+2021-11-01,Maharashtra,Nashik,Pimpalgaon,500,2251,4200,18
+2021-12-01,Maharashtra,Nashik,Pimpalgaon,500,2201,3163,27
+2022-01-01,Maharashtra,Nashik,Pimpalgaon,400,2000,2560,24
+2022-02-01,Maharashtra,Nashik,Pimpalgaon,500,2051,2678,23
+2022-03-01,Maharashtra,Nashik,Pimpalgaon,375,1160,1670,20
+2022-04-01,Maharashtra,Nashik,Pimpalgaon,362.5,890.5,1327.5,23
+2022-05-01,Maharashtra,Nashik,Pimpalgaon,350,870,1565,25
+2022-06-01,Maharashtra,Nashik,Pimpalgaon,400,1400,1700,25
+2022-07-01,Maharashtra,Nashik,Pimpalgaon,350,1350,1800,25
+2022-08-01,Maharashtra,Nashik,Pimpalgaon,325,1250,1765,22
+2022-09-01,Maharashtra,Nashik,Pimpalgaon,350,1212.5,1707.5,22
+2022-10-01,Maharashtra,Nashik,Pimpalgaon,450,2050,2792.5,20
+2022-11-01,Maharashtra,Nashik,Pimpalgaon,400,2100,3090,25
+2022-12-01,Maharashtra,Nashik,Pimpalgaon,400,1525,1942.5,25
+2023-01-01,Maharashtra,Nashik,Pimpalgaon,400,1300,1740,22
+2023-02-01,Maharashtra,Nashik,Pimpalgaon,300,713,1288,22
+2023-03-01,Maharashtra,Nashik,Pimpalgaon,301,863,1154.5,26
+2023-04-01,Maharashtra,Nashik,Pimpalgaon,250,800,1145,19
+2023-05-01,Maharashtra,Nashik,Pimpalgaon,200,800,1690.5,26
+2023-06-01,Maharashtra,Nashik,Pimpalgaon,200,1001,1980,25
+2023-07-01,Maharashtra,Nashik,Pimpalgaon,350,1350,2575,26
+2023-08-01,Maharashtra,Nashik,Pimpalgaon,700,2100,2640,23
+2023-09-01,Maharashtra,Nashik,Pimpalgaon,875,2175.5,3013,14
+2023-10-01,Maharashtra,Nashik,Pimpalgaon,1400,3051,3612,25
+2023-11-01,Maharashtra,Nashik,Pimpalgaon,2000,3675.5,4590,16
+2023-12-01,Maharashtra,Nashik,Pimpalgaon,1000,2000,2600,25
+2024-01-01,Maharashtra,Nashik,Pimpalgaon,400,1687.5,2041.5,24
+2024-02-01,Maharashtra,Nashik,Pimpalgaon,300,1225,1573,23
+2024-03-01,Maharashtra,Nashik,Pimpalgaon,400,1525,1730.5,23
+2024-04-01,Maharashtra,Nashik,Pimpalgaon,400,1450,1931,3
+2024-05-01,Maharashtra,Nashik,Pimpalgaon,500,1675.5,2173.5,22
+2024-06-01,Maharashtra,Nashik,Pimpalgaon,700,2700,3071,25
+2024-07-01,Maharashtra,Nashik,Pimpalgaon,1175,2800,3200,26
+2024-08-01,Maharashtra,Nashik,Pimpalgaon,1650,3412.5,3880.5,24
+2024-09-01,Maharashtra,Nashik,Pimpalgaon,2500,4375.5,4901.5,21
+2024-10-01,Maharashtra,Nashik,Pimpalgaon,2500,4351,5061,21
+2024-11-01,Maharashtra,Nashik,Pimpalgaon,2500.5,4925.5,5974,22
+2024-12-01,Maharashtra,Nashik,Pimpalgaon,1100,3275,4388,26
+2025-01-01,Maharashtra,Nashik,Pimpalgaon,700,2250,2801,26
+2025-02-01,Maharashtra,Nashik,Pimpalgaon,600,2200,2951,21
+2025-03-01,Maharashtra,Nashik,Pimpalgaon,600,1500,1820,22
+2025-04-01,Maharashtra,Nashik,Pimpalgaon,525,1200,1575.5,24
+2025-05-01,Maharashtra,Nashik,Pimpalgaon,450,1150,1806,24
+2025-06-01,Maharashtra,Nashik,Pimpalgaon,480,1550,2425,25
+2025-07-01,Maharashtra,Nashik,Pimpalgaon,400,1400,2033.5,27
+2025-08-01,Maharashtra,Nashik,Pimpalgaon,400,1400,2020,22
+2025-09-01,Maharashtra,Nashik,Pimpalgaon,400,1200,1803,24
+2025-10-01,Maharashtra,Nashik,Pimpalgaon,450,1225,1900.5,22
+2001-03-01,Maharashtra,Pune,Pune,240,280,320,1
+2001-04-01,Maharashtra,Pune,Pune,215,265,305,8
+2001-05-01,Maharashtra,Pune,Pune,175,225,280,8
+2001-06-01,Maharashtra,Pune,Pune,280,330,380,7
+2001-07-01,Maharashtra,Pune,Pune,300,375,452.5,6
+2001-08-01,Maharashtra,Pune,Pune,400,520,650,17
+2001-09-01,Maharashtra,Pune,Pune,410,495,580,10
+2001-10-01,Maharashtra,Pune,Pune,350,487.5,600,20
+2001-12-01,Maharashtra,Pune,Pune,300,350,400,1
+2002-03-01,Maharashtra,Pune,Pune,110,152.5,195,4
+2002-04-01,Maharashtra,Pune,Pune,150,185,220,16
+2002-05-01,Maharashtra,Pune,Pune,150,200,250,18
+2002-06-01,Maharashtra,Pune,Pune,200,280,350,23
+2002-07-01,Maharashtra,Pune,Pune,250,350,450,13
+2002-08-01,Maharashtra,Pune,Pune,350,450,550,24
+2002-09-01,Maharashtra,Pune,Pune,400,475,550,19
+2002-10-01,Maharashtra,Pune,Pune,500,600,720,20
+2002-11-01,Maharashtra,Pune,Pune,400,600,750,5
+2002-12-01,Maharashtra,Pune,Pune,150,275,400,8
+2003-02-01,Maharashtra,Pune,Pune,140,192.5,245,6
+2003-03-01,Maharashtra,Pune,Pune,150,220,280,21
+2003-04-01,Maharashtra,Pune,Pune,220,275,320,25
+2003-05-01,Maharashtra,Pune,Pune,200,300,400,23
+2003-06-01,Maharashtra,Pune,Pune,400,480,600,19
+2003-07-01,Maharashtra,Pune,Pune,400,480,580,24
+2003-08-01,Maharashtra,Pune,Pune,400,500,600,25
+2003-09-01,Maharashtra,Pune,Pune,400,510,620,17
+2003-10-01,Maharashtra,Pune,Pune,600,770,950,24
+2003-11-01,Maharashtra,Pune,Pune,500,750,1000,23
+2003-12-01,Maharashtra,Pune,Pune,400,620,850,23
+2004-01-01,Maharashtra,Pune,Pune,500,670,920,23
+2004-02-01,Maharashtra,Pune,Pune,500,620,780,21
+2004-03-01,Maharashtra,Pune,Pune,350,410,480,21
+2004-04-01,Maharashtra,Pune,Pune,250,340,420,22
+2004-05-01,Maharashtra,Pune,Pune,250,350,460,21
+2004-06-01,Maharashtra,Pune,Pune,350,430,520,19
+2004-07-01,Maharashtra,Pune,Pune,300,390,480,21
+2004-08-01,Maharashtra,Pune,Pune,325,420,500,18
+2004-09-01,Maharashtra,Pune,Pune,280,390,500,19
+2004-10-01,Maharashtra,Pune,Pune,300,440,550,15
+2004-11-01,Maharashtra,Pune,Pune,300,450,600,8
+2004-12-01,Maharashtra,Pune,Pune,250,420,600,20
+2005-01-01,Maharashtra,Pune,Pune,200,360,470,20
+2005-02-01,Maharashtra,Pune,Pune,200,277.5,400,20
+2005-03-01,Maharashtra,Pune,Pune,200,270,350,23
+2005-04-01,Maharashtra,Pune,Pune,200,277.5,380,22
+2005-05-01,Maharashtra,Pune,Pune,190,280,380,26
+2005-06-01,Maharashtra,Pune,Pune,200,340,470,25
+2005-07-01,Maharashtra,Pune,Pune,300,425,550,26
+2005-08-01,Maharashtra,Pune,Pune,300,575,850,23
+2005-09-01,Maharashtra,Pune,Pune,400,825,1200,21
+2005-10-01,Maharashtra,Pune,Pune,500,1012.5,1500,24
+2005-11-01,Maharashtra,Pune,Pune,500,1225,1950,22
+2005-12-01,Maharashtra,Pune,Pune,250,512.5,775,16
+2006-01-01,Maharashtra,Pune,Pune,200,350,500,6
+2006-02-01,Maharashtra,Pune,Pune,200,250,300,3
+2006-03-01,Maharashtra,Pune,Pune,225,260,305,2
+2006-05-01,Maharashtra,Pune,Pune,200,230,260,6
+2006-06-01,Maharashtra,Pune,Pune,220,317.5,390,8
+2006-07-01,Maharashtra,Pune,Pune,250,300,350,7
+2006-08-01,Maharashtra,Pune,Pune,200,350,490,17
+2006-09-01,Maharashtra,Pune,Pune,200,360,520,16
+2006-10-01,Maharashtra,Pune,Pune,200,390,580,25
+2006-11-01,Maharashtra,Pune,Pune,225,445,680,18
+2006-12-01,Maharashtra,Pune,Pune,400,750,1100,22
+2007-01-01,Maharashtra,Pune,Pune,500,850,1200,23
+2007-02-01,Maharashtra,Pune,Pune,500,775,1100,22
+2007-03-01,Maharashtra,Pune,Pune,300,525,750,21
+2007-04-01,Maharashtra,Pune,Pune,300,435,550,25
+2007-05-01,Maharashtra,Pune,Pune,300,475,650,21
+2007-06-01,Maharashtra,Pune,Pune,600,800,1000,18
+2007-07-01,Maharashtra,Pune,Pune,600,825,1000,23
+2007-08-01,Maharashtra,Pune,Pune,700,1075,1400,22
+2007-09-01,Maharashtra,Pune,Pune,700,1175,1650,22
+2007-10-01,Maharashtra,Pune,Pune,700,1187.5,1650,20
+2007-11-01,Maharashtra,Pune,Pune,600,1050,1500,23
+2007-12-01,Maharashtra,Pune,Pune,300,512.5,750,10
+2008-01-01,Maharashtra,Pune,Pune,200,375,550,20
+2008-02-01,Maharashtra,Pune,Pune,200,300,400,12
+2008-03-01,Maharashtra,Pune,Pune,200,290,380,1
+2008-04-01,Maharashtra,Pune,Pune,200,300,400,3
+2008-06-01,Maharashtra,Pune,Pune,200,355,520,14
+2008-07-01,Maharashtra,Pune,Pune,425,600,775,20
+2008-08-01,Maharashtra,Pune,Pune,600,737.5,875,10
+2008-09-01,Maharashtra,Pune,Pune,500,650,800,15
+2008-10-01,Maharashtra,Pune,Pune,500,625,800,17
+2008-11-01,Maharashtra,Pune,Pune,800,1050,1300,19
+2008-12-01,Maharashtra,Pune,Pune,900,1150,1400,23
+2009-01-01,Maharashtra,Pune,Pune,800,1200,1600,18
+2009-02-01,Maharashtra,Pune,Pune,700,975,1200,16
+2009-03-01,Maharashtra,Pune,Pune,600,675,800,13
+2009-04-01,Maharashtra,Pune,Pune,500,575,650,1
+2009-05-01,Maharashtra,Pune,Pune,450,525,600,13
+2009-06-01,Maharashtra,Pune,Pune,600,725,850,2
+2009-07-01,Maharashtra,Pune,Pune,600,695,790,20
+2009-08-01,Maharashtra,Pune,Pune,600,710,820,11
+2009-09-01,Maharashtra,Pune,Pune,500,675,820,19
+2009-10-01,Maharashtra,Pune,Pune,800,1275,1800,14
+2009-11-01,Maharashtra,Pune,Pune,900,1750,2850,13
+2009-12-01,Maharashtra,Pune,Pune,1000,2000,3000,23
+2010-01-01,Maharashtra,Pune,Pune,1000,1325,1700,13
+2010-02-01,Maharashtra,Pune,Pune,800,1000,1225,12
+2010-03-01,Maharashtra,Pune,Pune,550,625,700,19
+2010-04-01,Maharashtra,Pune,Pune,500,575,650,15
+2010-05-01,Maharashtra,Pune,Pune,500,600,700,17
+2010-06-01,Maharashtra,Pune,Pune,600,750,900,1
+2010-07-01,Maharashtra,Pune,Pune,600,750,900,22
+2010-08-01,Maharashtra,Pune,Pune,750,925,1100,21
+2010-09-01,Maharashtra,Pune,Pune,1100,1350,1700,19
+2010-10-01,Maharashtra,Pune,Pune,1000,1450,1800,20
+2010-11-01,Maharashtra,Pune,Pune,1000,2225,3200,24
+2010-12-01,Maharashtra,Pune,Pune,2000,3250,4500,26
+2011-01-01,Maharashtra,Pune,Pune,1500,2600,3600,21
+2011-02-01,Maharashtra,Pune,Pune,450,800,1125,20
+2011-03-01,Maharashtra,Pune,Pune,300,475,600,16
+2011-04-01,Maharashtra,Pune,Pune,325,450,590,18
+2011-05-01,Maharashtra,Pune,Pune,400,505,620,24
+2011-06-01,Maharashtra,Pune,Pune,550,707.5,855,22
+2011-07-01,Maharashtra,Pune,Pune,650,815,1000,17
+2011-08-01,Maharashtra,Pune,Pune,750,975,1150,14
+2011-09-01,Maharashtra,Pune,Pune,725,1000,1300,20
+2011-10-01,Maharashtra,Pune,Pune,600,850,1100,23
+2011-11-01,Maharashtra,Pune,Pune,500,850,1150,25
+2011-12-01,Maharashtra,Pune,Pune,400,625,850,24
+2012-01-01,Maharashtra,Pune,Pune,275,425,600,24
+2012-02-01,Maharashtra,Pune,Pune,200,350,450,23
+2012-03-01,Maharashtra,Pune,Pune,250,365,470,24
+2012-04-01,Maharashtra,Pune,Pune,300,420,550,21
+2012-05-01,Maharashtra,Pune,Pune,300,420,550,24
+2012-06-01,Maharashtra,Pune,Pune,400,550,700,23
+2012-07-01,Maharashtra,Pune,Pune,450,615,800,26
+2012-08-01,Maharashtra,Pune,Pune,500,670,850,24
+2012-09-01,Maharashtra,Pune,Pune,400,600,800,21
+2012-10-01,Maharashtra,Pune,Pune,500,775,975,22
+2012-11-01,Maharashtra,Pune,Pune,600,1100,1500,23
+2012-12-01,Maharashtra,Pune,Pune,700,1240,1825,14
+2013-01-01,Maharashtra,Pune,Pune,600,1100,1600,23
+2013-02-01,Maharashtra,Pune,Pune,600,1050,1400,15
+2013-03-01,Maharashtra,Pune,Pune,500,800,1100,20
+2013-04-01,Maharashtra,Pune,Pune,500,700,950,22
+2013-05-01,Maharashtra,Pune,Pune,500,770,1050,21
+2013-06-01,Maharashtra,Pune,Pune,700,1225,1800,12
+2013-07-01,Maharashtra,Pune,Pune,1100,1725,2350,24
+2013-08-01,Maharashtra,Pune,Pune,3150,3500,4000,19
+2013-09-01,Maharashtra,Pune,Pune,3250,3900,4500,13
+2013-10-01,Maharashtra,Pune,Pune,2000,2900,3800,19
+2013-11-01,Maharashtra,Pune,Pune,2600,3175,3700,18
+2013-12-01,Maharashtra,Pune,Pune,800,1100,1400,13
+2014-01-01,Maharashtra,Pune,Pune,500,800,1100,22
+2014-02-01,Maharashtra,Pune,Pune,300,550,800,17
+2014-03-01,Maharashtra,Pune,Pune,425,665,900,22
+2014-04-01,Maharashtra,Pune,Pune,500,775,1050,16
+2014-05-01,Maharashtra,Pune,Pune,500,850,1200,13
+2014-06-01,Maharashtra,Pune,Pune,950,1525,2000,14
+2014-07-01,Maharashtra,Pune,Pune,1000,1725,2500,26
+2014-08-01,Maharashtra,Pune,Pune,900,1550,2200,16
+2014-09-01,Maharashtra,Pune,Pune,800,1450,2100,15
+2014-10-01,Maharashtra,Pune,Pune,700,1350,2000,19
+2014-11-01,Maharashtra,Pune,Pune,700,1350,2000,21
+2014-12-01,Maharashtra,Pune,Pune,700,1400,2200,25
+2015-01-01,Maharashtra,Pune,Pune,700,1175,1650,20
+2015-02-01,Maharashtra,Pune,Pune,700,1190,1675,18
+2015-03-01,Maharashtra,Pune,Pune,600,1000,1400,25
+2015-04-01,Maharashtra,Pune,Pune,500,900,1300,18
+2015-05-01,Maharashtra,Pune,Pune,700,1200,1700,21
+2015-06-01,Maharashtra,Pune,Pune,800,1600,2200,23
+2015-07-01,Maharashtra,Pune,Pune,900,2100,2200,26
+2015-08-01,Maharashtra,Pune,Pune,1900,4100,4250,24
+2015-09-01,Maharashtra,Pune,Pune,1500,4800,5100,21
+2015-10-01,Maharashtra,Pune,Pune,1000,3950,4200,22
+2015-11-01,Maharashtra,Pune,Pune,1000,3900,4200,18
+2015-12-01,Maharashtra,Pune,Pune,600,1550,2000,22
+2016-01-01,Maharashtra,Pune,Pune,600,1500,1700,24
+2016-02-01,Maharashtra,Pune,Pune,500,800,1000,23
+2016-03-01,Maharashtra,Pune,Pune,400,700,850,23
+2016-04-01,Maharashtra,Pune,Pune,400,700,850,20
+2016-05-01,Maharashtra,Pune,Pune,400,800,900,22
+2016-06-01,Maharashtra,Pune,Pune,500,1000,1100,25
+2016-07-01,Maharashtra,Pune,Pune,500,900,1000,25
+2016-08-01,Maharashtra,Pune,Pune,500,800,900,26
+2016-09-01,Maharashtra,Pune,Pune,300,700,750,18
+2016-10-01,Maharashtra,Pune,Pune,300,625,800,24
+2016-11-01,Maharashtra,Pune,Pune,400,1000,1200,25
+2016-12-01,Maharashtra,Pune,Pune,400,1000,1100,26
+2017-01-01,Maharashtra,Pune,Pune,300,600,800,23
+2017-02-01,Maharashtra,Pune,Pune,325,600,750,18
+2017-03-01,Maharashtra,Pune,Pune,300,600,650,26
+2017-04-01,Maharashtra,Pune,Pune,300,500,600,25
+2017-05-01,Maharashtra,Pune,Pune,300,500,600,24
+2017-06-01,Maharashtra,Pune,Pune,400,600,850,23
+2017-07-01,Maharashtra,Pune,Pune,400,700,800,25
+2017-08-01,Maharashtra,Pune,Pune,1200,2000,2300,23
+2017-09-01,Maharashtra,Pune,Pune,700,1400,1800,23
+2017-10-01,Maharashtra,Pune,Pune,700,2000,2500,25
+2017-11-01,Maharashtra,Pune,Pune,1000,3000,3700,25
+2017-12-01,Maharashtra,Pune,Pune,1000,2000,3800,25
+2018-01-01,Maharashtra,Pune,Pune,1000,1800,3000,25
+2018-02-01,Maharashtra,Pune,Pune,700,1200,1700,23
+2018-03-01,Maharashtra,Pune,Pune,300,600,900,26
+2018-04-01,Maharashtra,Pune,Pune,300,500,800,26
+2018-05-01,Maharashtra,Pune,Pune,300,500,800,25
+2018-06-01,Maharashtra,Pune,Pune,500,800,1100,25
+2018-07-01,Maharashtra,Pune,Pune,500,1000,1400,26
+2018-08-01,Maharashtra,Pune,Pune,500,1000,1200,25
+2018-09-01,Maharashtra,Pune,Pune,500,700,1100,24
+2018-10-01,Maharashtra,Pune,Pune,600,1000,1500,27
+2018-11-01,Maharashtra,Pune,Pune,600,1100,1500,25
+2018-12-01,Maharashtra,Pune,Pune,300,800,1100,26
+2019-01-01,Maharashtra,Pune,Pune,200,600,750,27
+2019-02-01,Maharashtra,Pune,Pune,200,400,550,24
+2019-03-01,Maharashtra,Pune,Pune,300,400,650,24
+2019-04-01,Maharashtra,Pune,Pune,400,600,850,25
+2019-05-01,Maharashtra,Pune,Pune,450,700,1050,22
+2019-06-01,Maharashtra,Pune,Pune,600,1200,1400,24
+2019-07-01,Maharashtra,Pune,Pune,600,1200,1400,27
+2019-08-01,Maharashtra,Pune,Pune,1000,1600,2000,25
+2019-09-01,Maharashtra,Pune,Pune,2000,2500,3300,24
+2019-10-01,Maharashtra,Pune,Pune,1500,1950,3450,24
+2019-11-01,Maharashtra,Pune,Pune,1500,2800,5800,25
+2019-12-01,Maharashtra,Pune,Pune,2000,5000,9000,27
+2020-01-01,Maharashtra,Pune,Pune,1500,3000,4050,26
+2020-02-01,Maharashtra,Pune,Pune,800,1750,2100,24
+2020-03-01,Maharashtra,Pune,Pune,800,1300,1800,21
+2020-04-01,Maharashtra,Pune,Pune,1300,1450,1600,5
+2020-05-01,Maharashtra,Pune,Pune,700,950,1200,1
+2020-06-01,Maharashtra,Pune,Pune,500,675,900,26
+2020-07-01,Maharashtra,Pune,Pune,500,700,900,21
+2020-08-01,Maharashtra,Pune,Pune,600,900,1200,25
+2020-09-01,Maharashtra,Pune,Pune,800,1675,2650,24
+2020-10-01,Maharashtra,Pune,Pune,1000,2450,3900,16
+2020-11-01,Maharashtra,Pune,Pune,1000,3000,5000,24
+2020-12-01,Maharashtra,Pune,Pune,1000,2000,2750,26
+2021-01-01,Maharashtra,Pune,Pune,1200,2150,3000,19
+2021-02-01,Maharashtra,Pune,Pune,1500,2750,4000,23
+2021-03-01,Maharashtra,Pune,Pune,700,1150,1600,23
+2021-04-01,Maharashtra,Pune,Pune,500,850,1200,23
+2021-05-01,Maharashtra,Pune,Pune,500,950,1400,22
+2021-06-01,Maharashtra,Pune,Pune,700,1375,2000,26
+2021-07-01,Maharashtra,Pune,Pune,700,1350,2000,26
+2021-08-01,Maharashtra,Pune,Pune,700,1250,1800,25
+2021-09-01,Maharashtra,Pune,Pune,600,1200,1800,23
+2021-10-01,Maharashtra,Pune,Pune,800,2000,3200,25
+2021-11-01,Maharashtra,Pune,Pune,700,1775,2800,26
+2021-12-01,Maharashtra,Pune,Pune,500,1900,3300,27
+2022-01-01,Maharashtra,Pune,Pune,600,1750,3000,23
+2022-02-01,Maharashtra,Pune,Pune,700,1675,2750,24
+2022-03-01,Maharashtra,Pune,Pune,500,950,1500,27
+2022-04-01,Maharashtra,Pune,Pune,400,800,1200,24
+2022-05-01,Maharashtra,Pune,Pune,375,800,1200,24
+2022-06-01,Maharashtra,Pune,Pune,600,1100,1700,23
+2022-07-01,Maharashtra,Pune,Pune,600,1050,1600,26
+2022-08-01,Maharashtra,Pune,Pune,500,1000,1500,24
+2022-09-01,Maharashtra,Pune,Pune,600,1050,1500,20
+2022-10-01,Maharashtra,Pune,Pune,800,1500,2200,23
+2022-11-01,Maharashtra,Pune,Pune,800,1650,2500,23
+2022-12-01,Maharashtra,Pune,Pune,600,1150,1700,21
+2023-01-01,Maharashtra,Pune,Pune,600,1200,1800,17
+2023-02-01,Maharashtra,Pune,Pune,450,800,1200,24
+2023-03-01,Maharashtra,Pune,Pune,400,800,1150,26
+2023-04-01,Maharashtra,Pune,Pune,300,600,900,24
+2023-05-01,Maharashtra,Pune,Pune,400,750,1050,25
+2023-06-01,Maharashtra,Pune,Pune,500,950,1400,25
+2023-07-01,Maharashtra,Pune,Pune,700,1200,1700,26
+2023-08-01,Maharashtra,Pune,Pune,900,1600,2300,25
+2023-09-01,Maharashtra,Pune,Pune,900,1600,2300,24
+2023-10-01,Maharashtra,Pune,Pune,1200,2100,3000,25
+2023-11-01,Maharashtra,Pune,Pune,2500,3500,4500,22
+2023-12-01,Maharashtra,Pune,Pune,1300,2175,3000,22
+2024-01-01,Maharashtra,Pune,Pune,600,1300,2000,25
+2024-02-01,Maharashtra,Pune,Pune,500,1100,1700,24
+2024-03-01,Maharashtra,Pune,Pune,500,1200,1800,25
+2024-04-01,Maharashtra,Pune,Pune,500,1050,1600,18
+2024-05-01,Maharashtra,Pune,Pune,600,1300,2000,23
+2024-06-01,Maharashtra,Pune,Pune,1000,2000,3000,25
+2024-07-01,Maharashtra,Pune,Pune,1200,2125,3050,26
+2024-08-01,Maharashtra,Pune,Pune,2000,2750,3500,22
+2024-09-01,Maharashtra,Pune,Pune,3000,3875,4500,24
+2024-10-01,Maharashtra,Pune,Pune,2000,3325,4600,24
+2024-11-01,Maharashtra,Pune,Pune,2200,4250,6500,23
+2024-12-01,Maharashtra,Pune,Pune,1600,3075,4350,26
+2025-01-01,Maharashtra,Pune,Pune,1450,2200,3000,26
+2025-02-01,Maharashtra,Pune,Pune,1400,2100,2700,21
+2025-03-01,Maharashtra,Pune,Pune,800,1300,1800,25
+2025-04-01,Maharashtra,Pune,Pune,700,1100,1500,25
+2025-05-01,Maharashtra,Pune,Pune,500,1000,1500,23
+2025-06-01,Maharashtra,Pune,Pune,500,1250,2000,25
+2025-07-01,Maharashtra,Pune,Pune,500,1100,1700,25
+2025-08-01,Maharashtra,Pune,Pune,500,1100,1700,25
+2025-09-01,Maharashtra,Pune,Pune,400,1000,1600,25
+2025-10-01,Maharashtra,Pune,Pune,400,1000,1600,24
+2001-05-01,Maharashtra,Mumbai,Mumbai,260,280,300,1
+2001-06-01,Maharashtra,Mumbai,Mumbai,300,340,390,3
+2001-07-01,Maharashtra,Mumbai,Mumbai,380,422.5,480,8
+2001-08-01,Maharashtra,Mumbai,Mumbai,450,550,650,1
+2001-12-01,Maharashtra,Mumbai,Mumbai,450,475,500,7
+2002-01-01,Maharashtra,Mumbai,Mumbai,320,340,350,11
+2002-02-01,Maharashtra,Mumbai,Mumbai,230,250,270,2
+2002-03-01,Maharashtra,Mumbai,Mumbai,170,210,255,8
+2002-04-01,Maharashtra,Mumbai,Mumbai,170,212.5,265,20
+2002-05-01,Maharashtra,Mumbai,Mumbai,180,240,300,17
+2002-08-01,Maharashtra,Mumbai,Mumbai,450,510,565,20
+2002-09-01,Maharashtra,Mumbai,Mumbai,480,535,600,19
+2002-10-01,Maharashtra,Mumbai,Mumbai,600,700,800,21
+2002-11-01,Maharashtra,Mumbai,Mumbai,400,500,600,17
+2002-12-01,Maharashtra,Mumbai,Mumbai,350,500,650,11
+2003-01-01,Maharashtra,Mumbai,Mumbai,200,275,350,23
+2003-02-01,Maharashtra,Mumbai,Mumbai,160,215,280,21
+2003-03-01,Maharashtra,Mumbai,Mumbai,180,240,300,18
+2003-04-01,Maharashtra,Mumbai,Mumbai,300,350,400,11
+2003-05-01,Maharashtra,Mumbai,Mumbai,300,360,420,19
+2003-06-01,Maharashtra,Mumbai,Mumbai,500,550,600,21
+2003-07-01,Maharashtra,Mumbai,Mumbai,450,510,580,24
+2003-08-01,Maharashtra,Mumbai,Mumbai,480,550,620,21
+2003-09-01,Maharashtra,Mumbai,Mumbai,480,547.5,620,22
+2003-10-01,Maharashtra,Mumbai,Mumbai,700,850,1050,20
+2003-11-01,Maharashtra,Mumbai,Mumbai,600,875,1125,6
+2003-12-01,Maharashtra,Mumbai,Mumbai,700,787.5,900,12
+2004-01-01,Maharashtra,Mumbai,Mumbai,750,862.5,990,20
+2004-02-01,Maharashtra,Mumbai,Mumbai,600,725,850,19
+2004-03-01,Maharashtra,Mumbai,Mumbai,400,460,550,19
+2004-04-01,Maharashtra,Mumbai,Mumbai,350,405,460,10
+2004-05-01,Maharashtra,Mumbai,Mumbai,325,400,475,18
+2004-06-01,Maharashtra,Mumbai,Mumbai,400,485,550,21
+2004-07-01,Maharashtra,Mumbai,Mumbai,390,445,500,24
+2004-08-01,Maharashtra,Mumbai,Mumbai,400,470,540,23
+2004-09-01,Maharashtra,Mumbai,Mumbai,400,460,520,19
+2004-10-01,Maharashtra,Mumbai,Mumbai,480,575,650,19
+2004-11-01,Maharashtra,Mumbai,Mumbai,400,537.5,700,22
+2004-12-01,Maharashtra,Mumbai,Mumbai,350,475,600,26
+2005-01-01,Maharashtra,Mumbai,Mumbai,225,350,500,22
+2005-02-01,Maharashtra,Mumbai,Mumbai,245,347.5,450,20
+2005-03-01,Maharashtra,Mumbai,Mumbai,200,300,400,24
+2005-04-01,Maharashtra,Mumbai,Mumbai,245,325,420,24
+2005-05-01,Maharashtra,Mumbai,Mumbai,250,327.5,420,24
+2005-06-01,Maharashtra,Mumbai,Mumbai,250,400,500,25
+2005-07-01,Maharashtra,Mumbai,Mumbai,300,425,550,21
+2005-08-01,Maharashtra,Mumbai,Mumbai,400,540,680,23
+2005-09-01,Maharashtra,Mumbai,Mumbai,800,975,1150,22
+2005-10-01,Maharashtra,Mumbai,Mumbai,950,1150,1300,25
+2005-11-01,Maharashtra,Mumbai,Mumbai,1100,1400,1700,21
+2005-12-01,Maharashtra,Mumbai,Mumbai,525,607.5,700,26
+2006-01-01,Maharashtra,Mumbai,Mumbai,300,375,450,23
+2006-02-01,Maharashtra,Mumbai,Mumbai,260,330,400,23
+2006-03-01,Maharashtra,Mumbai,Mumbai,250,310,380,22
+2006-04-01,Maharashtra,Mumbai,Mumbai,240,290,340,24
+2006-05-01,Maharashtra,Mumbai,Mumbai,220,282.5,340,26
+2006-06-01,Maharashtra,Mumbai,Mumbai,260,350,440,26
+2006-07-01,Maharashtra,Mumbai,Mumbai,260,370,460,26
+2006-08-01,Maharashtra,Mumbai,Mumbai,300,410,520,20
+2006-09-01,Maharashtra,Mumbai,Mumbai,300,425,540,23
+2006-10-01,Maharashtra,Mumbai,Mumbai,300,410,520,23
+2006-11-01,Maharashtra,Mumbai,Mumbai,400,600,800,20
+2006-12-01,Maharashtra,Mumbai,Mumbai,700,875,1000,23
+2007-01-01,Maharashtra,Mumbai,Mumbai,800,1000,1100,23
+2007-02-01,Maharashtra,Mumbai,Mumbai,800,950,1100,22
+2007-03-01,Maharashtra,Mumbai,Mumbai,600,675,750,24
+2007-04-01,Maharashtra,Mumbai,Mumbai,400,500,600,25
+2007-05-01,Maharashtra,Mumbai,Mumbai,500,575,650,24
+2007-06-01,Maharashtra,Mumbai,Mumbai,800,900,1000,25
+2007-07-01,Maharashtra,Mumbai,Mumbai,800,900,1000,26
+2007-08-01,Maharashtra,Mumbai,Mumbai,900,1075,1200,23
+2007-09-01,Maharashtra,Mumbai,Mumbai,1400,1525,1650,21
+2007-10-01,Maharashtra,Mumbai,Mumbai,1100,1350,1650,25
+2007-11-01,Maharashtra,Mumbai,Mumbai,700,900,1150,25
+2007-12-01,Maharashtra,Mumbai,Mumbai,550,625,700,25
+2008-01-01,Maharashtra,Mumbai,Mumbai,350,450,550,26
+2008-02-01,Maharashtra,Mumbai,Mumbai,350,425,500,23
+2008-03-01,Maharashtra,Mumbai,Mumbai,350,425,500,23
+2008-04-01,Maharashtra,Mumbai,Mumbai,350,425,500,25
+2008-05-01,Maharashtra,Mumbai,Mumbai,350,425,500,21
+2008-06-01,Maharashtra,Mumbai,Mumbai,340,445,550,25
+2008-07-01,Maharashtra,Mumbai,Mumbai,700,800,900,23
+2008-08-01,Maharashtra,Mumbai,Mumbai,700,825,950,19
+2008-09-01,Maharashtra,Mumbai,Mumbai,600,750,900,21
+2008-10-01,Maharashtra,Mumbai,Mumbai,600,700,850,21
+2008-11-01,Maharashtra,Mumbai,Mumbai,800,1000,1250,25
+2008-12-01,Maharashtra,Mumbai,Mumbai,900,1125,1350,24
+2009-01-01,Maharashtra,Mumbai,Mumbai,1000,1250,1500,23
+2009-02-01,Maharashtra,Mumbai,Mumbai,800,1050,1275,22
+2009-03-01,Maharashtra,Mumbai,Mumbai,650,775,875,22
+2009-04-01,Maharashtra,Mumbai,Mumbai,500,575,650,24
+2009-05-01,Maharashtra,Mumbai,Mumbai,550,585,650,25
+2009-06-01,Maharashtra,Mumbai,Mumbai,700,800,900,26
+2009-07-01,Maharashtra,Mumbai,Mumbai,700,750,800,27
+2009-08-01,Maharashtra,Mumbai,Mumbai,700,775,850,19
+2009-09-01,Maharashtra,Mumbai,Mumbai,645,750,850,22
+2009-10-01,Maharashtra,Mumbai,Mumbai,1400,1575,1700,25
+2009-11-01,Maharashtra,Mumbai,Mumbai,1500,1950,2300,23
+2009-12-01,Maharashtra,Mumbai,Mumbai,950,1675,2400,26
+2010-01-01,Maharashtra,Mumbai,Mumbai,900,1350,1800,24
+2010-02-01,Maharashtra,Mumbai,Mumbai,700,1050,1400,21
+2010-03-01,Maharashtra,Mumbai,Mumbai,600,750,850,21
+2010-04-01,Maharashtra,Mumbai,Mumbai,500,650,700,25
+2010-05-01,Maharashtra,Mumbai,Mumbai,550,650,750,22
+2010-06-01,Maharashtra,Mumbai,Mumbai,650,750,900,24
+2010-07-01,Maharashtra,Mumbai,Mumbai,700,750,900,24
+2010-08-01,Maharashtra,Mumbai,Mumbai,750,900,1100,25
+2010-09-01,Maharashtra,Mumbai,Mumbai,1300,1450,1700,21
+2010-10-01,Maharashtra,Mumbai,Mumbai,1500,1600,1875,24
+2010-11-01,Maharashtra,Mumbai,Mumbai,1600,2500,3200,24
+2010-12-01,Maharashtra,Mumbai,Mumbai,2000,2800,3900,25
+2011-01-01,Maharashtra,Mumbai,Mumbai,2000,2750,3500,23
+2011-02-01,Maharashtra,Mumbai,Mumbai,800,1000,1225,22
+2011-03-01,Maharashtra,Mumbai,Mumbai,450,575,750,15
+2011-04-01,Maharashtra,Mumbai,Mumbai,500,650,700,2
+2011-05-01,Maharashtra,Mumbai,Mumbai,550,625,700,1
+2011-07-01,Maharashtra,Mumbai,Mumbai,650,825,1050,2
+2011-08-01,Maharashtra,Mumbai,Mumbai,1000,1200,1400,1
+2011-09-01,Maharashtra,Mumbai,Mumbai,1000,1275,1550,1
+2011-11-01,Maharashtra,Mumbai,Mumbai,800,1100,1400,3
+2012-04-01,Maharashtra,Mumbai,Mumbai,400,550,650,1
+2012-05-01,Maharashtra,Mumbai,Mumbai,350,500,575,2
+2012-07-01,Maharashtra,Mumbai,Mumbai,600,710,820,1
+2012-08-01,Maharashtra,Mumbai,Mumbai,640,750,850,1
+2012-09-01,Maharashtra,Mumbai,Mumbai,550,562,575,7
+2012-10-01,Maharashtra,Mumbai,Mumbai,600,900,1100,1
+2012-12-01,Maharashtra,Mumbai,Mumbai,1000,1350,1700,1
+2013-03-01,Maharashtra,Mumbai,Mumbai,700,850,1000,1
+2013-04-01,Maharashtra,Mumbai,Mumbai,900,1025,1150,1
+2013-05-01,Maharashtra,Mumbai,Mumbai,850,975,1100,1
+2013-10-01,Maharashtra,Mumbai,Mumbai,3800,4900,5800,9
+2013-11-01,Maharashtra,Mumbai,Mumbai,2900,3450,4000,22
+2013-12-01,Maharashtra,Mumbai,Mumbai,1100,1400,1600,23
+2014-01-01,Maharashtra,Mumbai,Mumbai,900,1100,1300,23
+2014-02-01,Maharashtra,Mumbai,Mumbai,600,750,900,22
+2014-03-01,Maharashtra,Mumbai,Mumbai,700,875,1050,23
+2014-04-01,Maharashtra,Mumbai,Mumbai,650,962.5,1200,20
+2014-05-01,Maharashtra,Mumbai,Mumbai,800,1200,1500,25
+2014-06-01,Maharashtra,Mumbai,Mumbai,1400,1800,2100,24
+2014-07-01,Maharashtra,Mumbai,Mumbai,1800,2175,2600,26
+2014-08-01,Maharashtra,Mumbai,Mumbai,1500,1900,2400,23
+2014-09-01,Maharashtra,Mumbai,Mumbai,1200,1600,2000,24
+2014-10-01,Maharashtra,Mumbai,Mumbai,1200,1700,2100,11
+2014-11-01,Maharashtra,Mumbai,Mumbai,1400,1800,2200,24
+2014-12-01,Maharashtra,Mumbai,Mumbai,1450,1850,2200,26
+2015-01-01,Maharashtra,Mumbai,Mumbai,1200,1450,1700,23
+2015-02-01,Maharashtra,Mumbai,Mumbai,1300,1500,1700,18
+2015-03-01,Maharashtra,Mumbai,Mumbai,1300,1400,1600,22
+2015-04-01,Maharashtra,Mumbai,Mumbai,1200,1300,1500,23
+2015-05-01,Maharashtra,Mumbai,Mumbai,1450,1600,1700,24
+2015-06-01,Maharashtra,Mumbai,Mumbai,1900,2000,2200,26
+2015-07-01,Maharashtra,Mumbai,Mumbai,1800,2100,2200,26
+2015-08-01,Maharashtra,Mumbai,Mumbai,3350,4100,4550,24
+2015-09-01,Maharashtra,Mumbai,Mumbai,4000,4750,5200,24
+2015-10-01,Maharashtra,Mumbai,Mumbai,3150,3800,4250,26
+2015-11-01,Maharashtra,Mumbai,Mumbai,2200,2700,3400,23
+2015-12-01,Maharashtra,Mumbai,Mumbai,1000,1600,1800,25
+2016-01-01,Maharashtra,Mumbai,Mumbai,600,1250,1500,25
+2016-02-01,Maharashtra,Mumbai,Mumbai,850,1100,1250,23
+2016-03-01,Maharashtra,Mumbai,Mumbai,700,850,1000,24
+2016-04-01,Maharashtra,Mumbai,Mumbai,700,850,1000,23
+2016-05-01,Maharashtra,Mumbai,Mumbai,700,850,950,14
+2017-06-01,Maharashtra,Mumbai,Mumbai,600,700,800,1
+2017-07-01,Maharashtra,Mumbai,Mumbai,500,675,850,1
+2019-07-01,Maharashtra,Mumbai,Mumbai,1200,1350,1500,1
+2022-06-01,Maharashtra,Mumbai,Mumbai,1200,1600,2000,1
+2005-04-01,NCT of Delhi,Delhi,Azadpur,300,375,500,17
+2005-05-01,NCT of Delhi,Delhi,Azadpur,225,400,450,24
+2005-06-01,NCT of Delhi,Delhi,Azadpur,150,375,425,7
+2005-07-01,NCT of Delhi,Delhi,Azadpur,225,563,650,24
+2005-08-01,NCT of Delhi,Delhi,Azadpur,312.5,694,875,24
+2005-09-01,NCT of Delhi,Delhi,Azadpur,637.5,1063,1250,26
+2005-10-01,NCT of Delhi,Delhi,Azadpur,700,1150,1375,25
+2005-11-01,NCT of Delhi,Delhi,Azadpur,300,1038,1250,25
+2005-12-01,NCT of Delhi,Delhi,Azadpur,225,800,875,11
+2006-01-01,NCT of Delhi,Delhi,Azadpur,200,544,750,4
+2006-02-01,NCT of Delhi,Delhi,Azadpur,262.5,312.5,425,12
+2006-03-01,NCT of Delhi,Delhi,Azadpur,250,350,413,25
+2006-04-01,NCT of Delhi,Delhi,Azadpur,225,375,450,21
+2006-05-01,NCT of Delhi,Delhi,Azadpur,225,350,413,19
+2006-06-01,NCT of Delhi,Delhi,Azadpur,350,375,400,24
+2006-07-01,NCT of Delhi,Delhi,Azadpur,400,400,500,25
+2006-08-01,NCT of Delhi,Delhi,Azadpur,400,400,425,28
+2006-09-01,NCT of Delhi,Delhi,Azadpur,200,475,637.5,16
+2006-10-01,NCT of Delhi,Delhi,Azadpur,250,500,800,7
+2006-12-01,NCT of Delhi,Delhi,Azadpur,300,650,1000,12
+2007-01-01,NCT of Delhi,Delhi,Azadpur,600,900,1250,13
+2007-02-01,NCT of Delhi,Delhi,Azadpur,575,950,1375,19
+2007-03-01,NCT of Delhi,Delhi,Azadpur,500,750,950,21
+2007-04-01,NCT of Delhi,Delhi,Azadpur,450,575,700,18
+2007-05-01,NCT of Delhi,Delhi,Azadpur,250,450,650,22
+2007-06-01,NCT of Delhi,Delhi,Azadpur,275,637.5,800,22
+2007-07-01,NCT of Delhi,Delhi,Azadpur,800,800,1075,29
+2007-08-01,NCT of Delhi,Delhi,Azadpur,800,950,1100,30
+2007-09-01,NCT of Delhi,Delhi,Azadpur,1050,1250,1300,30
+2007-10-01,NCT of Delhi,Delhi,Azadpur,1250,1350,1500,29
+2007-11-01,NCT of Delhi,Delhi,Azadpur,1000,1050,1200,25
+2007-12-01,NCT of Delhi,Delhi,Azadpur,300,625,900,17
+2008-01-01,NCT of Delhi,Delhi,Azadpur,300,375,500,9
+2008-02-01,NCT of Delhi,Delhi,Azadpur,250,375,525,23
+2008-03-01,NCT of Delhi,Delhi,Azadpur,350,500,700,21
+2008-04-01,NCT of Delhi,Delhi,Azadpur,350,425,500,26
+2008-05-01,NCT of Delhi,Delhi,Azadpur,300,425,500,27
+2008-06-01,NCT of Delhi,Delhi,Azadpur,300,450,575,25
+2008-07-01,NCT of Delhi,Delhi,Azadpur,400,688,800,27
+2008-08-01,NCT of Delhi,Delhi,Azadpur,500,850,1063,25
+2008-09-01,NCT of Delhi,Delhi,Azadpur,387.5,850,1100,26
+2008-10-01,NCT of Delhi,Delhi,Azadpur,500,832,1000,23
+2008-11-01,NCT of Delhi,Delhi,Azadpur,562.5,1074,1325,24
+2008-12-01,NCT of Delhi,Delhi,Azadpur,500,1114,1400,27
+2009-01-01,NCT of Delhi,Delhi,Azadpur,550,1218,1650,26
+2009-02-01,NCT of Delhi,Delhi,Azadpur,500,1022,1375,24
+2009-03-01,NCT of Delhi,Delhi,Azadpur,500,878,1150,25
+2009-04-01,NCT of Delhi,Delhi,Azadpur,500,725,837.5,26
+2009-05-01,NCT of Delhi,Delhi,Azadpur,550,641.5,750,25
+2009-06-01,NCT of Delhi,Delhi,Azadpur,450,675,900,25
+2009-07-01,NCT of Delhi,Delhi,Azadpur,575,785,1000,25
+2009-08-01,NCT of Delhi,Delhi,Azadpur,600,883,1050,25
+2009-09-01,NCT of Delhi,Delhi,Azadpur,625,855,1000,19
+2009-10-01,NCT of Delhi,Delhi,Azadpur,1250,1589,1750,25
+2009-11-01,NCT of Delhi,Delhi,Azadpur,625,1310.5,1594,24
+2009-12-01,NCT of Delhi,Delhi,Azadpur,425,1150,1587.5,26
+2010-01-01,NCT of Delhi,Delhi,Azadpur,500,1320,1750,25
+2010-02-01,NCT of Delhi,Delhi,Azadpur,600,1135,1563,23
+2010-03-01,NCT of Delhi,Delhi,Azadpur,475,793,912.5,26
+2010-04-01,NCT of Delhi,Delhi,Azadpur,400,705,800,26
+2010-05-01,NCT of Delhi,Delhi,Azadpur,250,489,700,26
+2010-06-01,NCT of Delhi,Delhi,Azadpur,250,469,750,26
+2010-07-01,NCT of Delhi,Delhi,Azadpur,250,667,1000,27
+2010-08-01,NCT of Delhi,Delhi,Azadpur,350,896,1125,25
+2010-09-01,NCT of Delhi,Delhi,Azadpur,562.5,1154.5,1500,26
+2010-10-01,NCT of Delhi,Delhi,Azadpur,950,1486.5,1750,24
+2010-11-01,NCT of Delhi,Delhi,Azadpur,875,1918,2375,25
+2010-12-01,NCT of Delhi,Delhi,Azadpur,875,2025,2750,27
+2011-01-01,NCT of Delhi,Delhi,Azadpur,675,2492.5,3500,24
+2011-02-01,NCT of Delhi,Delhi,Azadpur,500,1016,1300,24
+2011-03-01,NCT of Delhi,Delhi,Azadpur,450,670,800,27
+2011-04-01,NCT of Delhi,Delhi,Azadpur,400,614.5,700,26
+2011-05-01,NCT of Delhi,Delhi,Azadpur,350,546,700,26
+2011-06-01,NCT of Delhi,Delhi,Azadpur,300,608,875,26
+2011-07-01,NCT of Delhi,Delhi,Azadpur,400,812.5,1112.5,26
+2011-08-01,NCT of Delhi,Delhi,Azadpur,600,1067,1375,26
+2011-09-01,NCT of Delhi,Delhi,Azadpur,550,1229.5,1500,26
+2011-10-01,NCT of Delhi,Delhi,Azadpur,500,1100,1400,25
+2011-11-01,NCT of Delhi,Delhi,Azadpur,200,914.5,1250,26
+2011-12-01,NCT of Delhi,Delhi,Azadpur,200,594,1000,27
+2012-01-01,NCT of Delhi,Delhi,Azadpur,200,485,712.5,24
+2012-02-01,NCT of Delhi,Delhi,Azadpur,450,529,625,25
+2012-03-01,NCT of Delhi,Delhi,Azadpur,425,595,700,26
+2012-04-01,NCT of Delhi,Delhi,Azadpur,425,609,700,25
+2012-05-01,NCT of Delhi,Delhi,Azadpur,350,569,700,27
+2012-06-01,NCT of Delhi,Delhi,Azadpur,400,581,675,26
+2012-07-01,NCT of Delhi,Delhi,Azadpur,450,680,800,26
+2012-08-01,NCT of Delhi,Delhi,Azadpur,500,708,900,25
+2012-09-01,NCT of Delhi,Delhi,Azadpur,400,683,900,25
+2012-10-01,NCT of Delhi,Delhi,Azadpur,625,1001,1400,25
+2012-11-01,NCT of Delhi,Delhi,Azadpur,400,1046,1625,25
+2012-12-01,NCT of Delhi,Delhi,Azadpur,375,1175,1625,26
+2013-01-01,NCT of Delhi,Delhi,Azadpur,475,1229,1675,26
+2013-02-01,NCT of Delhi,Delhi,Azadpur,800,1364.5,1800,24
+2013-03-01,NCT of Delhi,Delhi,Azadpur,750,1171,1500,25
+2013-04-01,NCT of Delhi,Delhi,Azadpur,556.5,953,1200,26
+2013-05-01,NCT of Delhi,Delhi,Azadpur,550,856,1100,27
+2013-06-01,NCT of Delhi,Delhi,Azadpur,650,1080,1475,25
+2013-07-01,NCT of Delhi,Delhi,Azadpur,1125,2010.5,2400,26
+2013-08-01,NCT of Delhi,Delhi,Azadpur,1950,3400,4000,23
+2013-09-01,NCT of Delhi,Delhi,Azadpur,3000,4393,5150,21
+2013-10-01,NCT of Delhi,Delhi,Azadpur,2750,4154.5,5125,26
+2013-11-01,NCT of Delhi,Delhi,Azadpur,1250,3416,4375,25
+2013-12-01,NCT of Delhi,Delhi,Azadpur,625,1397,1875,24
+2014-01-01,NCT of Delhi,Delhi,Azadpur,550,1145.5,1563,26
+2014-02-01,NCT of Delhi,Delhi,Azadpur,450,938,1225,22
+2014-03-01,NCT of Delhi,Delhi,Azadpur,587.5,968.5,1287.5,24
+2014-04-01,NCT of Delhi,Delhi,Azadpur,625,1012.5,1306.5,22
+2014-05-01,NCT of Delhi,Delhi,Azadpur,750,1173,1450,24
+2014-06-01,NCT of Delhi,Delhi,Azadpur,625,1233,1813,25
+2014-07-01,NCT of Delhi,Delhi,Azadpur,1375,2000.5,2500,26
+2014-08-01,NCT of Delhi,Delhi,Azadpur,1250,1708,2125,21
+2014-09-01,NCT of Delhi,Delhi,Azadpur,950,1713,2125,23
+2014-10-01,NCT of Delhi,Delhi,Azadpur,1000,1581,2087.5,20
+2014-11-01,NCT of Delhi,Delhi,Azadpur,375,1509,2125,23
+2014-12-01,NCT of Delhi,Delhi,Azadpur,950,1674,2150,26
+2015-01-01,NCT of Delhi,Delhi,Azadpur,725,1381,1862.5,26
+2015-02-01,NCT of Delhi,Delhi,Azadpur,875,1556,1950,19
+2015-03-01,NCT of Delhi,Delhi,Azadpur,1000,1493,1850,24
+2015-04-01,NCT of Delhi,Delhi,Azadpur,1000,1358,1675,24
+2015-05-01,NCT of Delhi,Delhi,Azadpur,450,1319,1750,25
+2015-06-01,NCT of Delhi,Delhi,Azadpur,625,1595.5,2125,26
+2015-07-01,NCT of Delhi,Delhi,Azadpur,750,1684,2150,22
+2015-08-01,NCT of Delhi,Delhi,Azadpur,1625,3814,4625,24
+2015-09-01,NCT of Delhi,Delhi,Azadpur,1750,3808,4937.5,26
+2015-10-01,NCT of Delhi,Delhi,Azadpur,1750,2841,3500,25
+2015-11-01,NCT of Delhi,Delhi,Azadpur,887.5,2083,2750,24
+2015-12-01,NCT of Delhi,Delhi,Azadpur,375,1220.5,1694,22
+2016-01-01,NCT of Delhi,Delhi,Azadpur,450,1126.5,1550,20
+2016-02-01,NCT of Delhi,Delhi,Azadpur,450,907,1250,20
+2016-03-01,NCT of Delhi,Delhi,Azadpur,550,936,1200,19
+2016-04-01,NCT of Delhi,Delhi,Azadpur,450,806,1100,21
+2016-05-01,NCT of Delhi,Delhi,Azadpur,350,698,950,25
+2016-06-01,NCT of Delhi,Delhi,Azadpur,375,693,1081.5,24
+2016-07-01,NCT of Delhi,Delhi,Azadpur,375,745.5,1175,26
+2016-08-01,NCT of Delhi,Delhi,Azadpur,375,739,1125,25
+2016-09-01,NCT of Delhi,Delhi,Azadpur,250,647,1125,24
+2016-10-01,NCT of Delhi,Delhi,Azadpur,200,725,1125,26
+2016-11-01,NCT of Delhi,Delhi,Azadpur,200,865,1375,25
+2016-12-01,NCT of Delhi,Delhi,Azadpur,200,738,1125,27
+2017-01-01,NCT of Delhi,Delhi,Azadpur,250,751,1087.5,24
+2017-02-01,NCT of Delhi,Delhi,Azadpur,250,700,1000,24
+2017-03-01,NCT of Delhi,Delhi,Azadpur,375,744,1063,25
+2017-04-01,NCT of Delhi,Delhi,Azadpur,375,736,1000,25
+2017-05-01,NCT of Delhi,Delhi,Azadpur,375,675,875,26
+2017-06-01,NCT of Delhi,Delhi,Azadpur,400,744,1000,26
+2017-07-01,NCT of Delhi,Delhi,Azadpur,375,732,1125,26
+2017-08-01,NCT of Delhi,Delhi,Azadpur,750,1811,2500,25
+2017-09-01,NCT of Delhi,Delhi,Azadpur,750,1393.5,2000,26
+2017-10-01,NCT of Delhi,Delhi,Azadpur,750,1745,2750,25
+2017-11-01,NCT of Delhi,Delhi,Azadpur,1250,2397,3500,25
+2017-12-01,NCT of Delhi,Delhi,Azadpur,1750,2653,3750,14
+2018-01-01,NCT of Delhi,Delhi,Azadpur,1500,2806,3562.5,26
+2018-02-01,NCT of Delhi,Delhi,Azadpur,1250,1814,2250,24
+2018-03-01,NCT of Delhi,Delhi,Azadpur,700,1056,1375,26
+2018-04-01,NCT of Delhi,Delhi,Azadpur,250,706,1125,22
+2018-05-01,NCT of Delhi,Delhi,Azadpur,250,707,1125,26
+2018-06-01,NCT of Delhi,Delhi,Azadpur,375,913,1250,26
+2018-07-01,NCT of Delhi,Delhi,Azadpur,375,1116,1750,26
+2018-08-01,NCT of Delhi,Delhi,Azadpur,375,1112.5,1500,26
+2018-09-01,NCT of Delhi,Delhi,Azadpur,375,950,1500,25
+2018-10-01,NCT of Delhi,Delhi,Azadpur,750,1206,1750,23
+2018-11-01,NCT of Delhi,Delhi,Azadpur,375,1071.5,1625,20
+2018-12-01,NCT of Delhi,Delhi,Azadpur,375,767,1250,26
+2019-01-01,NCT of Delhi,Delhi,Azadpur,250,637,1125,18
+2019-02-01,NCT of Delhi,Delhi,Azadpur,200,655,1000,24
+2019-03-01,NCT of Delhi,Delhi,Azadpur,175,665,1125,24
+2019-04-01,NCT of Delhi,Delhi,Azadpur,175,685,1125,26
+2019-05-01,NCT of Delhi,Delhi,Azadpur,175,815,1300,27
+2019-06-01,NCT of Delhi,Delhi,Azadpur,200,1008,1625,25
+2019-07-01,NCT of Delhi,Delhi,Azadpur,250,1063,1750,25
+2019-08-01,NCT of Delhi,Delhi,Azadpur,750,1409,2000,26
+2019-09-01,NCT of Delhi,Delhi,Azadpur,1375,2640,3500,24
+2019-10-01,NCT of Delhi,Delhi,Azadpur,1750,2972,3750,25
+2019-11-01,NCT of Delhi,Delhi,Azadpur,1500,3607,5000,7
+2020-02-01,NCT of Delhi,Delhi,Azadpur,1000,1844,2500,5
+2020-04-01,NCT of Delhi,Delhi,Azadpur,450,944,1375,13
+2020-05-01,NCT of Delhi,Delhi,Azadpur,262.5,712.5,1000,26
+2020-06-01,NCT of Delhi,Delhi,Azadpur,375,812.5,1125,26
+2020-07-01,NCT of Delhi,Delhi,Azadpur,475,947,1250,26
+2020-08-01,NCT of Delhi,Delhi,Azadpur,500,1062.5,1250,26
+2020-09-01,NCT of Delhi,Delhi,Azadpur,1125,1879,2750,26
+2020-10-01,NCT of Delhi,Delhi,Azadpur,1250,2531,3750,25
+2020-11-01,NCT of Delhi,Delhi,Azadpur,1500,3100,4500,25
+2020-12-01,NCT of Delhi,Delhi,Azadpur,750,1850,2750,27
+2021-01-01,NCT of Delhi,Delhi,Azadpur,750,2250,3000,1
+2021-03-01,NCT of Delhi,Delhi,Azadpur,750,1333,1875,15
+2022-01-01,NCT of Delhi,Delhi,Azadpur,1000,2018,2937.5,24
+2022-02-01,NCT of Delhi,Delhi,Azadpur,1250,2229,3250,24
+2022-03-01,NCT of Delhi,Delhi,Azadpur,625,1450,2125,25
+2022-04-01,NCT of Delhi,Delhi,Azadpur,450,958,1500,25
+2022-05-01,NCT of Delhi,Delhi,Azadpur,450,954,1500,26
+2022-06-01,NCT of Delhi,Delhi,Azadpur,500,1117,2062.5,26
+2022-07-01,NCT of Delhi,Delhi,Azadpur,500,1208,1875,23
+2022-08-01,NCT of Delhi,Delhi,Azadpur,500,1179,1750,26
+2022-09-01,NCT of Delhi,Delhi,Azadpur,500,1158,1625,26
+2022-10-01,NCT of Delhi,Delhi,Azadpur,700,1310,2000,26
+2022-11-01,NCT of Delhi,Delhi,Azadpur,625,1450,2250,26
+2022-12-01,NCT of Delhi,Delhi,Azadpur,375,1225,1875,27
+2023-01-01,NCT of Delhi,Delhi,Azadpur,500,1350,1875,21
+2023-02-01,NCT of Delhi,Delhi,Azadpur,500,1175,1625,20
+2023-03-01,NCT of Delhi,Delhi,Azadpur,500,1000,1375,21
+2023-04-01,NCT of Delhi,Delhi,Azadpur,500,1000,1375,19
+2023-05-01,NCT of Delhi,Delhi,Azadpur,375,984.5,1375,26
+2023-06-01,NCT of Delhi,Delhi,Azadpur,500,1144,1625,25
+2023-07-01,NCT of Delhi,Delhi,Azadpur,750,1425,2000,23
+2023-08-01,NCT of Delhi,Delhi,Azadpur,1000,1750,2500,23
+2023-09-01,NCT of Delhi,Delhi,Azadpur,875,1922,2500,24
+2023-10-01,NCT of Delhi,Delhi,Azadpur,750,2019,2500,23
+2023-11-01,NCT of Delhi,Delhi,Azadpur,1500,3437.5,4000,26
+2023-12-01,NCT of Delhi,Delhi,Azadpur,750,2281,3500,25
+2024-01-01,NCT of Delhi,Delhi,Azadpur,500,1656,2250,26
+2024-02-01,NCT of Delhi,Delhi,Azadpur,500,1500,2000,25
+2024-03-01,NCT of Delhi,Delhi,Azadpur,750,1594,2375,23
+2024-04-01,NCT of Delhi,Delhi,Azadpur,750,1594,2000,24
+2024-05-01,NCT of Delhi,Delhi,Azadpur,750,1531,2000,27
+2024-06-01,NCT of Delhi,Delhi,Azadpur,1000,2094,3000,23
+2024-07-01,NCT of Delhi,Delhi,Azadpur,1500,2813,3500,27
+2024-08-01,NCT of Delhi,Delhi,Azadpur,2000,2984.5,3500,26
+2024-09-01,NCT of Delhi,Delhi,Azadpur,2125,3625,4500,25
+2024-10-01,NCT of Delhi,Delhi,Azadpur,2250,3500,4250,25
+2024-11-01,NCT of Delhi,Delhi,Azadpur,2500,3438,4250,22
+2024-12-01,NCT of Delhi,Delhi,Azadpur,1750,2917,4000,26
+2025-01-01,NCT of Delhi,Delhi,Azadpur,1000,1969,3000,25
+2025-02-01,NCT of Delhi,Delhi,Azadpur,1375,2422,3125,22
+2025-03-01,NCT of Delhi,Delhi,Azadpur,750,1594,2125,24
+2025-04-01,NCT of Delhi,Delhi,Azadpur,750,1563,2125,23
+2025-05-01,NCT of Delhi,Delhi,Azadpur,500,1063,1500,27
+2025-06-01,NCT of Delhi,Delhi,Azadpur,500,1250,1750,24
+2025-07-01,NCT of Delhi,Delhi,Azadpur,500,1469,2000,26
+2025-08-01,NCT of Delhi,Delhi,Azadpur,500,1406,1875,25
+2025-09-01,NCT of Delhi,Delhi,Azadpur,500,1063,1500,23
+2025-10-01,NCT of Delhi,Delhi,Azadpur,500,1063,1500,23
+2002-08-01,Uttar Pradesh,Lucknow,Lucknow,,510,,7
+2003-01-01,Uttar Pradesh,Lucknow,Lucknow,,380,,8
+2003-02-01,Uttar Pradesh,Lucknow,Lucknow,,277.5,,2
+2003-03-01,Uttar Pradesh,Lucknow,Lucknow,,360,,7
+2005-04-01,Uttar Pradesh,Lucknow,Lucknow,,450,,2
+2005-05-01,Uttar Pradesh,Lucknow,Lucknow,,400,,3
+2006-05-01,Uttar Pradesh,Lucknow,Lucknow,,350,350,1
+2006-06-01,Uttar Pradesh,Lucknow,Lucknow,,375,,28
+2006-07-01,Uttar Pradesh,Lucknow,Lucknow,,405,,28
+2006-08-01,Uttar Pradesh,Lucknow,Lucknow,,425,,28
+2006-09-01,Uttar Pradesh,Lucknow,Lucknow,,560,,29
+2006-10-01,Uttar Pradesh,Lucknow,Lucknow,,475,,28
+2006-11-01,Uttar Pradesh,Lucknow,Lucknow,,565,,26
+2006-12-01,Uttar Pradesh,Lucknow,Lucknow,,600,,28
+2007-01-01,Uttar Pradesh,Lucknow,Lucknow,,1050,,30
+2007-02-01,Uttar Pradesh,Lucknow,Lucknow,,1312.5,,28
+2007-03-01,Uttar Pradesh,Lucknow,Lucknow,,950,,28
+2007-04-01,Uttar Pradesh,Lucknow,Lucknow,,625,,19
+2007-05-01,Uttar Pradesh,Lucknow,Lucknow,,625,,30
+2007-06-01,Uttar Pradesh,Lucknow,Lucknow,,610,,21
+2007-07-01,Uttar Pradesh,Lucknow,Lucknow,,825,,13
+2007-08-01,Uttar Pradesh,Lucknow,Lucknow,,1165,,26
+2007-09-01,Uttar Pradesh,Lucknow,Lucknow,,1500,,27
+2007-10-01,Uttar Pradesh,Lucknow,Lucknow,,1800,,22
+2007-11-01,Uttar Pradesh,Lucknow,Lucknow,,1400,,27
+2007-12-01,Uttar Pradesh,Lucknow,Lucknow,,730,,25
+2008-01-01,Uttar Pradesh,Lucknow,Lucknow,,500,,29
+2008-02-01,Uttar Pradesh,Lucknow,Lucknow,,450,,29
+2008-03-01,Uttar Pradesh,Lucknow,Lucknow,,535,,30
+2008-04-01,Uttar Pradesh,Lucknow,Lucknow,,500,,30
+2008-05-01,Uttar Pradesh,Lucknow,Lucknow,,525,,31
+2008-06-01,Uttar Pradesh,Lucknow,Lucknow,,480,,30
+2008-07-01,Uttar Pradesh,Lucknow,Lucknow,,550,,30
+2008-08-01,Uttar Pradesh,Lucknow,Lucknow,,1000,,14
+2008-09-01,Uttar Pradesh,Lucknow,Lucknow,,975,,12
+2008-10-01,Uttar Pradesh,Lucknow,Lucknow,,950,,30
+2008-11-01,Uttar Pradesh,Lucknow,Lucknow,,1190,,30
+2008-12-01,Uttar Pradesh,Lucknow,Lucknow,,1100,,30
+2009-01-01,Uttar Pradesh,Lucknow,Lucknow,,1500,,30
+2009-02-01,Uttar Pradesh,Lucknow,Lucknow,,1400,,27
+2009-03-01,Uttar Pradesh,Lucknow,Lucknow,,1275,,30
+2009-04-01,Uttar Pradesh,Lucknow,Lucknow,,912.5,,27
+2009-05-01,Uttar Pradesh,Lucknow,Lucknow,,725,,23
+2009-06-01,Uttar Pradesh,Lucknow,Lucknow,,850,,30
+2009-07-01,Uttar Pradesh,Lucknow,Lucknow,,1000,,31
+2009-08-01,Uttar Pradesh,Lucknow,Lucknow,,900,,19
+2009-10-01,Uttar Pradesh,Lucknow,Lucknow,,2000,,26
+2009-11-01,Uttar Pradesh,Lucknow,Lucknow,,1800,,15
+2010-01-01,Uttar Pradesh,Lucknow,Lucknow,,1500,,24
+2010-02-01,Uttar Pradesh,Lucknow,Lucknow,,1325,,20
+2010-03-01,Uttar Pradesh,Lucknow,Lucknow,,900,,29
+2010-04-01,Uttar Pradesh,Lucknow,Lucknow,,700,,30
+2010-05-01,Uttar Pradesh,Lucknow,Lucknow,,650,,31
+2010-06-01,Uttar Pradesh,Lucknow,Lucknow,,600,,15
+2010-07-01,Uttar Pradesh,Lucknow,Lucknow,,950,,5
+2010-08-01,Uttar Pradesh,Lucknow,Lucknow,,975,,30
+2010-09-01,Uttar Pradesh,Lucknow,Lucknow,,1100,,26
+2010-10-01,Uttar Pradesh,Lucknow,Lucknow,,1550,,27
+2010-11-01,Uttar Pradesh,Lucknow,Lucknow,,1700,,18
+2011-04-01,Uttar Pradesh,Lucknow,Lucknow,,600,,16
+2011-05-01,Uttar Pradesh,Lucknow,Lucknow,,610,,23
+2011-06-01,Uttar Pradesh,Lucknow,Lucknow,,747.5,,30
+2011-07-01,Uttar Pradesh,Lucknow,Lucknow,,945,,18
+2011-08-01,Uttar Pradesh,Lucknow,Lucknow,,1200,,29
+2011-09-01,Uttar Pradesh,Lucknow,Lucknow,,1325,,20
+2011-10-01,Uttar Pradesh,Lucknow,Lucknow,,1450,,5
+2011-11-01,Uttar Pradesh,Lucknow,Lucknow,,1425,,27
+2011-12-01,Uttar Pradesh,Lucknow,Lucknow,,900,,27
+2012-01-01,Uttar Pradesh,Lucknow,Lucknow,650,700,750,30
+2012-02-01,Uttar Pradesh,Lucknow,Lucknow,650,680,700,15
+2012-03-01,Uttar Pradesh,Lucknow,Lucknow,650,725,750,25
+2012-04-01,Uttar Pradesh,Lucknow,Lucknow,600,700,750,29
+2012-05-01,Uttar Pradesh,Lucknow,Lucknow,650,700,725,28
+2012-06-01,Uttar Pradesh,Lucknow,Lucknow,500,600,700,26
+2012-07-01,Uttar Pradesh,Lucknow,Lucknow,600,700,800,31
+2012-08-01,Uttar Pradesh,Lucknow,Lucknow,700,800,900,30
+2012-09-01,Uttar Pradesh,Lucknow,Lucknow,700,780,850,29
+2012-10-01,Uttar Pradesh,Lucknow,Lucknow,900,1000,1050,30
+2012-11-01,Uttar Pradesh,Lucknow,Lucknow,1100,1185,1250,29
+2012-12-01,Uttar Pradesh,Lucknow,Lucknow,1300,1360,1400,30
+2013-01-01,Uttar Pradesh,Lucknow,Lucknow,1300,1350,1400,28
+2013-02-01,Uttar Pradesh,Lucknow,Lucknow,1750,1800,1850,25
+2013-03-01,Uttar Pradesh,Lucknow,Lucknow,1300,1350,1400,24
+2013-04-01,Uttar Pradesh,Lucknow,Lucknow,1250,1290,1350,20
+2013-05-01,Uttar Pradesh,Lucknow,Lucknow,900,980,1100,28
+2013-06-01,Uttar Pradesh,Lucknow,Lucknow,1000,1100,1200,28
+2013-07-01,Uttar Pradesh,Lucknow,Lucknow,1800,2000,2075,28
+2013-08-01,Uttar Pradesh,Lucknow,Lucknow,3700,3800,4000,29
+2013-09-01,Uttar Pradesh,Lucknow,Lucknow,3875,3975,4150,23
+2013-10-01,Uttar Pradesh,Lucknow,Lucknow,4150,4250,4375,20
+2013-11-01,Uttar Pradesh,Lucknow,Lucknow,3700,3800,3900,23
+2013-12-01,Uttar Pradesh,Lucknow,Lucknow,2100,2200,2300,24
+2014-01-01,Uttar Pradesh,Lucknow,Lucknow,1100,1200,1250,29
+2014-02-01,Uttar Pradesh,Lucknow,Lucknow,1000,1050,1100,28
+2014-03-01,Uttar Pradesh,Lucknow,Lucknow,1000,1100,1200,26
+2014-04-01,Uttar Pradesh,Lucknow,Lucknow,1200,1250,1300,19
+2014-05-01,Uttar Pradesh,Lucknow,Lucknow,1200,1250,1300,27
+2014-06-01,Uttar Pradesh,Lucknow,Lucknow,1250,1312.5,1350,26
+2014-07-01,Uttar Pradesh,Lucknow,Lucknow,1800,2050,2250,29
+2014-08-01,Uttar Pradesh,Lucknow,Lucknow,1700,1900,2050,22
+2014-09-01,Uttar Pradesh,Lucknow,Lucknow,1500,1625,1750,16
+2014-10-01,Uttar Pradesh,Lucknow,Lucknow,1500,1600,1750,25
+2014-11-01,Uttar Pradesh,Lucknow,Lucknow,1450,1522.5,1600,18
+2014-12-01,Uttar Pradesh,Lucknow,Lucknow,1400,1500,1650,29
+2015-01-01,Uttar Pradesh,Lucknow,Lucknow,1650,1725,1850,30
+2015-02-01,Uttar Pradesh,Lucknow,Lucknow,1500,1600,1650,25
+2015-03-01,Uttar Pradesh,Lucknow,Lucknow,1600,1700,1800,29
+2015-04-01,Uttar Pradesh,Lucknow,Lucknow,1475,1525,1600,26
+2015-05-01,Uttar Pradesh,Lucknow,Lucknow,1400,1475,1550,29
+2015-06-01,Uttar Pradesh,Lucknow,Lucknow,1700,1750,1800,26
+2015-07-01,Uttar Pradesh,Lucknow,Lucknow,1850,1940,2000,26
+2015-08-01,Uttar Pradesh,Lucknow,Lucknow,2750,2850,3000,24
+2015-09-01,Uttar Pradesh,Lucknow,Lucknow,4650,4750,4900,24
+2015-10-01,Uttar Pradesh,Lucknow,Lucknow,3500,3600,3750,24
+2015-11-01,Uttar Pradesh,Lucknow,Lucknow,2150,2250,2300,27
+2015-12-01,Uttar Pradesh,Lucknow,Lucknow,1400,1455,1500,29
+2016-01-01,Uttar Pradesh,Lucknow,Lucknow,1310,1400,1500,22
+2016-02-01,Uttar Pradesh,Lucknow,Lucknow,1100,1150,1200,23
+2016-03-01,Uttar Pradesh,Lucknow,Lucknow,1000,1100,1150,20
+2016-04-01,Uttar Pradesh,Lucknow,Lucknow,1000,1050,1100,25
+2016-05-01,Uttar Pradesh,Lucknow,Lucknow,850,900,950,31
+2016-06-01,Uttar Pradesh,Lucknow,Lucknow,800,860,900,27
+2016-07-01,Uttar Pradesh,Lucknow,Lucknow,950,1000,1050,27
+2016-08-01,Uttar Pradesh,Lucknow,Lucknow,900,1000,1050,4
+2016-09-01,Uttar Pradesh,Lucknow,Lucknow,862.5,905,962.5,6
+2016-10-01,Uttar Pradesh,Lucknow,Lucknow,800,890,950,17
+2016-11-01,Uttar Pradesh,Lucknow,Lucknow,900,990,1050,24
+2016-12-01,Uttar Pradesh,Lucknow,Lucknow,850,900,930,25
+2017-01-01,Uttar Pradesh,Lucknow,Lucknow,850,900,950,27
+2017-02-01,Uttar Pradesh,Lucknow,Lucknow,950,1000,1100,23
+2017-03-01,Uttar Pradesh,Lucknow,Lucknow,900,960,1000,27
+2017-04-01,Uttar Pradesh,Lucknow,Lucknow,900,950,1000,25
+2017-05-01,Uttar Pradesh,Lucknow,Lucknow,800,850,900,27
+2017-06-01,Uttar Pradesh,Lucknow,Lucknow,820,877.5,925,28
+2017-07-01,Uttar Pradesh,Lucknow,Lucknow,700,755,825,28
+2017-08-01,Uttar Pradesh,Lucknow,Lucknow,1650,1725,1825,28
+2017-09-01,Uttar Pradesh,Lucknow,Lucknow,1675,1750,1875,26
+2017-10-01,Uttar Pradesh,Lucknow,Lucknow,2125,2225,2325,24
+2017-11-01,Uttar Pradesh,Lucknow,Lucknow,2600,2700,2900,24
+2017-12-01,Uttar Pradesh,Lucknow,Lucknow,2700,2825,2950,18
+2018-01-01,Uttar Pradesh,Lucknow,Lucknow,3000,3100,3250,29
+2018-02-01,Uttar Pradesh,Lucknow,Lucknow,1900,2000,2200,25
+2018-03-01,Uttar Pradesh,Lucknow,Lucknow,1200,1250,1325,26
+2018-04-01,Uttar Pradesh,Lucknow,Lucknow,900,1000,1100,24
+2018-05-01,Uttar Pradesh,Lucknow,Lucknow,800,900,1000,29
+2018-06-01,Uttar Pradesh,Lucknow,Lucknow,950,1025,1100,26
+2018-07-01,Uttar Pradesh,Lucknow,Lucknow,1400,1500,1600,29
+2018-08-01,Uttar Pradesh,Lucknow,Lucknow,1400,1450,1550,26
+2018-09-01,Uttar Pradesh,Lucknow,Lucknow,1100,1250,1350,29
+2018-10-01,Uttar Pradesh,Lucknow,Lucknow,1300,1375,1500,28
+2018-11-01,Uttar Pradesh,Lucknow,Lucknow,1100,1200,1300,28
+2018-12-01,Uttar Pradesh,Lucknow,Lucknow,800,900,1000,30
+2019-01-01,Uttar Pradesh,Lucknow,Lucknow,900,1000,1100,29
+2019-02-01,Uttar Pradesh,Lucknow,Lucknow,800,850,950,26
+2019-03-01,Uttar Pradesh,Lucknow,Lucknow,850,925,1000,29
+2019-04-01,Uttar Pradesh,Lucknow,Lucknow,900,1000,1100,29
+2019-05-01,Uttar Pradesh,Lucknow,Lucknow,1100,1200,1300,28
+2019-06-01,Uttar Pradesh,Lucknow,Lucknow,1100,1200,1250,23
+2019-07-01,Uttar Pradesh,Lucknow,Lucknow,1500,1550,1600,29
+2019-08-01,Uttar Pradesh,Lucknow,Lucknow,1525,1600,1700,28
+2019-09-01,Uttar Pradesh,Lucknow,Lucknow,2700,2800,2900,29
+2019-10-01,Uttar Pradesh,Lucknow,Lucknow,3300,3400,3575,24
+2019-11-01,Uttar Pradesh,Lucknow,Lucknow,4500,4600,4800,28
+2020-01-01,Uttar Pradesh,Lucknow,Lucknow,3900,4000,4150,29
+2020-02-01,Uttar Pradesh,Lucknow,Lucknow,2400,2500,2600,27
+2020-03-01,Uttar Pradesh,Lucknow,Lucknow,1900,2000,2100,20
+2020-04-01,Uttar Pradesh,Lucknow,Lucknow,1400,1500,1600,26
+2020-05-01,Uttar Pradesh,Lucknow,Lucknow,850,925,1000,29
+2020-06-01,Uttar Pradesh,Lucknow,Lucknow,1000,1180,1255,26
+2020-07-01,Uttar Pradesh,Lucknow,Lucknow,1100,1167.5,1212.5,24
+2020-08-01,Uttar Pradesh,Lucknow,Lucknow,1100,1195,1250,24
+2020-09-01,Uttar Pradesh,Lucknow,Lucknow,1800,1980,2020,27
+2020-10-01,Uttar Pradesh,Lucknow,Lucknow,3100,3190,3250,29
+2020-11-01,Uttar Pradesh,Lucknow,Lucknow,3600,3800,3900,27
+2020-12-01,Uttar Pradesh,Lucknow,Lucknow,2500,2600,2725,30
+2021-01-01,Uttar Pradesh,Lucknow,Lucknow,2700,2800,3000,29
+2021-02-01,Uttar Pradesh,Lucknow,Lucknow,2900,3000,3200,25
+2021-03-01,Uttar Pradesh,Lucknow,Lucknow,2000,2100,2200,27
+2021-04-01,Uttar Pradesh,Lucknow,Lucknow,1350,1425,1500,26
+2021-05-01,Uttar Pradesh,Lucknow,Lucknow,1460,1530,1600,24
+2021-06-01,Uttar Pradesh,Lucknow,Lucknow,1600,1650,1750,27
+2021-07-01,Uttar Pradesh,Lucknow,Lucknow,2000,2100,2200,27
+2021-08-01,Uttar Pradesh,Lucknow,Lucknow,1900,2000,2100,27
+2021-09-01,Uttar Pradesh,Lucknow,Lucknow,1900,2000,2050,29
+2021-10-01,Uttar Pradesh,Lucknow,Lucknow,2290,2340,2400,29
+2021-11-01,Uttar Pradesh,Lucknow,Lucknow,2500,2570,2630,25
+2021-12-01,Uttar Pradesh,Lucknow,Lucknow,1720,1800,1900,29
+2022-01-01,Uttar Pradesh,Lucknow,Lucknow,2150,2210,2260,29
+2022-02-01,Uttar Pradesh,Lucknow,Lucknow,2220,2270,2315,26
+2022-03-01,Uttar Pradesh,Lucknow,Lucknow,2500,2550,2600,28
+2022-04-01,Uttar Pradesh,Lucknow,Lucknow,1520,1570,1620,29
+2022-05-01,Uttar Pradesh,Lucknow,Lucknow,1220,1270,1320,27
+2022-06-01,Uttar Pradesh,Lucknow,Lucknow,1160,1210,1260,29
+2022-07-01,Uttar Pradesh,Lucknow,Lucknow,1450,1505,1555,28
+2022-08-01,Uttar Pradesh,Lucknow,Lucknow,1455,1505,1555,28
+2022-09-01,Uttar Pradesh,Lucknow,Lucknow,1450,1500,1550,28
+2022-10-01,Uttar Pradesh,Lucknow,Lucknow,1445,1495,1545,28
+2022-11-01,Uttar Pradesh,Lucknow,Lucknow,1720,1770,1820,29
+2022-12-01,Uttar Pradesh,Lucknow,Lucknow,1090,1145,1195,30
+2023-01-01,Uttar Pradesh,Lucknow,Lucknow,1440,1490,1540,29
+2023-02-01,Uttar Pradesh,Lucknow,Lucknow,1470,1520,1570,28
+2023-03-01,Uttar Pradesh,Lucknow,Lucknow,1100,1200,1270,29
+2023-04-01,Uttar Pradesh,Lucknow,Lucknow,1155,1220,1260,30
+2023-05-01,Uttar Pradesh,Lucknow,Lucknow,1100,1150,1200,30
+2023-06-01,Uttar Pradesh,Lucknow,Lucknow,1090,1140,1190,25
+2023-07-01,Uttar Pradesh,Lucknow,Lucknow,1470,1560,1620,26
+2023-08-01,Uttar Pradesh,Lucknow,Lucknow,1900,1950,2000,26
+2023-09-01,Uttar Pradesh,Lucknow,Lucknow,1975,2025,2075,26
+2023-10-01,Uttar Pradesh,Lucknow,Lucknow,2150,2200,2240,27
+2023-11-01,Uttar Pradesh,Lucknow,Lucknow,3630,3680,3750,30
+2023-12-01,Uttar Pradesh,Lucknow,Lucknow,3300,3350,3400,27
+2024-01-01,Uttar Pradesh,Lucknow,Lucknow,1917.5,1967.5,2017.5,28
+2024-02-01,Uttar Pradesh,Lucknow,Lucknow,1650,1700,1750,27
+2024-03-01,Uttar Pradesh,Lucknow,Lucknow,1890,1940,1990,28
+2024-04-01,Uttar Pradesh,Lucknow,Lucknow,1700,1750,1800,27
+2024-05-01,Uttar Pradesh,Lucknow,Lucknow,1595,1645,1695,28
+2024-06-01,Uttar Pradesh,Lucknow,Lucknow,2050,2130,2200,27
+2024-07-01,Uttar Pradesh,Lucknow,Lucknow,2700,2750,2800,28
+2024-08-01,Uttar Pradesh,Lucknow,Lucknow,2850,2900,2950,30
+2024-09-01,Uttar Pradesh,Lucknow,Lucknow,3675,3727.5,3800,30
+2024-10-01,Uttar Pradesh,Lucknow,Lucknow,4000,4060,4120,31
+2024-11-01,Uttar Pradesh,Lucknow,Lucknow,4010,4075,4125,29
+2024-12-01,Uttar Pradesh,Lucknow,Lucknow,3480,3530,3600,31
+2025-01-01,Uttar Pradesh,Lucknow,Lucknow,2340,2390,2440,30
+2025-02-01,Uttar Pradesh,Lucknow,Lucknow,2070,2120,2190,28
+2025-03-01,Uttar Pradesh,Lucknow,Lucknow,2445,2500,2550,30
+2025-04-01,Uttar Pradesh,Lucknow,Lucknow,1575,1625,1700,29
+2025-05-01,Uttar Pradesh,Lucknow,Lucknow,1180,1230,1280,30
+2025-06-01,Uttar Pradesh,Lucknow,Lucknow,1170,1220,1270,29
+2025-07-01,Uttar Pradesh,Lucknow,Lucknow,1330,1380,1430,31
+2025-08-01,Uttar Pradesh,Lucknow,Lucknow,1350,1400,1450,30
+2025-09-01,Uttar Pradesh,Lucknow,Lucknow,1380,1430,1480,29
+2025-10-01,Uttar Pradesh,Lucknow,Lucknow,1300,1350,1400,28
+2001-03-01,Rajasthan,Jaipur,Jaipur (F&V),315,315,315,1
+2001-09-01,Rajasthan,Jaipur,Jaipur (F&V),562.5,562.5,562.5,6
+2001-10-01,Rajasthan,Jaipur,Jaipur (F&V),537.5,575,632.5,3
+2001-11-01,Rajasthan,Jaipur,Jaipur (F&V),500,575,650,1
+2002-02-01,Rajasthan,Jaipur,Jaipur (F&V),200,270,322.5,8
+2002-03-01,Rajasthan,Jaipur,Jaipur (F&V),200,250,300,16
+2002-04-01,Rajasthan,Jaipur,Jaipur (F&V),200,240,300,23
+2002-05-01,Rajasthan,Jaipur,Jaipur (F&V),150,225,300,23
+2002-06-01,Rajasthan,Jaipur,Jaipur (F&V),100,275,375,19
+2002-07-01,Rajasthan,Jaipur,Jaipur (F&V),100,265,450,21
+2002-08-01,Rajasthan,Jaipur,Jaipur (F&V),150,325,500,22
+2002-09-01,Rajasthan,Jaipur,Jaipur (F&V),350,450,575,24
+2002-10-01,Rajasthan,Jaipur,Jaipur (F&V),510,672.5,800,20
+2002-11-01,Rajasthan,Jaipur,Jaipur (F&V),450,537.5,662.5,20
+2002-12-01,Rajasthan,Jaipur,Jaipur (F&V),150,225,300,23
+2003-01-01,Rajasthan,Jaipur,Jaipur (F&V),150,240,280,19
+2003-02-01,Rajasthan,Jaipur,Jaipur (F&V),150,200,250,15
+2003-03-01,Rajasthan,Jaipur,Jaipur (F&V),175,275,320,19
+2003-04-01,Rajasthan,Jaipur,Jaipur (F&V),250,300,350,15
+2003-05-01,Rajasthan,Jaipur,Jaipur (F&V),200,300,400,24
+2003-06-01,Rajasthan,Jaipur,Jaipur (F&V),100,260,420,22
+2003-07-01,Rajasthan,Jaipur,Jaipur (F&V),200,360,520,26
+2003-08-01,Rajasthan,Jaipur,Jaipur (F&V),200,360,520,22
+2003-09-01,Rajasthan,Jaipur,Jaipur (F&V),200,385,580,18
+2003-10-01,Rajasthan,Jaipur,Jaipur (F&V),450,687.5,925,20
+2003-11-01,Rajasthan,Jaipur,Jaipur (F&V),400,525,700,18
+2003-12-01,Rajasthan,Jaipur,Jaipur (F&V),500,625,750,20
+2004-01-01,Rajasthan,Jaipur,Jaipur (F&V),750,785,815,23
+2004-02-01,Rajasthan,Jaipur,Jaipur (F&V),600,750,850,18
+2004-03-01,Rajasthan,Jaipur,Jaipur (F&V),300,390,480,17
+2004-04-01,Rajasthan,Jaipur,Jaipur (F&V),250,350,420,18
+2004-05-01,Rajasthan,Jaipur,Jaipur (F&V),150,250,350,14
+2004-06-01,Rajasthan,Jaipur,Jaipur (F&V),125,175,250,20
+2004-07-01,Rajasthan,Jaipur,Jaipur (F&V),100,210,320,20
+2004-08-01,Rajasthan,Jaipur,Jaipur (F&V),300,400,500,22
+2004-09-01,Rajasthan,Jaipur,Jaipur (F&V),400,510,620,22
+2004-10-01,Rajasthan,Jaipur,Jaipur (F&V),375,465,560,20
+2004-11-01,Rajasthan,Jaipur,Jaipur (F&V),300,425,545,20
+2004-12-01,Rajasthan,Jaipur,Jaipur (F&V),200,362.5,500,22
+2005-01-01,Rajasthan,Jaipur,Jaipur (F&V),200,345,490,18
+2005-02-01,Rajasthan,Jaipur,Jaipur (F&V),200,300,380,23
+2005-03-01,Rajasthan,Jaipur,Jaipur (F&V),200,300,400,22
+2005-04-01,Rajasthan,Jaipur,Jaipur (F&V),200,310,400,21
+2005-05-01,Rajasthan,Jaipur,Jaipur (F&V),150,225,300,17
+2005-06-01,Rajasthan,Jaipur,Jaipur (F&V),125,200,250,21
+2005-07-01,Rajasthan,Jaipur,Jaipur (F&V),200,270,340,23
+2005-08-01,Rajasthan,Jaipur,Jaipur (F&V),200,350,500,20
+2005-09-01,Rajasthan,Jaipur,Jaipur (F&V),750,937.5,1100,20
+2005-10-01,Rajasthan,Jaipur,Jaipur (F&V),750,975,1300,14
+2005-11-01,Rajasthan,Jaipur,Jaipur (F&V),600,850,1100,13
+2005-12-01,Rajasthan,Jaipur,Jaipur (F&V),500,637.5,775,24
+2006-01-01,Rajasthan,Jaipur,Jaipur (F&V),400,450,500,21
+2006-02-01,Rajasthan,Jaipur,Jaipur (F&V),275,312.5,350,18
+2006-03-01,Rajasthan,Jaipur,Jaipur (F&V),250,275,312.5,22
+2006-04-01,Rajasthan,Jaipur,Jaipur (F&V),200,250,300,18
+2006-05-01,Rajasthan,Jaipur,Jaipur (F&V),200,250,300,12
+2006-06-01,Rajasthan,Jaipur,Jaipur (F&V),200,275,350,15
+2006-07-01,Rajasthan,Jaipur,Jaipur (F&V),250,350,450,19
+2006-08-01,Rajasthan,Jaipur,Jaipur (F&V),250,350,480,18
+2006-09-01,Rajasthan,Jaipur,Jaipur (F&V),250,387.5,500,18
+2006-12-01,Rajasthan,Jaipur,Jaipur (F&V),400,600,800,3
+2007-01-01,Rajasthan,Jaipur,Jaipur (F&V),500,750,1000,18
+2007-02-01,Rajasthan,Jaipur,Jaipur (F&V),700,950,1200,19
+2007-03-01,Rajasthan,Jaipur,Jaipur (F&V),450,625,850,17
+2007-04-01,Rajasthan,Jaipur,Jaipur (F&V),400,625,800,21
+2007-05-01,Rajasthan,Jaipur,Jaipur (F&V),350,450,550,25
+2007-06-01,Rajasthan,Jaipur,Jaipur (F&V),500,575,650,22
+2007-07-01,Rajasthan,Jaipur,Jaipur (F&V),400,575,750,25
+2007-08-01,Rajasthan,Jaipur,Jaipur (F&V),700,925,1150,20
+2007-09-01,Rajasthan,Jaipur,Jaipur (F&V),1200,1300,1500,17
+2007-10-01,Rajasthan,Jaipur,Jaipur (F&V),1150,1325,1525,10
+2007-11-01,Rajasthan,Jaipur,Jaipur (F&V),900,1000,1100,1
+2007-12-01,Rajasthan,Jaipur,Jaipur (F&V),400,450,500,2
+2008-05-01,Rajasthan,Jaipur,Jaipur (F&V),200,350,450,15
+2008-06-01,Rajasthan,Jaipur,Jaipur (F&V),275,418.5,575,2
+2008-11-01,Rajasthan,Jaipur,Jaipur (F&V),500,900,1300,6
+2008-12-01,Rajasthan,Jaipur,Jaipur (F&V),500,912.5,1325,14
+2009-01-01,Rajasthan,Jaipur,Jaipur (F&V),1150,1312.5,1475,10
+2011-01-01,Rajasthan,Jaipur,Jaipur (F&V),1700,2275,2900,4
+2011-02-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1400,1600,1
+2011-08-01,Rajasthan,Jaipur,Jaipur (F&V),800,1000,1250,3
+2011-09-01,Rajasthan,Jaipur,Jaipur (F&V),800,1000,1200,9
+2014-06-01,Rajasthan,Jaipur,Jaipur (F&V),800,1100,1275,8
+2014-07-01,Rajasthan,Jaipur,Jaipur (F&V),1200,1600,2000,20
+2014-08-01,Rajasthan,Jaipur,Jaipur (F&V),1250,1525,1800,18
+2014-09-01,Rajasthan,Jaipur,Jaipur (F&V),1200,1625,2000,22
+2014-10-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1500,2000,25
+2014-11-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1350,1700,23
+2014-12-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1400,1800,27
+2015-01-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1250,1525,26
+2015-02-01,Rajasthan,Jaipur,Jaipur (F&V),800,1275,1700,23
+2015-03-01,Rajasthan,Jaipur,Jaipur (F&V),800,1250,1700,26
+2015-04-01,Rajasthan,Jaipur,Jaipur (F&V),600,1000,1300,21
+2015-05-01,Rajasthan,Jaipur,Jaipur (F&V),600,1000,1500,23
+2015-06-01,Rajasthan,Jaipur,Jaipur (F&V),600,1050,1500,22
+2015-07-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1600,2000,27
+2015-08-01,Rajasthan,Jaipur,Jaipur (F&V),1650,2300,3000,9
+2015-09-01,Rajasthan,Jaipur,Jaipur (F&V),3000,3775,4200,22
+2015-10-01,Rajasthan,Jaipur,Jaipur (F&V),2100,2500,3000,16
+2015-11-01,Rajasthan,Jaipur,Jaipur (F&V),1500,1800,2000,16
+2015-12-01,Rajasthan,Jaipur,Jaipur (F&V),800,1175,1450,20
+2016-01-01,Rajasthan,Jaipur,Jaipur (F&V),600,900,1200,21
+2016-02-01,Rajasthan,Jaipur,Jaipur (F&V),600,800,1100,13
+2016-03-01,Rajasthan,Jaipur,Jaipur (F&V),800,900,1100,11
+2016-04-01,Rajasthan,Jaipur,Jaipur (F&V),600,750,900,3
+2017-07-01,Rajasthan,Jaipur,Jaipur (F&V),400,600,800,14
+2017-08-01,Rajasthan,Jaipur,Jaipur (F&V),1500,1850,2400,17
+2017-09-01,Rajasthan,Jaipur,Jaipur (F&V),1200,1500,1800,16
+2017-10-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1650,2000,13
+2017-11-01,Rajasthan,Jaipur,Jaipur (F&V),1745,2295,2745,16
+2017-12-01,Rajasthan,Jaipur,Jaipur (F&V),2000,2500,3000,19
+2018-01-01,Rajasthan,Jaipur,Jaipur (F&V),2475,3000,3500,18
+2018-02-01,Rajasthan,Jaipur,Jaipur (F&V),1500,1850,2100,11
+2018-03-01,Rajasthan,Jaipur,Jaipur (F&V),800,850,1000,11
+2018-04-01,Rajasthan,Jaipur,Jaipur (F&V),600,800,1000,15
+2018-05-01,Rajasthan,Jaipur,Jaipur (F&V),650,775,900,21
+2018-06-01,Rajasthan,Jaipur,Jaipur (F&V),700,950,1200,19
+2018-07-01,Rajasthan,Jaipur,Jaipur (F&V),800,1150,1500,13
+2018-08-01,Rajasthan,Jaipur,Jaipur (F&V),800,1062.5,1325,20
+2018-09-01,Rajasthan,Jaipur,Jaipur (F&V),900,1200,1500,11
+2018-10-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1500,2000,3
+2018-11-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1200,1400,17
+2018-12-01,Rajasthan,Jaipur,Jaipur (F&V),500,750,1000,18
+2019-01-01,Rajasthan,Jaipur,Jaipur (F&V),300,550,800,20
+2019-02-01,Rajasthan,Jaipur,Jaipur (F&V),500,625,800,13
+2019-03-01,Rajasthan,Jaipur,Jaipur (F&V),450,650,850,13
+2019-04-01,Rajasthan,Jaipur,Jaipur (F&V),475,712.5,1000,20
+2019-05-01,Rajasthan,Jaipur,Jaipur (F&V),500,750,1000,18
+2019-06-01,Rajasthan,Jaipur,Jaipur (F&V),550,950,1300,15
+2019-07-01,Rajasthan,Jaipur,Jaipur (F&V),850,1175,1500,13
+2019-08-01,Rajasthan,Jaipur,Jaipur (F&V),1150,1625,2100,4
+2019-09-01,Rajasthan,Jaipur,Jaipur (F&V),2000,2600,3200,9
+2019-10-01,Rajasthan,Jaipur,Jaipur (F&V),2500,3000,3500,8
+2019-11-01,Rajasthan,Jaipur,Jaipur (F&V),2750,3250,3750,6
+2020-01-01,Rajasthan,Jaipur,Jaipur (F&V),2500,3500,4000,7
+2020-02-01,Rajasthan,Jaipur,Jaipur (F&V),1400,1950,2400,3
+2020-03-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1600,2200,2
+2020-05-01,Rajasthan,Jaipur,Jaipur (F&V),400,750,900,1
+2020-06-01,Rajasthan,Jaipur,Jaipur (F&V),400,750,1100,4
+2020-07-01,Rajasthan,Jaipur,Jaipur (F&V),800,1000,1200,3
+2020-08-01,Rajasthan,Jaipur,Jaipur (F&V),800,900,1100,3
+2020-09-01,Rajasthan,Jaipur,Jaipur (F&V),3000,3250,3500,1
+2020-10-01,Rajasthan,Jaipur,Jaipur (F&V),2600,3425,4250,2
+2020-12-01,Rajasthan,Jaipur,Jaipur (F&V),1500,2000,2500,1
+2021-01-01,Rajasthan,Jaipur,Jaipur (F&V),1500,2200,2900,4
+2021-02-01,Rajasthan,Jaipur,Jaipur (F&V),2500,3000,3500,8
+2021-03-01,Rajasthan,Jaipur,Jaipur (F&V),1500,2000,2500,16
+2021-04-01,Rajasthan,Jaipur,Jaipur (F&V),900,1050,1200,5
+2021-06-01,Rajasthan,Jaipur,Jaipur (F&V),1450,1775,2100,2
+2021-07-01,Rajasthan,Jaipur,Jaipur (F&V),1400,1750,2100,3
+2021-08-01,Rajasthan,Jaipur,Jaipur (F&V),1400,1750,2100,1
+2021-10-01,Rajasthan,Jaipur,Jaipur (F&V),2000,2750,3500,5
+2021-11-01,Rajasthan,Jaipur,Jaipur (F&V),1500,2000,2500,7
+2021-12-01,Rajasthan,Jaipur,Jaipur (F&V),1250,1750,2350,4
+2022-01-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1750,2500,1
+2022-02-01,Rajasthan,Jaipur,Jaipur (F&V),1500,2125,2750,4
+2022-03-01,Rajasthan,Jaipur,Jaipur (F&V),1500,2250,3000,3
+2022-04-01,Rajasthan,Jaipur,Jaipur (F&V),500,950,1400,2
+2022-05-01,Rajasthan,Jaipur,Jaipur (F&V),500,850,1200,1
+2022-06-01,Rajasthan,Jaipur,Jaipur (F&V),400,900,1400,1
+2022-09-01,Rajasthan,Jaipur,Jaipur (F&V),850,1225,1600,12
+2022-10-01,Rajasthan,Jaipur,Jaipur (F&V),1300,1650,2000,11
+2022-11-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1500,2000,18
+2022-12-01,Rajasthan,Jaipur,Jaipur (F&V),1200,1637.5,2050,10
+2023-01-01,Rajasthan,Jaipur,Jaipur (F&V),1100,1400,1700,8
+2023-03-01,Rajasthan,Jaipur,Jaipur (F&V),600,900,1200,2
+2023-04-01,Rajasthan,Jaipur,Jaipur (F&V),600,850,1100,3
+2023-05-01,Rajasthan,Jaipur,Jaipur (F&V),600,890,1180,9
+2023-06-01,Rajasthan,Jaipur,Jaipur (F&V),700,900,1200,11
+2023-07-01,Rajasthan,Jaipur,Jaipur (F&V),800,1250,1620,18
+2023-08-01,Rajasthan,Jaipur,Jaipur (F&V),1400,2000,2500,19
+2023-09-01,Rajasthan,Jaipur,Jaipur (F&V),1500,2000,2550,12
+2023-10-01,Rajasthan,Jaipur,Jaipur (F&V),1700,2350,3000,13
+2023-11-01,Rajasthan,Jaipur,Jaipur (F&V),3000,3750,4500,15
+2023-12-01,Rajasthan,Jaipur,Jaipur (F&V),1500,2000,2500,19
+2024-01-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1750,2300,8
+2024-02-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1400,1800,19
+2024-03-01,Rajasthan,Jaipur,Jaipur (F&V),1200,1625,2100,16
+2024-04-01,Rajasthan,Jaipur,Jaipur (F&V),1200,1550,1850,16
+2024-05-01,Rajasthan,Jaipur,Jaipur (F&V),1000,1500,2000,21
+2024-06-01,Rajasthan,Jaipur,Jaipur (F&V),1700,2100,2500,17
+2024-07-01,Rajasthan,Jaipur,Jaipur (F&V),2500,2900,3300,22
+2024-08-01,Rajasthan,Jaipur,Jaipur (F&V),2800,3250,3700,13
+2024-09-01,Rajasthan,Jaipur,Jaipur (F&V),3500,4000,4500,8
+2024-10-01,Rajasthan,Jaipur,Jaipur (F&V),3000,3750,4500,13
+2024-11-01,Rajasthan,Jaipur,Jaipur (F&V),2500,3200,3900,18
+2024-12-01,Rajasthan,Jaipur,Jaipur (F&V),2500,3000,3500,21
+2025-01-01,Rajasthan,Jaipur,Jaipur (F&V),1500,2050,2500,18
+2025-02-01,Rajasthan,Jaipur,Jaipur (F&V),2000,2500,3000,15
+2025-03-01,Rajasthan,Jaipur,Jaipur (F&V),1200,1650,2100,17
+2025-04-01,Rajasthan,Jaipur,Jaipur (F&V),800,1200,1600,11
+2025-05-01,Rajasthan,Jaipur,Jaipur (F&V),700,1050,1400,19
+2025-06-01,Rajasthan,Jaipur,Jaipur (F&V),800,1300,1800,18
+2025-07-01,Rajasthan,Jaipur,Jaipur (F&V),800,1350,1900,22
+2025-08-01,Rajasthan,Jaipur,Jaipur (F&V),900,1400,1950,16
+2025-09-01,Rajasthan,Jaipur,Jaipur (F&V),900,1275,1650,16
+2025-10-01,Rajasthan,Jaipur,Jaipur (F&V),800,1300,1800,17
+2001-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),250,400,480,1
+2001-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),255,350,380,11
+2002-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),150,250,277.5,10
+2002-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),125,200,225,21
+2002-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),150,180,200,21
+2002-04-01,Gujarat,Bhavnagar,Mahuva(Station Road),125,182.5,202.5,9
+2002-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),100,190,220,3
+2003-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),150,194,210,6
+2003-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),100,175,195,12
+2003-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),150,210,265,8
+2003-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),200,350,400,23
+2003-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),200,400,440,5
+2003-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),350,500,625,20
+2003-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),250,375,450,17
+2003-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),95,112.5,138,11
+2004-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),450,500,547.5,19
+2004-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),400,500,555,20
+2004-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),250,325,355,7
+2004-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),175,245,290,12
+2004-08-01,Gujarat,Bhavnagar,Mahuva(Station Road),180,325,370,19
+2004-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),200,325,380,19
+2004-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),250,345,440,21
+2004-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),200,275,365,16
+2004-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),225,295,362.5,23
+2005-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),227.5,285,327.5,13
+2005-04-01,Gujarat,Bhavnagar,Mahuva(Station Road),187.5,247.5,307.5,1
+2005-05-01,Gujarat,Bhavnagar,Mahuva(Station Road),137.5,250,292.5,2
+2005-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),170,200,250,11
+2005-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),170,225,265,6
+2005-08-01,Gujarat,Bhavnagar,Mahuva(Station Road),190,325,470,9
+2005-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),240,750,800,7
+2005-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),270,850,970,7
+2005-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),720,775,837.5,5
+2005-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),410,475,547.5,6
+2006-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),235,300,325,6
+2006-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),375,500,600,1
+2006-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),257.5,325,390,8
+2006-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),475,575,695,20
+2007-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),540,712.5,795,2
+2008-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),220,325,430,5
+2008-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),200,245,285,2
+2012-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),367.5,500,552.5,20
+2012-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),405,500,620,24
+2012-08-01,Gujarat,Bhavnagar,Mahuva(Station Road),497.5,600,692.5,20
+2012-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),405,600,730,16
+2012-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),500,650,790,23
+2012-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),500,657.5,827.5,17
+2012-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),575,975,1312.5,23
+2013-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),945,1162.5,1375,21
+2013-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),850,1050,1220,21
+2013-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),850,1045,1180,22
+2013-04-01,Gujarat,Bhavnagar,Mahuva(Station Road),875,1060,1220,6
+2014-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),562.5,1000,1372.5,2
+2014-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),590,967.5,1400,3
+2014-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),650,1195,1710,14
+2014-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),817.5,1250,1707.5,19
+2015-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),800,1057.5,1287.5,20
+2015-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),1105,1370,1520,16
+2015-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),1125,1250,1405,20
+2015-04-01,Gujarat,Bhavnagar,Mahuva(Station Road),1000,1200,1345,20
+2015-05-01,Gujarat,Bhavnagar,Mahuva(Station Road),902.5,1200,1447.5,22
+2015-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),900,1250,1640,16
+2015-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),900,1270,1677.5,16
+2015-08-01,Gujarat,Bhavnagar,Mahuva(Station Road),1375,2500,3250,16
+2015-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),1500,3000,3620,13
+2015-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),1067.5,2470,3355,20
+2015-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),895,1500,2002.5,13
+2015-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),900,1250,1712.5,18
+2016-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),777.5,1065,1222.5,17
+2016-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),555,825,985,21
+2016-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),500,650,865,15
+2016-04-01,Gujarat,Bhavnagar,Mahuva(Station Road),350,600,745,13
+2016-05-01,Gujarat,Bhavnagar,Mahuva(Station Road),287.5,500,702.5,19
+2016-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),375,600,755,19
+2016-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),425,600,690,17
+2016-08-01,Gujarat,Bhavnagar,Mahuva(Station Road),350,500,650,14
+2016-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),375,500,640,11
+2016-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),350,500,730,15
+2016-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),357.5,750,1215,10
+2016-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),462.5,725,957.5,17
+2017-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),552.5,775,947.5,17
+2017-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),450,612.5,775,15
+2017-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),350,525,692.5,19
+2017-04-01,Gujarat,Bhavnagar,Mahuva(Station Road),282.5,450,602.5,20
+2017-05-01,Gujarat,Bhavnagar,Mahuva(Station Road),175,350,527.5,18
+2017-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),225,375,600,16
+2017-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),210,412.5,672.5,7
+2017-08-01,Gujarat,Bhavnagar,Mahuva(Station Road),305,917.5,1532.5,12
+2017-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),302.5,787.5,1252.5,20
+2017-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),455,1270,1985,17
+2017-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),802.5,1767.5,2780,17
+2017-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),927.5,2000,2840,17
+2018-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),1005,1687.5,2327.5,18
+2018-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),515,1250,1865,19
+2018-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),397.5,600,835,12
+2018-04-01,Gujarat,Bhavnagar,Mahuva(Station Road),375,500,742.5,16
+2018-05-01,Gujarat,Bhavnagar,Mahuva(Station Road),335,500,692.5,21
+2018-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),360,600,805,16
+2018-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),325,725,1027.5,15
+2018-08-01,Gujarat,Bhavnagar,Mahuva(Station Road),340,600,905,8
+2018-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),305,500,700,13
+2018-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),367.5,612.5,985,11
+2018-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),350,750,980,13
+2018-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),350,600,915,17
+2019-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),375,652.5,920,23
+2019-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),400,625,1015,20
+2019-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),487.5,675,872.5,19
+2019-04-01,Gujarat,Bhavnagar,Mahuva(Station Road),425,837.5,1145,20
+2019-05-01,Gujarat,Bhavnagar,Mahuva(Station Road),495,925,1255,21
+2019-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),375,1000,1415,17
+2019-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),350,1000,1430,20
+2019-08-01,Gujarat,Bhavnagar,Mahuva(Station Road),500,1000,1580,18
+2019-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),1000,1750,1920,8
+2019-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),860,2500,3160,14
+2019-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),1260,2500,3627.5,5
+2020-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),2002.5,2570,3087.5,21
+2020-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),1295,1752.5,2200,21
+2020-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),1025,1680,2285,9
+2020-05-01,Gujarat,Bhavnagar,Mahuva(Station Road),750,940,1125,20
+2020-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),1075,1320,1383.5,18
+2020-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),1121,1432,1463,14
+2020-08-01,Gujarat,Bhavnagar,Mahuva(Station Road),450,910,1197.5,4
+2020-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),750,1937.5,2500,4
+2020-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),1000,3500,4232.5,18
+2020-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),1000,2500,3980,3
+2020-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),605,1765,2835,20
+2021-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),950,1750,2487.5,13
+2021-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),1127.5,1875,2687.5,21
+2021-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),605,952.5,1325,15
+2021-04-01,Gujarat,Bhavnagar,Mahuva(Station Road),600,825,1075,13
+2021-05-01,Gujarat,Bhavnagar,Mahuva(Station Road),1020,1455,1495,9
+2021-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),1087.5,2220,2285,18
+2021-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),750,1365,2050,23
+2021-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),775,1865,2850,3
+2021-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),650,1507.5,2765,18
+2021-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),525,1397.5,2200,21
+2022-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),675,1422.5,2205,19
+2022-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),750,1555,2405,18
+2022-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),500,1025,1475,16
+2022-04-01,Gujarat,Bhavnagar,Mahuva(Station Road),350,697.5,1025,18
+2022-05-01,Gujarat,Bhavnagar,Mahuva(Station Road),310,710,1200,25
+2022-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),555,985,1550,25
+2022-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),570,875,1375,23
+2022-08-01,Gujarat,Bhavnagar,Mahuva(Station Road),430,900,1350,16
+2022-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),410,852.5,1105,20
+2022-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),400,1177.5,1765,14
+2022-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),500,1275,2067.5,19
+2022-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),500,1142.5,1792.5,26
+2023-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),575,1027.5,1477.5,18
+2023-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),555,1045,1417.5,19
+2023-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),600,985,1190,21
+2023-04-01,Gujarat,Bhavnagar,Mahuva(Station Road),300,612.5,940,21
+2023-05-01,Gujarat,Bhavnagar,Mahuva(Station Road),320,1020,1500,26
+2023-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),430,1137.5,1617.5,19
+2023-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),410,1142.5,1832.5,22
+2023-08-01,Gujarat,Bhavnagar,Mahuva(Station Road),430,1240,1955,20
+2023-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),425,1270,2000,17
+2023-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),755,1727.5,2777.5,19
+2023-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),925,2425,4027.5,13
+2023-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),755,1627.5,2337.5,21
+2024-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),1000,1315,1660,25
+2024-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),990,1270,1500,25
+2024-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),885,1200,1415,23
+2024-04-01,Gujarat,Bhavnagar,Mahuva(Station Road),705,1195,1455,20
+2024-05-01,Gujarat,Bhavnagar,Mahuva(Station Road),770,1210,1580,25
+2024-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),812.5,1500,2195,22
+2024-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),772.5,1705,2795,16
+2024-08-01,Gujarat,Bhavnagar,Mahuva(Station Road),1015,2117.5,3125,19
+2024-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),750,2497.5,4160,18
+2024-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),802.5,3250,4545,20
+2024-11-01,Gujarat,Bhavnagar,Mahuva(Station Road),1030,3187.5,4752.5,16
+2024-12-01,Gujarat,Bhavnagar,Mahuva(Station Road),1015,1897.5,2980,23
+2025-01-01,Gujarat,Bhavnagar,Mahuva(Station Road),860,1675,2430,25
+2025-02-01,Gujarat,Bhavnagar,Mahuva(Station Road),1000,1655,2350,24
+2025-03-01,Gujarat,Bhavnagar,Mahuva(Station Road),750,1217.5,1642.5,22
+2025-04-01,Gujarat,Bhavnagar,Mahuva(Station Road),447.5,772.5,1085,24
+2025-05-01,Gujarat,Bhavnagar,Mahuva(Station Road),200,750,1275,20
+2025-06-01,Gujarat,Bhavnagar,Mahuva(Station Road),350,900,1430,22
+2025-07-01,Gujarat,Bhavnagar,Mahuva(Station Road),577.5,1000,1317.5,20
+2025-08-01,Gujarat,Bhavnagar,Mahuva(Station Road),542.5,1000,1580,16
+2025-09-01,Gujarat,Bhavnagar,Mahuva(Station Road),445,1000,1530,21
+2025-10-01,Gujarat,Bhavnagar,Mahuva(Station Road),410,947.5,1375,15
+2008-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),875,900,1000,15
+2008-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1500,1600,1625,25
+2008-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1500,1512.5,1625,14
+2009-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1700,1800,1800,14
+2009-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),875,925,950,10
+2009-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),800,800,850,8
+2009-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),625,650,650,4
+2009-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),900,950,950,3
+2009-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),800,875,875,9
+2009-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),825,850,862.5,8
+2009-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1750,1875,2000,21
+2009-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1837.5,1937.5,2000,24
+2009-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1900,2000,2025,26
+2010-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1750,1875,1875,22
+2010-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1625,1750,1750,21
+2010-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),550,650,662.5,26
+2010-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),750,750,775,5
+2010-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),800,887.5,887.5,8
+2010-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),875,937.5,937.5,26
+2010-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1000,1125,1125,25
+2010-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1500,1650,1700,25
+2010-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1875,2000,2000,24
+2010-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2625,2750,2750,20
+2010-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2750,3000,3000,2
+2011-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3500,3500,3750,25
+2011-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1250,1250,1375,24
+2011-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),587.5,612.5,625,26
+2011-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),550,575,575,25
+2011-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),750,800,800,26
+2011-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),875,900,900,26
+2011-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1125,1125,1200,22
+2011-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1387.5,1475,1500,26
+2011-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1500,1550,1550,19
+2011-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1375,1500,1500,19
+2011-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1250,1250,1375,25
+2011-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1062.5,1162.5,1187.5,26
+2012-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),700,750,750,16
+2012-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),675,675,700,19
+2012-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),600,600,625,24
+2012-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),625,650,650,25
+2012-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),650,650,675,26
+2012-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),750,750,800,26
+2012-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),875,875,925,26
+2012-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),950,950,1000,26
+2012-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1000,1050,1050,24
+2012-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1250,1375,1375,23
+2012-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1700,1750,1775,24
+2012-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1837.5,1875,1912.5,26
+2013-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1750,1750,1800,23
+2013-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1912.5,2000,2000,24
+2013-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1300,1375,1375,22
+2013-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1000,1050,1050,26
+2013-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1200,1200,1250,26
+2013-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1550,1550,1600,25
+2013-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2500,2625,2687.5,26
+2013-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3750,4000,4000,25
+2013-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),4750,5000,5000,22
+2013-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),4750,4750,5000,13
+2013-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),4125,4375,4375,12
+2013-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2500,2687.5,2750,20
+2014-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1375,1375,1500,25
+2014-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1125,1225,1250,18
+2014-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1050,1050,1125,17
+2014-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),875,900,950,20
+2014-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1375,1375,1450,23
+2014-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1750,1750,1800,25
+2014-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2375,2375,2500,27
+2014-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2375,2375,2500,22
+2014-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2000,2125,2125,23
+2014-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1975,2000,2087.5,20
+2014-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2000,2000,2125,24
+2014-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2225,2287.5,2375,26
+2015-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1725,1750,1775,24
+2015-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1875,1937.5,2000,24
+2015-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1250,1250,1375,24
+2015-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1500,1500,1587.5,22
+2015-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1750,1800,1800,25
+2015-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2250,2375,2375,26
+2015-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2375,2375,2500,22
+2015-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),4000,4000,4125,23
+2015-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),4750,5000,5000,25
+2015-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3600,3750,3750,23
+2015-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2900,3150,3200,24
+2015-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1875,2000,2050,27
+2016-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1687.5,1775,1837.5,22
+2016-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1312.5,1500,1525,18
+2016-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1000,1375,1500,27
+2016-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),750,900,1000,28
+2016-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),750,912.5,975,26
+2016-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1125,1125,1250,26
+2016-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1250,1312.5,1375,26
+2016-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1250,1250,1375,26
+2016-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1000,1000,1125,23
+2016-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),937.5,1000,1125,8
+2016-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1250,1375,1375,19
+2016-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1125,1250,1300,21
+2017-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1000,1112.5,1150,22
+2017-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1000,1050,1100,20
+2017-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),950,1000,1050,23
+2017-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),850,900,925,21
+2017-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),875,900,950,10
+2017-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),950,1000,1050,24
+2017-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1000,1050,1100,25
+2017-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2400,2500,2525,23
+2017-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2112.5,2200,2250,20
+2017-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3000,3050,3125,20
+2017-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3750,3900,4000,25
+2017-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),4000,4100,4250,21
+2018-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3750,3850,4000,23
+2018-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2625,2700,2750,22
+2018-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1087.5,1162.5,1200,23
+2018-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),950,1000,1000,22
+2018-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1050,1125,1125,22
+2018-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1325,1375,1387.5,20
+2018-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1875,1875,1950,21
+2018-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1625,1712.5,1750,21
+2018-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1362.5,1500,1500,21
+2018-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1625,1725,1775,25
+2018-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1500,1612.5,1650,23
+2018-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1000,1100,1125,24
+2019-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),950,1000,1050,26
+2019-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),950,1000,1050,24
+2019-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),950,1000,1025,23
+2019-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1000,1050,1125,23
+2019-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1137.5,1150,1225,24
+2019-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1700,1700,1750,23
+2019-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1862.5,1925,2000,26
+2019-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2600,2750,2825,23
+2019-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3050,3200,3250,20
+2019-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3800,4000,4200,21
+2019-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),5500,5650,5750,13
+2020-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),5000,5250,5500,22
+2020-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2750,2825,2950,22
+2020-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1950,2000,2100,24
+2020-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1500,1550,1600,26
+2020-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1100,1150,1200,24
+2020-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1200,1250,1312.5,21
+2020-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1300,1400,1450,23
+2020-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1250,1325,1370,19
+2020-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2600,2900,3000,24
+2020-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),4775,4950,5100,24
+2020-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),4750,5000,5100,24
+2020-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3375,3625,3825,22
+2021-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3650,3775,3825,24
+2021-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3900,4000,4112.5,22
+2021-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2050,2200,2275,24
+2021-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1375,1450,1500,24
+2021-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1700,1750,1800,23
+2021-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2250,2375,2450,22
+2021-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2250,2400,2500,24
+2021-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2275,2450,2550,25
+2021-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2050,2200,2300,22
+2021-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3275,3400,3500,21
+2021-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2900,3100,3250,23
+2021-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2750,2900,3100,21
+2022-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2800,3000,3150,23
+2022-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3000,3150,3275,22
+2022-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1750,1850,1900,21
+2022-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1250,1375,1500,21
+2022-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1250,1375,1475,21
+2022-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1475,1625,1737.5,22
+2022-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1687.5,1790,1890,22
+2022-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1700,1840,1900,21
+2022-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1700,1800,1880,22
+2022-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2500,2650,2800,21
+2022-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2500,2650,2800,21
+2022-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1750,1900,2075,21
+2023-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2000,2150,2275,22
+2023-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1600,1750,1825,17
+2023-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1400,1550,1625,24
+2023-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1250,1375,1450,23
+2023-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1400,1500,1580,22
+2023-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1750,1840,1880,24
+2023-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2000,2100,2150,22
+2023-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2712.5,2840,2875,20
+2023-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2875,2950,3000,19
+2023-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3000,3080,3125,11
+2023-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),5000,5150,5250,19
+2023-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3875,4025,4125,18
+2024-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2500,2650,2750,21
+2024-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1850,2000,2100,22
+2024-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2000,2125,2175,21
+2024-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2000,2100,2150,21
+2024-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1887.5,2000,2112.5,20
+2024-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3000,3150,3250,20
+2024-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3500,3650,3750,24
+2024-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),4000,4150,4250,23
+2024-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),4500,4650,4750,20
+2024-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),4750,4850,5000,21
+2024-11-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),5250,5400,5500,22
+2024-12-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),3800,4000,4250,23
+2025-01-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2900,3000,3125,23
+2025-02-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2775,3000,3225,21
+2025-03-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),2250,2375,2450,19
+2025-04-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1600,1650,1725,22
+2025-05-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1500,1580,1650,21
+2025-06-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1750,1900,2000,20
+2025-07-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1800,1900,2000,18
+2025-08-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1800,1920,2000,20
+2025-09-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1750,1845,1900,20
+2025-10-01,West Bengal,Kolkata,Bara Bazar (Posta Bazar),1700,1800,1875,20
+2001-11-01,Karnataka,Bangalore,Bangalore,800,920,1040,1
+2001-12-01,Karnataka,Bangalore,Bangalore,375,425,475,1
+2002-01-01,Karnataka,Bangalore,Bangalore,250,327.5,405,2
+2002-02-01,Karnataka,Bangalore,Bangalore,260,300,340,8
+2002-03-01,Karnataka,Bangalore,Bangalore,175,227.5,280,6
+2002-04-01,Karnataka,Bangalore,Bangalore,190,235,280,23
+2002-05-01,Karnataka,Bangalore,Bangalore,280,300,320,20
+2002-06-01,Karnataka,Bangalore,Bangalore,330,380,420,24
+2002-07-01,Karnataka,Bangalore,Bangalore,400,440,480,25
+2002-08-01,Karnataka,Bangalore,Bangalore,540,570,600,23
+2002-09-01,Karnataka,Bangalore,Bangalore,500,550,600,20
+2002-10-01,Karnataka,Bangalore,Bangalore,500,600,720,19
+2002-11-01,Karnataka,Bangalore,Bangalore,500,635,750,23
+2002-12-01,Karnataka,Bangalore,Bangalore,340,390,445,20
+2003-01-01,Karnataka,Bangalore,Bangalore,290,350,405,22
+2003-02-01,Karnataka,Bangalore,Bangalore,270,305,350,19
+2003-03-01,Karnataka,Bangalore,Bangalore,270,315,360,21
+2003-04-01,Karnataka,Bangalore,Bangalore,300,380,420,21
+2003-05-01,Karnataka,Bangalore,Bangalore,330,397.5,460,24
+2003-06-01,Karnataka,Bangalore,Bangalore,440,520,600,17
+2003-07-01,Karnataka,Bangalore,Bangalore,540,580,620,24
+2003-08-01,Karnataka,Bangalore,Bangalore,600,640,680,21
+2003-09-01,Karnataka,Bangalore,Bangalore,500,607.5,700,18
+2003-10-01,Karnataka,Bangalore,Bangalore,800,862.5,950,16
+2003-11-01,Karnataka,Bangalore,Bangalore,900,1000,1100,21
+2003-12-01,Karnataka,Bangalore,Bangalore,800,850,950,13
+2004-01-01,Karnataka,Bangalore,Bangalore,1000,1050,1100,23
+2004-02-01,Karnataka,Bangalore,Bangalore,750,800,900,20
+2004-03-01,Karnataka,Bangalore,Bangalore,510,530,555,24
+2004-04-01,Karnataka,Bangalore,Bangalore,450,475,520,15
+2004-05-01,Karnataka,Bangalore,Bangalore,400,450,530,8
+2004-06-01,Karnataka,Bangalore,Bangalore,500,565,620,12
+2004-07-01,Karnataka,Bangalore,Bangalore,430,520,600,12
+2004-08-01,Karnataka,Bangalore,Bangalore,460,535,600,21
+2004-09-01,Karnataka,Bangalore,Bangalore,350,400,500,23
+2004-10-01,Karnataka,Bangalore,Bangalore,450,500,550,21
+2004-11-01,Karnataka,Bangalore,Bangalore,430,500,550,19
+2004-12-01,Karnataka,Bangalore,Bangalore,400,455,580,20
+2005-01-01,Karnataka,Bangalore,Bangalore,470,520,600,22
+2005-02-01,Karnataka,Bangalore,Bangalore,450,500,540,19
+2005-03-01,Karnataka,Bangalore,Bangalore,360,380,430,23
+2005-04-01,Karnataka,Bangalore,Bangalore,400,420,450,23
+2005-05-01,Karnataka,Bangalore,Bangalore,400,425,450,23
+2005-06-01,Karnataka,Bangalore,Bangalore,405,430,520,24
+2005-07-01,Karnataka,Bangalore,Bangalore,430,450,600,9
+2005-08-01,Karnataka,Bangalore,Bangalore,800,900,1000,14
+2005-09-01,Karnataka,Bangalore,Bangalore,500,560,650,13
+2005-10-01,Karnataka,Bangalore,Bangalore,400,525,650,14
+2005-11-01,Karnataka,Bangalore,Bangalore,400,450,500,10
+2005-12-01,Karnataka,Bangalore,Bangalore,400,475,530,14
+2006-01-01,Karnataka,Bangalore,Bangalore,300,330,400,19
+2006-02-01,Karnataka,Bangalore,Bangalore,220,250,300,19
+2006-03-01,Karnataka,Bangalore,Bangalore,240,260,280,17
+2006-04-01,Karnataka,Bangalore,Bangalore,215,232.5,250,14
+2006-05-01,Karnataka,Bangalore,Bangalore,220,240,260,15
+2006-06-01,Karnataka,Bangalore,Bangalore,300,325,345,20
+2006-07-01,Karnataka,Bangalore,Bangalore,300,317.5,340,22
+2006-08-01,Karnataka,Bangalore,Bangalore,300,330,350,20
+2006-09-01,Karnataka,Bangalore,Bangalore,300,330,360,19
+2006-10-01,Karnataka,Bangalore,Bangalore,300,320,350,9
+2006-11-01,Karnataka,Bangalore,Bangalore,200,270,340,9
+2006-12-01,Karnataka,Bangalore,Bangalore,325,387.5,450,8
+2007-01-01,Karnataka,Bangalore,Bangalore,600,650,700,14
+2007-02-01,Karnataka,Bangalore,Bangalore,800,850,900,5
+2007-03-01,Karnataka,Bangalore,Bangalore,500,550,600,18
+2007-04-01,Karnataka,Bangalore,Bangalore,500,525,550,20
+2007-05-01,Karnataka,Bangalore,Bangalore,500,525,550,19
+2007-06-01,Karnataka,Bangalore,Bangalore,800,850,900,25
+2007-07-01,Karnataka,Bangalore,Bangalore,1000,1025,1050,24
+2007-08-01,Karnataka,Bangalore,Bangalore,1100,1150,1200,18
+2007-09-01,Karnataka,Bangalore,Bangalore,1100,1150,1200,22
+2007-10-01,Karnataka,Bangalore,Bangalore,900,950,1050,22
+2007-11-01,Karnataka,Bangalore,Bangalore,700,750,850,23
+2007-12-01,Karnataka,Bangalore,Bangalore,500,550,600,17
+2008-01-01,Karnataka,Bangalore,Bangalore,400,450,500,15
+2008-02-01,Karnataka,Bangalore,Bangalore,400,450,500,18
+2008-03-01,Karnataka,Bangalore,Bangalore,300,350,400,15
+2008-04-01,Karnataka,Bangalore,Bangalore,300,325,350,22
+2008-05-01,Karnataka,Bangalore,Bangalore,300,375,450,24
+2008-06-01,Karnataka,Bangalore,Bangalore,350,400,450,24
+2008-07-01,Karnataka,Bangalore,Bangalore,600,700,800,26
+2008-08-01,Karnataka,Bangalore,Bangalore,800,900,970,24
+2008-09-01,Karnataka,Bangalore,Bangalore,500,600,700,15
+2008-10-01,Karnataka,Bangalore,Bangalore,500,600,700,21
+2008-11-01,Karnataka,Bangalore,Bangalore,1000,1100,1200,20
+2008-12-01,Karnataka,Bangalore,Bangalore,900,950,1000,13
+2009-01-01,Karnataka,Bangalore,Bangalore,1100,1250,1400,15
+2009-02-01,Karnataka,Bangalore,Bangalore,1000,1130,1200,21
+2009-03-01,Karnataka,Bangalore,Bangalore,700,730,800,22
+2009-04-01,Karnataka,Bangalore,Bangalore,500,567.5,600,19
+2009-05-01,Karnataka,Bangalore,Bangalore,500,535,600,18
+2009-06-01,Karnataka,Bangalore,Bangalore,700,740,800,24
+2009-07-01,Karnataka,Bangalore,Bangalore,700,750,800,25
+2009-08-01,Karnataka,Bangalore,Bangalore,700,725,800,19
+2009-09-01,Karnataka,Bangalore,Bangalore,700,725,800,1
+2009-10-01,Karnataka,Bangalore,Bangalore,400,1050,1600,23
+2009-11-01,Karnataka,Bangalore,Bangalore,550,1225,2000,22
+2009-12-01,Karnataka,Bangalore,Bangalore,400,1450,2400,24
+2010-01-01,Karnataka,Bangalore,Bangalore,500,1150,1800,23
+2010-02-01,Karnataka,Bangalore,Bangalore,500,1050,1600,17
+2010-03-01,Karnataka,Bangalore,Bangalore,400,622.5,815,24
+2010-04-01,Karnataka,Bangalore,Bangalore,250,500,700,23
+2010-05-01,Karnataka,Bangalore,Bangalore,300,537.5,800,24
+2010-06-01,Karnataka,Bangalore,Bangalore,300,650,1000,25
+2010-07-01,Karnataka,Bangalore,Bangalore,300,667.5,1000,24
+2010-08-01,Karnataka,Bangalore,Bangalore,450,800,1100,25
+2010-09-01,Karnataka,Bangalore,Bangalore,1000,1200,1400,19
+2010-10-01,Karnataka,Bangalore,Bangalore,1000,1250,1400,18
+2010-11-01,Karnataka,Bangalore,Bangalore,1500,1600,1800,7
+2010-12-01,Karnataka,Bangalore,Bangalore,2200,2500,3000,22
+2011-01-01,Karnataka,Bangalore,Bangalore,2000,2500,3000,21
+2011-02-01,Karnataka,Bangalore,Bangalore,1000,1080,1200,22
+2011-03-01,Karnataka,Bangalore,Bangalore,600,675,700,24
+2011-04-01,Karnataka,Bangalore,Bangalore,575,660,700,21
+2011-05-01,Karnataka,Bangalore,Bangalore,590,650,700,24
+2011-06-01,Karnataka,Bangalore,Bangalore,675,845,900,25
+2011-07-01,Karnataka,Bangalore,Bangalore,845,930,1000,25
+2011-08-01,Karnataka,Bangalore,Bangalore,1000,1100,1200,24
+2011-09-01,Karnataka,Bangalore,Bangalore,700,1180,1300,21
+2011-10-01,Karnataka,Bangalore,Bangalore,700,1000,1200,20
+2011-11-01,Karnataka,Bangalore,Bangalore,550,1100,1230,22
+2011-12-01,Karnataka,Bangalore,Bangalore,460,760,830,24
+2012-01-01,Karnataka,Bangalore,Bangalore,420,525,600,24
+2012-02-01,Karnataka,Bangalore,Bangalore,430,500,540,23
+2012-03-01,Karnataka,Bangalore,Bangalore,460,525,570,25
+2012-04-01,Karnataka,Bangalore,Bangalore,500,560,600,21
+2012-05-01,Karnataka,Bangalore,Bangalore,460,540,580,24
+2012-06-01,Karnataka,Bangalore,Bangalore,520,600,670,25
+2012-07-01,Karnataka,Bangalore,Bangalore,600,700,800,25
+2012-08-01,Karnataka,Bangalore,Bangalore,660,725,825,23
+2012-09-01,Karnataka,Bangalore,Bangalore,600,700,800,22
+2012-10-01,Karnataka,Bangalore,Bangalore,800,900,1000,19
+2012-11-01,Karnataka,Bangalore,Bangalore,1200,1340,1400,22
+2012-12-01,Karnataka,Bangalore,Bangalore,1400,1450,1600,23
+2013-01-01,Karnataka,Bangalore,Bangalore,1300,1400,1600,23
+2013-02-01,Karnataka,Bangalore,Bangalore,1200,1400,1600,22
+2013-03-01,Karnataka,Bangalore,Bangalore,1000,1100,1200,24
+2013-04-01,Karnataka,Bangalore,Bangalore,900,970,1025,23
+2013-05-01,Karnataka,Bangalore,Bangalore,900,1025,1100,24
+2013-06-01,Karnataka,Bangalore,Bangalore,1200,1325,1500,24
+2013-07-01,Karnataka,Bangalore,Bangalore,1900,2000,2200,26
+2013-08-01,Karnataka,Bangalore,Bangalore,2100,2400,2780,9
+2013-09-01,Karnataka,Bangalore,Bangalore,2050,2800,3300,14
+2013-10-01,Karnataka,Bangalore,Bangalore,2500,2700,3000,7
+2014-01-01,Karnataka,Bangalore,Bangalore,800,1000,1120,22
+2014-02-01,Karnataka,Bangalore,Bangalore,500,700,900,24
+2014-03-01,Karnataka,Bangalore,Bangalore,600,700,915,25
+2014-04-01,Karnataka,Bangalore,Bangalore,500,700,1010,24
+2014-05-01,Karnataka,Bangalore,Bangalore,950,1025,1435,24
+2014-06-01,Karnataka,Bangalore,Bangalore,1400,1550,1800,23
+2014-07-01,Karnataka,Bangalore,Bangalore,2000,2100,2200,25
+2014-08-01,Karnataka,Bangalore,Bangalore,1600,1800,2000,22
+2014-09-01,Karnataka,Bangalore,Bangalore,1450,1600,1800,24
+2014-10-01,Karnataka,Bangalore,Bangalore,1400,1700,2000,18
+2014-11-01,Karnataka,Bangalore,Bangalore,1100,1675,2000,22
+2014-12-01,Karnataka,Bangalore,Bangalore,1000,1475,1800,25
+2015-01-01,Karnataka,Bangalore,Bangalore,1000,1300,1500,24
+2015-02-01,Karnataka,Bangalore,Bangalore,1200,1500,1600,22
+2015-03-01,Karnataka,Bangalore,Bangalore,1200,1350,1400,24
+2015-04-01,Karnataka,Bangalore,Bangalore,1100,1275,1400,21
+2015-05-01,Karnataka,Bangalore,Bangalore,1200,1300,1500,23
+2015-06-01,Karnataka,Bangalore,Bangalore,1450,1750,2000,21
+2015-07-01,Karnataka,Bangalore,Bangalore,1650,1900,2100,21
+2015-08-01,Karnataka,Bangalore,Bangalore,2800,3000,3200,22
+2015-09-01,Karnataka,Bangalore,Bangalore,2500,2950,3400,23
+2015-10-01,Karnataka,Bangalore,Bangalore,1600,2300,3000,20
+2015-11-01,Karnataka,Bangalore,Bangalore,800,1300,1800,21
+2015-12-01,Karnataka,Bangalore,Bangalore,800,1050,1300,24
+2016-01-01,Karnataka,Bangalore,Bangalore,850,1075,1350,19
+2016-02-01,Karnataka,Bangalore,Bangalore,600,825,1050,18
+2016-03-01,Karnataka,Bangalore,Bangalore,550,700,800,24
+2016-04-01,Karnataka,Bangalore,Bangalore,550,675,800,21
+2016-05-01,Karnataka,Bangalore,Bangalore,550,675,800,23
+2016-06-01,Karnataka,Bangalore,Bangalore,550,650,800,25
+2016-07-01,Karnataka,Bangalore,Bangalore,650,800,950,24
+2016-08-01,Karnataka,Bangalore,Bangalore,600,725,825,25
+2016-09-01,Karnataka,Bangalore,Bangalore,700,800,900,21
+2016-10-01,Karnataka,Bangalore,Bangalore,600,750,900,19
+2016-11-01,Karnataka,Bangalore,Bangalore,600,900,1000,23
+2016-12-01,Karnataka,Bangalore,Bangalore,650,800,1000,25
+2017-01-01,Karnataka,Bangalore,Bangalore,700,800,900,21
+2017-02-01,Karnataka,Bangalore,Bangalore,775,825,875,20
+2017-03-01,Karnataka,Bangalore,Bangalore,700,800,850,25
+2017-04-01,Karnataka,Bangalore,Bangalore,600,700,750,22
+2017-05-01,Karnataka,Bangalore,Bangalore,600,675,750,25
+2017-06-01,Karnataka,Bangalore,Bangalore,700,750,850,24
+2017-07-01,Karnataka,Bangalore,Bangalore,700,850,1000,25
+2017-08-01,Karnataka,Bangalore,Bangalore,1750,2000,2400,24
+2017-09-01,Karnataka,Bangalore,Bangalore,1000,1625,2000,21
+2017-10-01,Karnataka,Bangalore,Bangalore,1900,2100,2700,21
+2017-11-01,Karnataka,Bangalore,Bangalore,2400,3000,4000,23
+2017-12-01,Karnataka,Bangalore,Bangalore,3000,3250,3500,23
+2018-01-01,Karnataka,Bangalore,Bangalore,2550,2975,3400,24
+2018-02-01,Karnataka,Bangalore,Bangalore,1400,1600,1900,22
+2018-03-01,Karnataka,Bangalore,Bangalore,800,900,1025,24
+2018-04-01,Karnataka,Bangalore,Bangalore,500,700,850,18
+2018-05-01,Karnataka,Bangalore,Bangalore,500,700,900,25
+2018-06-01,Karnataka,Bangalore,Bangalore,800,925,1125,24
+2018-07-01,Karnataka,Bangalore,Bangalore,1000,1200,1400,25
+2018-08-01,Karnataka,Bangalore,Bangalore,1000,1150,1300,23
+2018-09-01,Karnataka,Bangalore,Bangalore,800,900,1200,22
+2018-10-01,Karnataka,Bangalore,Bangalore,1000,1200,1500,21
+2018-11-01,Karnataka,Bangalore,Bangalore,1000,1200,1400,19
+2018-12-01,Karnataka,Bangalore,Bangalore,400,650,1000,24
+2019-01-01,Karnataka,Bangalore,Bangalore,600,700,800,23
+2019-02-01,Karnataka,Bangalore,Bangalore,500,650,800,23
+2019-03-01,Karnataka,Bangalore,Bangalore,600,712.5,850,24
+2019-04-01,Karnataka,Bangalore,Bangalore,600,750,950,21
+2019-05-01,Karnataka,Bangalore,Bangalore,800,1000,1200,24
+2019-06-01,Karnataka,Bangalore,Bangalore,1000,1150,1400,18
+2019-07-01,Karnataka,Bangalore,Bangalore,1000,1150,1300,15
+2019-08-01,Karnataka,Bangalore,Bangalore,1500,1750,2000,23
+2019-09-01,Karnataka,Bangalore,Bangalore,2450,2750,3000,21
+2019-10-01,Karnataka,Bangalore,Bangalore,2450,2850,3200,21
+2019-11-01,Karnataka,Bangalore,Bangalore,4000,5000,6000,22
+2019-12-01,Karnataka,Bangalore,Bangalore,7000,8125,9000,22
+2020-01-01,Karnataka,Bangalore,Bangalore,2800,3500,4150,24
+2020-02-01,Karnataka,Bangalore,Bangalore,1550,1837.5,2300,22
+2020-03-01,Karnataka,Bangalore,Bangalore,1200,1500,1800,21
+2020-04-01,Karnataka,Bangalore,Bangalore,800,900,1100,21
+2020-05-01,Karnataka,Bangalore,Bangalore,600,750,900,22
+2020-06-01,Karnataka,Bangalore,Bangalore,800,900,1000,24
+2020-07-01,Karnataka,Bangalore,Bangalore,800,900,1025,24
+2020-08-01,Karnataka,Bangalore,Bangalore,950,1100,1250,22
+2020-09-01,Karnataka,Bangalore,Bangalore,1600,1900,2200,23
+2020-10-01,Karnataka,Bangalore,Bangalore,3500,4000,4500,21
+2020-11-01,Karnataka,Bangalore,Bangalore,4000,4500,5000,22
+2020-12-01,Karnataka,Bangalore,Bangalore,2000,2350,2800,23
+2021-01-01,Karnataka,Bangalore,Bangalore,2000,2500,2800,22
+2021-02-01,Karnataka,Bangalore,Bangalore,3000,3250,3500,22
+2021-03-01,Karnataka,Bangalore,Bangalore,1000,1250,1500,24
+2021-04-01,Karnataka,Bangalore,Bangalore,800,950,1100,21
+2021-05-01,Karnataka,Bangalore,Bangalore,1000,1250,1500,22
+2021-06-01,Karnataka,Bangalore,Bangalore,1500,1850,2200,22
+2021-07-01,Karnataka,Bangalore,Bangalore,1500,1750,2000,23
+2021-08-01,Karnataka,Bangalore,Bangalore,1500,1650,1850,22
+2021-09-01,Karnataka,Bangalore,Bangalore,1000,1300,1600,23
+2021-10-01,Karnataka,Bangalore,Bangalore,2000,2400,2800,18
+2021-11-01,Karnataka,Bangalore,Bangalore,1800,2250,2700,20
+2021-12-01,Karnataka,Bangalore,Bangalore,1550,2375,2900,25
+2022-01-01,Karnataka,Bangalore,Bangalore,1800,2125,2600,22
+2022-02-01,Karnataka,Bangalore,Bangalore,1800,2100,2500,22
+2022-03-01,Karnataka,Bangalore,Bangalore,1000,1300,1550,24
+2022-04-01,Karnataka,Bangalore,Bangalore,800,1050,1150,21
+2022-05-01,Karnataka,Bangalore,Bangalore,800,900,1000,22
+2022-06-01,Karnataka,Bangalore,Bangalore,1000,1250,1400,23
+2022-07-01,Karnataka,Bangalore,Bangalore,1000,1300,1500,22
+2022-08-01,Karnataka,Bangalore,Bangalore,900,1150,1250,22
+2022-09-01,Karnataka,Bangalore,Bangalore,800,1050,1200,21
+2022-10-01,Karnataka,Bangalore,Bangalore,1000,1500,1800,20
+2022-11-01,Karnataka,Bangalore,Bangalore,1200,2000,2500,21
+2022-12-01,Karnataka,Bangalore,Bangalore,1000,1550,1800,25
+2023-01-01,Karnataka,Bangalore,Bangalore,1000,1300,1500,23
+2023-02-01,Karnataka,Bangalore,Bangalore,1000,1000,1200,20
+2023-03-01,Karnataka,Bangalore,Bangalore,1000,1100,1300,23
+2023-04-01,Karnataka,Bangalore,Bangalore,800,900,1050,20
+2023-05-01,Karnataka,Bangalore,Bangalore,700,900,1000,21
+2023-06-01,Karnataka,Bangalore,Bangalore,1000,1150,1300,23
+2023-07-01,Karnataka,Bangalore,Bangalore,1200,1450,1600,19
+2023-08-01,Karnataka,Bangalore,Bangalore,1500,1800,2000,21
+2023-09-01,Karnataka,Bangalore,Bangalore,1800,2050,2250,13
+2023-10-01,Karnataka,Bangalore,Bangalore,2400,2500,3000,16
+2023-11-01,Karnataka,Bangalore,Bangalore,3400,4000,4400,17
+2023-12-01,Karnataka,Bangalore,Bangalore,2000,2500,3000,20
+2024-01-01,Karnataka,Bangalore,Bangalore,1300,1600,1800,17
+2024-02-01,Karnataka,Bangalore,Bangalore,1300,1700,2000,15
+2024-03-01,Karnataka,Bangalore,Bangalore,1000,1500,1750,20
+2024-04-01,Karnataka,Bangalore,Bangalore,1000,1550,1900,12
+2024-05-01,Karnataka,Bangalore,Bangalore,1200,1800,2000,19
+2024-06-01,Karnataka,Bangalore,Bangalore,2000,2200,2600,21
+2024-07-01,Karnataka,Bangalore,Bangalore,2500,2600,2800,21
+2024-08-01,Karnataka,Bangalore,Bangalore,2550,2950,3050,21
+2024-09-01,Karnataka,Bangalore,Bangalore,3000,3300,3600,16
+2024-10-01,Karnataka,Bangalore,Bangalore,2750,3200,3500,18
+2024-11-01,Karnataka,Bangalore,Bangalore,3500,4250,5000,3
+2024-12-01,Karnataka,Bangalore,Bangalore,2500,2800,3350,15
+2025-01-01,Karnataka,Bangalore,Bangalore,2000,2550,3000,22
+2025-02-01,Karnataka,Bangalore,Bangalore,2500,2800,3100,10
+2025-10-01,Karnataka,Bangalore,Bangalore,700,800,2000,3
+2001-01-01,Karnataka,Dharwad,Hubli (Amaragol),100,265,325,1
+2002-01-01,Karnataka,Dharwad,Hubli (Amaragol),100,200,300,6
+2002-02-01,Karnataka,Dharwad,Hubli (Amaragol),100,200,260,22
+2002-03-01,Karnataka,Dharwad,Hubli (Amaragol),100,190,250,18
+2002-04-01,Karnataka,Dharwad,Hubli (Amaragol),100,180,230,19
+2002-05-01,Karnataka,Dharwad,Hubli (Amaragol),100,200,250,21
+2002-06-01,Karnataka,Dharwad,Hubli (Amaragol),100,250,350,22
+2002-07-01,Karnataka,Dharwad,Hubli (Amaragol),180,360,400,25
+2002-08-01,Karnataka,Dharwad,Hubli (Amaragol),250,420,500,21
+2002-09-01,Karnataka,Dharwad,Hubli (Amaragol),200,430,500,16
+2002-10-01,Karnataka,Dharwad,Hubli (Amaragol),200,450,550,19
+2002-11-01,Karnataka,Dharwad,Hubli (Amaragol),200,450,600,23
+2002-12-01,Karnataka,Dharwad,Hubli (Amaragol),150,315,400,22
+2003-01-01,Karnataka,Dharwad,Hubli (Amaragol),100,260,300,18
+2003-02-01,Karnataka,Dharwad,Hubli (Amaragol),100,210,260,18
+2003-03-01,Karnataka,Dharwad,Hubli (Amaragol),100,212.5,280,19
+2003-04-01,Karnataka,Dharwad,Hubli (Amaragol),150,350,400,18
+2003-05-01,Karnataka,Dharwad,Hubli (Amaragol),150,360,405,21
+2003-06-01,Karnataka,Dharwad,Hubli (Amaragol),200,450,550,24
+2003-07-01,Karnataka,Dharwad,Hubli (Amaragol),300,460,550,23
+2003-08-01,Karnataka,Dharwad,Hubli (Amaragol),300,480,580,18
+2003-09-01,Karnataka,Dharwad,Hubli (Amaragol),300,500,600,18
+2003-10-01,Karnataka,Dharwad,Hubli (Amaragol),175,620,900,3
+2003-11-01,Karnataka,Dharwad,Hubli (Amaragol),200,600,800,18
+2003-12-01,Karnataka,Dharwad,Hubli (Amaragol),200,600,750,13
+2004-01-01,Karnataka,Dharwad,Hubli (Amaragol),300,615,950,21
+2004-02-01,Karnataka,Dharwad,Hubli (Amaragol),300,610,800,18
+2004-03-01,Karnataka,Dharwad,Hubli (Amaragol),250,400,460,21
+2004-04-01,Karnataka,Dharwad,Hubli (Amaragol),200,380,400,13
+2004-05-01,Karnataka,Dharwad,Hubli (Amaragol),200,410,480,6
+2004-06-01,Karnataka,Dharwad,Hubli (Amaragol),200,410,490,13
+2004-07-01,Karnataka,Dharwad,Hubli (Amaragol),200,410,460,13
+2004-08-01,Karnataka,Dharwad,Hubli (Amaragol),230,445,520,20
+2004-09-01,Karnataka,Dharwad,Hubli (Amaragol),150,400,450,21
+2004-10-01,Karnataka,Dharwad,Hubli (Amaragol),100,400,460,1
+2004-11-01,Karnataka,Dharwad,Hubli (Amaragol),110,400,510,12
+2004-12-01,Karnataka,Dharwad,Hubli (Amaragol),110,400,500,19
+2005-01-01,Karnataka,Dharwad,Hubli (Amaragol),150,400,450,22
+2005-02-01,Karnataka,Dharwad,Hubli (Amaragol),200,380,440,12
+2005-03-01,Karnataka,Dharwad,Hubli (Amaragol),140,300,350,11
+2005-04-01,Karnataka,Dharwad,Hubli (Amaragol),145,270,330,18
+2005-05-01,Karnataka,Dharwad,Hubli (Amaragol),130,310,370,18
+2005-06-01,Karnataka,Dharwad,Hubli (Amaragol),150,395,460,21
+2005-07-01,Karnataka,Dharwad,Hubli (Amaragol),200,430,530,22
+2005-08-01,Karnataka,Dharwad,Hubli (Amaragol),300,600,700,22
+2005-09-01,Karnataka,Dharwad,Hubli (Amaragol),270,750,1000,18
+2005-10-01,Karnataka,Dharwad,Hubli (Amaragol),220,750,1150,8
+2005-12-01,Karnataka,Dharwad,Hubli (Amaragol),300,700,850,10
+2006-01-01,Karnataka,Dharwad,Hubli (Amaragol),225,430,510,15
+2006-02-01,Karnataka,Dharwad,Hubli (Amaragol),200,330,380,14
+2006-06-01,Karnataka,Dharwad,Hubli (Amaragol),210,350,470,2
+2006-07-01,Karnataka,Dharwad,Hubli (Amaragol),200,350,450,4
+2006-08-01,Karnataka,Dharwad,Hubli (Amaragol),200,350,450,10
+2006-09-01,Karnataka,Dharwad,Hubli (Amaragol),200,400,470,19
+2006-10-01,Karnataka,Dharwad,Hubli (Amaragol),300,460,540,3
+2006-11-01,Karnataka,Dharwad,Hubli (Amaragol),175,380,700,4
+2006-12-01,Karnataka,Dharwad,Hubli (Amaragol),200,395,830,1
+2007-01-01,Karnataka,Dharwad,Hubli (Amaragol),300,580,1235,7
+2007-02-01,Karnataka,Dharwad,Hubli (Amaragol),425,560,1100,13
+2007-03-01,Karnataka,Dharwad,Hubli (Amaragol),250,650,750,20
+2007-04-01,Karnataka,Dharwad,Hubli (Amaragol),250,500,600,7
+2007-05-01,Karnataka,Dharwad,Hubli (Amaragol),270,550,655,15
+2007-06-01,Karnataka,Dharwad,Hubli (Amaragol),400,700,1000,19
+2007-07-01,Karnataka,Dharwad,Hubli (Amaragol),475,800,1000,14
+2007-08-01,Karnataka,Dharwad,Hubli (Amaragol),500,880,1200,14
+2007-09-01,Karnataka,Dharwad,Hubli (Amaragol),300,900,1350,14
+2007-10-01,Karnataka,Dharwad,Hubli (Amaragol),275,862.5,1450,4
+2007-11-01,Karnataka,Dharwad,Hubli (Amaragol),300,650,1070,3
+2007-12-01,Karnataka,Dharwad,Hubli (Amaragol),200,510,650,1
+2008-01-01,Karnataka,Dharwad,Hubli (Amaragol),200,350,470,3
+2008-02-01,Karnataka,Dharwad,Hubli (Amaragol),200,350,425,3
+2008-04-01,Karnataka,Dharwad,Hubli (Amaragol),200,250,300,1
+2008-05-01,Karnataka,Dharwad,Hubli (Amaragol),200,320,380,1
+2008-06-01,Karnataka,Dharwad,Hubli (Amaragol),200,430,530,12
+2008-07-01,Karnataka,Dharwad,Hubli (Amaragol),300,665,800,14
+2008-08-01,Karnataka,Dharwad,Hubli (Amaragol),300,700,860,17
+2008-09-01,Karnataka,Dharwad,Hubli (Amaragol),300,550,800,7
+2008-10-01,Karnataka,Dharwad,Hubli (Amaragol),200,480,750,7
+2008-11-01,Karnataka,Dharwad,Hubli (Amaragol),280,730,1300,9
+2008-12-01,Karnataka,Dharwad,Hubli (Amaragol),250,630,1170,5
+2009-01-01,Karnataka,Dharwad,Hubli (Amaragol),500,950,1625,13
+2009-02-01,Karnataka,Dharwad,Hubli (Amaragol),500,875,1230,15
+2009-03-01,Karnataka,Dharwad,Hubli (Amaragol),200,550,750,14
+2009-04-01,Karnataka,Dharwad,Hubli (Amaragol),200,510,580,16
+2009-05-01,Karnataka,Dharwad,Hubli (Amaragol),200,550,650,7
+2009-06-01,Karnataka,Dharwad,Hubli (Amaragol),330,600,820,18
+2009-07-01,Karnataka,Dharwad,Hubli (Amaragol),300,610,775,23
+2009-08-01,Karnataka,Dharwad,Hubli (Amaragol),300,650,755,4
+2009-09-01,Karnataka,Dharwad,Hubli (Amaragol),150,600,780,1
+2009-10-01,Karnataka,Dharwad,Hubli (Amaragol),200,850,1310,19
+2009-11-01,Karnataka,Dharwad,Hubli (Amaragol),250,1100,1900,21
+2009-12-01,Karnataka,Dharwad,Hubli (Amaragol),250,1200,2000,19
+2010-01-01,Karnataka,Dharwad,Hubli (Amaragol),200,950,1550,23
+2010-02-01,Karnataka,Dharwad,Hubli (Amaragol),200,700,1175,17
+2010-03-01,Karnataka,Dharwad,Hubli (Amaragol),200,600,750,21
+2010-04-01,Karnataka,Dharwad,Hubli (Amaragol),150,530,600,23
+2010-05-01,Karnataka,Dharwad,Hubli (Amaragol),200,580,670,23
+2010-06-01,Karnataka,Dharwad,Hubli (Amaragol),200,670,785,25
+2010-07-01,Karnataka,Dharwad,Hubli (Amaragol),200,750,850,24
+2010-08-01,Karnataka,Dharwad,Hubli (Amaragol),300,900,1050,23
+2010-09-01,Karnataka,Dharwad,Hubli (Amaragol),400,1350,1600,10
+2010-10-01,Karnataka,Dharwad,Hubli (Amaragol),450,1405,1610,17
+2010-11-01,Karnataka,Dharwad,Hubli (Amaragol),550,1655,2150,8
+2010-12-01,Karnataka,Dharwad,Hubli (Amaragol),550,1600,3000,24
+2011-01-01,Karnataka,Dharwad,Hubli (Amaragol),600,1800,3500,16
+2011-02-01,Karnataka,Dharwad,Hubli (Amaragol),350,900,1150,20
+2011-03-01,Karnataka,Dharwad,Hubli (Amaragol),300,550,680,23
+2011-04-01,Karnataka,Dharwad,Hubli (Amaragol),300,550,650,20
+2011-05-01,Karnataka,Dharwad,Hubli (Amaragol),250,560,660,22
+2011-06-01,Karnataka,Dharwad,Hubli (Amaragol),300,780,890,22
+2011-07-01,Karnataka,Dharwad,Hubli (Amaragol),300,950,1050,22
+2011-08-01,Karnataka,Dharwad,Hubli (Amaragol),500,1180,1300,21
+2011-09-01,Karnataka,Dharwad,Hubli (Amaragol),300,1100,1280,22
+2011-10-01,Karnataka,Dharwad,Hubli (Amaragol),300,965,1100,19
+2011-11-01,Karnataka,Dharwad,Hubli (Amaragol),300,800,1100,19
+2011-12-01,Karnataka,Dharwad,Hubli (Amaragol),200,600,750,23
+2012-01-01,Karnataka,Dharwad,Hubli (Amaragol),200,450,585,23
+2012-02-01,Karnataka,Dharwad,Hubli (Amaragol),200,450,535,22
+2012-03-01,Karnataka,Dharwad,Hubli (Amaragol),200,425,500,24
+2012-04-01,Karnataka,Dharwad,Hubli (Amaragol),200,500,585,20
+2012-05-01,Karnataka,Dharwad,Hubli (Amaragol),250,520,600,25
+2012-06-01,Karnataka,Dharwad,Hubli (Amaragol),300,600,710,25
+2012-07-01,Karnataka,Dharwad,Hubli (Amaragol),300,740,840,24
+2012-08-01,Karnataka,Dharwad,Hubli (Amaragol),300,800,900,22
+2012-09-01,Karnataka,Dharwad,Hubli (Amaragol),300,800,911,24
+2012-10-01,Karnataka,Dharwad,Hubli (Amaragol),300,750,1050,21
+2012-11-01,Karnataka,Dharwad,Hubli (Amaragol),300,850,1400,22
+2012-12-01,Karnataka,Dharwad,Hubli (Amaragol),350,900,1600,24
+2013-01-01,Karnataka,Dharwad,Hubli (Amaragol),500,900,1600,23
+2013-02-01,Karnataka,Dharwad,Hubli (Amaragol),600,1100,1720,22
+2013-03-01,Karnataka,Dharwad,Hubli (Amaragol),600,900,1200,23
+2013-04-01,Karnataka,Dharwad,Hubli (Amaragol),455,800,1100,23
+2013-05-01,Karnataka,Dharwad,Hubli (Amaragol),400,850,1200,24
+2013-06-01,Karnataka,Dharwad,Hubli (Amaragol),800,1200,1735,24
+2013-07-01,Karnataka,Dharwad,Hubli (Amaragol),1500,2000,2600,26
+2013-08-01,Karnataka,Dharwad,Hubli (Amaragol),1500,2500,3525,8
+2013-09-01,Karnataka,Dharwad,Hubli (Amaragol),500,2500,4100,9
+2013-10-01,Karnataka,Dharwad,Hubli (Amaragol),500,1900,3700,7
+2014-01-01,Karnataka,Dharwad,Hubli (Amaragol),400,750,1100,21
+2014-02-01,Karnataka,Dharwad,Hubli (Amaragol),300,500,800,22
+2014-03-01,Karnataka,Dharwad,Hubli (Amaragol),300,500,800,24
+2014-04-01,Karnataka,Dharwad,Hubli (Amaragol),300,600,1000,21
+2014-05-01,Karnataka,Dharwad,Hubli (Amaragol),300,600,1205,24
+2014-06-01,Karnataka,Dharwad,Hubli (Amaragol),500,1055,2000,22
+2014-07-01,Karnataka,Dharwad,Hubli (Amaragol),800,1250,2450,26
+2014-08-01,Karnataka,Dharwad,Hubli (Amaragol),800,1250,2110,24
+2014-09-01,Karnataka,Dharwad,Hubli (Amaragol),300,900,1800,21
+2014-10-01,Karnataka,Dharwad,Hubli (Amaragol),300,800,1700,15
+2014-12-01,Karnataka,Dharwad,Hubli (Amaragol),300,850,2000,23
+2015-01-01,Karnataka,Dharwad,Hubli (Amaragol),300,850,1700,26
+2015-02-01,Karnataka,Dharwad,Hubli (Amaragol),300,750,1600,23
+2015-03-01,Karnataka,Dharwad,Hubli (Amaragol),400,800,1450,24
+2015-04-01,Karnataka,Dharwad,Hubli (Amaragol),400,875,1350,25
+2015-05-01,Karnataka,Dharwad,Hubli (Amaragol),400,1030,1800,23
+2015-06-01,Karnataka,Dharwad,Hubli (Amaragol),500,1100,2200,22
+2015-07-01,Karnataka,Dharwad,Hubli (Amaragol),900,1375,2500,23
+2015-08-01,Karnataka,Dharwad,Hubli (Amaragol),1400,2200,4100,21
+2015-09-01,Karnataka,Dharwad,Hubli (Amaragol),800,1900,4400,18
+2015-10-01,Karnataka,Dharwad,Hubli (Amaragol),450,1300,3250,24
+2015-11-01,Karnataka,Dharwad,Hubli (Amaragol),300,1250,2750,24
+2015-12-01,Karnataka,Dharwad,Hubli (Amaragol),300,950,1900,26
+2016-01-01,Karnataka,Dharwad,Hubli (Amaragol),300,850,1700,15
+2016-02-01,Karnataka,Dharwad,Hubli (Amaragol),250,500,925,14
+2016-03-01,Karnataka,Dharwad,Hubli (Amaragol),250,500,750,22
+2016-04-01,Karnataka,Dharwad,Hubli (Amaragol),200,500,850,22
+2016-05-01,Karnataka,Dharwad,Hubli (Amaragol),300,600,920,19
+2016-06-01,Karnataka,Dharwad,Hubli (Amaragol),300,750,1200,18
+2016-07-01,Karnataka,Dharwad,Hubli (Amaragol),300,750,1100,14
+2016-08-01,Karnataka,Dharwad,Hubli (Amaragol),250,612.5,1060,18
+2016-09-01,Karnataka,Dharwad,Hubli (Amaragol),250,600,1000,18
+2016-10-01,Karnataka,Dharwad,Hubli (Amaragol),250,600,1150,17
+2016-11-01,Karnataka,Dharwad,Hubli (Amaragol),250,650,1250,16
+2016-12-01,Karnataka,Dharwad,Hubli (Amaragol),200,700,1180,21
+2017-01-01,Karnataka,Dharwad,Hubli (Amaragol),200,550,910,21
+2017-02-01,Karnataka,Dharwad,Hubli (Amaragol),275,600,900,17
+2017-03-01,Karnataka,Dharwad,Hubli (Amaragol),300,560,820,19
+2017-04-01,Karnataka,Dharwad,Hubli (Amaragol),300,550,800,20
+2017-05-01,Karnataka,Dharwad,Hubli (Amaragol),250,500,750,23
+2017-06-01,Karnataka,Dharwad,Hubli (Amaragol),350,610,1000,23
+2017-07-01,Karnataka,Dharwad,Hubli (Amaragol),300,650,980,22
+2017-08-01,Karnataka,Dharwad,Hubli (Amaragol),800,1575,2400,23
+2017-09-01,Karnataka,Dharwad,Hubli (Amaragol),625,1300,2000,21
+2017-10-01,Karnataka,Dharwad,Hubli (Amaragol),700,1600,2600,21
+2017-11-01,Karnataka,Dharwad,Hubli (Amaragol),500,2000,4000,22
+2017-12-01,Karnataka,Dharwad,Hubli (Amaragol),900,1835,3600,22
+2018-01-01,Karnataka,Dharwad,Hubli (Amaragol),1000,1850,3500,22
+2018-02-01,Karnataka,Dharwad,Hubli (Amaragol),500,1100,1800,17
+2018-03-01,Karnataka,Dharwad,Hubli (Amaragol),400,720,1000,23
+2018-04-01,Karnataka,Dharwad,Hubli (Amaragol),300,550,850,14
+2018-05-01,Karnataka,Dharwad,Hubli (Amaragol),300,515,760,21
+2018-06-01,Karnataka,Dharwad,Hubli (Amaragol),350,730,1250,20
+2018-07-01,Karnataka,Dharwad,Hubli (Amaragol),400,900,1500,21
+2018-08-01,Karnataka,Dharwad,Hubli (Amaragol),300,780,1270,21
+2018-09-01,Karnataka,Dharwad,Hubli (Amaragol),300,695,1325,21
+2018-10-01,Karnataka,Dharwad,Hubli (Amaragol),300,760,1550,19
+2018-11-01,Karnataka,Dharwad,Hubli (Amaragol),300,770,1475,20
+2018-12-01,Karnataka,Dharwad,Hubli (Amaragol),100,560,1100,24
+2019-01-01,Karnataka,Dharwad,Hubli (Amaragol),150,530,900,21
+2019-02-01,Karnataka,Dharwad,Hubli (Amaragol),200,570,800,24
+2019-03-01,Karnataka,Dharwad,Hubli (Amaragol),200,580,800,21
+2019-04-01,Karnataka,Dharwad,Hubli (Amaragol),300,670,1000,21
+2019-05-01,Karnataka,Dharwad,Hubli (Amaragol),300,700,1250,23
+2019-06-01,Karnataka,Dharwad,Hubli (Amaragol),500,870,1650,17
+2019-07-01,Karnataka,Dharwad,Hubli (Amaragol),500,860,1600,15
+2019-08-01,Karnataka,Dharwad,Hubli (Amaragol),800,1500,2350,22
+2019-09-01,Karnataka,Dharwad,Hubli (Amaragol),1000,2000,3400,21
+2019-10-01,Karnataka,Dharwad,Hubli (Amaragol),500,1400,3275,21
+2019-11-01,Karnataka,Dharwad,Hubli (Amaragol),500,2525,5000,23
+2019-12-01,Karnataka,Dharwad,Hubli (Amaragol),1500,5500,9000,24
+2020-01-01,Karnataka,Dharwad,Hubli (Amaragol),1000,2400,4050,23
+2020-02-01,Karnataka,Dharwad,Hubli (Amaragol),500,1375,2100,20
+2020-03-01,Karnataka,Dharwad,Hubli (Amaragol),500,1300,1750,17
+2020-04-01,Karnataka,Dharwad,Hubli (Amaragol),1000,1700,2100,9
+2020-05-01,Karnataka,Dharwad,Hubli (Amaragol),400,660,900,12
+2020-06-01,Karnataka,Dharwad,Hubli (Amaragol),300,600,960,23
+2020-07-01,Karnataka,Dharwad,Hubli (Amaragol),300,660,985,18
+2020-08-01,Karnataka,Dharwad,Hubli (Amaragol),400,745,1400,19
+2020-09-01,Karnataka,Dharwad,Hubli (Amaragol),300,1250,2300,21
+2020-10-01,Karnataka,Dharwad,Hubli (Amaragol),1000,2200,4750,24
+2020-11-01,Karnataka,Dharwad,Hubli (Amaragol),1000,2500,5100,17
+2020-12-01,Karnataka,Dharwad,Hubli (Amaragol),500,1800,3200,19
+2021-01-01,Karnataka,Dharwad,Hubli (Amaragol),500,1600,3150,23
+2021-02-01,Karnataka,Dharwad,Hubli (Amaragol),1000,2100,3700,18
+2021-03-01,Karnataka,Dharwad,Hubli (Amaragol),500,1100,1600,27
+2021-04-01,Karnataka,Dharwad,Hubli (Amaragol),300,700,1200,24
+2021-05-01,Karnataka,Dharwad,Hubli (Amaragol),400,1000,1450,23
+2021-06-01,Karnataka,Dharwad,Hubli (Amaragol),500,1300,2150,26
+2021-07-01,Karnataka,Dharwad,Hubli (Amaragol),600,1280,2200,26
+2021-08-01,Karnataka,Dharwad,Hubli (Amaragol),500,1300,2000,24
+2021-09-01,Karnataka,Dharwad,Hubli (Amaragol),300,950,1900,24
+2021-10-01,Karnataka,Dharwad,Hubli (Amaragol),300,1300,2800,23
+2021-11-01,Karnataka,Dharwad,Hubli (Amaragol),300,1400,3000,21
+2021-12-01,Karnataka,Dharwad,Hubli (Amaragol),500,1500,2630,27
+2022-01-01,Karnataka,Dharwad,Hubli (Amaragol),500,1350,2700,23
+2022-02-01,Karnataka,Dharwad,Hubli (Amaragol),500,1350,2700,22
+2022-03-01,Karnataka,Dharwad,Hubli (Amaragol),300,900,1600,25
+2022-04-01,Karnataka,Dharwad,Hubli (Amaragol),300,700,1300,19
+2022-05-01,Karnataka,Dharwad,Hubli (Amaragol),300,625,1225,23
+2022-06-01,Karnataka,Dharwad,Hubli (Amaragol),400,1000,1580,25
+2022-07-01,Karnataka,Dharwad,Hubli (Amaragol),500,950,1700,25
+2022-08-01,Karnataka,Dharwad,Hubli (Amaragol),300,900,1600,24
+2022-09-01,Karnataka,Dharwad,Hubli (Amaragol),300,830,1450,26
+2022-10-01,Karnataka,Dharwad,Hubli (Amaragol),400,880,2000,23
+2022-11-01,Karnataka,Dharwad,Hubli (Amaragol),400,930,2200,24
+2022-12-01,Karnataka,Dharwad,Hubli (Amaragol),400,900,2000,27
+2023-01-01,Karnataka,Dharwad,Hubli (Amaragol),450,955,1825,25
+2023-02-01,Karnataka,Dharwad,Hubli (Amaragol),300,825,1375,24
+2023-03-01,Karnataka,Dharwad,Hubli (Amaragol),300,650,1200,24
+2023-04-01,Karnataka,Dharwad,Hubli (Amaragol),250,560,1075,22
+2023-05-01,Karnataka,Dharwad,Hubli (Amaragol),250,600,1000,22
+2023-06-01,Karnataka,Dharwad,Hubli (Amaragol),300,750,1500,25
+2023-07-01,Karnataka,Dharwad,Hubli (Amaragol),500,1000,1850,24
+2023-08-01,Karnataka,Dharwad,Hubli (Amaragol),500,1150,2350,24
+2023-09-01,Karnataka,Dharwad,Hubli (Amaragol),550,1280,2380,21
+2023-10-01,Karnataka,Dharwad,Hubli (Amaragol),800,1500,3100,24
+2023-11-01,Karnataka,Dharwad,Hubli (Amaragol),900,2000,4605,24
+2023-12-01,Karnataka,Dharwad,Hubli (Amaragol),500,1525,3200,26
+2024-01-01,Karnataka,Dharwad,Hubli (Amaragol),500,1150,2200,19
+2024-02-01,Karnataka,Dharwad,Hubli (Amaragol),300,825,1650,23
+2024-03-01,Karnataka,Dharwad,Hubli (Amaragol),250,820,1650,23
+2024-04-01,Karnataka,Dharwad,Hubli (Amaragol),250,800,1600,20
+2024-05-01,Karnataka,Dharwad,Hubli (Amaragol),400,930,2100,25
+2024-06-01,Karnataka,Dharwad,Hubli (Amaragol),500,1425,3000,22
+2024-07-01,Karnataka,Dharwad,Hubli (Amaragol),500,1600,3300,20
+2024-08-01,Karnataka,Dharwad,Hubli (Amaragol),1000,1800,3650,22
+2024-09-01,Karnataka,Dharwad,Hubli (Amaragol),1000,2100,4500,21
+2024-10-01,Karnataka,Dharwad,Hubli (Amaragol),500,2000,4250,23
+2024-11-01,Karnataka,Dharwad,Hubli (Amaragol),500,2025,4800,17
+2024-12-01,Karnataka,Dharwad,Hubli (Amaragol),500,1800,3300,20
+2025-01-01,Karnataka,Dharwad,Hubli (Amaragol),500,1750,3250,24
+2025-02-01,Karnataka,Dharwad,Hubli (Amaragol),500,1800,3200,22
+2025-03-01,Karnataka,Dharwad,Hubli (Amaragol),500,900,1500,4
+2025-04-01,Karnataka,Dharwad,Hubli (Amaragol),500,1000,1575,16
+2025-05-01,Karnataka,Dharwad,Hubli (Amaragol),800,1200,1700,18
+2025-06-01,Karnataka,Dharwad,Hubli (Amaragol),800,1400,2100,21
+2025-07-01,Karnataka,Dharwad,Hubli (Amaragol),600,1500,2000,20
+2025-08-01,Karnataka,Dharwad,Hubli (Amaragol),1000,1300,2000,8
+2025-09-01,Karnataka,Dharwad,Hubli (Amaragol),500,1150,1750,21
+2025-10-01,Karnataka,Dharwad,Hubli (Amaragol),150,1000,1800,16
+2002-07-01,Andhra Pradesh,Kurnool,Kurnool,308,315,315,12
+2002-08-01,Andhra Pradesh,Kurnool,Kurnool,310,410,450,13
+2002-09-01,Andhra Pradesh,Kurnool,Kurnool,297.5,400,485,16
+2002-10-01,Andhra Pradesh,Kurnool,Kurnool,257.5,400,497.5,16
+2002-11-01,Andhra Pradesh,Kurnool,Kurnool,235,400,502.5,24
+2002-12-01,Andhra Pradesh,Kurnool,Kurnool,160,255,340,17
+2003-01-01,Andhra Pradesh,Kurnool,Kurnool,120,200,260,14
+2003-02-01,Andhra Pradesh,Kurnool,Kurnool,122.5,165,207.5,14
+2003-03-01,Andhra Pradesh,Kurnool,Kurnool,142.5,165,182.5,6
+2003-04-01,Andhra Pradesh,Kurnool,Kurnool,225,250,265,11
+2003-05-01,Andhra Pradesh,Kurnool,Kurnool,237.5,250,282.5,4
+2003-06-01,Andhra Pradesh,Kurnool,Kurnool,505,505,530,1
+2003-07-01,Andhra Pradesh,Kurnool,Kurnool,520,530,530,7
+2003-08-01,Andhra Pradesh,Kurnool,Kurnool,465,545,572.5,18
+2003-09-01,Andhra Pradesh,Kurnool,Kurnool,392.5,492.5,547.5,20
+2003-10-01,Andhra Pradesh,Kurnool,Kurnool,470,600,710,15
+2003-11-01,Andhra Pradesh,Kurnool,Kurnool,460,555,680,17
+2003-12-01,Andhra Pradesh,Kurnool,Kurnool,507.5,607.5,700,20
+2004-01-01,Andhra Pradesh,Kurnool,Kurnool,607.5,775,860,20
+2004-02-01,Andhra Pradesh,Kurnool,Kurnool,460,547.5,612.5,14
+2004-03-01,Andhra Pradesh,Kurnool,Kurnool,280,395,435,16
+2004-04-01,Andhra Pradesh,Kurnool,Kurnool,225,270,325,13
+2004-05-01,Andhra Pradesh,Kurnool,Kurnool,190,260,297.5,16
+2004-06-01,Andhra Pradesh,Kurnool,Kurnool,135,180,200,2
+2004-07-01,Andhra Pradesh,Kurnool,Kurnool,252.5,330,367.5,16
+2004-08-01,Andhra Pradesh,Kurnool,Kurnool,280,400,460,15
+2004-09-01,Andhra Pradesh,Kurnool,Kurnool,230,380,432.5,20
+2004-10-01,Andhra Pradesh,Kurnool,Kurnool,140,295,425,16
+2004-11-01,Andhra Pradesh,Kurnool,Kurnool,122.5,295,430,8
+2004-12-01,Andhra Pradesh,Kurnool,Kurnool,130,275,375,15
+2005-01-01,Andhra Pradesh,Kurnool,Kurnool,130,270,395,5
+2005-02-01,Andhra Pradesh,Kurnool,Kurnool,150,250,320,9
+2005-03-01,Andhra Pradesh,Kurnool,Kurnool,130,230,290,3
+2005-04-01,Andhra Pradesh,Kurnool,Kurnool,255,280,315,1
+2005-05-01,Andhra Pradesh,Kurnool,Kurnool,160,160,160,1
+2005-06-01,Andhra Pradesh,Kurnool,Kurnool,375,375,375,1
+2005-08-01,Andhra Pradesh,Kurnool,Kurnool,450,590,720,7
+2005-09-01,Andhra Pradesh,Kurnool,Kurnool,375,792.5,945,18
+2005-10-01,Andhra Pradesh,Kurnool,Kurnool,402.5,825,1097.5,16
+2005-11-01,Andhra Pradesh,Kurnool,Kurnool,350,700,925,14
+2005-12-01,Andhra Pradesh,Kurnool,Kurnool,350,625,825,19
+2006-01-01,Andhra Pradesh,Kurnool,Kurnool,210,300,410,14
+2006-02-01,Andhra Pradesh,Kurnool,Kurnool,200,235,245,1
+2006-03-01,Andhra Pradesh,Kurnool,Kurnool,205,245,300,1
+2006-06-01,Andhra Pradesh,Kurnool,Kurnool,220,220,220,2
+2006-07-01,Andhra Pradesh,Kurnool,Kurnool,295,295,295,5
+2006-08-01,Andhra Pradesh,Kurnool,Kurnool,337.5,437.5,510,16
+2006-09-01,Andhra Pradesh,Kurnool,Kurnool,260,332.5,450,12
+2006-12-01,Andhra Pradesh,Kurnool,Kurnool,230,440,840,3
+2007-01-01,Andhra Pradesh,Kurnool,Kurnool,375,645,1045,11
+2007-02-01,Andhra Pradesh,Kurnool,Kurnool,775,910,1080,11
+2007-03-01,Andhra Pradesh,Kurnool,Kurnool,575,685,742.5,12
+2007-04-01,Andhra Pradesh,Kurnool,Kurnool,360,560,590,9
+2007-05-01,Andhra Pradesh,Kurnool,Kurnool,450,485,500,11
+2007-06-01,Andhra Pradesh,Kurnool,Kurnool,507.5,675,770,6
+2007-07-01,Andhra Pradesh,Kurnool,Kurnool,522.5,795,915,18
+2007-08-01,Andhra Pradesh,Kurnool,Kurnool,575,862.5,972.5,8
+2007-09-01,Andhra Pradesh,Kurnool,Kurnool,685,1010,1380,9
+2007-10-01,Andhra Pradesh,Kurnool,Kurnool,525,970,1295,11
+2007-11-01,Andhra Pradesh,Kurnool,Kurnool,550,700,800,17
+2007-12-01,Andhra Pradesh,Kurnool,Kurnool,295,475,645,18
+2008-01-01,Andhra Pradesh,Kurnool,Kurnool,250,365,450,24
+2008-02-01,Andhra Pradesh,Kurnool,Kurnool,200,200,500,10
+2008-03-01,Andhra Pradesh,Kurnool,Kurnool,200,200,500,11
+2008-04-01,Andhra Pradesh,Kurnool,Kurnool,200,200,400,8
+2008-05-01,Andhra Pradesh,Kurnool,Kurnool,210,260,287.5,6
+2008-06-01,Andhra Pradesh,Kurnool,Kurnool,290,355,380,5
+2008-07-01,Andhra Pradesh,Kurnool,Kurnool,527.5,715,772.5,22
+2008-08-01,Andhra Pradesh,Kurnool,Kurnool,482.5,780,910,28
+2008-09-01,Andhra Pradesh,Kurnool,Kurnool,412.5,667.5,767.5,6
+2008-10-01,Andhra Pradesh,Kurnool,Kurnool,255,542.5,690,6
+2008-11-01,Andhra Pradesh,Kurnool,Kurnool,320,685,982.5,4
+2008-12-01,Andhra Pradesh,Kurnool,Kurnool,395,845,1252.5,16
+2009-01-01,Andhra Pradesh,Kurnool,Kurnool,550,1100,1540,23
+2009-02-01,Andhra Pradesh,Kurnool,Kurnool,790,1045,1117.5,26
+2009-03-01,Andhra Pradesh,Kurnool,Kurnool,580,670,750,29
+2009-04-01,Andhra Pradesh,Kurnool,Kurnool,387.5,497.5,555,24
+2009-05-01,Andhra Pradesh,Kurnool,Kurnool,275,390,515,30
+2009-06-01,Andhra Pradesh,Kurnool,Kurnool,325,565,700,30
+2009-07-01,Andhra Pradesh,Kurnool,Kurnool,455,650,720,29
+2009-08-01,Andhra Pradesh,Kurnool,Kurnool,545,660,700,24
+2009-09-01,Andhra Pradesh,Kurnool,Kurnool,395,635,755,28
+2009-10-01,Andhra Pradesh,Kurnool,Kurnool,600,995,1360,30
+2009-11-01,Andhra Pradesh,Kurnool,Kurnool,770,1350,1800,25
+2009-12-01,Andhra Pradesh,Kurnool,Kurnool,1000,1450,1815,27
+2010-01-01,Andhra Pradesh,Kurnool,Kurnool,795,1260,1447.5,31
+2010-02-01,Andhra Pradesh,Kurnool,Kurnool,640,1050,1295,17
+2010-03-01,Andhra Pradesh,Kurnool,Kurnool,275,440,560,20
+2010-04-01,Andhra Pradesh,Kurnool,Kurnool,215,375,520,23
+2010-05-01,Andhra Pradesh,Kurnool,Kurnool,255,380,580,27
+2010-06-01,Andhra Pradesh,Kurnool,Kurnool,277.5,492.5,582.5,24
+2010-07-01,Andhra Pradesh,Kurnool,Kurnool,405,645,705,21
+2010-08-01,Andhra Pradesh,Kurnool,Kurnool,475,745,855,21
+2010-09-01,Andhra Pradesh,Kurnool,Kurnool,625,950,1505,18
+2010-10-01,Andhra Pradesh,Kurnool,Kurnool,865,1240,1520,28
+2010-11-01,Andhra Pradesh,Kurnool,Kurnool,1015,1555,2040,26
+2010-12-01,Andhra Pradesh,Kurnool,Kurnool,1355,2400,3345,23
+2011-01-01,Andhra Pradesh,Kurnool,Kurnool,1552.5,2650,3317.5,28
+2011-02-01,Andhra Pradesh,Kurnool,Kurnool,775,937.5,1115,24
+2011-03-01,Andhra Pradesh,Kurnool,Kurnool,445,520,590,31
+2011-04-01,Andhra Pradesh,Kurnool,Kurnool,370,470,535,30
+2011-05-01,Andhra Pradesh,Kurnool,Kurnool,310,435,535,31
+2011-06-01,Andhra Pradesh,Kurnool,Kurnool,450,630,780,29
+2011-07-01,Andhra Pradesh,Kurnool,Kurnool,655,830,925,27
+2011-08-01,Andhra Pradesh,Kurnool,Kurnool,860,1037.5,1145,26
+2011-09-01,Andhra Pradesh,Kurnool,Kurnool,732.5,855,1085,30
+2011-10-01,Andhra Pradesh,Kurnool,Kurnool,635,800,945,31
+2011-11-01,Andhra Pradesh,Kurnool,Kurnool,455,680,940,30
+2011-12-01,Andhra Pradesh,Kurnool,Kurnool,250,420,590,31
+2012-01-01,Andhra Pradesh,Kurnool,Kurnool,165,280,400,31
+2012-02-01,Andhra Pradesh,Kurnool,Kurnool,200,342.5,432.5,18
+2012-03-01,Andhra Pradesh,Kurnool,Kurnool,242.5,365,462.5,28
+2012-04-01,Andhra Pradesh,Kurnool,Kurnool,285,447.5,515,6
+2012-05-01,Andhra Pradesh,Kurnool,Kurnool,310,460,560,13
+2012-06-01,Andhra Pradesh,Kurnool,Kurnool,520,520,520,5
+2012-07-01,Andhra Pradesh,Kurnool,Kurnool,620,625,640,15
+2012-08-01,Andhra Pradesh,Kurnool,Kurnool,550,745,860,31
+2012-09-01,Andhra Pradesh,Kurnool,Kurnool,417.5,605,777.5,28
+2012-10-01,Andhra Pradesh,Kurnool,Kurnool,450,650,915,31
+2012-11-01,Andhra Pradesh,Kurnool,Kurnool,430,700,1235,26
+2012-12-01,Andhra Pradesh,Kurnool,Kurnool,600,960,1510,31
+2013-01-01,Andhra Pradesh,Kurnool,Kurnool,692.5,1000,1445,30
+2013-02-01,Andhra Pradesh,Kurnool,Kurnool,1175,1432.5,1570,26
+2013-03-01,Andhra Pradesh,Kurnool,Kurnool,945,1095,1195,31
+2013-04-01,Andhra Pradesh,Kurnool,Kurnool,945,1025,1055,26
+2013-05-01,Andhra Pradesh,Kurnool,Kurnool,710,812.5,902.5,22
+2013-06-01,Andhra Pradesh,Kurnool,Kurnool,1165,1260,1375,24
+2013-07-01,Andhra Pradesh,Kurnool,Kurnool,1680,2160,2270,31
+2013-08-01,Andhra Pradesh,Kurnool,Kurnool,2212.5,3225,3812.5,24
+2013-09-01,Andhra Pradesh,Kurnool,Kurnool,2815,3500,4200,21
+2013-10-01,Andhra Pradesh,Kurnool,Kurnool,2200,3220,3700,29
+2013-11-01,Andhra Pradesh,Kurnool,Kurnool,2065,2570,2920,28
+2013-12-01,Andhra Pradesh,Kurnool,Kurnool,1150,1325,1600,29
+2014-01-01,Andhra Pradesh,Kurnool,Kurnool,797.5,900,1075,30
+2014-02-01,Andhra Pradesh,Kurnool,Kurnool,540,660,775,27
+2014-03-01,Andhra Pradesh,Kurnool,Kurnool,570,665,790,17
+2014-04-01,Andhra Pradesh,Kurnool,Kurnool,415,627.5,762.5,30
+2014-05-01,Andhra Pradesh,Kurnool,Kurnool,490,780,1140,31
+2014-06-01,Andhra Pradesh,Kurnool,Kurnool,555,1087.5,1385,24
+2014-07-01,Andhra Pradesh,Kurnool,Kurnool,1455,1800,1980,29
+2014-08-01,Andhra Pradesh,Kurnool,Kurnool,1345,1635,1850,30
+2014-09-01,Andhra Pradesh,Kurnool,Kurnool,650,1150,1370,23
+2014-10-01,Andhra Pradesh,Kurnool,Kurnool,620,1115,1440,21
+2014-11-01,Andhra Pradesh,Kurnool,Kurnool,660,1150,1430,5
+2014-12-01,Andhra Pradesh,Kurnool,Kurnool,670,1200,1570,30
+2015-01-01,Andhra Pradesh,Kurnool,Kurnool,712.5,1210,1500,30
+2015-02-01,Andhra Pradesh,Kurnool,Kurnool,1280,1540,1702.5,28
+2015-03-01,Andhra Pradesh,Kurnool,Kurnool,1100,1290,1445,31
+2015-04-01,Andhra Pradesh,Kurnool,Kurnool,922.5,1070,1292.5,28
+2015-05-01,Andhra Pradesh,Kurnool,Kurnool,760,1115,1405,29
+2015-06-01,Andhra Pradesh,Kurnool,Kurnool,1130,1405,1705,29
+2015-07-01,Andhra Pradesh,Kurnool,Kurnool,1430,1675,2090,31
+2015-08-01,Andhra Pradesh,Kurnool,Kurnool,2120,2900,3500,31
+2015-09-01,Andhra Pradesh,Kurnool,Kurnool,2105,3300,4090,30
+2015-10-01,Andhra Pradesh,Kurnool,Kurnool,1225,2000,2655,30
+2015-11-01,Andhra Pradesh,Kurnool,Kurnool,1280,1590,2150,29
+2015-12-01,Andhra Pradesh,Kurnool,Kurnool,740,1230,1700,31
+2016-01-01,Andhra Pradesh,Kurnool,Kurnool,560,1050,1340,29
+2016-02-01,Andhra Pradesh,Kurnool,Kurnool,440,630,850,29
+2016-03-01,Andhra Pradesh,Kurnool,Kurnool,380,560,700,29
+2016-04-01,Andhra Pradesh,Kurnool,Kurnool,340,540,710,29
+2016-05-01,Andhra Pradesh,Kurnool,Kurnool,325,450,745,30
+2016-06-01,Andhra Pradesh,Kurnool,Kurnool,550,640,800,29
+2016-07-01,Andhra Pradesh,Kurnool,Kurnool,580,735,965,30
+2016-08-01,Andhra Pradesh,Kurnool,Kurnool,325,560,860,22
+2016-09-01,Andhra Pradesh,Kurnool,Kurnool,310,460,680,29
+2016-10-01,Andhra Pradesh,Kurnool,Kurnool,100,300,750,26
+2016-11-01,Andhra Pradesh,Kurnool,Kurnool,160,540,810,30
+2016-12-01,Andhra Pradesh,Kurnool,Kurnool,100,430,790,29
+2017-01-01,Andhra Pradesh,Kurnool,Kurnool,145,370,680,28
+2017-02-01,Andhra Pradesh,Kurnool,Kurnool,255,595,815,24
+2017-03-01,Andhra Pradesh,Kurnool,Kurnool,420,625,700,30
+2017-04-01,Andhra Pradesh,Kurnool,Kurnool,390,575,730,30
+2017-05-01,Andhra Pradesh,Kurnool,Kurnool,470,515,650,26
+2017-06-01,Andhra Pradesh,Kurnool,Kurnool,690,690,840,5
+2017-07-01,Andhra Pradesh,Kurnool,Kurnool,600,760,760,17
+2017-08-01,Andhra Pradesh,Kurnool,Kurnool,910,1755,2160,26
+2017-09-01,Andhra Pradesh,Kurnool,Kurnool,470,1250,1740,29
+2017-10-01,Andhra Pradesh,Kurnool,Kurnool,550,1440,2610,29
+2017-11-01,Andhra Pradesh,Kurnool,Kurnool,1160,2600,3080,23
+2017-12-01,Andhra Pradesh,Kurnool,Kurnool,1490,2870,3690,31
+2018-01-01,Andhra Pradesh,Kurnool,Kurnool,1520,2900,3340,31
+2018-02-01,Andhra Pradesh,Kurnool,Kurnool,1010,1670,1820,27
+2018-03-01,Andhra Pradesh,Kurnool,Kurnool,600,770,890,19
+2018-07-01,Andhra Pradesh,Kurnool,Kurnool,490,990,1330,5
+2018-08-01,Andhra Pradesh,Kurnool,Kurnool,420,1090,1290,23
+2018-09-01,Andhra Pradesh,Kurnool,Kurnool,400,890,1110,23
+2018-10-01,Andhra Pradesh,Kurnool,Kurnool,400,790,1230,20
+2018-11-01,Andhra Pradesh,Kurnool,Kurnool,250,550,960,21
+2018-12-01,Andhra Pradesh,Kurnool,Kurnool,200,440,760,11
+2019-01-01,Andhra Pradesh,Kurnool,Kurnool,210,290,630,16
+2019-02-01,Andhra Pradesh,Kurnool,Kurnool,210,300,540,21
+2019-03-01,Andhra Pradesh,Kurnool,Kurnool,310,510,700,19
+2019-04-01,Andhra Pradesh,Kurnool,Kurnool,360,610,935,18
+2019-05-01,Andhra Pradesh,Kurnool,Kurnool,635,820,1050,15
+2019-06-01,Andhra Pradesh,Kurnool,Kurnool,810,920,1450,3
+2019-07-01,Andhra Pradesh,Kurnool,Kurnool,800,1360,1360,5
+2019-08-01,Andhra Pradesh,Kurnool,Kurnool,1225,2070,2410,18
+2019-09-01,Andhra Pradesh,Kurnool,Kurnool,1140,2200,2890,15
+2019-10-01,Andhra Pradesh,Kurnool,Kurnool,1000,2300,3380,24
+2019-11-01,Andhra Pradesh,Kurnool,Kurnool,820,2000,3180,1
+2020-01-01,Andhra Pradesh,Kurnool,Kurnool,1320,3200,4050,19
+2020-02-01,Andhra Pradesh,Kurnool,Kurnool,1040,1770,2050,13
+2020-08-01,Andhra Pradesh,Kurnool,Kurnool,210,660,1260,12
+2020-09-01,Andhra Pradesh,Kurnool,Kurnool,220,1080,2255,24
+2020-10-01,Andhra Pradesh,Kurnool,Kurnool,520,2830,4110,23
+2020-11-01,Andhra Pradesh,Kurnool,Kurnool,1150,3410,5100,23
+2020-12-01,Andhra Pradesh,Kurnool,Kurnool,1000,2270,2900,23
+2021-01-01,Andhra Pradesh,Kurnool,Kurnool,1505,2685,3100,20
+2021-02-01,Andhra Pradesh,Kurnool,Kurnool,1240,3250,3840,23
+2021-03-01,Andhra Pradesh,Kurnool,Kurnool,575,995,1285,18
+2021-04-01,Andhra Pradesh,Kurnool,Kurnool,445,790,1030,16
+2021-05-01,Andhra Pradesh,Kurnool,Kurnool,640,930,1390,21
+2021-06-01,Andhra Pradesh,Kurnool,Kurnool,755,1460,1810,22
+2021-07-01,Andhra Pradesh,Kurnool,Kurnool,770,1490,1800,23
+2021-08-01,Andhra Pradesh,Kurnool,Kurnool,630,1325,1740.5,10
+2021-09-01,Andhra Pradesh,Kurnool,Kurnool,500,1057,1625,11
+2021-10-01,Andhra Pradesh,Kurnool,Kurnool,350,1800,2601,13
+2021-11-01,Andhra Pradesh,Kurnool,Kurnool,400,1357,2388,24
+2021-12-01,Andhra Pradesh,Kurnool,Kurnool,504,1371,2056,23
+2022-01-01,Andhra Pradesh,Kurnool,Kurnool,456,1623,2229,21
+2022-02-01,Andhra Pradesh,Kurnool,Kurnool,658,1814,2430,22
+2022-03-01,Andhra Pradesh,Kurnool,Kurnool,332,983.5,1420,20
+2022-04-01,Andhra Pradesh,Kurnool,Kurnool,337,679,1075,19
+2022-05-01,Andhra Pradesh,Kurnool,Kurnool,389,538.5,700.5,18
+2022-06-01,Andhra Pradesh,Kurnool,Kurnool,685,829,929,19
+2022-07-01,Andhra Pradesh,Kurnool,Kurnool,711,871,985,23
+2022-08-01,Andhra Pradesh,Kurnool,Kurnool,415,801,1149,21
+2022-09-01,Andhra Pradesh,Kurnool,Kurnool,404,722,1231,25
+2022-10-01,Andhra Pradesh,Kurnool,Kurnool,403,823,1585,18
+2022-11-01,Andhra Pradesh,Kurnool,Kurnool,407,1019,1916,25
+2022-12-01,Andhra Pradesh,Kurnool,Kurnool,625,1109,1589,25
+2023-01-01,Andhra Pradesh,Kurnool,Kurnool,1055,1175,1519,21
+2023-02-01,Andhra Pradesh,Kurnool,Kurnool,420,740,960,21
+2023-03-01,Andhra Pradesh,Kurnool,Kurnool,335,650,860,17
+2023-04-01,Andhra Pradesh,Kurnool,Kurnool,416.5,601,739.5,12
+2023-05-01,Andhra Pradesh,Kurnool,Kurnool,460,480,495,2
+2023-06-01,Andhra Pradesh,Kurnool,Kurnool,819,819,819,1
+2023-08-01,Andhra Pradesh,Kurnool,Kurnool,1375,2023,2395,16
+2023-09-01,Andhra Pradesh,Kurnool,Kurnool,1461.5,1960,2401,22
+2023-10-01,Andhra Pradesh,Kurnool,Kurnool,1347.5,2278.5,2902,22
+2023-11-01,Andhra Pradesh,Kurnool,Kurnool,617,3319,4011,25
+2023-12-01,Andhra Pradesh,Kurnool,Kurnool,302,1776.5,2563,20
+2024-01-01,Andhra Pradesh,Kurnool,Kurnool,301,1300,1659,20
+2024-02-01,Andhra Pradesh,Kurnool,Kurnool,416,1138,1348,24
+2024-03-01,Andhra Pradesh,Kurnool,Kurnool,306,1259,1515,21
+2024-04-01,Andhra Pradesh,Kurnool,Kurnool,358,1021,1457,18
+2024-05-01,Andhra Pradesh,Kurnool,Kurnool,907,1206,1360,13
+2024-06-01,Andhra Pradesh,Kurnool,Kurnool,1429,1646,1646,2
+2024-07-01,Andhra Pradesh,Kurnool,Kurnool,2550,2557,2557,5
+2024-08-01,Andhra Pradesh,Kurnool,Kurnool,2782.5,3015,3052,6
+2024-11-01,Andhra Pradesh,Kurnool,Kurnool,665.5,3605,5064,4
+2024-12-01,Andhra Pradesh,Kurnool,Kurnool,1001,2545,3239,19
+2025-01-01,Andhra Pradesh,Kurnool,Kurnool,1037,2237,2529,19
+2025-02-01,Andhra Pradesh,Kurnool,Kurnool,801,1922.5,2671.5,22
+2025-03-01,Andhra Pradesh,Kurnool,Kurnool,612,1187,1640,21
+2025-04-01,Andhra Pradesh,Kurnool,Kurnool,515,859,1209,21
+2025-05-01,Andhra Pradesh,Kurnool,Kurnool,605,863.5,947,14
+2025-06-01,Andhra Pradesh,Kurnool,Kurnool,605,605,605,4
+2025-07-01,Andhra Pradesh,Kurnool,Kurnool,927,1253,1261,18
+2025-08-01,Andhra Pradesh,Kurnool,Kurnool,567,1060,1263,20
+2025-09-01,Andhra Pradesh,Kurnool,Kurnool,238,606.5,1204.5,12
+2025-10-01,Andhra Pradesh,Kurnool,Kurnool,241.5,614.5,1205,22
+2006-01-01,Telangana,Hyderabad,Bowenpally,300,425,550,18
+2006-02-01,Telangana,Hyderabad,Bowenpally,250,387.5,525,6
+2006-03-01,Telangana,Hyderabad,Bowenpally,200,350,500,5
+2006-04-01,Telangana,Hyderabad,Bowenpally,200,375,500,8
+2006-05-01,Telangana,Hyderabad,Bowenpally,800,1000,1000,9
+2006-06-01,Telangana,Hyderabad,Bowenpally,600,875,1050,4
+2006-07-01,Telangana,Hyderabad,Bowenpally,600,600,600,1
+2006-08-01,Telangana,Hyderabad,Bowenpally,300,500,700,3
+2006-09-01,Telangana,Hyderabad,Bowenpally,650,725,800,2
+2006-10-01,Telangana,Hyderabad,Bowenpally,800,800,800,1
+2006-11-01,Telangana,Hyderabad,Bowenpally,300,600,900,2
+2006-12-01,Telangana,Hyderabad,Bowenpally,400,500,600,4
+2007-01-01,Telangana,Hyderabad,Bowenpally,650,725,800,1
+2007-02-01,Telangana,Hyderabad,Bowenpally,300,550,800,2
+2007-03-01,Telangana,Hyderabad,Bowenpally,450,550,600,4
+2007-05-01,Telangana,Hyderabad,Bowenpally,250,400,550,2
+2007-07-01,Telangana,Hyderabad,Bowenpally,600,900,1150,4
+2007-11-01,Telangana,Hyderabad,Bowenpally,600,775,900,10
+2007-12-01,Telangana,Hyderabad,Bowenpally,400,550,700,14
+2008-01-01,Telangana,Hyderabad,Bowenpally,500,600,700,1
+2008-04-01,Telangana,Hyderabad,Bowenpally,1500,1500,1500,1
+2008-07-01,Telangana,Hyderabad,Bowenpally,350,425,550,3
+2008-08-01,Telangana,Hyderabad,Bowenpally,600,700,800,2
+2008-09-01,Telangana,Hyderabad,Bowenpally,600,600,1000,1
+2008-10-01,Telangana,Hyderabad,Bowenpally,700,800,1000,5
+2009-02-01,Telangana,Hyderabad,Bowenpally,500,800,925,5
+2009-03-01,Telangana,Hyderabad,Bowenpally,350,600,800,8
+2009-04-01,Telangana,Hyderabad,Bowenpally,400,500,600,11
+2009-05-01,Telangana,Hyderabad,Bowenpally,250,400,600,15
+2009-06-01,Telangana,Hyderabad,Bowenpally,300,600,800,11
+2009-07-01,Telangana,Hyderabad,Bowenpally,362.5,600,700,3
+2009-08-01,Telangana,Hyderabad,Bowenpally,300,600,700,9
+2009-09-01,Telangana,Hyderabad,Bowenpally,300,600,750,10
+2009-10-01,Telangana,Hyderabad,Bowenpally,400,700,1300,9
+2009-11-01,Telangana,Hyderabad,Bowenpally,850,1300,1650,8
+2009-12-01,Telangana,Hyderabad,Bowenpally,800,1000,1400,8
+2010-01-01,Telangana,Hyderabad,Bowenpally,700,800,900,6
+2010-02-01,Telangana,Hyderabad,Bowenpally,500,1000,1300,7
+2010-03-01,Telangana,Hyderabad,Bowenpally,400,600,800,8
+2010-04-01,Telangana,Hyderabad,Bowenpally,400,600,800,7
+2010-05-01,Telangana,Hyderabad,Bowenpally,200,350,450,17
+2010-06-01,Telangana,Hyderabad,Bowenpally,300,500,675,14
+2010-07-01,Telangana,Hyderabad,Bowenpally,400,487.5,650,23
+2010-08-01,Telangana,Hyderabad,Bowenpally,400,525,700,22
+2010-09-01,Telangana,Hyderabad,Bowenpally,500,750,1000,23
+2010-10-01,Telangana,Hyderabad,Bowenpally,700,900,1200,23
+2010-11-01,Telangana,Hyderabad,Bowenpally,600,1200,1550,23
+2010-12-01,Telangana,Hyderabad,Bowenpally,1400,2000,2500,26
+2011-01-01,Telangana,Hyderabad,Bowenpally,1700,2100,2500,22
+2011-02-01,Telangana,Hyderabad,Bowenpally,700,850,1000,17
+2011-03-01,Telangana,Hyderabad,Bowenpally,400,500,600,23
+2011-04-01,Telangana,Hyderabad,Bowenpally,400,500,600,22
+2011-05-01,Telangana,Hyderabad,Bowenpally,300,400,500,24
+2011-06-01,Telangana,Hyderabad,Bowenpally,300,500,600,14
+2011-07-01,Telangana,Hyderabad,Bowenpally,400,600,750,7
+2011-08-01,Telangana,Hyderabad,Bowenpally,500,600,800,5
+2011-09-01,Telangana,Hyderabad,Bowenpally,450,600,800,2
+2011-11-01,Telangana,Hyderabad,Bowenpally,275,400,725,8
+2011-12-01,Telangana,Hyderabad,Bowenpally,275,400,500,21
+2012-01-01,Telangana,Hyderabad,Bowenpally,300,400,500,19
+2012-02-01,Telangana,Hyderabad,Bowenpally,300,400,500,19
+2012-03-01,Telangana,Hyderabad,Bowenpally,300,400,500,17
+2012-04-01,Telangana,Hyderabad,Bowenpally,300,400,500,21
+2012-05-01,Telangana,Hyderabad,Bowenpally,300,400,500,17
+2012-06-01,Telangana,Hyderabad,Bowenpally,400,500,500,10
+2012-07-01,Telangana,Hyderabad,Bowenpally,300,400,500,8
+2012-08-01,Telangana,Hyderabad,Bowenpally,500,600,800,9
+2012-09-01,Telangana,Hyderabad,Bowenpally,400,500,600,17
+2012-10-01,Telangana,Hyderabad,Bowenpally,200,300,500,14
+2012-11-01,Telangana,Hyderabad,Bowenpally,200,400,500,23
+2012-12-01,Telangana,Hyderabad,Bowenpally,350,450,600,16
+2013-01-01,Telangana,Hyderabad,Bowenpally,800,800,1000,15
+2013-02-01,Telangana,Hyderabad,Bowenpally,800,1100,1500,21
+2013-03-01,Telangana,Hyderabad,Bowenpally,600,900,1100,19
+2013-04-01,Telangana,Hyderabad,Bowenpally,500,700,1000,16
+2013-05-01,Telangana,Hyderabad,Bowenpally,600,800,1000,21
+2013-06-01,Telangana,Hyderabad,Bowenpally,600,1000,1200,14
+2013-07-01,Telangana,Hyderabad,Bowenpally,1000,1200,1350,11
+2013-08-01,Telangana,Hyderabad,Bowenpally,2650,2900,3000,15
+2013-09-01,Telangana,Hyderabad,Bowenpally,2750,3000,3000,18
+2013-10-01,Telangana,Hyderabad,Bowenpally,2500,2900,3500,19
+2013-11-01,Telangana,Hyderabad,Bowenpally,1500,2000,2500,22
+2013-12-01,Telangana,Hyderabad,Bowenpally,1000,1800,2500,16
+2014-01-01,Telangana,Hyderabad,Bowenpally,600,1000,1200,22
+2014-02-01,Telangana,Hyderabad,Bowenpally,400,800,1000,13
+2014-03-01,Telangana,Hyderabad,Bowenpally,400,600,800,20
+2014-04-01,Telangana,Hyderabad,Bowenpally,300,500,700,27
+2014-05-01,Telangana,Hyderabad,Bowenpally,400,500,700,27
+2014-06-01,Telangana,Hyderabad,Bowenpally,500,800,1000,25
+2014-07-01,Telangana,Hyderabad,Bowenpally,800,1500,2000,12
+2014-08-01,Telangana,Hyderabad,Bowenpally,600,1200,1500,16
+2014-09-01,Telangana,Hyderabad,Bowenpally,900,1250,1450,4
+2014-10-01,Telangana,Hyderabad,Bowenpally,600,1000,1200,5
+2014-11-01,Telangana,Hyderabad,Bowenpally,600,1000,1300,7
+2014-12-01,Telangana,Hyderabad,Bowenpally,600,1000,1400,13
+2015-01-01,Telangana,Hyderabad,Bowenpally,600,1000,1200,16
+2015-02-01,Telangana,Hyderabad,Bowenpally,600,1100,1400,11
+2015-03-01,Telangana,Hyderabad,Bowenpally,600,1200,1500,16
+2015-04-01,Telangana,Hyderabad,Bowenpally,600,1000,1200,19
+2015-05-01,Telangana,Hyderabad,Bowenpally,550,850,1000,26
+2015-06-01,Telangana,Hyderabad,Bowenpally,600,1200,1500,20
+2015-07-01,Telangana,Hyderabad,Bowenpally,800,1350,1650,20
+2015-08-01,Telangana,Hyderabad,Bowenpally,1500,2700,3250,24
+2015-09-01,Telangana,Hyderabad,Bowenpally,2000,3000,3800,25
+2015-10-01,Telangana,Hyderabad,Bowenpally,1000,2100,2500,28
+2015-11-01,Telangana,Hyderabad,Bowenpally,800,1600,2000,29
+2015-12-01,Telangana,Hyderabad,Bowenpally,500,1400,1800,29
+2016-01-01,Telangana,Hyderabad,Bowenpally,600,1100,1400,30
+2016-02-01,Telangana,Hyderabad,Bowenpally,400,800,1000,27
+2016-03-01,Telangana,Hyderabad,Bowenpally,400,800,1000,30
+2016-04-01,Telangana,Hyderabad,Bowenpally,400,800,1000,21
+2016-05-01,Telangana,Hyderabad,Bowenpally,400,600,800,27
+2016-06-01,Telangana,Hyderabad,Bowenpally,400,800,1000,28
+2016-07-01,Telangana,Hyderabad,Bowenpally,450,800,1000,28
+2016-08-01,Telangana,Hyderabad,Bowenpally,400,600,800,26
+2016-09-01,Telangana,Hyderabad,Bowenpally,300,575,700,24
+2016-10-01,Telangana,Hyderabad,Bowenpally,300,600,800,28
+2016-11-01,Telangana,Hyderabad,Bowenpally,400,600,700,28
+2016-12-01,Telangana,Hyderabad,Bowenpally,400,800,1000,26
+2017-01-01,Telangana,Hyderabad,Bowenpally,400,800,1000,20
+2017-02-01,Telangana,Hyderabad,Bowenpally,300,700,900,17
+2017-03-01,Telangana,Hyderabad,Bowenpally,400,600,800,25
+2017-04-01,Telangana,Hyderabad,Bowenpally,350,600,800,26
+2017-05-01,Telangana,Hyderabad,Bowenpally,400,600,800,21
+2017-06-01,Telangana,Hyderabad,Bowenpally,400,800,1000,21
+2017-07-01,Telangana,Hyderabad,Bowenpally,400,800,1000,15
+2017-08-01,Telangana,Hyderabad,Bowenpally,1000,1900,2150,16
+2017-09-01,Telangana,Hyderabad,Bowenpally,650,1350,1600,16
+2017-10-01,Telangana,Hyderabad,Bowenpally,600,1600,2000,17
+2017-11-01,Telangana,Hyderabad,Bowenpally,1200,2500,3000,19
+2017-12-01,Telangana,Hyderabad,Bowenpally,1500,3000,3500,21
+2018-01-01,Telangana,Hyderabad,Bowenpally,1500,2800,3500,25
+2018-02-01,Telangana,Hyderabad,Bowenpally,1000,1800,2000,16
+2018-03-01,Telangana,Hyderabad,Bowenpally,500,1000,1200,21
+2018-04-01,Telangana,Hyderabad,Bowenpally,400,750,900,24
+2018-05-01,Telangana,Hyderabad,Bowenpally,400,600,800,24
+2018-06-01,Telangana,Hyderabad,Bowenpally,500,1000,1200,9
+2018-07-01,Telangana,Hyderabad,Bowenpally,500,1200,1500,13
+2018-08-01,Telangana,Hyderabad,Bowenpally,500,1100,1400,22
+2018-09-01,Telangana,Hyderabad,Bowenpally,500,1000,1200,15
+2018-10-01,Telangana,Hyderabad,Bowenpally,400,1000,1250,16
+2018-12-01,Telangana,Hyderabad,Bowenpally,400,800,1000,7
+2019-01-01,Telangana,Hyderabad,Bowenpally,400,800,1000,14
+2019-02-01,Telangana,Hyderabad,Bowenpally,300,600,700,17
+2019-03-01,Telangana,Hyderabad,Bowenpally,300,700,800,11
+2019-04-01,Telangana,Hyderabad,Bowenpally,400,750,850,6
+2019-05-01,Telangana,Hyderabad,Bowenpally,500,1000,1300,5
+2019-06-01,Telangana,Hyderabad,Bowenpally,600,1400,1800,11
+2019-07-01,Telangana,Hyderabad,Bowenpally,900,1300,1600,24
+2019-08-01,Telangana,Hyderabad,Bowenpally,1000,1700,2000,3
+2019-09-01,Telangana,Hyderabad,Bowenpally,1850,2300,2650,2
+2019-10-01,Telangana,Hyderabad,Bowenpally,1000,2300,2750,21
+2019-11-01,Telangana,Hyderabad,Bowenpally,1000,2800,3500,18
+2020-01-01,Telangana,Hyderabad,Bowenpally,1100,3500,4350,21
+2020-02-01,Telangana,Hyderabad,Bowenpally,1000,2200,2500,6
+2020-03-01,Telangana,Hyderabad,Bowenpally,1000,1700,2000,12
+2020-04-01,Telangana,Hyderabad,Bowenpally,600,1200,1500,26
+2020-05-01,Telangana,Hyderabad,Bowenpally,300,600,800,30
+2020-06-01,Telangana,Hyderabad,Bowenpally,400,800,1000,18
+2020-07-01,Telangana,Hyderabad,Bowenpally,300,800,1000,23
+2020-08-01,Telangana,Hyderabad,Bowenpally,300,800,1000,21
+2020-09-01,Telangana,Hyderabad,Bowenpally,600,2000,2400,15
+2020-10-01,Telangana,Hyderabad,Bowenpally,600,2500,3450,15
+2020-11-01,Telangana,Hyderabad,Bowenpally,1000,2600,3100,24
+2020-12-01,Telangana,Hyderabad,Bowenpally,1000,2500,3000,29
+2021-01-01,Telangana,Hyderabad,Bowenpally,1000,2500,3000,28
+2021-02-01,Telangana,Hyderabad,Bowenpally,1250,2800,3500,11
+2021-03-01,Telangana,Hyderabad,Bowenpally,800,1300,1500,28
+2021-04-01,Telangana,Hyderabad,Bowenpally,500,800,1000,24
+2021-05-01,Telangana,Hyderabad,Bowenpally,600,1000,1200,28
+2021-06-01,Telangana,Hyderabad,Bowenpally,800,1600,2000,29
+2021-07-01,Telangana,Hyderabad,Bowenpally,1000,1800,2000,29
+2021-08-01,Telangana,Hyderabad,Bowenpally,1000,1800,2000,29
+2021-09-01,Telangana,Hyderabad,Bowenpally,800,1500,1800,29
+2021-10-01,Telangana,Hyderabad,Bowenpally,1000,2000,2500,30
+2021-11-01,Telangana,Hyderabad,Bowenpally,1000,2000,2500,27
+2021-12-01,Telangana,Hyderabad,Bowenpally,800,1800,2000,30
+2022-01-01,Telangana,Hyderabad,Bowenpally,1000,1800,2000,17
+2022-02-01,Telangana,Hyderabad,Bowenpally,1000,2150,2500,19
+2022-03-01,Telangana,Hyderabad,Bowenpally,600,1200,1500,24
+2022-04-01,Telangana,Hyderabad,Bowenpally,500,800,1200,20
+2022-05-01,Telangana,Hyderabad,Bowenpally,500,800,1100,22
+2022-06-01,Telangana,Hyderabad,Bowenpally,500,1100,1450,9
+2022-07-01,Telangana,Hyderabad,Bowenpally,600,1300,1800,14
+2022-08-01,Telangana,Hyderabad,Bowenpally,650,1250,1600,22
+2022-09-01,Telangana,Hyderabad,Bowenpally,600,1200,1500,18
+2022-10-01,Telangana,Hyderabad,Bowenpally,600,1500,2200,23
+2022-11-01,Telangana,Hyderabad,Bowenpally,600,1800,2200,24
+2022-12-01,Telangana,Hyderabad,Bowenpally,600,1400,1800,20
+2023-01-01,Telangana,Hyderabad,Bowenpally,600,1600,2000,22
+2023-02-01,Telangana,Hyderabad,Bowenpally,400,1000,1300,20
+2023-03-01,Telangana,Hyderabad,Bowenpally,500,1000,1200,25
+2023-04-01,Telangana,Hyderabad,Bowenpally,400,800,1000,23
+2023-05-01,Telangana,Hyderabad,Bowenpally,400,800,1000,20
+2023-06-01,Telangana,Hyderabad,Bowenpally,400,1012.5,1200,25
+2023-07-01,Telangana,Hyderabad,Bowenpally,600,1375,1800,21
+2023-08-01,Telangana,Hyderabad,Bowenpally,600,1650,2100,23
+2023-09-01,Telangana,Hyderabad,Bowenpally,800,1800,2200,23
+2023-10-01,Telangana,Hyderabad,Bowenpally,1000,2100,2500,24
+2023-11-01,Telangana,Hyderabad,Bowenpally,1500,3000,4000,20
+2023-12-01,Telangana,Hyderabad,Bowenpally,1000,2250,2750,19
+2024-01-01,Telangana,Hyderabad,Bowenpally,550,1500,1900,18
+2024-02-01,Telangana,Hyderabad,Bowenpally,500,1200,1500,19
+2024-03-01,Telangana,Hyderabad,Bowenpally,600,1500,1800,18
+2024-04-01,Telangana,Hyderabad,Bowenpally,600,1300,1600,25
+2024-05-01,Telangana,Hyderabad,Bowenpally,800,1600,2000,17
+2024-06-01,Telangana,Hyderabad,Bowenpally,1000,2800,3500,21
+2024-07-01,Telangana,Hyderabad,Bowenpally,1000,2800,3500,19
+2024-08-01,Telangana,Hyderabad,Bowenpally,1000,3000,4000,18
+2024-09-01,Telangana,Hyderabad,Bowenpally,1500,4000,5000,20
+2024-10-01,Telangana,Hyderabad,Bowenpally,1000,2500,3000,20
+2024-11-01,Telangana,Hyderabad,Bowenpally,1000,3000,3500,18
+2024-12-01,Telangana,Hyderabad,Bowenpally,1000,3000,4000,25
+2025-01-01,Telangana,Hyderabad,Bowenpally,1000,2400,3000,19
+2025-02-01,Telangana,Hyderabad,Bowenpally,1000,2500,3000,15
+2025-03-01,Telangana,Hyderabad,Bowenpally,800,2000,2450,24
+2025-04-01,Telangana,Hyderabad,Bowenpally,550,1200,1400,24
+2025-05-01,Telangana,Hyderabad,Bowenpally,500,1000,1300,22
+2025-06-01,Telangana,Hyderabad,Bowenpally,500,1300,1700,2
+2025-08-01,Telangana,Hyderabad,Bowenpally,600,1500,2000,15
+2025-09-01,Telangana,Hyderabad,Bowenpally,500,1400,1800,20
+2025-10-01,Telangana,Hyderabad,Bowenpally,500,1300,1600,25
