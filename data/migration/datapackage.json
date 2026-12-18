@@ -1,0 +1,208 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "migration",
+  "title": "Migration between states",
+  "description": "How many people each Indian state or union territory counted in Census 2001 had last lived in another, by their reason for moving. Uttar Pradesh and Bihar sent the most, and Maharashtra and Delhi took in the most.",
+  "licenses": [
+    {
+      "name": "GODL-India"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Office of the Registrar General and Census Commissioner, India, Census 2001 Table D-3, via data.gov.in",
+      "path": "https://api.data.gov.in/lists?filters[title]=Migrants%20By%20Place%20of%20Last%20Residence,%20Duration%20of%20Residence%20and%20Reason%20for%20Migration,%202001"
+    }
+  ],
+  "resources": [
+    {
+      "name": "migration",
+      "path": "migration.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string",
+            "description": "The state or union territory people were counted in, by its 2001 name.",
+            "constraints": {
+              "enum": [
+                "Jammu & Kashmir",
+                "Himachal Pradesh",
+                "Punjab",
+                "Chandigarh",
+                "Uttaranchal",
+                "Haryana",
+                "Delhi",
+                "Rajasthan",
+                "Uttar Pradesh",
+                "Bihar",
+                "Sikkim",
+                "Arunachal Pradesh",
+                "Nagaland",
+                "Manipur",
+                "Mizoram",
+                "Tripura",
+                "Meghalaya",
+                "Assam",
+                "West Bengal",
+                "Jharkhand",
+                "Orissa",
+                "Chhattisgarh",
+                "Madhya Pradesh",
+                "Gujarat",
+                "Daman & Diu",
+                "Dadra & Nagar Haveli",
+                "Maharashtra",
+                "Andhra Pradesh",
+                "Karnataka",
+                "Goa",
+                "Lakshadweep",
+                "Kerala",
+                "Tamil Nadu",
+                "Pondicherry",
+                "Andaman & Nicobar Islands"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "from",
+            "type": "string",
+            "description": "The state or union territory they last lived in, by its 2001 name.",
+            "constraints": {
+              "enum": [
+                "Jammu & Kashmir",
+                "Himachal Pradesh",
+                "Punjab",
+                "Chandigarh",
+                "Uttaranchal",
+                "Haryana",
+                "Delhi",
+                "Rajasthan",
+                "Uttar Pradesh",
+                "Bihar",
+                "Sikkim",
+                "Arunachal Pradesh",
+                "Nagaland",
+                "Manipur",
+                "Mizoram",
+                "Tripura",
+                "Meghalaya",
+                "Assam",
+                "West Bengal",
+                "Jharkhand",
+                "Orissa",
+                "Chhattisgarh",
+                "Madhya Pradesh",
+                "Gujarat",
+                "Daman & Diu",
+                "Dadra & Nagar Haveli",
+                "Maharashtra",
+                "Andhra Pradesh",
+                "Karnataka",
+                "Goa",
+                "Lakshadweep",
+                "Kerala",
+                "Tamil Nadu",
+                "Pondicherry",
+                "Andaman & Nicobar Islands"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "migrants",
+            "type": "integer",
+            "description": "How many people counted in the state had last lived in the other, however long ago they moved.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount"
+            }
+          },
+          {
+            "name": "work",
+            "type": "integer",
+            "description": "Those of them who moved for work or employment.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount"
+            }
+          },
+          {
+            "name": "business",
+            "type": "integer",
+            "description": "Those who moved for business.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount"
+            }
+          },
+          {
+            "name": "education",
+            "type": "integer",
+            "description": "Those who moved for education.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount"
+            }
+          },
+          {
+            "name": "marriage",
+            "type": "integer",
+            "description": "Those who moved on marriage.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount"
+            }
+          },
+          {
+            "name": "birth",
+            "type": "integer",
+            "description": "Those who moved after birth, born away from their mother's home.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount"
+            }
+          },
+          {
+            "name": "household",
+            "type": "integer",
+            "description": "Those who moved with their household.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount"
+            }
+          },
+          {
+            "name": "other",
+            "type": "integer",
+            "description": "Those who moved for any other reason.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount"
+            }
+          }
+        ],
+        "primaryKey": [
+          "state",
+          "from"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}

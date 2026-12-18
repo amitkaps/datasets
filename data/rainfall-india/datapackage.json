@@ -1,0 +1,80 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "rainfall-india",
+  "title": "India's rainfall by month",
+  "description": "India's rainfall each month from 1901 to 2015, averaged over the country's area, with IMD's season for each month. The monsoon, June to September, brings about three quarters of the year's rain.",
+  "licenses": [
+    {
+      "name": "GODL-India"
+    }
+  ],
+  "sources": [
+    {
+      "title": "India Meteorological Department, Ministry of Earth Sciences, via data.gov.in, All India area weighted monthly, seasonal and annual rainfall from 1901-2015",
+      "path": "https://api.data.gov.in/resource/722e2530-dcb1-4104-bd8f-5a0b22e68999"
+    }
+  ],
+  "resources": [
+    {
+      "name": "rainfall-india",
+      "path": "rainfall-india.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "date",
+            "description": "The month, written as its first day.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "month"
+              ]
+            }
+          },
+          {
+            "name": "season",
+            "type": "string",
+            "description": "IMD's season: winter is January and February, pre-monsoon March to May, monsoon June to September and post-monsoon October to December.",
+            "constraints": {
+              "enum": [
+                "winter",
+                "pre-monsoon",
+                "monsoon",
+                "post-monsoon"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "ordinal"
+            }
+          },
+          {
+            "name": "rain",
+            "type": "number",
+            "description": "The month's rainfall, averaged over India's area, in millimetres.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "mm"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "month"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}

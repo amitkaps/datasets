@@ -134,6 +134,30 @@ The day of Diwali in India each year, a small table that marks the festival on [
 
 **Verdict:** host, with the columns `year`, `date` and `month`. Agreed.
 
+{#monsoon}
+
+### monsoon
+
+India's rainfall each month, as `rainfall-india`, for visframe's story that the monsoon brings most of the year's rain. It's a long monthly series with a season for each month, so it shows the same rain at the grain of a month, a season and a year, and the drought years stand out.
+
+- The source is IMD's [all-India area-weighted rainfall](https://api.data.gov.in/resource/722e2530-dcb1-4104-bd8f-5a0b22e68999) on data.gov.in, under the Government Open Data Licence, from 1901 to 2015. It needs a key, as [keys](design.md#keys) says.
+- Each year is a row with a column a month, so the script turns it long, a row a month. Its seasonal and annual totals are left out, since they're sums of the months, and the script checks they agree.
+- The subdivisions' table, 36 regions to 2017, is the next table of this family.
+
+**Verdict:** host as `rainfall-india`, with `month`, `season` and `rain`. Agreed.
+
+{#migration}
+
+### migration
+
+How many people each state counted in Census 2001 had last lived in another, for visframe's story of who leaves and who takes them in. It's a matrix of 35 places by 35, as 1,190 pairs, a relation between states, with the reasons for moving beside each count.
+
+- The source is the census's Table D-3 on data.gov.in, one resource a state, under the Government Open Data Licence. A whole table often comes back cut short, so the fetch asks only for the rows the build reads.
+- The census spells a few last residences otherwise, like `Chandigargh` and `Uttranchal`, so the script mends them to the states' own names, and stops on any it doesn't know.
+- The names are 2001's, like Orissa, Uttaranchal and Pondicherry. Census 2011's D-3 table isn't on data.gov.in yet, so the later census waits for its source.
+
+**Verdict:** host as `migration`, a row a pair of states with the reasons. Agreed.
+
 {#own-other}
 
 ### Others found
