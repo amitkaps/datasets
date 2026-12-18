@@ -108,7 +108,7 @@ export function build(out: string): void {
     }
     table.push([state, from, migrants, ...reasons]);
   }
-  const order = (name: Value): number => NAMES.indexOf(String(name));
+  const order = (name: Value | undefined): number => NAMES.indexOf(String(name));
   table.sort((a, b) => order(a[0]) - order(b[0]) || order(a[1]) - order(b[1]));
   writeCsv(join(out, "migration.csv"), HEADER, table);
 }
