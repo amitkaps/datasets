@@ -156,7 +156,7 @@ How many people each state counted in Census 2001 had last lived in another, for
 - The census spells a few last residences otherwise, like `Chandigargh` and `Uttranchal`, so the script mends them to the states' own names, and stops on any it doesn't know.
 - The names are 2001's, like Orissa, Uttaranchal and Pondicherry. Census 2011's D-3 table isn't on data.gov.in yet, so the later census waits for its source.
 
-**Verdict:** host as `migration`, a row a pair of states with the reasons. Agreed.
+**Verdict:** host as `migration`, a row a pair of states, its `destination` and `origin`, with the reasons. The names aren't `from` and `to`, which read as words of a design. Agreed.
 
 {#own-other}
 
