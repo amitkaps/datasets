@@ -113,9 +113,10 @@ The new source is data.gov.in's [Variety-wise Daily Market Prices Data of Commod
 
 - It holds no arrival quantity, which NHRDF's tables had. So the old scatter of price against quantity is lost, unless NHRDF's quantities join later as a second table.
 - It changes every day, so a build is pinned by the range of dates it asked for, and the rows it got are kept with their sum.
-- Twenty years of daily rows run to millions, too many to commit. The fetched rows stay in a local cache, and what's committed is built from them.
+- Twenty years of daily rows run to 3.4 million, too many to commit. So 13 large markets are kept, and their 81,014 daily rows are committed gzipped, at 540 KB, since CI rebuilds only from what the repository holds.
 - The API needs a key, read from the environment, as [keys](design.md#keys) says.
 - Dates come as `23/01/2026`, and grades include `FAQ` and `Non-FAQ`, hazards the script states.
+- Prices come as rupees a quintal, some with a half. A low or high of 0 means not reported. The records stop on 5 November 2025, though the resource is updated daily.
 
 NHRDF has rebuilt [its database](https://nhrdf.org/DatabaseReports.php), and its terms of reuse aren't stated, so it isn't the source. The old scripts in `onion` and `onions-dataset` aren't carried over.
 
