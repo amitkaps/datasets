@@ -57,7 +57,7 @@ const REASONS: [string, string][] = [
   ["others", "other"],
 ];
 
-const HEADER = ["state", "from", "migrants", ...REASONS.map(([, name]) => name)];
+const HEADER = ["destination", "origin", "migrants", ...REASONS.map(([, name]) => name)];
 
 const NAMES = STATES.map(([name]) => name);
 
