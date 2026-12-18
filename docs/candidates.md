@@ -119,7 +119,19 @@ The new source is data.gov.in's [Variety-wise Daily Market Prices Data of Commod
 
 NHRDF has rebuilt [its database](https://nhrdf.org/DatabaseReports.php), and its terms of reuse aren't stated, so it isn't the source. The old scripts in `onion` and `onions-dataset` aren't carried over.
 
-**Proposed verdict:** host as a family, from data.gov.in. A monthly table by market leads, with each market's state and district, and a daily table for one recent year is the large one. The production and export tables are reviewed with their own sources.
+**Verdict:** host as a family, from data.gov.in. A monthly table by market leads, with each market's state and district, and a daily table for one recent year is the large one. The production and export tables are reviewed with their own sources. Agreed, with [diwali](#diwali) beside it.
+
+{#diwali}
+
+### diwali
+
+The day of Diwali in India each year, a small table that marks the festival on [onion](#onion)'s prices. Visframe's landing page tells that story, that onions cost most at Diwali. It's a time series of one date a year, tiny, with a month that's October or November.
+
+- The source is the `DIWALI_INDIA_DATES` table of the [holidays](https://github.com/vacanza/holidays) library, under MIT. The library cites timeanddate.com for each date.
+- The table is Python, so it's [extracted with Python](design.md#python-extract) into a plain CSV, and that's committed.
+- It runs from 2001 to 2035, so the later years are dates almanacs give ahead.
+
+**Verdict:** host, with the columns `year`, `date` and `month`. Agreed.
 
 {#own-other}
 

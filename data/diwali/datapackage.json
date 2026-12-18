@@ -1,0 +1,74 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "diwali",
+  "title": "Diwali",
+  "description": "The day of Diwali in India each year from 2001 to 2035, to mark the festival on a series such as onion prices.",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "sources": [
+    {
+      "title": "holidays 0.111, Vacanza Team, MIT licence, citing timeanddate.com",
+      "path": "https://pypi.org/project/holidays/0.111/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "diwali",
+      "path": "diwali.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "The calendar year.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "year"
+              ]
+            }
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "The day of Diwali in India, as timeanddate.com gives it. Years still to come are the dates almanacs give ahead.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant"
+            }
+          },
+          {
+            "name": "month",
+            "type": "string",
+            "description": "The month Diwali falls in.",
+            "categories": [
+              "October",
+              "November"
+            ],
+            "categoriesOrdered": true,
+            "semantics": {
+              "family": "categorical",
+              "meaning": "ordinal"
+            }
+          }
+        ],
+        "primaryKey": [
+          "year"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}
