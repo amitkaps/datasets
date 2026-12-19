@@ -27,7 +27,7 @@
     "build": "vp pack",
     "check": "vp check --continue-on-error && pnpm prose check && pnpm craftz check",
     "test": "vp test --run",
-    "verify": "vp run --log grouped all",
+    "verify": "vp run --no-bail --log grouped all",
     "site": "prose build",
     "ship": "craftz deploy .prose",
     "data": "node pipeline/make.ts",
@@ -41,13 +41,13 @@
     "prepack": "pnpm run build"
   },
   "devDependencies": {
-    "@amitkaps/craftz": "0.42.0",
+    "@amitkaps/craftz": "0.43.0",
     "@amitkaps/prose": "0.16.0",
     "@types/node": "26.6.12",
     "htmlparser2": "^12.0.0",
     "publint": "0.3.25",
-    "read-excel-file": "^9.3.28",
-    "vite-plus": "1.10.0",
+    "read-excel-file": "^9.3.29",
+    "vite-plus": "1.11.0",
     "yaml": "^2.9.1"
   },
   "devEngines": {
