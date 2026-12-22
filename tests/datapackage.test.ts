@@ -65,6 +65,18 @@ test("maps an ordinal's ORDER to its ordered categories", () => {
   ]);
 });
 
+test("types a list by its items, with the bar that joins them", () => {
+  expect(fieldsOf("  FIELD g is textual sentence DATATYPE list ITEMS string\n")).toEqual([
+    {
+      name: "g",
+      type: "list",
+      delimiter: "|",
+      itemType: "string",
+      semantics: { family: "textual", meaning: "sentence" },
+    },
+  ]);
+});
+
 test("refuses a family no Data Package type stands for", () => {
   expect(() => fieldsOf("  FIELD d is mystery thing\n")).toThrow("no Data Package type");
 });

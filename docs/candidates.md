@@ -158,6 +158,21 @@ How many people each state counted in Census 2001 had last lived in another, for
 
 **Verdict:** host as `migration`, a row a pair of states, its `destination` and `origin`, with the reasons. The names aren't `from` and `to`, which read as words of a design. Agreed.
 
+{#best-picture}
+
+### best-picture
+
+Every film that won the Academy Award for Best Picture, with its ceremony's year, its length and its genres. It fills overlapping sets, a list in one column, which no other dataset here has. So it draws a count by genre, a dot grid of the combinations and a bubble set.
+
+- The source is Wikidata, under CC0. IMDb's files allow only non-commercial use, and other film tables copy them, so they're out.
+- It's complete, 98 ceremonies with a winner each, and the build checks that.
+- Wikidata's genres are fine, 75 for 98 films, so the script folds them into 12 broad ones by [a stated table](../data/best-picture/genres.ts). Most labels that name a form or a subject, like a silent film, fold into nothing.
+- Editors tag films unevenly, and The Godfather has 11 genres where Hamlet has one. So a genre's count says how Wikidata tags the winners, not what the Academy likes.
+- The year is the ceremony's, since a film's release has a date in each country.
+- Its Indian counterpart is the National Film Award for Best Feature Film, by the language of each film. It isn't reviewed yet.
+
+**Verdict:** host as `best-picture`, with `film`, `year`, `length` and `genres`. Agreed.
+
 {#own-other}
 
 ### Others found
