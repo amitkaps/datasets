@@ -1,0 +1,507 @@
+city,state,people,language,share,languages
+Greater Mumbai,Maharashtra,12442373,Marathi,35.4,Marathi|Hindi|Urdu|Gujarati
+Delhi,Delhi,11034555,Hindi,81.8,Hindi|Punjabi|Urdu
+Bangalore,Karnataka,8495492,Kannada,42.1,Kannada|Tamil|Telugu|Urdu|Hindi
+Hyderabad,Andhra Pradesh,6993262,Telugu,58.5,Telugu|Urdu|Hindi
+Ahmadabad,Gujarat,5633927,Gujarati,68.5,Gujarati|Hindi
+Chennai,Tamil Nadu,4646732,Tamil,78.3,Tamil|Telugu
+Surat,Gujarat,4501610,Gujarati,54.7,Gujarati|Hindi|Marathi
+Kolkata,West Bengal,4496694,Bengali,61.5,Bengali|Hindi|Urdu
+Pune,Maharashtra,3124458,Marathi,67.9,Marathi|Hindi
+Jaipur,Rajasthan,3046163,Hindi,88.9,Hindi|Urdu
+Lucknow,Uttar Pradesh,2817105,Hindi,88.2,Hindi|Urdu
+Kanpur,Uttar Pradesh,2768057,Hindi,89.3,Hindi|Urdu
+Nagpur,Maharashtra,2405665,Marathi,60.6,Marathi|Hindi|Urdu
+Indore,Madhya Pradesh,1994397,Hindi,84.5,Hindi|Marathi
+Thane,Maharashtra,1841488,Marathi,48.5,Marathi|Hindi|Urdu
+Bhopal,Madhya Pradesh,1798218,Hindi,82.2,Hindi|Urdu
+Vadodara,Gujarat,1752371,Gujarati,71.4,Gujarati|Hindi|Marathi
+Visakhapatnam,Andhra Pradesh,1728128,Telugu,92.1,Telugu
+Pimpri Chinchwad,Maharashtra,1727692,Marathi,70.3,Marathi|Hindi
+Patna,Bihar,1684297,Hindi,87.6,Hindi|Urdu
+Ghaziabad,Uttar Pradesh,1648643,Hindi,95.2,Hindi
+Ludhiana,Punjab,1618879,Punjabi,67,Punjabi|Hindi
+Agra,Uttar Pradesh,1585704,Hindi,97.2,Hindi
+Nashik,Maharashtra,1486053,Marathi,76.7,Marathi|Hindi
+Faridabad,Haryana,1414050,Hindi,92.1,Hindi
+Rajkot,Gujarat,1323363,Gujarati,94.6,Gujarati
+Meerut,Uttar Pradesh,1305429,Hindi,84,Hindi|Urdu
+Kalyan-Dombivli,Maharashtra,1247327,Marathi,59.5,Marathi|Hindi|Gujarati
+Vasai-Virar City,Maharashtra,1222390,Marathi,46.5,Marathi|Hindi|Gujarati
+Srinagar,Jammu & Kashmir,1206419,Kashmiri,95.1,Kashmiri
+Varanasi,Uttar Pradesh,1198491,Hindi,88.9,Hindi|Urdu
+Aurangabad,Maharashtra,1175116,Marathi,59.1,Marathi|Urdu|Hindi
+Allahabad,Uttar Pradesh,1168385,Hindi,90.9,Hindi|Urdu
+Dhanbad,Jharkhand,1162472,Hindi,73.9,Hindi|Urdu|Bengali
+Amritsar,Punjab,1159227,Punjabi,91.1,Punjabi|Hindi
+Vijayawada,Andhra Pradesh,1143232,Telugu,89.4,Telugu|Urdu
+Navi Mumbai,Maharashtra,1120547,Marathi,51,Marathi|Hindi
+Jabalpur,Madhya Pradesh,1081677,Hindi,89.4,Hindi
+Haora,West Bengal,1077075,Bengali,59.5,Bengali|Hindi|Urdu
+Ranchi,Jharkhand,1073427,Hindi,74.4,Hindi|Urdu
+Jodhpur,Rajasthan,1056191,Hindi,94.9,Hindi
+Gwalior,Madhya Pradesh,1054420,Hindi,96.1,Hindi
+Coimbatore,Tamil Nadu,1050721,Tamil,67.6,Tamil|Telugu|Malayalam
+Raipur,Chhattisgarh,1027264,Hindi,78.8,Hindi|Odia
+Madurai,Tamil Nadu,1017865,Tamil,89,Tamil|Gujarati
+Kota,Rajasthan,1001694,Hindi,91.2,Hindi
+Chandigarh,Chandigarh,970602,Hindi,73.4,Hindi|Punjabi
+Guwahati,Assam,962334,Assamese,57.8,Assamese|Bengali|Hindi
+Solapur,Maharashtra,951558,Marathi,42.3,Marathi|Telugu|Hindi|Kannada|Urdu
+Hubli-Dharwad,Karnataka,943788,Kannada,55.8,Kannada|Urdu
+Mysore,Karnataka,920550,Kannada,60.5,Kannada|Urdu
+Bareilly,Uttar Pradesh,904797,Hindi,89.3,Hindi|Urdu
+Moradabad,Uttar Pradesh,887871,Hindi,81.2,Hindi|Urdu
+Gurgaon,Haryana,886519,Hindi,87.3,Hindi
+Bhubaneswar,Odisha,885363,Odia,88.1,Odia
+Aligarh,Uttar Pradesh,874408,Hindi,82.4,Hindi|Urdu
+Jalandhar,Punjab,868929,Punjabi,81.5,Punjabi|Hindi
+Tiruchirappalli,Tamil Nadu,847387,Tamil,91.7,Tamil
+Salem,Tamil Nadu,829267,Tamil,73.8,Tamil|Telugu|Kannada|Urdu
+Mira-Bhayandar,Maharashtra,809378,Hindi,39,Hindi|Marathi|Gujarati|Urdu
+Thiruvananthapuram,Kerala,788271,Malayalam,94.9,Malayalam
+Bhiwandi Nizampur,Maharashtra,709665,Urdu,50.5,Urdu|Hindi|Marathi|Telugu
+Saharanpur,Uttar Pradesh,705478,Hindi,71.4,Hindi|Urdu
+Warangal,Andhra Pradesh,704570,Telugu,82.5,Telugu|Urdu
+Jamshedpur,Jharkhand,677350,Hindi,50.7,Hindi|Bengali|Odia|Urdu
+Gorakhpur,Uttar Pradesh,673446,Hindi,88.8,Hindi|Urdu
+Guntur,Andhra Pradesh,670073,Telugu,81.5,Telugu|Urdu
+Amravati,Maharashtra,647057,Marathi,60.3,Marathi|Urdu|Hindi
+Bikaner,Rajasthan,644406,Hindi,95.3,Hindi
+Noida,Uttar Pradesh,637272,Hindi,89.5,Hindi
+Kochi,Kerala,633553,Malayalam,90,Malayalam
+Bhilai Nagar,Chhattisgarh,627734,Hindi,76,Hindi|Telugu
+Cuttack,Odisha,610189,Odia,81,Odia|Urdu
+Bhavnagar,Gujarat,605882,Gujarati,95.4,Gujarati
+Firozabad,Uttar Pradesh,604214,Hindi,90.9,Hindi|Urdu
+Jamnagar,Gujarat,600943,Gujarati,85.7,Gujarati|Sindhi
+Jammu,Jammu & Kashmir,576198,Dogri,56.8,Dogri|Hindi|Kashmiri|Punjabi
+Dehradun,Uttarakhand,574840,Hindi,87,Hindi|Punjabi
+Durgapur,West Bengal,566517,Bengali,73,Bengali|Hindi
+Asansol,West Bengal,563917,Bengali,43.1,Bengali|Hindi|Urdu
+Kozhikode,Kerala,550440,Malayalam,97.6,Malayalam
+Nanded Waghala,Maharashtra,550439,Marathi,55.5,Marathi|Urdu|Hindi
+Kolhapur,Maharashtra,549236,Marathi,83.7,Marathi|Hindi
+Nellore,Andhra Pradesh,547621,Telugu,79.3,Telugu|Urdu
+Gulbarga,Karnataka,543147,Kannada,55,Kannada|Urdu
+Ajmer,Rajasthan,542321,Hindi,90.5,Hindi|Sindhi
+Loni,Uttar Pradesh,516082,Hindi,97.2,Hindi
+Ujjain,Madhya Pradesh,515215,Hindi,88,Hindi|Urdu
+Siliguri,West Bengal,513264,Bengali,61.8,Bengali|Hindi
+Ulhasnagar,Maharashtra,506098,Marathi,32.3,Marathi|Sindhi|Hindi
+Jhansi,Uttar Pradesh,505693,Hindi,97.8,Hindi
+Sangli Miraj Kupwad,Maharashtra,502793,Marathi,73.2,Marathi|Hindi|Urdu
+Mangalore,Karnataka,499487,Tulu,39.2,Tulu|Konkani|Kannada|Malayalam
+Belgaum,Karnataka,490045,Kannada,37.3,Kannada|Marathi|Urdu
+Malegaon,Maharashtra,481228,Urdu,78.2,Urdu|Marathi
+Gaya,Bihar,474093,Hindi,83.2,Hindi|Urdu
+Tirunelveli,Tamil Nadu,473637,Tamil,97.3,Tamil
+Ambattur,Tamil Nadu,466205,Tamil,81.3,Tamil|Telugu
+Jalgaon,Maharashtra,460228,Marathi,69,Marathi|Hindi|Urdu
+Kurnool,Andhra Pradesh,457633,Telugu,67.9,Telugu|Urdu
+Udaipur,Rajasthan,451100,Hindi,90.1,Hindi
+Maheshtala,West Bengal,448317,Bengali,86.3,Bengali|Hindi
+Patiala,Punjab,446246,Punjabi,78.5,Punjabi|Hindi
+Tiruppur,Tamil Nadu,444352,Tamil,83.6,Tamil|Telugu
+Davanagere,Karnataka,434971,Kannada,66.4,Kannada|Urdu
+Akola,Maharashtra,425817,Marathi,51.4,Marathi|Urdu|Hindi
+Rajpur Sonarpur,West Bengal,424368,Bengali,95,Bengali
+Bokaro Steel City,Jharkhand,414820,Hindi,74,Hindi|Urdu|Bengali|Santali
+Bellary,Karnataka,410445,Kannada,42.1,Kannada|Telugu|Urdu
+South DumDum,West Bengal,403316,Bengali,81.8,Bengali|Hindi
+Rajarhat Gopalpur,West Bengal,402844,Bengali,82.5,Bengali|Hindi
+Bhagalpur,Bihar,400146,Hindi,75.4,Hindi|Urdu
+Agartala,Tripura,400004,Bengali,91.8,Bengali
+Muzaffarnagar,Uttar Pradesh,392768,Hindi,76,Hindi|Urdu
+Bhatpara,West Bengal,386019,Bengali,45.5,Bengali|Hindi|Urdu
+Kakinada,Andhra Pradesh,384182,Telugu,95,Telugu
+Latur,Maharashtra,382940,Marathi,71.9,Marathi|Hindi|Urdu
+Panihati,West Bengal,377347,Bengali,89,Bengali|Hindi
+Rajahmundry,Andhra Pradesh,376333,Telugu,94.1,Telugu
+Dhule,Maharashtra,375559,Marathi,54,Marathi|Urdu|Hindi
+Rohtak,Haryana,374292,Hindi,90.8,Hindi|Punjabi
+Kollam,Kerala,367107,Malayalam,98.2,Malayalam
+Bilaspur,Chhattisgarh,365579,Hindi,84,Hindi
+Korba,Chhattisgarh,365253,Hindi,91,Hindi
+Bhilwara,Rajasthan,359483,Hindi,95.6,Hindi
+Brahmapur,Odisha,356598,Odia,84,Odia|Telugu
+Muzaffarpur,Bihar,354462,Hindi,82.7,Hindi|Urdu
+Ahmadnagar,Maharashtra,350859,Marathi,68,Marathi|Hindi|Urdu|Telugu
+Mathura,Uttar Pradesh,349909,Hindi,96.9,Hindi
+Avadi,Tamil Nadu,345996,Tamil,76.7,Tamil|Telugu
+Kadapa,Andhra Pradesh,344893,Telugu,67.4,Telugu|Urdu
+Kamarhati,West Bengal,330211,Bengali,62.8,Bengali|Urdu|Hindi
+Shahjahanpur,Uttar Pradesh,329736,Hindi,68.7,Hindi|Urdu
+Bijapur,Karnataka,327427,Kannada,51.4,Kannada|Urdu|Hindi|Marathi
+Rampur,Uttar Pradesh,325313,Urdu,61.5,Urdu|Hindi
+Shimoga,Karnataka,322650,Kannada,53.5,Kannada|Urdu|Tamil|Telugu
+Alwar,Rajasthan,322568,Hindi,95.8,Hindi
+Chandrapur,Maharashtra,320379,Marathi,67,Marathi|Hindi
+Raurkela,Odisha,320040,Odia,45.4,Odia|Hindi|Urdu
+Junagadh,Gujarat,319462,Gujarati,94,Gujarati
+Thrissur,Kerala,315957,Malayalam,97.8,Malayalam
+Barddhaman,West Bengal,314265,Bengali,87,Bengali|Hindi
+Kulti,West Bengal,313809,Bengali,41.2,Bengali|Hindi|Urdu
+Nizamabad,Andhra Pradesh,311152,Telugu,53.9,Telugu|Urdu
+Parbhani,Maharashtra,307170,Marathi,55,Marathi|Urdu|Hindi
+Hisar,Haryana,307024,Hindi,92.3,Hindi
+Tumkur,Karnataka,302143,Kannada,67.5,Kannada|Urdu
+Karnal,Haryana,302140,Hindi,86.5,Hindi|Punjabi
+Ozhukarai,Puducherry,300104,Tamil,92.8,Tamil
+Biharsharif,Bihar,297268,Hindi,68.7,Hindi|Urdu
+Darbhanga,Bihar,296039,Maithili,50.3,Maithili|Urdu|Hindi
+Panipat,Haryana,295970,Hindi,82.1,Hindi|Punjabi
+Tirupati,Andhra Pradesh,295323,Telugu,88,Telugu|Urdu
+Aizawl,Mizoram,293416,Lushai/Mizo,91.9,Lushai/Mizo
+Bally,West Bengal,293373,Bengali,45.1,Bengali|Hindi|Urdu
+Gandhinagar,Gujarat,292797,Gujarati,89.3,Gujarati|Hindi
+Karimnagar,Andhra Pradesh,289821,Telugu,76.9,Telugu|Urdu
+Dewas,Madhya Pradesh,289550,Hindi,88.3,Hindi|Urdu
+Sonipat,Haryana,289333,Hindi,96,Hindi
+Ichalkaranji,Maharashtra,287353,Marathi,70,Marathi|Hindi|Urdu
+Bathinda,Punjab,285788,Punjabi,75.3,Punjabi|Hindi
+Jalna,Maharashtra,285577,Marathi,53.3,Marathi|Hindi|Urdu
+Kirari Suleman Nagar,Delhi,283211,Hindi,93.9,Hindi
+Satna,Madhya Pradesh,282977,Hindi,92.6,Hindi
+Purnia,Bihar,282248,Hindi,66.5,Hindi|Urdu|Bengali|Maithili
+Maunath Bhanjan,Uttar Pradesh,278745,Urdu,55.7,Urdu|Hindi
+Barasat,West Bengal,278435,Bengali,97.6,Bengali
+Imphal,Manipur,277196,Manipuri,82.8,Manipuri
+Farrukhabad-cum-Fatehgarh,Uttar Pradesh,276581,Hindi,89.1,Hindi|Urdu
+Sagar,Madhya Pradesh,274556,Hindi,95.3,Hindi
+Durg,Chhattisgarh,268806,Hindi,85.6,Hindi
+Anantapur,Andhra Pradesh,267161,Telugu,76.8,Telugu|Urdu
+Ratlam,Madhya Pradesh,264914,Hindi,93,Hindi
+Hapur,Uttar Pradesh,262983,Hindi,80.6,Hindi|Urdu
+Arrah,Bihar,261430,Hindi,89.9,Hindi|Urdu
+New Delhi,Delhi,257803,Hindi,83.7,Hindi
+Etawah,Uttar Pradesh,256838,Hindi,90.6,Hindi|Urdu
+Ambarnath,Maharashtra,253475,Marathi,47.4,Marathi|Hindi|Telugu
+Bharatpur,Rajasthan,252838,Hindi,98.3,Hindi
+Begusarai,Bihar,252008,Hindi,92.3,Hindi|Urdu
+Tiruvottiyur,Tamil Nadu,249446,Tamil,83.3,Tamil|Telugu
+North DumDum,West Bengal,249142,Bengali,97.8,Bengali
+Gandhidham,Gujarat,247992,Gujarati,46.5,Gujarati|Hindi|Sindhi
+Baranagar,West Bengal,245213,Bengali,81.3,Bengali|Hindi
+Sikar,Rajasthan,244497,Hindi,84.7,Hindi|Urdu
+Puducherry,Puducherry,244377,Tamil,92.9,Tamil
+Ramagundam,Andhra Pradesh,242979,Telugu,87.3,Telugu|Urdu
+Alappuzha,Kerala,240991,Malayalam,97.7,Malayalam
+Katihar,Bihar,240838,Hindi,77.9,Hindi|Urdu
+Thoothukkudi,Tamil Nadu,237830,Tamil,98.8,Tamil
+Ganganagar,Rajasthan,237780,Hindi,61.6,Hindi|Punjabi
+Rewa,Madhya Pradesh,235654,Hindi,96.5,Hindi
+Uluberia,West Bengal,235345,Bengali,93.1,Bengali|Hindi
+Mirzapur-cum-Vindhyachal,Uttar Pradesh,234871,Hindi,98,Hindi
+Raichur,Karnataka,234073,Kannada,49.9,Kannada|Urdu|Telugu|Hindi
+Pallavaram,Tamil Nadu,233984,Tamil,85.4,Tamil|Telugu
+Hardwar,Uttarakhand,231338,Hindi,93,Hindi
+Pali,Rajasthan,230075,Hindi,98.8,Hindi
+Bulandshahr,Uttar Pradesh,230024,Hindi,85.2,Hindi|Urdu
+Vizianagaram,Andhra Pradesh,228720,Telugu,94.4,Telugu
+Nadiad,Gujarat,225071,Gujarati,89,Gujarati|Hindi
+Nagercoil,Tamil Nadu,224849,Tamil,96.8,Tamil
+Pankhedi,Madhya Pradesh,224594,Hindi,100,Hindi
+Karawal Nagar,Delhi,224281,Hindi,95.3,Hindi
+Mango,Jharkhand,223805,Hindi,37.6,Hindi|Urdu|Bengali
+Thanjavur,Tamil Nadu,222943,Tamil,93.5,Tamil
+Katni,Madhya Pradesh,221883,Hindi,89.2,Hindi|Sindhi
+Sambhal,Uttar Pradesh,220813,Urdu,70.8,Urdu|Hindi
+Singrauli,Madhya Pradesh,220257,Hindi,96.2,Hindi
+Eluru,Andhra Pradesh,218020,Telugu,92.1,Telugu|Urdu
+Secunderabad,Andhra Pradesh,217910,Telugu,61.1,Telugu|Hindi|Urdu|Tamil
+Naihati,West Bengal,217900,Bengali,70.7,Bengali|Hindi
+Yamunanagar,Haryana,217071,Hindi,83.4,Hindi|Punjabi
+Raurkela Industrial Township,Odisha,216410,Odia,66,Odia|Hindi
+Bidar,Karnataka,216020,Kannada,52.2,Kannada|Urdu|Marathi
+Bidhannagar,West Bengal,215514,Bengali,81.3,Bengali|Hindi
+Munger,Bihar,213303,Hindi,83.5,Hindi|Urdu
+Nandyal,Andhra Pradesh,211424,Telugu,66.9,Telugu|Urdu
+Panchkula,Haryana,211355,Hindi,87.1,Hindi|Punjabi
+Burhanpur,Madhya Pradesh,210886,Urdu,44.8,Urdu|Hindi|Marathi
+Morvi,Gujarat,210451,Gujarati,97.9,Gujarati
+Anand,Gujarat,209410,Gujarati,91.2,Gujarati|Hindi
+Ongole,Andhra Pradesh,208344,Telugu,90.1,Telugu|Urdu
+Kharagpur,West Bengal,207604,Bengali,57.1,Bengali|Hindi|Telugu|Odia
+Dindigul,Tamil Nadu,207327,Tamil,87,Tamil|Gujarati
+Hospet,Karnataka,206167,Kannada,53.1,Kannada|Urdu|Telugu
+Nangloi Jat,Delhi,205596,Hindi,92.5,Hindi
+English Bazar,West Bengal,205521,Bengali,93.7,Bengali|Hindi
+Deoghar,Jharkhand,203123,Hindi,94.2,Hindi
+Chapra,Bihar,202352,Hindi,89.6,Hindi|Urdu
+Haldwani-cum-Kathgodam,Uttarakhand,201461,Hindi,77.3,Hindi|Urdu
+Haldia,West Bengal,200827,Bengali,96.3,Bengali
+Khandwa,Madhya Pradesh,200738,Hindi,74.2,Hindi|Urdu
+Puri,Odisha,200564,Odia,83.8,Odia|Telugu
+Morena,Madhya Pradesh,200482,Hindi,99.7,Hindi
+Amroha,Uttar Pradesh,198471,Urdu,64.5,Urdu|Hindi
+Bhind,Madhya Pradesh,197585,Hindi,99.7,Hindi
+Bhalswa Jahangir Pur,Delhi,197148,Hindi,89.5,Hindi
+Hardoi,Uttar Pradesh,197029,Hindi,96.6,Hindi
+Khammam,Andhra Pradesh,196283,Telugu,80.5,Telugu|Urdu
+Madhyamgram,West Bengal,196127,Bengali,94.5,Bengali
+Bhiwani,Haryana,196057,Hindi,97.9,Hindi
+Navi Mumbai Panvel Raigarh,Maharashtra,195373,Marathi,59.4,Marathi|Hindi
+Berhampore,West Bengal,195223,Bengali,98,Bengali
+Ambala,Haryana,195153,Hindi,81.3,Hindi|Punjabi
+Fatehpur,Uttar Pradesh,193193,Hindi,88.6,Hindi|Urdu
+Rae Bareli,Uttar Pradesh,191316,Hindi,89,Hindi|Urdu
+Mahesana,Gujarat,190753,Gujarati,91.2,Gujarati|Hindi
+Orai,Uttar Pradesh,190575,Hindi,98.9,Hindi
+Mahbubnagar,Andhra Pradesh,190400,Telugu,62.8,Telugu|Urdu
+Khora,Uttar Pradesh,190005,Hindi,97.4,Hindi
+Sambalpur,Odisha,189366,Odia,69.8,Odia|Hindi
+Bhusawal,Maharashtra,187421,Marathi,58.2,Marathi|Hindi|Urdu
+Bahraich,Uttar Pradesh,186223,Hindi,70.1,Hindi|Urdu
+Vellore,Tamil Nadu,185803,Tamil,68.2,Tamil|Urdu|Telugu
+Adoni,Andhra Pradesh,184625,Telugu,60.5,Telugu|Urdu|Kannada
+Raiganj,West Bengal,183612,Bengali,89.4,Bengali|Hindi
+Sirsa,Haryana,182534,Hindi,67.2,Hindi|Punjabi
+Dinapur Nizamat,Bihar,182429,Hindi,94.2,Hindi
+Serampore,West Bengal,181842,Bengali,68.1,Bengali|Hindi
+Sultan Pur Majra,Delhi,181554,Hindi,94.6,Hindi
+Guna,Madhya Pradesh,180935,Hindi,98.6,Hindi
+Jaunpur,Uttar Pradesh,180362,Hindi,91,Hindi|Urdu
+Madanapalle,Andhra Pradesh,180180,Telugu,72.4,Telugu|Urdu
+Panvel,Maharashtra,180020,Marathi,61,Marathi|Hindi|Urdu
+Shivpuri,Madhya Pradesh,179977,Hindi,95.9,Hindi
+Hugli-Chinsurah,West Bengal,179931,Bengali,92.9,Bengali|Hindi
+Silchar,Assam,178865,Bengali,88.7,Bengali|Hindi
+Surendranagar Dudhrej,Gujarat,177851,Gujarati,96.6,Gujarati
+Unnao,Uttar Pradesh,177658,Hindi,93.3,Hindi|Urdu
+Sitapur,Uttar Pradesh,177234,Hindi,88,Hindi|Urdu
+Hastsal,Delhi,176877,Hindi,94.2,Hindi
+Chhindwara,Madhya Pradesh,175052,Hindi,90.6,Hindi|Marathi
+Tambaram,Tamil Nadu,174787,Tamil,83.3,Tamil|Telugu
+Adityapur,Jharkhand,174355,Hindi,43.6,Hindi|Bengali|Odia|Ho|Maithili
+Badlapur,Maharashtra,174226,Marathi,74.3,Marathi|Hindi
+Cuddalore,Tamil Nadu,173636,Tamil,94.9,Tamil
+Gadag-Betigeri,Karnataka,172612,Kannada,68.3,Kannada|Urdu
+Veraval,Gujarat,171121,Gujarati,84.3,Gujarati|Hindi
+Navsari,Gujarat,171109,Gujarati,79.9,Gujarati|Hindi
+Bahadurgarh,Haryana,170767,Hindi,97.1,Hindi
+Machilipatnam,Andhra Pradesh,169892,Telugu,87,Telugu|Urdu
+Shimla,Himachal Pradesh,169578,Hindi,87.3,Hindi|Punjabi
+Medinipur,West Bengal,169264,Bengali,93.5,Bengali
+Deoli,Delhi,169122,Hindi,93.9,Hindi
+Bharuch,Gujarat,169007,Gujarati,83.4,Gujarati|Hindi
+Hoshiarpur,Punjab,168653,Punjabi,85.8,Punjabi|Hindi
+Jind,Haryana,167592,Hindi,95.3,Hindi
+Chandannagar,West Bengal,166867,Bengali,82.1,Bengali|Hindi
+Mohali,Punjab,166864,Punjabi,71,Punjabi|Hindi
+Tonk,Rajasthan,165294,Hindi,75.6,Hindi|Urdu
+Faizabad,Uttar Pradesh,165228,Hindi,84.6,Hindi|Urdu
+Tenali,Andhra Pradesh,164937,Telugu,86.1,Telugu|Urdu
+Alandur,Tamil Nadu,164430,Tamil,82.8,Tamil|Telugu
+Kancheepuram,Tamil Nadu,164384,Tamil,85,Tamil|Telugu
+Proddatur,Andhra Pradesh,163970,Telugu,74.7,Telugu|Urdu
+Vapi,Gujarat,163630,Hindi,52.8,Hindi|Gujarati|Marathi
+Moga,Punjab,163397,Punjabi,87.6,Punjabi|Hindi
+Rajnandgaon,Chhattisgarh,163114,Hindi,89.1,Hindi
+Robertson Pet,Karnataka,162230,Tamil,65.5,Tamil|Telugu|Urdu|Kannada
+Chittoor,Andhra Pradesh,160722,Telugu,52.6,Telugu|Tamil|Urdu
+Banda,Uttar Pradesh,160473,Hindi,93.9,Hindi|Urdu
+Budaun,Uttar Pradesh,159285,Hindi,59.6,Hindi|Urdu
+Uttarpara Kotrung,West Bengal,159147,Bengali,74,Bengali|Hindi
+Batala,Punjab,158621,Punjabi,98.3,Punjabi
+Erode,Tamil Nadu,157101,Tamil,82.9,Tamil|Telugu
+Saharsa,Bihar,156540,Maithili,52.7,Maithili|Hindi|Urdu
+Pathankot,Punjab,156306,Punjabi,94.5,Punjabi
+Vidisha,Madhya Pradesh,155951,Hindi,95.9,Hindi
+Thanesar,Haryana,155152,Hindi,87.4,Hindi|Punjabi
+Hassan,Karnataka,155006,Kannada,68.2,Kannada|Urdu
+Kishangarh,Rajasthan,154886,Hindi,95.3,Hindi
+Dallo Pura,Delhi,154791,Hindi,87.9,Hindi
+Rudrapur,Uttarakhand,154554,Hindi,78.7,Hindi|Bengali
+Nalgonda,Andhra Pradesh,154326,Telugu,79.1,Telugu|Urdu
+Balurghat,West Bengal,153279,Bengali,94.4,Bengali
+Krishnanagar,West Bengal,153062,Bengali,97.5,Bengali
+Barrackpore,West Bengal,152783,Bengali,76.7,Bengali|Hindi|Urdu
+Porbandar,Gujarat,152760,Gujarati,95.7,Gujarati
+Lakhimpur,Uttar Pradesh,151993,Hindi,94.5,Hindi
+Santipur,West Bengal,151777,Bengali,98.5,Bengali
+Hindupur,Andhra Pradesh,151677,Telugu,60.8,Telugu|Urdu
+Beawar,Rajasthan,151152,Hindi,93.1,Hindi
+Bhadravati,Karnataka,151102,Kannada,52.9,Kannada|Urdu|Tamil|Telugu
+Hanumangarh,Rajasthan,150958,Hindi,61.5,Hindi|Punjabi
+Anantnag,Jammu & Kashmir,150592,Kashmiri,98.1,Kashmiri
+Raigarh,Chhattisgarh,150019,Hindi,85.8,Hindi
+Jamuria,West Bengal,149220,Bengali,47.5,Bengali|Hindi|Urdu|Santali
+Bhuj,Gujarat,148834,Gujarati,48.9,Gujarati|Sindhi|Hindi
+Hajipur,Bihar,147688,Hindi,90.5,Hindi|Urdu
+Sasaram,Bihar,147408,Hindi,79.2,Hindi|Urdu
+Habra,West Bengal,147221,Bengali,99.3,Bengali
+Bhimavaram,Andhra Pradesh,146961,Telugu,96,Telugu
+Bid,Maharashtra,146709,Marathi,52.3,Marathi|Urdu|Hindi
+Burari,Delhi,146190,Hindi,93.6,Hindi
+Chitradurga,Karnataka,145853,Kannada,61.8,Kannada|Urdu|Telugu
+Dibrugarh,Assam,145488,Assamese,44.1,Assamese|Hindi|Bengali
+Abohar,Punjab,145302,Punjabi,57.8,Punjabi|Hindi
+Tiruvannamalai,Tamil Nadu,145278,Tamil,84.4,Tamil|Urdu|Telugu
+Udupi,Karnataka,144960,Tulu,52.1,Tulu|Kannada|Konkani|Urdu
+Kaithal,Haryana,144915,Hindi,94,Hindi|Punjabi
+Baleshwar,Odisha,144373,Odia,72.3,Odia|Urdu|Bengali
+Godhra,Gujarat,143644,Gujarati,70.6,Gujarati|Urdu
+Shillong,Meghalaya,143229,Khasi,46.9,Khasi|Bengali|Hindi|Nepali
+Rewari,Haryana,143021,Hindi,97.7,Hindi
+Hathras,Uttar Pradesh,143020,Hindi,99.7,Hindi
+Hazaribag,Jharkhand,142489,Hindi,80.3,Hindi|Urdu
+Chhatarpur,Madhya Pradesh,142128,Hindi,95.7,Hindi
+Mandsaur,Madhya Pradesh,141667,Hindi,92.4,Hindi
+Chas,Jharkhand,141640,Hindi,69.2,Hindi|Bengali|Urdu
+Palanpur,Gujarat,141592,Gujarati,91.4,Gujarati|Hindi
+Kumbakonam,Tamil Nadu,140156,Tamil,88.6,Tamil|Gujarati
+Valsad,Gujarat,139764,Gujarati,82.4,Gujarati|Hindi
+Damoh,Madhya Pradesh,139561,Hindi,94.6,Hindi
+Kolar,Karnataka,138462,Urdu,46.5,Urdu|Kannada|Telugu
+Srikakulam,Andhra Pradesh,137944,Telugu,96.6,Telugu
+Bankura,West Bengal,137386,Bengali,96,Bengali
+Mandya,Karnataka,137358,Kannada,69.9,Kannada|Urdu
+Dehri,Bihar,137231,Hindi,89,Hindi|Urdu
+Mainpuri,Uttar Pradesh,136557,Hindi,98.5,Hindi
+Malerkotla,Punjab,135424,Punjabi,91.3,Punjabi|Hindi
+Siwan,Bihar,135066,Hindi,83.7,Hindi|Urdu
+Kalol,Gujarat,134426,Gujarati,88.8,Gujarati|Hindi
+Patan,Gujarat,133737,Gujarati,93.4,Gujarati|Hindi
+Lalitpur,Uttar Pradesh,133305,Hindi,94.6,Hindi
+Dhaulpur,Rajasthan,133075,Hindi,99.8,Hindi
+Gondiya,Maharashtra,132813,Marathi,49.6,Marathi|Hindi|Sindhi
+North Barrackpore,West Bengal,132806,Bengali,82.4,Bengali|Hindi
+Bettiah,Bihar,132209,Hindi,81.8,Hindi|Urdu
+Palwal,Haryana,131926,Hindi,98.7,Hindi
+Palakkad,Kerala,130955,Malayalam,87,Malayalam|Tamil
+Rajapalayam,Tamil Nadu,130442,Tamil,86.2,Tamil|Telugu
+Botad,Gujarat,130327,Gujarati,99.2,Gujarati
+Modinagar,Uttar Pradesh,130325,Hindi,98.9,Hindi
+Kanchrapara,West Bengal,129576,Bengali,67.4,Bengali|Hindi
+Deoria,Uttar Pradesh,129479,Hindi,96.5,Hindi
+Raniganj,West Bengal,129441,Hindi,42.4,Hindi|Bengali|Urdu
+Neemuch,Madhya Pradesh,128561,Hindi,89.6,Hindi
+Khanna,Punjab,128137,Punjabi,83.3,Punjabi|Hindi
+Pilibhit,Uttar Pradesh,127988,Hindi,69,Hindi|Urdu
+Mustafabad,Delhi,127167,Hindi,80.4,Hindi|Urdu
+Jorhat,Assam,126736,Assamese,70.1,Assamese|Hindi|Bengali
+Guntakal,Andhra Pradesh,126270,Telugu,69.8,Telugu|Urdu
+Pithampur,Madhya Pradesh,126200,Hindi,93.4,Hindi
+Motihari,Bihar,126158,Hindi,81.3,Hindi|Urdu
+Kanhangad,Kerala,125564,Malayalam,95.3,Malayalam
+Nabadwip,West Bengal,125543,Bengali,97.2,Bengali
+Jagdalpur,Chhattisgarh,125463,Hindi,63.5,Hindi|Odia|Halabi
+Basirhat,West Bengal,125254,Bengali,99.8,Bengali
+Halisahar,West Bengal,124939,Bengali,64.6,Bengali|Hindi|Urdu
+Jagadhri,Haryana,124894,Hindi,88.2,Hindi|Punjabi
+Rishra,West Bengal,124577,Hindi,48.8,Hindi|Bengali|Urdu
+Kurichi,Tamil Nadu,123667,Tamil,73.8,Tamil|Telugu|Malayalam
+Dimapur,Nagaland,122834,Bengali,25.5,Bengali|Hindi|Ao|Lotha
+Dharmavaram,Andhra Pradesh,121874,Telugu,85.3,Telugu|Urdu
+Gokal Pur,Delhi,121870,Hindi,91,Hindi|Urdu
+Nagaon,Assam,121628,Assamese,57.6,Assamese|Bengali|Hindi
+Kashipur,Uttarakhand,121623,Hindi,83.2,Hindi|Urdu
+Ashokenagar Kalyangarh,West Bengal,121592,Bengali,99.7,Bengali
+Bhadrak,Odisha,121338,Odia,55.2,Odia|Urdu
+Khurja,Uttar Pradesh,121207,Hindi,73.2,Hindi|Urdu
+Baidyabati,West Bengal,121110,Bengali,89.2,Bengali|Hindi
+Sawai Madhopur,Rajasthan,121106,Hindi,95.3,Hindi
+Ambikapur,Chhattisgarh,121071,Hindi,83.5,Hindi|Kurukh/Oraon
+Puruliya,West Bengal,121067,Bengali,83.8,Bengali|Hindi
+Ghazipur,Uttar Pradesh,121020,Hindi,86.1,Hindi|Urdu
+Mandoli,Delhi,120417,Hindi,96.5,Hindi
+Satara,Maharashtra,120195,Marathi,80.5,Marathi|Hindi
+Churu,Rajasthan,120157,Hindi,95.9,Hindi
+Madavaram,Tamil Nadu,119105,Tamil,81.3,Tamil|Telugu
+Gangapur City,Rajasthan,119090,Hindi,96.4,Hindi
+Dabgram,West Bengal,119040,Bengali,86.1,Bengali|Hindi
+Dohad,Gujarat,118846,Gujarati,84.5,Gujarati|Hindi
+Darjiling,West Bengal,118805,Nepali,82.3,Nepali|Hindi
+Barshi,Maharashtra,118722,Marathi,78.5,Marathi|Hindi
+Etah,Uttar Pradesh,118517,Hindi,98.6,Hindi
+Jhunjhunun,Rajasthan,118473,Hindi,80.8,Hindi|Urdu
+Chikmagalur,Karnataka,118401,Kannada,56.3,Kannada|Urdu
+Jetpur Navagadh,Gujarat,118302,Gujarati,96.3,Gujarati
+Roorkee,Uttarakhand,118200,Hindi,90.4,Hindi|Urdu
+Gudivada,Andhra Pradesh,118167,Telugu,90.3,Telugu|Urdu
+Baran,Rajasthan,117992,Hindi,92.7,Hindi|Urdu
+Hoshangabad,Madhya Pradesh,117988,Hindi,96,Hindi
+Amreli,Gujarat,117967,Gujarati,97,Gujarati
+Pudukkottai,Tamil Nadu,117630,Tamil,95.2,Tamil
+Narasaraopet,Andhra Pradesh,117489,Telugu,77.8,Telugu|Urdu
+Adilabad,Andhra Pradesh,117167,Telugu,44.6,Telugu|Urdu|Marathi|Hindi
+Baripada,Odisha,116849,Odia,81.4,Odia|Santali
+Hosur,Tamil Nadu,116821,Tamil,52,Tamil|Telugu|Urdu|Kannada
+Muktsar,Punjab,116747,Punjabi,84.8,Punjabi|Hindi
+Yavatmal,Maharashtra,116551,Marathi,66.1,Marathi|Hindi|Urdu
+Titagarh,West Bengal,116541,Hindi,53.4,Hindi|Urdu|Bengali|Telugu
+Barnala,Punjab,116449,Punjabi,86.5,Punjabi|Hindi
+Chittaurgarh,Rajasthan,116406,Hindi,94.8,Hindi
+Tinsukia,Assam,116322,Hindi,40.8,Hindi|Bengali|Assamese
+Khargone,Madhya Pradesh,116150,Hindi,73.5,Hindi|Urdu
+Dum Dum,West Bengal,114786,Bengali,80.2,Bengali|Hindi
+Basti,Uttar Pradesh,114657,Hindi,90.5,Hindi|Urdu
+Gangawati,Karnataka,114642,Kannada,56.2,Kannada|Urdu|Telugu|Hindi
+Ambur,Tamil Nadu,114608,Urdu,48.3,Urdu|Tamil|Telugu
+Giridih,Jharkhand,114533,Hindi,70.4,Hindi|Urdu
+Chandausi,Uttar Pradesh,114383,Hindi,81.6,Hindi|Urdu
+Gonda,Uttar Pradesh,114046,Hindi,83.5,Hindi|Urdu
+Bally Census Town,West Bengal,113377,Bengali,74.7,Bengali|Hindi
+Bagaha,Bihar,112634,Hindi,97.3,Hindi
+Achalpur,Maharashtra,112311,Marathi,43.1,Marathi|Urdu|Hindi
+Gondal,Gujarat,112197,Gujarati,98,Gujarati
+Bagalkot,Karnataka,111933,Kannada,69.1,Kannada|Urdu
+Osmanabad,Maharashtra,111825,Marathi,71.2,Marathi|Urdu|Hindi
+Akbarpur,Uttar Pradesh,111447,Hindi,93.8,Hindi|Urdu
+Champdani,West Bengal,111251,Hindi,47.8,Hindi|Bengali|Urdu
+Deesa,Gujarat,111160,Gujarati,89.8,Gujarati|Hindi
+Nandurbar,Maharashtra,111037,Marathi,36.4,Marathi|Urdu|Khandeshi|Hindi|Bhili/Bhilodi
+Azamgarh,Uttar Pradesh,110983,Hindi,82.7,Hindi|Urdu
+Delhi Cantonment,Delhi,110351,Hindi,76.4,Hindi
+Firozpur,Punjab,110313,Punjabi,88.6,Punjabi|Hindi
+Mughalsarai,Uttar Pradesh,109650,Hindi,95.1,Hindi
+Sehore,Madhya Pradesh,109118,Hindi,96.9,Hindi
+Bongaon,West Bengal,108864,Bengali,99.2,Bengali
+Kanpur Cantonment,Uttar Pradesh,108534,Hindi,87.6,Hindi|Urdu
+Khardah,West Bengal,108496,Bengali,87.6,Bengali|Hindi
+Tadpatri,Andhra Pradesh,108171,Telugu,73.2,Telugu|Urdu
+Port Blair,Andaman & Nicobar Islands,108058,Telugu,25.3,Telugu|Tamil|Hindi|Bengali|Malayalam
+Sultanpur,Uttar Pradesh,107640,Hindi,83.5,Hindi|Urdu
+Shikohabad,Uttar Pradesh,107404,Hindi,96,Hindi
+Jalpaiguri,West Bengal,107341,Bengali,83.3,Bengali|Hindi
+Shamli,Uttar Pradesh,107266,Hindi,89.6,Hindi|Urdu
+Mangalagiri,Andhra Pradesh,107197,Telugu,87.3,Telugu|Urdu
+Suryapet,Andhra Pradesh,106805,Telugu,85,Telugu|Urdu|Hindi
+Karaikkudi,Tamil Nadu,106714,Tamil,96.4,Tamil
+Wardha,Maharashtra,106444,Marathi,70.5,Marathi|Hindi
+Ranibennur,Karnataka,106406,Kannada,68.8,Kannada|Urdu
+Kishanganj,Bihar,105782,Hindi,55.4,Hindi|Urdu|Bengali
+Neyveli,Tamil Nadu,105731,Tamil,90.2,Tamil|Telugu
+Hindaun,Rajasthan,105452,Hindi,99.1,Hindi
+Jamalpur,Bihar,105434,Hindi,95.3,Hindi
+Nagaur,Rajasthan,105218,Hindi,94.1,Hindi
+Ambala Sadar,Haryana,104974,Hindi,90.3,Hindi|Punjabi
+Bhiwadi,Rajasthan,104921,Hindi,94.6,Hindi
+Bundi,Rajasthan,104919,Hindi,94.4,Hindi
+Miryalaguda,Andhra Pradesh,104918,Telugu,79.5,Telugu|Urdu|Hindi
+Ballia,Uttar Pradesh,104424,Hindi,98.1,Hindi
+Tadepalligudem,Andhra Pradesh,104032,Telugu,96.6,Telugu
+Jagtial,Andhra Pradesh,103930,Telugu,78.8,Telugu|Urdu
+Bansberia,West Bengal,103920,Bengali,68.6,Bengali|Hindi|Urdu
+Baraut,Uttar Pradesh,103764,Hindi,92.4,Hindi|Urdu
+Udgir,Maharashtra,103550,Marathi,61.3,Marathi|Urdu|Hindi
+Betul,Madhya Pradesh,103330,Hindi,85.2,Hindi|Marathi
+Jehanabad,Bihar,103202,Hindi,80.3,Hindi|Urdu
+Nagapattinam,Tamil Nadu,102905,Tamil,98.8,Tamil
+Buxar,Bihar,102861,Hindi,97.6,Hindi
+Seoni,Madhya Pradesh,102343,Hindi,85.1,Hindi|Urdu
+Aurangabad,Bihar,102244,Hindi,78,Hindi|Urdu
+Greater Noida,Uttar Pradesh,102054,Hindi,94.6,Hindi
+Hinganghat,Maharashtra,101805,Marathi,79.9,Marathi|Hindi
+Dhamtari,Chhattisgarh,101677,Hindi,91.7,Hindi
+Sujangarh,Rajasthan,101523,Hindi,99.7,Hindi
+Bhadreswar,West Bengal,101477,Bengali,51.8,Bengali|Hindi|Urdu
+Chilakaluripet,Andhra Pradesh,101398,Telugu,74.6,Telugu|Urdu
+Malappuram,Kerala,101386,Malayalam,99.2,Malayalam
+Kasganj,Uttar Pradesh,101277,Hindi,85,Hindi|Urdu
+Banswara,Rajasthan,101017,Hindi,50.5,Hindi|Bhili/Bhilodi|Urdu
+Kalyani,West Bengal,100575,Bengali,86.4,Bengali|Hindi
+Gangtok,Sikkim,100286,Nepali,58.6,Nepali|Hindi|Bhotia
+Datia,Madhya Pradesh,100284,Hindi,95.8,Hindi
+Nagda,Madhya Pradesh,100039,Hindi,93.6,Hindi

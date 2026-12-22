@@ -1,0 +1,102 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "city-languages",
+  "title": "City mother tongues",
+  "description": "The mother tongues of the 506 Indian cities and towns of at least 100,000 people in Census 2011, with each language common there. A language is the census's group, so Bhojpuri and Rajasthani count as Hindi.",
+  "licenses": [
+    {
+      "name": "GODL-India"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Office of the Registrar General and Census Commissioner, India, Census 2011 Table C-16, via data.gov.in",
+      "path": "https://api.data.gov.in/lists?filters[title]=Population%20by%20Mother%20Tongue,%202011"
+    }
+  ],
+  "resources": [
+    {
+      "name": "city-languages",
+      "path": "city-languages.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "city",
+            "type": "string",
+            "description": "The city or town's name, as the census writes it, without its civic status.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "The state or union territory it lay in, in 2011. Andhra Pradesh includes Telangana, which was made in 2014.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "How many people the census counted in it.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount"
+            }
+          },
+          {
+            "name": "language",
+            "type": "string",
+            "description": "The language most of its people have as their mother tongue, or the largest group do.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "share",
+            "type": "number",
+            "description": "How much of its people have that language as their mother tongue.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "%"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "languages",
+            "type": "list",
+            "description": "Each language that 5% or more of its people have as their mother tongue, the most common first, joined by a bar.",
+            "delimiter": "|",
+            "itemType": "string",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          }
+        ],
+        "primaryKey": [
+          "city",
+          "state"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}

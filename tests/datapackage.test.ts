@@ -66,13 +66,13 @@ test("maps an ordinal's ORDER to its ordered categories", () => {
 });
 
 test("types a list by its items, with the bar that joins them", () => {
-  expect(fieldsOf("  FIELD g is textual sentence DATATYPE list ITEMS string\n")).toEqual([
+  expect(fieldsOf("  FIELD g is categorical nominal DATATYPE list ITEMS string\n")).toEqual([
     {
       name: "g",
       type: "list",
       delimiter: "|",
       itemType: "string",
-      semantics: { family: "textual", meaning: "sentence" },
+      semantics: { family: "categorical", meaning: "nominal" },
     },
   ]);
 });

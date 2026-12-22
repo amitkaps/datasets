@@ -162,7 +162,7 @@ How many people each state counted in Census 2001 had last lived in another, for
 
 ### best-picture
 
-Every film that won the Academy Award for Best Picture, with its ceremony's year, its length and its genres. It fills overlapping sets, a list in one column, which no other dataset here has. So it draws a count by genre, a dot grid of the combinations and a bubble set.
+Every film that won the Academy Award for Best Picture, with its ceremony's year, its length and its genres. It fills overlapping sets, a list in one column, which no other dataset here has. So it draws a count by genre, a dot grid of the combinations and each genre over time. A bubble set doesn't read over it, since the outlines of three genres cross everywhere among 98 films.
 
 - The source is Wikidata, under CC0. IMDb's files allow only non-commercial use, and other film tables copy them, so they're out.
 - It's complete, 98 ceremonies with a winner each, and the build checks that.
@@ -172,6 +172,20 @@ Every film that won the Academy Award for Best Picture, with its ceremony's year
 - Its Indian counterpart is the National Film Award for Best Feature Film, by the language of each film. It isn't reviewed yet.
 
 **Verdict:** host as `best-picture`, with `film`, `year`, `length` and `genres`. Agreed.
+
+{#city-languages}
+
+### city-languages
+
+The mother tongues of every Indian city and town of at least 100,000 people in Census 2011, 506 of them. It's the Indian set of overlapping groups, since 350 cities have two or more languages common in them, like Hindi beside Urdu.
+
+- The source is the census's Table C-16 on data.gov.in, one resource a state, under the Government Open Data Licence. Each state's towns add up to its urban people in every language, and the build checks that.
+- The table counts towns only, so villages have no row, and a city's suburbs are cities of their own.
+- A language is the census's group of mother tongues, so Bhojpuri, Rajasthani and Chhattisgarhi count as Hindi. A story of those needs the finer rows, which the source has.
+- A language is common in a city when 5% or more of its people have it as their mother tongue. The languages people speak second are in Table C-17, which isn't on data.gov.in.
+- The names are 2011's, like Bangalore and Gurgaon, and Andhra Pradesh includes Telangana. Aurangabad names a city in two states, so the key is the city and its state.
+
+**Verdict:** host as `city-languages`, with `city`, `state`, `people`, `language`, `share` and `languages`. Agreed.
 
 {#own-other}
 

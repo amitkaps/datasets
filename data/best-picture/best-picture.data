@@ -13,8 +13,7 @@ DATA best-picture
     DATATYPE integer
     UNIT min
     SUMS none
-  FIELD genres is textual sentence
+  FIELD genres is categorical nominal
     ABOUT "The film's genres, joined by a bar, each one of 12 broad genres that Wikidata's finer ones fold into."
-    DATATYPE list
-    ITEMS string
+    DATATYPE list ITEMS string
   KEY film
