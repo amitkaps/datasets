@@ -1,0 +1,23 @@
+DATA city-languages
+  SOURCE data
+  LABEL "City mother tongues"
+  ABOUT "The mother tongues of the 506 Indian cities and towns of at least 100,000 people in Census 2011, with each language common there. A language is the census's group, so Bhojpuri and Rajasthani count as Hindi."
+  CREDIT "Office of the Registrar General and Census Commissioner, India, Census 2011 Table C-16, via data.gov.in" at "https://api.data.gov.in/lists?filters[title]=Population%20by%20Mother%20Tongue,%202011"
+  LICENSE GODL-India
+  FIELD city is categorical nominal
+    ABOUT "The city or town's name, as the census writes it, without its civic status."
+  FIELD state is categorical nominal
+    ABOUT "The state or union territory it lay in, in 2011. Andhra Pradesh includes Telangana, which was made in 2014."
+  FIELD people is quantitative amount
+    ABOUT "How many people the census counted in it."
+    DATATYPE integer
+  FIELD language is categorical nominal
+    ABOUT "The language most of its people have as their mother tongue, or the largest group do."
+  FIELD share is quantitative amount
+    ABOUT "How much of its people have that language as their mother tongue."
+    UNIT %
+    SUMS none
+  FIELD languages is categorical nominal
+    ABOUT "Each language that 5% or more of its people have as their mother tongue, the most common first, joined by a bar."
+    DATATYPE list ITEMS string
+  KEY city state

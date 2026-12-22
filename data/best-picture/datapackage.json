@@ -67,8 +67,8 @@
             "delimiter": "|",
             "itemType": "string",
             "semantics": {
-              "family": "textual",
-              "meaning": "sentence"
+              "family": "categorical",
+              "meaning": "nominal"
             }
           }
         ],

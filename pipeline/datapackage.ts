@@ -24,11 +24,11 @@ function typeOf(field: Field): string {
     case "quantitative":
       return datatype === "integer" ? "integer" : "number";
     case "categorical":
+    case "textual":
+      return datatype === "list" ? "list" : "string";
     case "geographic":
     case "id":
       return "string";
-    case "textual":
-      return datatype === "list" ? "list" : "string";
     case "temporal":
       if (field.meaning === "instant") return instantType(field);
       throw new Error(
