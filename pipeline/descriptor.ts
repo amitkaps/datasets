@@ -39,7 +39,7 @@ export interface Descriptor {
 }
 
 /** The statements every descriptor makes, besides its name. */
-export const REQUIRED = ["LABEL", "ABOUT", "CREDIT", "LICENCE"] as const;
+export const REQUIRED = ["LABEL", "ABOUT", "CREDIT", "LICENSE"] as const;
 
 function words(line: string, where: string): Word[] {
   const found: Word[] = [];

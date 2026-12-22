@@ -3,7 +3,7 @@ DATA phones
   LABEL "Phones"
   ABOUT "Every iPhone, Pixel and Galaxy S and Z released from January 2024 and sold in India, each at its base variant, with its launch price and specifications as its maker published them."
   CREDIT "Apple, Google and Samsung, as sources/evidence.csv quotes their pages" at https://github.com/amitkaps/datasets/blob/main/data/phones/sources/evidence.csv
-  LICENCE CC0-1.0
+  LICENSE CC0-1.0
   FIELD maker is categorical nominal in Apple, Google, Samsung
     ABOUT "The phone's maker."
   FIELD model is categorical nominal

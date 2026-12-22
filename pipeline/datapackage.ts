@@ -89,7 +89,7 @@ export function dataPackage(descriptor: Descriptor): Record<string, Json> {
     name,
     title: text(statements, "LABEL") ?? name,
     description: text(statements, "ABOUT") ?? "",
-    licenses: (statements.LICENCE ?? []).map((licence) => ({ name: licence })),
+    licenses: (statements.LICENSE ?? []).map((licence) => ({ name: licence })),
     sources: sourceOf(statements),
     resources: [
       {
@@ -103,7 +103,7 @@ export function dataPackage(descriptor: Descriptor): Record<string, Json> {
       },
     ],
   };
-  const semantics = rest(statements, ["LABEL", "ABOUT", "LICENCE", "CREDIT", "KEY"]);
+  const semantics = rest(statements, ["LABEL", "ABOUT", "LICENSE", "CREDIT", "KEY"]);
   if (Object.keys(semantics).length > 0) out.semantics = semantics;
   return out;
 }

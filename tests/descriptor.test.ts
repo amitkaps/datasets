@@ -11,7 +11,7 @@ import { parseDescriptor } from "../pipeline/descriptor.ts";
 const TEXT = `DATA penguins
   LABEL "Palmer Penguins"
   CREDIT "Palmer Station LTER" at https://example.org/penguins.json
-  LICENCE CC0-1.0
+  LICENSE CC0-1.0
   FIELD Species is categorical nominal ABOUT "Penguin species."
   FIELD "Beak Length" is quantitative amount
     ABOUT "Culmen length in millimetres."
@@ -29,7 +29,7 @@ describe("parseDescriptor", () => {
     expect(descriptor.statements).toEqual({
       LABEL: ["Palmer Penguins"],
       CREDIT: ["Palmer Station LTER", "at", "https://example.org/penguins.json"],
-      LICENCE: ["CC0-1.0"],
+      LICENSE: ["CC0-1.0"],
       KEY: ["Species"],
     });
   });
