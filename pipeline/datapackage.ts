@@ -15,6 +15,9 @@ import type { Descriptor, Field, Statements } from "./descriptor.ts";
 /** A JSON value, as the package is written. */
 type Json = string | number | boolean | null | Json[] | { [key: string]: Json };
 
+/** What joins a list's items in a cell, visframe's default. */
+const LIST_JOIN = "|";
+
 function typeOf(field: Field): string {
   const datatype = field.statements.DATATYPE?.[0];
   switch (field.family) {
@@ -24,6 +27,8 @@ function typeOf(field: Field): string {
     case "geographic":
     case "id":
       return "string";
+    case "textual":
+      return datatype === "list" ? "list" : "string";
     case "temporal":
       if (field.meaning === "instant") return instantType(field);
       throw new Error(
@@ -57,6 +62,10 @@ function fieldOf(field: Field): Record<string, Json> {
   const description = text(statements, "ABOUT");
   if (title !== undefined) out.title = title;
   if (description !== undefined) out.description = description;
+  if (out.type === "list") {
+    out.delimiter = LIST_JOIN;
+    out.itemType = text(statements, "ITEMS") ?? "string";
+  }
   if (statements.PLACEHOLDER) out.missingValues = ["", ...statements.PLACEHOLDER];
   if (statements.ORDER) {
     out.categories = statements.ORDER;
@@ -68,7 +77,7 @@ function fieldOf(field: Field): Record<string, Json> {
   else if (field.qualifier.length > 0) semantics.qualifier = field.qualifier;
   out.semantics = {
     ...semantics,
-    ...rest(statements, ["LABEL", "ABOUT", "PLACEHOLDER", "DATATYPE", "ORDER"]),
+    ...rest(statements, ["LABEL", "ABOUT", "PLACEHOLDER", "DATATYPE", "ITEMS", "ORDER"]),
   };
   return out;
 }

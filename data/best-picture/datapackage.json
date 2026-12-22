@@ -1,0 +1,86 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "best-picture",
+  "title": "Best Picture winners",
+  "description": "Every film that won the Academy Award for Best Picture, from the first ceremony in 1929 to the 98th in 2026, with its length and its genres. Most films have two or more genres, so the genres overlap.",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikidata",
+      "path": "https://www.wikidata.org/wiki/Q102427"
+    }
+  ],
+  "resources": [
+    {
+      "name": "best-picture",
+      "path": "best-picture.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "film",
+            "type": "string",
+            "description": "The film's title in English.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "The year of the ceremony that gave the award, mostly the year after the film's release. Two were held in 1930 and none in 1933.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "year"
+              ]
+            }
+          },
+          {
+            "name": "length",
+            "type": "integer",
+            "description": "How long the film runs, in minutes, as the cut shown in cinemas where Wikidata marks one.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "min"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "genres",
+            "type": "list",
+            "description": "The film's genres, joined by a bar, each one of 12 broad genres that Wikidata's finer ones fold into.",
+            "delimiter": "|",
+            "itemType": "string",
+            "semantics": {
+              "family": "textual",
+              "meaning": "sentence"
+            }
+          }
+        ],
+        "primaryKey": [
+          "film"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}

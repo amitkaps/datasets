@@ -1,0 +1,20 @@
+DATA best-picture
+  SOURCE data
+  LABEL "Best Picture winners"
+  ABOUT "Every film that won the Academy Award for Best Picture, from the first ceremony in 1929 to the 98th in 2026, with its length and its genres. Most films have two or more genres, so the genres overlap."
+  CREDIT "Wikidata" at https://www.wikidata.org/wiki/Q102427
+  LICENCE CC0-1.0
+  FIELD film is categorical nominal
+    ABOUT "The film's title in English."
+  FIELD year is temporal instant GRAIN year
+    ABOUT "The year of the ceremony that gave the award, mostly the year after the film's release. Two were held in 1930 and none in 1933."
+  FIELD length is quantitative amount
+    ABOUT "How long the film runs, in minutes, as the cut shown in cinemas where Wikidata marks one."
+    DATATYPE integer
+    UNIT min
+    SUMS none
+  FIELD genres is textual sentence
+    ABOUT "The film's genres, joined by a bar, each one of 12 broad genres that Wikidata's finer ones fold into."
+    DATATYPE list
+    ITEMS string
+  KEY film
