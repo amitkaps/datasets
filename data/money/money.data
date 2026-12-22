@@ -3,7 +3,7 @@ DATA money
   LABEL "Money"
   ABOUT "The value of India's notes and coins in circulation, by denomination, each year from 1987-88. It covers the 1,000-rupee note's return and withdrawal, and the 2,000-rupee note's life."
   CREDIT "Reserve Bank of India, Handbook of Statistics on the Indian Economy, Table 151" at https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=Handbook%20of%20Statistics%20on%20Indian%20Economy
-  LICENCE other-open
+  LICENSE other-open
   FIELD year is temporal instant GRAIN year
     ABOUT "The financial year, named by the year it ends in on 31 March, so 2026 is 2025-26."
   FIELD form is categorical nominal in coin, note

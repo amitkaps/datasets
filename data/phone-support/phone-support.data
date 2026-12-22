@@ -3,7 +3,7 @@ DATA phone-support
   LABEL "Phone support"
   ABOUT "How long each phone of six makers gets Android upgrades and security updates, from its release, as endoflife.date records it."
   CREDIT "endoflife.date contributors, MIT licence" at https://github.com/endoflife-date/endoflife.date/tree/2770fbdd2ef5ec84ae3bbbc462223675a8b66f21/products
-  LICENCE MIT
+  LICENSE MIT
   FIELD maker is categorical nominal in Apple, Google, Motorola, OnePlus, Samsung, Sony
     ABOUT "The phone's maker."
   FIELD model is categorical nominal

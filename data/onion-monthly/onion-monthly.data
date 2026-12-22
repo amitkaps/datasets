@@ -3,7 +3,7 @@ DATA onion-monthly
   LABEL "Onion prices by month"
   ABOUT "Onion's wholesale price in 13 large Indian markets each month, from 2001 to October 2025, with each market's state and district. Lasalgaon and Pimpalgaon, in Nashik, set the country's price."
   CREDIT "Agmarknet, Directorate of Marketing and Inspection, via data.gov.in, Variety-wise Daily Market Prices Data of Commodity" at https://data.gov.in/catalog/variety-wise-daily-market-prices-data-commodity
-  LICENCE GODL-India
+  LICENSE GODL-India
   FIELD month is temporal instant GRAIN month
     ABOUT "The month, written as its first day. A month a market didn't report has no row."
   FIELD state is categorical nominal

@@ -84,7 +84,7 @@ test("refuses a family no Data Package type stands for", () => {
 test("maps the dataset's statements, and its credit to a source", () => {
   const pkg = dataPackage(
     parseDescriptor(
-      'DATA x\n  LABEL "X"\n  LICENCE CC0-1.0\n  CREDIT "Us" at https://example.org\n  ROLLUP a to b\n',
+      'DATA x\n  LABEL "X"\n  LICENSE CC0-1.0\n  CREDIT "Us" at https://example.org\n  ROLLUP a to b\n',
     ),
   );
   expect(pkg).toMatchObject({

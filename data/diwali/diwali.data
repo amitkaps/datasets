@@ -3,7 +3,7 @@ DATA diwali
   LABEL "Diwali"
   ABOUT "The day of Diwali in India each year from 2001 to 2035, to mark the festival on a series such as onion prices."
   CREDIT "holidays 0.111, Vacanza Team, MIT licence, citing timeanddate.com" at https://pypi.org/project/holidays/0.111/
-  LICENCE MIT
+  LICENSE MIT
   FIELD year is temporal instant GRAIN year
     ABOUT "The calendar year."
   FIELD date is temporal instant
