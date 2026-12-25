@@ -12,7 +12,7 @@ export default {
   worker: {
     name: "datasets",
     domains: ["datasets.amitkaps.com"],
-    compatibilityDate: "2026-12-16",
+    compatibilityDate: "2026-12-17",
     workersDev: false,
     previewUrls: false,
   },
