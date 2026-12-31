@@ -216,7 +216,7 @@ The states and union territories of Census 2011, each split into rural and urban
 - It has no land area, so there's no density. That waits for a second source that states area.
 - Visframe's regions name no source, so the zones here follow India's Zonal Councils.
 
-**Verdict:** host as `census`, rebuilt, with `state`, `zone`, `residence`, `people`, `female`, `over_6`, `literate` and `literacy`. Agreed.
+**Verdict:** host as `census`, rebuilt, with `state`, its two-letter `code`, `zone`, `residence`, `people`, `female`, `over_6`, `literate` and `literacy`. Agreed.
 
 {#trade}
 
@@ -265,15 +265,72 @@ The monthly price of five US technology companies from 2000 to 2010, from vega-d
 
 - Vega-datasets states no source and no licence for it. Visframe's descriptor traces it to Yahoo Finance, whose data isn't free to share again.
 - [onion](#onion) and [trade](#trade) already fill a panel over time.
-- An Indian counterpart would be share prices or an index, from a source that lets them be shared. None is reviewed yet.
+- No Indian share index can stand in. The Nifty and the Sensex belong to their exchanges, which license them, and the Reserve Bank's monthly Sensex table names BSE as its source. Data.gov.in has neither.
+- The nearest open Indian series is the rupee against the US dollar, each month from January 2019 to June 2022, on data.gov.in. It's one line of 42 points, so it isn't proposed yet.
+
+**Verdict:** not hosted, since its licence doesn't allow it. Agreed.
+
+{#weather}
+
+### weather
+
+The daily heat, rain and wind of Delhi, Mumbai and Bangalore from 2020 to 2023, in place of visframe's `seattle-weather`. It fills a calendar of days, and compares three climates. Delhi swings from 1 to 46 °C, Mumbai takes most of its rain in four months, and Bangalore stays mild.
+
+- The source is NOAA's Global Surface Summary of the Day, read from its open bucket on AWS. NOAA lets anyone use it, asks for credit, and asks that changed data isn't called its own.
+- The stations are Safdarjung, Mumbai's airport and Bangalore's city observatory. They're measured, where NASA's POWER is a model over squares of about 50 km, and its square for Mumbai runs well inland.
+- NOAA's longer daily record, GHCN-Daily, was looked at first. It lacks most of Mumbai's highest temperatures from 2016.
+- 2020 to 2023 misses 3 to 5 days a city, where 2024 misses 13 to 16. A missing day keeps its row with empty cells, so a line breaks there.
+- Rain is empty on 90 more days. On about half the days the station sent no rain figure and saw none, and NOAA writes 0. Those stay 0, and the field says so.
+- NOAA's day runs on Greenwich time, so rain can fall on the day beside its Indian date.
+- The units are turned from Fahrenheit, inches and knots into °C, mm and km/h.
+
+**Verdict:** host as `weather`, with `city`, `date`, `high`, `low`, `rain`, `wind` and `sky`, which is thunder, rain, fog or dry. It has 4,383 rows. Proposed.
+
+{#movies}
+
+### movies
+
+The budget, takings and ratings of about 3,200 films, from vega-datasets. It's a wide, untidy table, with many empty cells and two ratings of the same thing.
+
+- Vega-datasets states no source and no licence for it. The ratings are named for Rotten Tomatoes and IMDb, and neither allows its ratings to be shared again.
+- [`oscars`](#oscars) already covers films, from Wikidata, which is open.
+- What it loses is a wide table with many empty cells, which is still a gap here.
 
 **Verdict:** not hosted, since its licence doesn't allow it. Proposed.
+
+{#flights}
+
+### flights
+
+The number of flights between each pair of twelve US airports, 132 rows, from vega-datasets. It's a small network, with each airport as both an origin and a destination. An Indian table takes its place here.
+
+- Vega-datasets gives no year for it, so a reader can't say what the counts are of.
+- Data.gov.in has the passengers and freight each airline carried on each international route to or from India in 2015-16, under the Government Open Data Licence. It counts both directions.
+- It has 332 routes and 86 airlines, over 583 rows. The passengers add up to the totals it states, both ways.
+- It fills a network whose two sides differ, Indian cities and foreign ones. [`migration`](#migration) has the same states on both sides.
+- City names need tidying, like Brusells and Muenchen. Three pairs of rows share an airline and a route, so they would be added together. Routes between two foreign cities have a subtotal of their own, so they would be left out.
+- No table of flights within India turned up there.
+
+**Verdict:** host as `flights`, from the Indian table, with `airline`, `abroad`, `india`, `arriving`, `leaving` and the freight each way. Proposed.
+
+{#gapminder}
+
+### gapminder
+
+The income, life expectancy and population of each country, which most people know from Hans Rosling's moving bubbles. It fills two rates that need a log scale and a weight, and a path for each country over time.
+
+- Visframe's copy is one year, 2015, with 187 countries. Gapminder has revised its figures since, so Afghanistan's life expectancy in 2015 was 57.6 there and is 66.3 now. So it's rebuilt, not copied.
+- The source is Gapminder's Fast Track tables on GitHub, under CC BY 4.0. They're pinned to one commit.
+- Every five years from 1950 to 2025 gives 16 points a country and about 3,100 rows. India goes from a life of 39 years to 72.
+- Recent years are partly Gapminder's own estimates, and the tables run on to 2100, so the projections are left out.
+
+**Verdict:** host as `gapminder`, with `country`, `region`, `year`, `income`, `life` and `population`. Proposed.
 
 {#later}
 
 ## Later batches
 
-- **Visframe's other samples.** The 12 in `static/sample-data` not yet reviewed, each with its descriptor, reviewed as [the first ones](#visframe) were.
+- **Visframe's other samples.** The 8 in `static/sample-data` not yet reviewed, each with its descriptor, reviewed as [the first ones](#visframe) were.
 - **Visframe's labelled and benchmark files.** These are mostly pinned, since several can't be shared again. The hand labels stay in visframe, since the profiler is scored against them.
 - **New Indian sources.** These are monsoon rainfall by subdivision, electricity by source, migration between states and the tree of states, districts and sub-districts. Cyclone tracks, crop production and election results follow, each with its licence checked.
 - **Generators.** One for each cell no real dataset fills, and for the hazards.
