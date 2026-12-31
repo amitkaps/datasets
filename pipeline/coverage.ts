@@ -169,6 +169,11 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
     tasks: ["groups", "composition", "distribution", "trend"],
     hazards: ["a list in one column", "empty cells", "skew", "labels a model gave"],
   },
+  cricket: {
+    shape: "panel",
+    tasks: ["trend", "correlation", "extremes", "groups", "distribution"],
+    hazards: ["many short lines", "skew", "a 0 that means didn't bowl", "teams that change names"],
+  },
   sample: {
     shape: "cross-section",
     tasks: ["groups", "composition"],

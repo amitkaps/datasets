@@ -460,8 +460,12 @@ What India's censor board asked films to remove or change, in place of visframe'
 How players' careers in the Indian Premier League run, in place of three basketball files. Those are `players`, from school star to the NBA, one-hit wonders and clutch shooting. Their facts came from Basketball Reference.
 
 - The source is [Cricsheet](https://cricsheet.org/licensing/), which has every ball of 1,243 matches under the Open Data Commons Attribution Licence.
+- It covers all 19 seasons from 2008 to 2026, with 3,354 rows for 809 players. The archive grows, so a new season is a new fetch.
+- Every ball is too many rows for a chart's sample, and a match is too short to show a career. A season is the step at which careers rise and fall.
+- It keeps counts and no rates, since a strike rate or an average can be worked out from them for any group.
+- The build follows the scorecard's rules, and gives the known records, like Virat Kohli's 973 runs in 2016.
 
-**Verdict:** host as `cricket`, a row for each player's season. Agreed.
+**Verdict:** host as `cricket`, with `player`, `year`, `season`, `team`, `matches` and the counts of batting and bowling. Agreed.
 
 {#pudding-out}
 
