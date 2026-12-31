@@ -58,7 +58,9 @@ describe("parseDescriptor", () => {
   test("reads a qualifier after the meaning", () => {
     expect(descriptor.fields[2]?.qualifier).toEqual(["of", "state"]);
   });
+});
 
+describe("parseDescriptor's words and refusals", () => {
   test("refuses a descriptor with no name", () => {
     expect(() => parseDescriptor("  LABEL x\n")).toThrow("no SOURCE line");
   });
