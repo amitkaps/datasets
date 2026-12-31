@@ -1,7 +1,7 @@
 /** @prose
- * # cuts
+ * # censor
  *
- * The cuts India's censor board asked of films, as [its review](../../docs/candidates.md#cuts)
+ * The cuts India's censor board asked of films, as [its review](../../docs/candidates.md#censor)
  * agreed. The source is CBFC Watch's table, of which [fetch.ts](fetch.ts) keeps a snapshot under
  * `sources/`, and this script pins it.
  *
@@ -112,7 +112,7 @@ const titled = (name: string): string =>
     .replace(/(?<!\.)\.$/, "")
     .trim();
 
-/** Writes `cuts.csv` into the folder `out`, by date, then film, then cut. */
+/** Writes `censor.csv` into the folder `out`, by date, then film, then cut. */
 export function build(out: string): void {
   const [header = [], ...rows] = readCsv(gunzipSync(pinned(SOURCE)).toString("utf8"));
   if (header.join() !== FIELDS.join()) throw new Error(`the source's header is ${header.join()}`);
@@ -156,5 +156,5 @@ export function build(out: string): void {
     if (differs === undefined) return Number(a[4]) - Number(b[4]);
     return String(a[differs]) < String(b[differs]) ? -1 : 1;
   });
-  writeCsv(join(out, "cuts.csv"), HEADER, drawn);
+  writeCsv(join(out, "censor.csv"), HEADER, drawn);
 }
