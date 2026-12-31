@@ -7,7 +7,7 @@ DATA phones
   FIELD maker is categorical nominal in Apple, Google, Samsung
     ABOUT "The phone's maker."
   FIELD model is categorical nominal
-    ABOUT "The model, by the name phone-support gives it, so the two join on maker and model."
+    ABOUT "The model, by the name the updates dataset gives it, so the two join on maker and model."
   FIELD form is categorical nominal in bar, fold, flip
     ABOUT "Whether the phone is a single slab, folds open like a book, or folds shut like a compact."
   FIELD launched is temporal instant GRAIN month

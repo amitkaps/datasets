@@ -4,5 +4,5 @@
 # Files `prose check` leaves out. They're third-party snapshots, committed as they came so their
 # bytes match their pinned sums, as [snapshots](docs/design.md#snapshot) says.
 
-data/phone-support/sources/*.md prose-unchecked
-data/phone-support/sources/README.md -prose-unchecked
+data/updates/sources/*.md prose-unchecked
+data/updates/sources/README.md -prose-unchecked

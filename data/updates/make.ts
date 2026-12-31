@@ -1,8 +1,8 @@
 /** @prose
- * # phone-support
+ * # updates
  *
  * How long each phone of six makers gets software updates, from endoflife.date, as
- * [its review](../../docs/candidates.md#phone-support) agreed. Each maker's file comes from one
+ * [its review](../../docs/candidates.md#updates) agreed. Each maker's file comes from one
  * commit of its repository, committed under its MIT licence and read with a YAML parser.
  *
  * An end date the source gives as `true` ended on a day it doesn't state, and one given as `false`
@@ -139,7 +139,7 @@ function rowsOf({ maker, file, sha256, prefix }: Maker): Value[][] {
   });
 }
 
-/** Writes `phone-support.csv` into the folder `out`, by maker, then release, then model. */
+/** Writes `updates.csv` into the folder `out`, by maker, then release, then model. */
 export function build(out: string): void {
   const rows = MAKERS.flatMap(rowsOf).toSorted(
     (a, b) =>
@@ -147,5 +147,5 @@ export function build(out: string): void {
       String(a[2]).localeCompare(String(b[2])) ||
       String(a[1]).localeCompare(String(b[1])),
   );
-  writeCsv(join(out, "phone-support.csv"), HEADER, rows);
+  writeCsv(join(out, "updates.csv"), HEADER, rows);
 }

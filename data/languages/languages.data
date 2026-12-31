@@ -1,6 +1,6 @@
-DATA city-languages
+DATA languages
   SOURCE data
-  LABEL "City mother tongues"
+  LABEL "Languages"
   ABOUT "The mother tongues of the 506 Indian cities and towns of at least 100,000 people in Census 2011, with each language common there. A language is the census's group, so Bhojpuri and Rajasthani count as Hindi."
   CREDIT "Office of the Registrar General and Census Commissioner, India, Census 2011 Table C-16, via data.gov.in" at "https://api.data.gov.in/lists?filters[title]=Population%20by%20Mother%20Tongue,%202011"
   LICENSE GODL-India

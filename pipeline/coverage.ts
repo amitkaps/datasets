@@ -41,12 +41,12 @@ export interface Coverage {
 
 /** Each dataset's coverage, by its slug. */
 export const COVERAGE: Readonly<Record<string, Coverage>> = {
-  "best-picture": {
+  oscars: {
     shape: "cross-section",
     tasks: ["groups", "distribution", "trend"],
     hazards: ["a list in one column", "groups that overlap"],
   },
-  "city-languages": {
+  languages: {
     shape: "cross-section",
     tasks: ["groups", "distribution", "extremes"],
     hazards: ["a list in one column", "groups that overlap", "a city's name in two states"],
@@ -66,12 +66,12 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
     tasks: ["composition", "trend", "extremes"],
     hazards: ["values in crore", "financial years", "a missing row that differs from a 0"],
   },
-  "onion-monthly": {
+  onion: {
     shape: "panel",
     tasks: ["trend", "extremes", "groups"],
     hazards: ["months with no row", "a rate that doesn't sum"],
   },
-  "phone-support": {
+  updates: {
     shape: "cross-section",
     tasks: ["distribution", "groups", "trend"],
     hazards: ["empty end dates", "ends still to come"],
@@ -81,7 +81,7 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
     tasks: ["correlation", "groups", "extremes"],
     hazards: ["empty cells for one maker", "numbers in a few fixed steps", "prices in lakh"],
   },
-  "rainfall-india": {
+  monsoon: {
     shape: "time series",
     tasks: ["trend", "composition", "extremes"],
     hazards: ["a long series with a strong season"],

@@ -46,8 +46,8 @@ Compiling it afresh failed in December 2026. Four passes over makers' websites f
 Every Apple iPhone, Google Pixel and Samsung Galaxy S and Z released from January 2024 and sold in India, a new table [compiled](design.md#compiled) from makers' own pages. It fills the many-measures cross-section that cars once did, and more Indians use a phone than drive a car. These three makers publish each phone's specifications and its India launch price.
 
 - The three lines cover the same range. Each starts near ₹50,000, with the iPhone e, the Pixel a and the Galaxy S FE, and each has a fold, with the iPhone Duo, the Pixel Pro Fold and the Galaxy Z Fold. Samsung's A, M and F phones sit below that range, so they're left out.
-- Which phones belong is a rule, not a choice. [phone-support](#phone-support) lists every model each maker released, and the build fails on a listed model with neither a row nor a stated reason, like a phone sold only in Korea.
-- A model keeps phone-support's name, so the two datasets join on maker and model.
+- Which phones belong is a rule, not a choice. [updates](#updates) lists every model each maker released, and the build fails on a listed model with neither a row nor a stated reason, like a phone sold only in Korea.
+- A model keeps the name `updates` gives it, so the two datasets join on maker and model.
 - Each figure is checked against a short quote from its page, committed beside the rows with the page's archived copy. The pages themselves are the makers' copyright, so their text isn't committed.
 - A phone is described at its launch, so its rows never need updating. A lower store price later isn't its price.
 - A `form` column says whether a phone is a bar, a fold or a flip. Only Samsung makes a flip.
@@ -60,9 +60,9 @@ A first pass compiled 40 phones by hand from 15 brands. Half had no launch price
 
 **Verdict:** host every iPhone, Pixel and Galaxy S and Z released from January 2024 and sold in India, each at its base variant, about 50 rows. The columns are `maker`, `model`, `form`, `launched`, `price`, `ram`, `storage`, `battery`, `screen`, `weight` and `camera`. Agreed.
 
-{#phone-support}
+{#updates}
 
-### phone-support
+### updates
 
 How long each phone gets software updates, from [endoflife.date](https://endoflife.date), whose [repository](https://github.com/endoflife-date/endoflife.date) keeps one file for each maker under the MIT licence. Each model has its release date, the end of its Android upgrades and the end of its security updates, most with a cited source. It fills intervals on a timeline, and support that grew from two years to seven.
 
@@ -138,13 +138,13 @@ The day of Diwali in India each year, a small table that marks the festival on [
 
 ### monsoon
 
-India's rainfall each month, as `rainfall-india`, for visframe's story that the monsoon brings most of the year's rain. It's a long monthly series with a season for each month, so it shows the same rain at the grain of a month, a season and a year, and the drought years stand out.
+India's rainfall each month, as `monsoon`, for visframe's story that the monsoon brings most of the year's rain. It's a long monthly series with a season for each month, so it shows the same rain at the grain of a month, a season and a year, and the drought years stand out.
 
 - The source is IMD's [all-India area-weighted rainfall](https://api.data.gov.in/resource/722e2530-dcb1-4104-bd8f-5a0b22e68999) on data.gov.in, under the Government Open Data Licence, from 1901 to 2015. It needs a key, as [keys](design.md#keys) says.
 - Each year is a row with a column a month, so the script turns it long, a row a month. Its seasonal and annual totals are left out, since they're sums of the months, and the script checks they agree.
 - The subdivisions' table, 36 regions to 2017, is the next table of this family.
 
-**Verdict:** host as `rainfall-india`, with `month`, `season` and `rain`. Agreed.
+**Verdict:** host as `monsoon`, with `month`, `season` and `rain`. Agreed.
 
 {#migration}
 
@@ -158,24 +158,24 @@ How many people each state counted in Census 2001 had last lived in another, for
 
 **Verdict:** host as `migration`, a row a pair of states, its `destination` and `origin`, with the reasons. The names aren't `from` and `to`, which read as words of a design. Agreed.
 
-{#best-picture}
+{#oscars}
 
-### best-picture
+### oscars
 
 Every film that won the Academy Award for Best Picture, with its ceremony's year, its length and its genres. It fills overlapping sets, a list in one column, which no other dataset here has. So it draws a count by genre, a dot grid of the combinations and each genre over time. A bubble set doesn't read over it, since the outlines of three genres cross everywhere among 98 films.
 
 - The source is Wikidata, under CC0. IMDb's files allow only non-commercial use, and other film tables copy them, so they're out.
 - It's complete, 98 ceremonies with a winner each, and the build checks that.
-- Wikidata's genres are fine, 75 for 98 films, so the script folds them into 12 broad ones by [a stated table](../data/best-picture/genres.ts). Most labels that name a form or a subject, like a silent film, fold into nothing.
+- Wikidata's genres are fine, 75 for 98 films, so the script folds them into 12 broad ones by [a stated table](../data/oscars/genres.ts). Most labels that name a form or a subject, like a silent film, fold into nothing.
 - Editors tag films unevenly, and The Godfather has 11 genres where Hamlet has one. So a genre's count says how Wikidata tags the winners, not what the Academy likes.
 - The year is the ceremony's, since a film's release has a date in each country.
 - Its Indian counterpart is the National Film Award for Best Feature Film, by the language of each film. It isn't reviewed yet.
 
-**Verdict:** host as `best-picture`, with `film`, `year`, `length` and `genres`. Agreed.
+**Verdict:** host as `oscars`, with `film`, `year`, `length` and `genres`. Agreed.
 
-{#city-languages}
+{#languages}
 
-### city-languages
+### languages
 
 The mother tongues of every Indian city and town of at least 100,000 people in Census 2011, 506 of them. It's the Indian set of overlapping groups, since 350 cities have two or more languages common in them, like Hindi beside Urdu.
 
@@ -185,7 +185,7 @@ The mother tongues of every Indian city and town of at least 100,000 people in C
 - A language is common in a city when 5% or more of its people have it as their mother tongue. The languages people speak second are in Table C-17, which isn't on data.gov.in.
 - The names are 2011's, like Bangalore and Gurgaon, and Andhra Pradesh includes Telangana. Aurangabad names a city in two states, so the key is the city and its state.
 
-**Verdict:** host as `city-languages`, with `city`, `state`, `people`, `language`, `share` and `languages`. Agreed.
+**Verdict:** host as `languages`, with `city`, `state`, `people`, `language`, `share` and `languages`. Agreed.
 
 {#own-other}
 

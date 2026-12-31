@@ -1,4 +1,4 @@
-# Phone support
+# Updates
 
 How long each phone of six makers gets Android upgrades and security updates, from its release, as endoflife.date records it.
 
@@ -11,7 +11,7 @@ How long each phone of six makers gets Android upgrades and security updates, fr
 | Source | [endoflife.date contributors, MIT licence](https://github.com/endoflife-date/endoflife.date/tree/2770fbdd2ef5ec84ae3bbbc462223675a8b66f21/products) |
 | Licence | MIT |
 
-[Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/phone-support/phone-support.csv), or read [its descriptor](phone-support.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#phone-support).
+[Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/updates/updates.csv), or read [its descriptor](updates.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#updates).
 
 ## Fields
 

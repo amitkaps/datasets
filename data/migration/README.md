@@ -1,4 +1,4 @@
-# Migration between states
+# Migration
 
 How many people each Indian state or union territory counted in Census 2001 had last lived in another, by their reason for moving. Uttar Pradesh and Bihar sent the most, and Maharashtra and Delhi took in the most.
 

@@ -5,7 +5,7 @@
  * base variant, as [its review](../../docs/candidates.md#phones) agreed. The source is
  * [a compiled table](../../docs/design.md#compiled) with a quote for each figure.
  *
- * Which phones belong is read from phone-support's committed CSV, so it's a rule, not a choice. The
+ * Which phones belong is read from `updates`' committed CSV, so it's a rule, not a choice. The
  * build fails on a listed phone with neither a row in `phones.csv` nor a reason in `excluded.csv`.
  * It also fails on a row or a reason for a phone the rule doesn't list.
  *
@@ -20,7 +20,7 @@ import { readCsv, type Value, writeCsv } from "../../pipeline/csv.ts";
 import { isSnapshot, quotesMonth, quotesNumber, quotesWord } from "../../pipeline/evidence.ts";
 
 const SOURCES = join(import.meta.dirname, "sources");
-const SUPPORT = join(import.meta.dirname, "..", "phone-support", "phone-support.csv");
+const SUPPORT = join(import.meta.dirname, "..", "updates", "updates.csv");
 const SUPPORT_HEADER = ["maker", "model", "released", "upgrades_end", "security_end", "supported"];
 
 /** The first day a phone may be released on and belong. */
@@ -52,7 +52,7 @@ function recordsOf(path: string, expected: readonly string[]): Record<string, st
 
 const keyOf = (cells: Record<string, string>): string => `${cells.maker} ${cells.model}`;
 
-/** Whether phone-support's row is a phone this dataset covers. */
+/** Whether a row of `updates` is a phone this dataset covers. */
 function belongs({ maker = "", model = "", released = "" }: Record<string, string>): boolean {
   if (released < FROM) return false;
   if (maker === "Apple" || maker === "Google") return true;

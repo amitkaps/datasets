@@ -1,5 +1,5 @@
 /** @prose
- * # rainfall-india
+ * # monsoon
  *
  * India's rainfall each month from 1901 to 2015, averaged over the country's area, as IMD measures
  * it and [its review](../../docs/candidates.md#monsoon) agreed. The source is data.gov.in's table,
@@ -46,7 +46,7 @@ function rain(text: string | undefined, what: string): number {
   return value;
 }
 
-/** Writes `rainfall-india.csv` into the folder `out`, from the pinned snapshot. */
+/** Writes `monsoon.csv` into the folder `out`, from the pinned snapshot. */
 export function build(out: string): void {
   const [header = [], ...rows] = readCsv(pinned(SOURCE).toString("utf8"));
   const at = (name: string): number => header.indexOf(name);
@@ -63,5 +63,5 @@ export function build(out: string): void {
     return months.map((mm, i) => [`${year}-${String(i + 1).padStart(2, "0")}-01`, seasonOf(i), mm]);
   });
   table.sort((a, b) => String(a[0]).localeCompare(String(b[0])));
-  writeCsv(join(out, "rainfall-india.csv"), HEADER, table);
+  writeCsv(join(out, "monsoon.csv"), HEADER, table);
 }
