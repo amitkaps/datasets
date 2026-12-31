@@ -1,10 +1,10 @@
 # Plan
 
-What's next, in order, and what works now.
+What's next, in order, and what works now. The next release is 0.2.0, which adds `prices`.
 
 ## Next, in order
 
-- [ ] Publish 0.1.0 on npm by hand, then add the trusted publisher, as [releases](https://craftz.amitkaps.com/docs/rules.md#releases) says.
+- [ ] Move visframe onto the package in place of its own copies, as its own change.
 - [ ] Draw the [coverage](design.md#coverage) matrix on the site, from [each dataset's stated coverage](../pipeline/coverage.ts).
 - [ ] Review [the later batches](candidates.md#later), by shape.
 - [ ] Draw every [test pair](design.md#pairs) on the site, before and after, with what to look for.
@@ -19,8 +19,6 @@ What's next, in order, and what works now.
 - **One generator.** [Fields, parts and recipes](design.md#generator) make any table from a size and a seed. [Test pairs](design.md#pairs) cover eleven families of data, each pair checked in its rows.
 
 ## Later
-
-- Visframe takes up the package in place of its own copies, as its own change.
 
 ## Open questions
 
