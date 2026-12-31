@@ -62,7 +62,8 @@
               "family": "temporal",
               "meaning": "instant",
               "EVERY": [
-                "year"
+                "4",
+                "years"
               ]
             }
           },

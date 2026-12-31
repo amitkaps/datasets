@@ -51,6 +51,32 @@ const ABOUT_MOST = 200;
 /** The most characters of a `CREDIT`, so it fits on a chart's source line. */
 const CREDIT_MOST = 80;
 
+/** The periods an `EVERY` may name. */
+const PERIODS = ["year", "quarter", "month", "week", "day", "hour", "minute"];
+
+/** Whether an `EVERY` reads as visframe takes it: `year`, or `4 years` from 2 up. */
+function isStep(words: readonly string[]): boolean {
+  if (words.length === 1) return PERIODS.includes(words[0] ?? "");
+  const [count = "", period = ""] = words;
+  const plural = PERIODS.some((one) => period === `${one}s`);
+  return words.length === 2 && /^[1-9]\d*$/.test(count) && Number(count) >= 2 && plural;
+}
+
+/** Why a column of years doesn't keep the step its `EVERY` states, or nothing when it does. */
+function stepProblem({ name, statements }: Field, values: readonly string[]): string | undefined {
+  const [first, period] = statements.EVERY ?? [];
+  if (first !== "year" && period !== "years") return undefined;
+  const stated = period === undefined ? 1 : Number(first);
+  const years = [...new Set(values.filter((value) => value !== "").map(Number))].toSorted(
+    (a, b) => a - b,
+  );
+  const gaps = new Set(years.slice(1).map((year, index) => year - (years[index] ?? year)));
+  const [step = stated] = gaps;
+  const even = gaps.size <= 1 ? step : 1;
+  if (even === stated) return undefined;
+  return `${name} steps by ${even === 1 ? "a year or unevenly" : `${even} years`}, not as its EVERY says`;
+}
+
 function fieldProblems({ name, meaning, qualifier, statements }: Field): string[] {
   const problems: string[] = [];
   if ((statements.ABOUT?.[0]?.length ?? 0) > ABOUT_MOST) problems.push(`${name}'s ABOUT is long`);
@@ -59,6 +85,11 @@ function fieldProblems({ name, meaning, qualifier, statements }: Field): string[
   }
   if (meaning === "ordinal" && !statements.ORDER) problems.push(`${name} is ordinal with no ORDER`);
   if (meaning !== "ordinal" && statements.ORDER) problems.push(`${name} has an ORDER, unordered`);
+  if (statements.EVERY && meaning !== "instant")
+    problems.push(`${name} has an EVERY, not an instant`);
+  if (statements.EVERY && !isStep(statements.EVERY)) {
+    problems.push(`${name} can't be EVERY ${statements.EVERY.join(" ")}`);
+  }
   if (qualifier[0] === "in" && statements.ORDER) problems.push(`${name} lists its values twice`);
   return problems;
 }
@@ -96,6 +127,11 @@ export function valueProblems(descriptor: Descriptor, csv: string): string[] {
       const why = misfit(row[column] ?? "", field, listed);
       if (why) problems.add(`${field.name}: ${row[column]} ${why}`);
     }
+    const uneven = stepProblem(
+      field,
+      rows.map((row) => row[column] ?? ""),
+    );
+    if (uneven) problems.add(uneven);
   }
   const key = (statements.KEY ?? []).filter((word) => word !== "by").map((n) => header.indexOf(n));
   const seen = new Set<string>();

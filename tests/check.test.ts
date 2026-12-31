@@ -85,6 +85,36 @@ test("finds a value that doesn't belong in its field", () => {
   ]);
 });
 
+test("finds an EVERY that visframe refuses", () => {
+  const problems = (every: string, kind = "temporal instant") =>
+    statementProblems(parseDescriptor(`${HEAD}  FIELD y is ${kind} EVERY ${every}\n`)).filter(
+      (one) => one.startsWith("y "),
+    );
+  expect(["year", "month", "4 years", "2 quarters"].flatMap((every) => problems(every))).toEqual(
+    [],
+  );
+  for (const every of ["years", "1 years", "4 year", "4", "2.5 years", "decade"]) {
+    expect(problems(every)).toEqual([`y can't be EVERY ${every}`]);
+  }
+  expect(problems("year", "quantitative number")).toEqual(["y has an EVERY, not an instant"]);
+});
+
+test("finds years that don't keep the step their EVERY states", () => {
+  const problems = (every: string, years: readonly number[]) =>
+    valueProblems(
+      parseDescriptor(`${HEAD}  FIELD y is temporal instant EVERY ${every}\n`),
+      `y\n${years.join("\n")}\n`,
+    );
+  expect(problems("4 years", [2006, 2010, 2014])).toEqual([]);
+  expect(problems("year", [1983, 1988, 1994])).toEqual([]);
+  expect(problems("year", [2006, 2010, 2014])).toEqual([
+    "y steps by 4 years, not as its EVERY says",
+  ]);
+  expect(problems("4 years", [2006, 2010, 2015])).toEqual([
+    "y steps by a year or unevenly, not as its EVERY says",
+  ]);
+});
+
 test("finds two rows that share a key", () => {
   const descriptor = parseDescriptor(
     `${HEAD}  FIELD a is categorical nominal\n  FIELD y is temporal instant EVERY year\n  KEY a by y\n`,

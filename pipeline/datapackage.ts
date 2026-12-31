@@ -43,10 +43,10 @@ function typeOf(field: Field): string {
   }
 }
 
-/** An instant is a date, a timestamp when it holds a clock, and a whole year at `EVERY year`. */
+/** An instant is a date, a timestamp when it holds a clock, and a whole year where its `EVERY` counts years. */
 function instantType(field: Field): string {
   if (field.statements.DATATYPE?.[0] === "timestamp") return "datetime";
-  return field.statements.EVERY?.[0] === "year" ? "year" : "date";
+  return ["year", "years"].includes(field.statements.EVERY?.at(-1) ?? "") ? "year" : "date";
 }
 
 /** The statements left once those mapped to a standard property are taken out. */
