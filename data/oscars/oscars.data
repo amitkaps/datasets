@@ -7,7 +7,7 @@ DATA
   FIELD film is categorical nominal
   FIELD year is temporal instant
     ABOUT "The year of the ceremony, mostly the year after the film's release. Two were held in 1930 and none in 1933."
-    GRAIN year
+    EVERY year
   FIELD length is quantitative amount
     ABOUT "As the cut shown in cinemas, where Wikidata marks one."
     UNIT min

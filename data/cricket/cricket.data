@@ -5,7 +5,7 @@ DATA
   CREDIT Cricsheet at https://cricsheet.org
   LICENSE ODC-By-1.0
   FIELD player is categorical nominal ABOUT "As on a scorecard, mostly initials and a surname, like V Kohli."
-  FIELD year is temporal instant GRAIN year
+  FIELD year is temporal instant EVERY year
   FIELD season is categorical rank ABOUT "Which season of the player's own it is, where 1 is their first. So careers that began in different years can start together."
   FIELD team is categorical nominal ABOUT "By its name that year. Delhi, Punjab and Bangalore have each changed theirs."
   FIELD matches is quantitative count

@@ -11,7 +11,7 @@ DATA
     in bar, fold, flip
   FIELD launched is temporal instant
     ABOUT "The month it was announced in India with its price. Sales may start the month after."
-    GRAIN month
+    EVERY month
   FIELD price is quantitative rate
     ABOUT "The launch price in India, before offers."
     UNIT INR

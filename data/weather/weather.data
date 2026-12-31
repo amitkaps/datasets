@@ -7,7 +7,7 @@ DATA
   FIELD city is categorical nominal ABOUT "The stations are Bangalore's city observatory, Safdarjung in Delhi and Mumbai's airport."
   FIELD date is temporal instant
     ABOUT "By Greenwich time, so rain can fall on the day beside its Indian date. A day with no record has empty cells."
-    GRAIN day
+    EVERY day
   FIELD high is quantitative reading
     LABEL "Highest temperature"
     UNIT °C

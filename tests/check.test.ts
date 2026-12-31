@@ -87,7 +87,7 @@ test("finds a value that doesn't belong in its field", () => {
 
 test("finds two rows that share a key", () => {
   const descriptor = parseDescriptor(
-    `${HEAD}  FIELD a is categorical nominal\n  FIELD y is temporal instant GRAIN year\n  KEY a by y\n`,
+    `${HEAD}  FIELD a is categorical nominal\n  FIELD y is temporal instant EVERY year\n  KEY a by y\n`,
   );
   expect(valueProblems(descriptor, "a,y\nx,2020\nx,2021\n")).toEqual([]);
   expect(valueProblems(descriptor, "a,y\nx,2020\nx,2020\n")).toEqual([

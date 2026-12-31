@@ -18,7 +18,7 @@ What 1,139 of the biggest films in US cinemas from 2006 to 2017 were shot on. Fi
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `title` | id name |  |  |
+| `title` | identifier name |  |  |
 | `year` | temporal instant |  | The year it was made. |
 | `medium` | categorical ordinal |  | The Pudding worked it out from the cameras and negatives listed on IMDb. |
 | `director` | categorical nominal |  | Those who direct together count as one. |

@@ -25,4 +25,4 @@ DATA
   FIELD sex is categorical nominal
     ABOUT "Empty for the 11 where it wasn't recorded."
     in female, male
-  FIELD year is temporal instant GRAIN year
+  FIELD year is temporal instant EVERY year

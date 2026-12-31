@@ -30,7 +30,7 @@
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
-              "GRAIN": [
+              "EVERY": [
                 "month"
               ]
             }

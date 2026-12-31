@@ -9,6 +9,6 @@ DATA
   FIELD landscape is categorical nominal
     ABOUT "The stretch of forest. Shivalik is the plain at the foot of the Himalayas, and Central holds the Eastern Ghats."
     in Shivalik, Central, "Western Ghats", North-East, Sundarbans
-  FIELD year is temporal instant GRAIN year
+  FIELD year is temporal instant EVERY year
   FIELD tigers is quantitative count ABOUT "An estimate. A state that wasn't assessed in a year has no row, and a 0 means none were found. A year's states add up to within 4 of India's stated total."
   KEY state, landscape by year

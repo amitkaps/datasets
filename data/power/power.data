@@ -8,7 +8,7 @@ DATA
   FIELD code is categorical nominal ABOUT "The state's two-letter code, as on its number plates."
   FIELD year is temporal instant
     ABOUT "The financial year, by the year it ends in, so 2025 is 2024-25."
-    GRAIN year
+    EVERY year
   FIELD source is categorical nominal ABOUT "Bagasse is the dry pulp left from sugarcane."
   FIELD kind is categorical nominal
     ABOUT "Large hydro counts as renewable, as in the source."

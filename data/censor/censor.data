@@ -8,7 +8,7 @@ DATA
   FIELD language is categorical nominal ABOUT "The less common languages are together as Other."
   FIELD date is temporal instant
     ABOUT "The day the film was certified."
-    GRAIN day
+    EVERY day
   FIELD rating is categorical ordinal
     ABOUT "U is for everyone, UA for children with a parent's guidance, and A for adults only."
     ORDER U, UA, A

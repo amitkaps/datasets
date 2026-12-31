@@ -5,7 +5,7 @@ DATA
   CREDIT "Office of the Economic Adviser, India" at https://api.data.gov.in/resource/239ac3d0-f08d-40d0-b03c-9b7a426a62d5
   LICENSE GODL-India
   FIELD good is categorical nominal ABOUT "LPG is cooking gas, cotton is raw, and gold includes ornaments."
-  FIELD month is temporal instant GRAIN month
+  FIELD month is temporal instant EVERY month
   FIELD index is quantitative amount
     ABOUT "Each good's own average in 2011-12 is 100, so it shows how far a price has moved, not which good costs more."
     SUMS none

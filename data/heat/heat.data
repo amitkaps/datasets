@@ -4,7 +4,7 @@ DATA
   ABOUT "India's average temperature each month from 1901 to 2021, with how far each month is from its usual. The 2010s were about 0.8 °C warmer than the 1900s."
   CREDIT "India Meteorological Department" at https://api.data.gov.in/resource/08d46edd-f960-43b9-912b-271e22836976
   LICENSE GODL-India
-  FIELD month is temporal instant GRAIN month
+  FIELD month is temporal instant EVERY month
   FIELD season is categorical ordinal
     ABOUT "Winter is January and February, pre-monsoon March to May, monsoon June to September and post-monsoon October to December."
     ORDER winter, pre-monsoon, monsoon, post-monsoon
