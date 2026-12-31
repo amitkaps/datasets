@@ -6,7 +6,6 @@ DATA
   LICENSE GODL-India
   FIELD year is temporal instant
     ABOUT "Every ten years to 1990, then every year from 1995, so join the points in this order."
-    EVERY year
   FIELD accidents is quantitative count
   FIELD killed is quantitative count
   FIELD injured is quantitative count

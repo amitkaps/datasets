@@ -1,6 +1,6 @@
 # Plan
 
-What's next, in order, and what works now. The next release is 0.3.0, which adds `film` and writes each descriptor in visframe's new words, `identifier` and `EVERY`.
+What's next, in order, and what works now. The next release is 0.3.1, which takes `EVERY` off the uneven years of `jobs` and `roads`, so their lines join, and lets a year's jobs stack.
 
 ## Next, in order
 

@@ -75,7 +75,9 @@ describe.each(slugs())("%s", (slug) => {
   });
 
   test("has the Data Package its descriptor makes", () => {
-    expect(readFileSync(files.pkg, "utf8")).toBe(dataPackageText(readDescriptor(files.data)));
+    expect(readFileSync(files.pkg, "utf8")).toBe(
+      dataPackageText(readDescriptor(files.data), readFileSync(files.csv, "utf8")),
+    );
   });
   test("has the page its descriptor and CSV make", () => {
     const { path, text } = pageOf(slug);

@@ -8,8 +8,8 @@ import { expect, test } from "vite-plus/test";
 import { dataPackage } from "../pipeline/datapackage.ts";
 import { parseDescriptor } from "../pipeline/descriptor.ts";
 
-const fieldsOf = (lines: string): unknown => {
-  const pkg = dataPackage(parseDescriptor(`DATA\n  SOURCE x.csv\n${lines}`));
+const fieldsOf = (lines: string, csv = ""): unknown => {
+  const pkg = dataPackage(parseDescriptor(`DATA\n  SOURCE x.csv\n${lines}`), csv);
   const [resource] = pkg.resources as { schema: { fields: unknown } }[];
   return resource?.schema.fields;
 };
@@ -36,13 +36,14 @@ test("maps LABEL, ABOUT and PLACEHOLDER, and keeps the rest under semantics", ()
   ]);
 });
 
-test("types an instant as a date, a year where EVERY counts years, and a datetime with a clock", () => {
+test("types an instant as a date, a year where its values are years, and a datetime with a clock", () => {
   const types = (
     fieldsOf(
-      "  FIELD a is temporal instant\n  FIELD b is temporal instant EVERY year\n  FIELD c is temporal instant DATATYPE timestamp\n  FIELD d is temporal instant EVERY 4 years\n",
+      "  FIELD a is temporal instant\n  FIELD b is temporal instant EVERY year\n  FIELD c is temporal instant DATATYPE timestamp\n",
+      "a,b,c\n2020-01-01,2020,2020-01-01T10:00\n",
     ) as { type: string }[]
   ).map((field) => field.type);
-  expect(types).toEqual(["date", "year", "datetime", "year"]);
+  expect(types).toEqual(["date", "year", "datetime"]);
 });
 
 test("refuses a temporal meaning other than an instant", () => {
@@ -82,6 +83,7 @@ test("maps the dataset's statements, and its credit to a source", () => {
     parseDescriptor(
       'DATA\n  SOURCE x.csv\n  LABEL "X"\n  LICENSE CC0-1.0\n  CREDIT "Us" at https://example.org\n  ROLLUP a to b\n',
     ),
+    "",
   );
   expect(pkg).toMatchObject({
     name: "x",
@@ -110,6 +112,6 @@ test("maps a number's bounds, stated with in, to a least and a most", () => {
 });
 
 test("leaves the by of a KEY out of the primary key", () => {
-  const pkg = dataPackage(parseDescriptor("DATA\n  SOURCE x.csv\n  KEY a, b by year\n"));
+  const pkg = dataPackage(parseDescriptor("DATA\n  SOURCE x.csv\n  KEY a, b by year\n"), "");
   expect(pkg).toMatchObject({ resources: [{ schema: { primaryKey: ["a", "b", "year"] } }] });
 });

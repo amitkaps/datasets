@@ -6,14 +6,15 @@ DATA
   LICENSE CC-BY-4.0
   FIELD year is temporal instant
     ABOUT "The surveys came about every five years until 2018, and every year since."
-    EVERY year
   FIELD sector is categorical ordinal ORDER Agriculture, Industry, Services
   FIELD industry is categorical nominal ABOUT "Finance and other services also holds real estate, professional services, government, health and education."
   FIELD workers is quantitative fraction
     ABOUT "Of the country's workers. A year's shares add up to 100."
     UNIT %
+    SUMS across industry, sector
   FIELD economy is quantitative fraction
     ABOUT "Of gross value added. Empty where the source gives it only for whole sectors, as for most industries from 2019."
     UNIT %
+    SUMS across industry, sector
   KEY industry by year
   ROLLUP industry to sector

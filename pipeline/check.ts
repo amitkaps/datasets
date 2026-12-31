@@ -62,8 +62,15 @@ function isStep(words: readonly string[]): boolean {
   return words.length === 2 && /^[1-9]\d*$/.test(count) && Number(count) >= 2 && plural;
 }
 
-/** Why a column of years doesn't keep the step its `EVERY` states, or nothing when it does. */
-function stepProblem({ name, statements }: Field, values: readonly string[]): string | undefined {
+/**
+ * Why a column of years doesn't keep the step its `EVERY` states, or nothing when it does. Visframe
+ * breaks a line where a step is missing, so years a table is keyed by state no `EVERY` where uneven.
+ */
+function stepProblem(
+  { name, statements }: Field,
+  values: readonly string[],
+  keyed: boolean,
+): string | undefined {
   const [first, period] = statements.EVERY ?? [];
   if (first !== "year" && period !== "years") return undefined;
   const stated = period === undefined ? 1 : Number(first);
@@ -71,6 +78,7 @@ function stepProblem({ name, statements }: Field, values: readonly string[]): st
     (a, b) => a - b,
   );
   const gaps = new Set(years.slice(1).map((year, index) => year - (years[index] ?? year)));
+  if (keyed && gaps.size > 1) return `${name} is uneven, so it states no EVERY`;
   const [step = stated] = gaps;
   const even = gaps.size <= 1 ? step : 1;
   if (even === stated) return undefined;
@@ -130,6 +138,7 @@ export function valueProblems(descriptor: Descriptor, csv: string): string[] {
     const uneven = stepProblem(
       field,
       rows.map((row) => row[column] ?? ""),
+      (statements.KEY ?? []).includes(field.name),
     );
     if (uneven) problems.add(uneven);
   }
