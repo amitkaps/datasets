@@ -115,6 +115,18 @@ The `.data` file states what the CSV can't. It gives the label, what the rows ar
 
 - [**Our own licence.**]{#own-licence} A dataset this repository writes itself, like `sample` or a generator's, is under CC0-1.0, so anyone can use it without credit. A dataset from a source keeps its source's licence. The code is under MIT.
 
+{#package}
+
+## The package
+
+The package holds the datasets beside [the generator](#generator). [Usage](usage.md) shows each import.
+
+- [**One import each.**]{#one-import} A dataset is a module of its own, so an app that draws one doesn't load the rest.
+- [**Text, not rows.**]{#text-not-rows} A module gives the CSV and the descriptor as text. Visframe reads both itself, and any other tool has a CSV reader of its own. Parsed rows would pick one tool's types for every other, so they're out.
+- [**A list that loads nothing.**]{#list-loads-nothing} The list says what each dataset is and loads one when asked. So a gallery of them all starts at about 14 KB, and not at 1.8 MB.
+- [**Files too.**]{#files-too} The same CSVs and descriptors ship as files. The package is held under 5 MB unpacked, which is about 1 MB to download.
+- [**Notices travel.**]{#notices-travel} A source under MIT asks for its notice in every copy, so each one's `LICENSE` ships beside its data.
+
 {#pages}
 
 ## The pages

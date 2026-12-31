@@ -1,6 +1,6 @@
 {
   "name": "@amitkaps/datasets",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Datasets for visualisation, each made from its source by a script, with Indian datasets beside the global ones.",
   "homepage": "https://datasets.amitkaps.com",
   "license": "MIT",
@@ -16,6 +16,16 @@
     ".": {
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
+    },
+    "./list": {
+      "types": "./dist/data/list.d.ts",
+      "default": "./dist/data/list.js"
+    },
+    "./*.csv": "./dist/data/*.csv",
+    "./*.data": "./dist/data/*.data",
+    "./*": {
+      "types": "./dist/data/*.d.ts",
+      "default": "./dist/data/*.js"
     },
     "./package.json": "./package.json"
   },

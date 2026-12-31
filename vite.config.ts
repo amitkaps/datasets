@@ -4,12 +4,14 @@
  * One Vite+ config packs the package and checks it. The format and lint are the ones the rules ask
  * every config to write out.
  *
- * `vp pack` writes ESM for Node, with its types from Oxc, and runs publint, which fails the build
- * on a package npm would serve badly. The site is the repository read as prose, the folder `prose
+ * `vp pack` writes ESM for Node and browsers, with its types from Oxc. It adds
+ * [the datasets' files](pipeline/pack.ts), then runs publint, which fails the build on a package npm
+ * would serve badly. The site is the repository read as prose, the folder `prose
  * build` writes, so Vite doesn't build it. `pnpm ship` uploads it, as `craftz deploy .prose`, to
  * the Worker [cloudflare.config.ts](cloudflare.config.ts) states.
  */
 import { defineConfig } from "vite-plus";
+import { datasets } from "./pipeline/pack.ts";
 
 export default defineConfig({
   pack: {
@@ -17,7 +19,10 @@ export default defineConfig({
     format: ["esm"],
     clean: true,
     fixedExtension: false,
-    platform: "node",
+    platform: "neutral",
+    target: ["chrome150", "edge150", "firefox153", "safari18.6", "ios18.6", "node26.15.1"],
+    deps: { neverBundle: [/^node:/] },
+    plugins: [datasets],
     publint: { strict: true },
     dts: { generator: "oxc" },
   },
