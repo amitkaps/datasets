@@ -28,6 +28,7 @@ The datasets, a folder and a page for each. A page says what the rows are, where
 | [Phones](phones/README.md) | 49 | cross-section | correlation, groups, extremes |
 | [Pockets](pockets/README.md) | 80 | cross-section | groups, correlation, distribution |
 | [Power](power/README.md) | 870 | panel | composition, trend, groups, hierarchy |
+| [Prices](prices/README.md) | 973 | panel | trend, groups, extremes |
 | [Roads](roads/README.md) | 33 | time series | correlation, trend, extremes |
 | [Sample](sample/README.md) | 5 | cross-section | groups, composition |
 | [Shades](shades/README.md) | 625 | cross-section | groups, distribution, extremes |

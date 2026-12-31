@@ -1,0 +1,74 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "prices",
+  "title": "Prices",
+  "description": "The wholesale price of seven goods in India each month, from April 2012 to October 2023. Onion and tomato leap and fall back within a year, and LPG ends about where it began.",
+  "licenses": [
+    {
+      "name": "GODL-India"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Office of the Economic Adviser, India",
+      "path": "https://api.data.gov.in/resource/239ac3d0-f08d-40d0-b03c-9b7a426a62d5"
+    }
+  ],
+  "resources": [
+    {
+      "name": "prices",
+      "path": "prices.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "good",
+            "type": "string",
+            "description": "LPG is cooking gas, cotton is raw, and gold includes ornaments.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "month",
+            "type": "date",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "month"
+              ]
+            }
+          },
+          {
+            "name": "index",
+            "type": "number",
+            "description": "Each good's own average in 2011-12 is 100, so it shows how far a price has moved, not which good costs more.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "SUMS": [
+                "none"
+              ],
+              "COMPARES": [
+                "within",
+                "good"
+              ],
+              "INDEX": [
+                "2012-04-01"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "good",
+          "month"
+        ]
+      }
+    }
+  ]
+}
