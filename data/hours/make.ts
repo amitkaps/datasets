@@ -1,8 +1,8 @@
 /** @prose
- * # day
+ * # hours
  *
  * The hours women and men spend on each activity of a day, as
- * [its review](../../docs/candidates.md#day) agreed. The source is a chart of Data For India, whose
+ * [its review](../../docs/candidates.md#hours) agreed. The source is a chart of Data For India, whose
  * values are kept as a table under `sources/`, and this script pins it.
  *
  * It only shortens the names and puts women first. The build stops when a group's hours don't add
@@ -44,7 +44,7 @@ const DAY = 24;
 /** How far a group's rounded hours may be from a day. */
 const SLACK = 0.01;
 
-/** Writes `day.csv` into the folder `out`, by gender, then labour force, then activity. */
+/** Writes `hours.csv` into the folder `out`, by gender, then labour force, then activity. */
 export function build(out: string): void {
   const [, ...rows] = readCsv(pinned(SOURCE).toString("utf8"));
   const table: Value[][] = [];
@@ -64,5 +64,5 @@ export function build(out: string): void {
       if (Math.abs(sum - DAY) > SLACK) throw new Error(`${gender} ${work} spend ${sum} hours`);
     }
   }
-  writeCsv(join(out, "day.csv"), ["gender", "work", "activity", "hours"], table);
+  writeCsv(join(out, "hours.csv"), ["gender", "work", "activity", "hours"], table);
 }

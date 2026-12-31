@@ -159,7 +159,7 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
     tasks: ["trend", "groups", "extremes", "spatial"],
     hazards: ["a missing row that differs from a 0", "one state in two landscapes", "skew"],
   },
-  day: {
+  hours: {
     shape: "cross-section",
     tasks: ["composition", "groups"],
     hazards: ["parts that sum to 24", "averages that need a weight"],
@@ -173,6 +173,36 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
     shape: "panel",
     tasks: ["trend", "correlation", "extremes", "groups", "distribution"],
     hazards: ["many short lines", "skew", "a 0 that means didn't bowl", "teams that change names"],
+  },
+  metro: {
+    shape: "network",
+    tasks: ["spatial", "flow", "overview"],
+    hazards: ["an order to join by", "stations on two lines", "long names"],
+  },
+  stars: {
+    shape: "cross-section",
+    tasks: ["groups", "distribution", "extremes"],
+    hazards: ["levels whose order isn't alphabetical", "skew", "names that repeat"],
+  },
+  tongues: {
+    shape: "tree",
+    tasks: ["hierarchy", "composition", "extremes"],
+    hazards: ["skew", "a child with its parent's name", "parents with one child"],
+  },
+  mughals: {
+    shape: "tree",
+    tasks: ["hierarchy", "trend", "overview"],
+    hazards: ["a deep and narrow tree", "empty years", "reigns of less than a year"],
+  },
+  mahabharata: {
+    shape: "network",
+    tasks: ["overview", "groups", "flow", "extremes"],
+    hazards: ["a dense network", "links with no direction", "one character with many names"],
+  },
+  alphabet: {
+    shape: "cross-section",
+    tasks: ["extremes", "distribution"],
+    hazards: ["an order that differs from the size"],
   },
   sample: {
     shape: "cross-section",

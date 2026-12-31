@@ -1,0 +1,23 @@
+DATA mughals
+  SOURCE data
+  LABEL "Mughals"
+  ABOUT "The family tree of the 17 Mughal emperors, from Babur in 1526 to Bahadur Shah Zafar in 1857. It holds their recorded children, and the princes who link one emperor to the next."
+  CREDIT "Wikidata, with the reigns as histories commonly give them" at https://www.wikidata.org/wiki/Q33296
+  LICENSE CC0-1.0
+  FIELD person is categorical nominal
+    ABOUT "The person's name. Two princes were called Mirza Jawan Bakht, so each has his birth year beside his name."
+  FIELD parent is categorical nominal
+    ABOUT "Their father, who has a row of his own. It's empty for Babur, where the tree starts."
+  FIELD gender is categorical nominal in male, female
+    ABOUT "Male or female, as Wikidata states it. Fewer daughters than sons are recorded."
+  FIELD born is temporal instant GRAIN year
+    ABOUT "The year they were born. It's empty where Wikidata has none."
+  FIELD died is temporal instant GRAIN year
+    ABOUT "The year they died. It's empty where Wikidata has none."
+  FIELD reign_start is temporal instant GRAIN year
+    LABEL "Reign start"
+    ABOUT "The year their reign began, for an emperor. Rivals who held the throne for less than a year aren't counted, like Azam Shah."
+  FIELD reign_end is temporal instant GRAIN year
+    LABEL "Reign end"
+    ABOUT "The year their reign ended. Humayun's holds the 15 years from 1540 when he had lost the throne to the Suri dynasty."
+  KEY person

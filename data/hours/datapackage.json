@@ -1,7 +1,7 @@
 {
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
-  "name": "day",
-  "title": "Day",
+  "name": "hours",
+  "title": "Hours",
   "description": "How women and men in India aged 15 to 59 spent the 24 hours of a day in 2024, by whether they're in the labour force. Women in it did 4.8 hours of unpaid work at home, and men in it 1.1.",
   "licenses": [
     {
@@ -16,8 +16,8 @@
   ],
   "resources": [
     {
-      "name": "day",
-      "path": "day.csv",
+      "name": "hours",
+      "path": "hours.csv",
       "type": "table",
       "format": "csv",
       "mediatype": "text/csv",
