@@ -1,6 +1,6 @@
 # Pockets
 
-The pockets of 80 pairs of jeans from 20 brands, measured in shops in 2018, half women's and half men's, all for a 32 inch waist. The women's front pockets go 14 cm deep on average, and the men's 23.
+The pockets of 80 pairs of jeans from 20 brands, measured in 2018, all for a 32 inch waist. The women's front pockets go 14 cm deep on average, and the men's 23.
 
 |  |  |
 | --- | --- |
@@ -8,7 +8,8 @@ The pockets of 80 pairs of jeans from 20 brands, measured in shops in 2018, half
 | Shape | cross-section |
 | Good for | groups, correlation, distribution |
 | Watch for | two groups that hardly overlap, sizes that don't sum |
-| Source | [The Pudding, Women's Pockets are Inferior, by Jan Diehm and Amber Thomas, MIT licence](https://pudding.cool/2018/08/pockets/) |
+| Source | [The Pudding](https://pudding.cool/2018/08/pockets/) |
+| Cited in full | The Pudding, Women's Pockets are Inferior, by Jan Diehm and Amber Thomas. |
 | Licence | MIT |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/pockets/pockets.csv), or read [its descriptor](pockets.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#pockets).
@@ -17,15 +18,15 @@ The pockets of 80 pairs of jeans from 20 brands, measured in shops in 2018, half
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `brand` | categorical nominal |  | The brand. Each has two pairs of women's jeans and two of men's. |
-| `gender` | categorical nominal |  | Whether the jeans were sold as women's or men's. |
-| `style` | categorical nominal |  | The cut. Slim counts as skinny, and boot-cut and regular as straight. |
-| `name` | categorical nominal |  | The name on the tag. |
-| `price` | quantitative amount |  | The price in a US shop in 2018. |
-| `front_depth` | quantitative amount | cm | How deep the front pocket goes, from its top rivet to its lowest point. |
-| `front_width` | quantitative amount | cm | How wide the front pocket is at its widest. |
-| `back_depth` | quantitative amount | cm | How deep the back pocket goes at its deepest. |
-| `back_width` | quantitative amount | cm | How wide the back pocket is at its opening. |
+| `brand` | categorical nominal |  |  |
+| `gender` | categorical nominal |  | Who the jeans were sold for. |
+| `style` | categorical nominal |  | Slim counts as skinny, and boot-cut and regular as straight. |
+| `name` | categorical nominal |  | As on the tag. |
+| `price` | quantitative amount | USD | In a US shop in 2018. |
+| `front_depth` | quantitative amount | cm | From the pocket's top rivet to its lowest point. |
+| `front_width` | quantitative amount | cm | At its widest. |
+| `back_depth` | quantitative amount | cm | At its deepest. |
+| `back_width` | quantitative amount | cm | At its opening. |
 
 ## First rows
 

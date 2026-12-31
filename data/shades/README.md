@@ -1,6 +1,6 @@
 # Shades
 
-The 625 shades of 39 foundations sold in the United States, Nigeria, Japan and India in 2018, each with the colour of its swatch. India's best sellers offer 57 shades between them, and Fenty alone offers 40.
+The 625 shades of 39 foundations sold in the United States, Nigeria, Japan and India in 2018. India's best sellers offer 57 shades between them, and Fenty alone offers 40.
 
 |  |  |
 | --- | --- |
@@ -8,7 +8,8 @@ The 625 shades of 39 foundations sold in the United States, Nigeria, Japan and I
 | Shape | cross-section |
 | Good for | groups, distribution, extremes |
 | Watch for | a colour as data, groups from 2 to 42 rows, a hue that wraps around |
-| Source | [The Pudding, Beauty Brawl, by Jason Li and others, MIT licence](https://pudding.cool/2018/06/makeup-shades/) |
+| Source | [The Pudding](https://pudding.cool/2018/06/makeup-shades/) |
+| Cited in full | The Pudding, Beauty Brawl, by Jason Li and others. |
 | Licence | MIT |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/shades/shades.csv), or read [its descriptor](shades.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#shades).
@@ -17,16 +18,16 @@ The 625 shades of 39 foundations sold in the United States, Nigeria, Japan and I
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `brand` | categorical nominal |  | The brand. Maybelline and L'Oréal are in both the United States and India, with different foundations. |
-| `product` | categorical nominal |  | The brand's foundation with the most shades when The Pudding looked. |
-| `country` | geographic region |  | The country whose lists of best sellers or recommended brands it came from, not where it's made. |
-| `group` | categorical nominal |  | Why it was picked. Two foundations stand alone, and the rest are best sellers, or brands recommended to people of colour, split by who founded them. |
-| `shade` | categorical ordinal |  | The shade's place in its foundation, where 1 is the lightest. |
-| `color` | categorical nominal |  | The colour of the swatch on the maker's site, as a hex code. A few swatches share one. |
-| `hue` | quantitative amount |  | The hue, as degrees around the colour wheel, where 30 is orange. |
-| `saturation` | quantitative fraction |  | How strong the colour is, from 0 for grey to 1. |
-| `value` | quantitative fraction |  | How bright the colour is, from 0 for black to 1. |
-| `lightness` | quantitative amount |  | How light the colour looks, from 0 for black to 100 for white, on the CIE Lab scale. |
+| `brand` | categorical nominal |  | Maybelline and L'Oréal are in both the United States and India, with different foundations. |
+| `product` | categorical nominal |  | The brand's foundation with the most shades. |
+| `country` | geographic region |  | Where it was listed as a best seller or a recommended brand, not where it's made. |
+| `group` | categorical nominal |  | Why it was picked. Two stand alone, and the rest are best sellers, or brands recommended to people of colour, split by who founded them. |
+| `shade` | categorical rank |  | Its place in its foundation, where 1 is the lightest. |
+| `color` | categorical nominal |  | The swatch on the maker's site, as a hex code. A few share one. |
+| `hue` | quantitative direction |  | In degrees around the colour wheel, where 30 is orange. |
+| `saturation` | quantitative fraction |  | From 0 for grey to 1. |
+| `value` | quantitative fraction |  | How bright, from 0 for black to 1. |
+| `lightness` | quantitative amount |  | How light it looks, from 0 for black to 100 for white, on the CIE Lab scale. |
 
 ## First rows
 

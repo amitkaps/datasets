@@ -27,7 +27,6 @@
           {
             "name": "country",
             "type": "string",
-            "description": "The country, India in every row.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -36,7 +35,6 @@
           {
             "name": "zone",
             "type": "string",
-            "description": "A zone of India, a group of states.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -69,10 +67,5 @@
         ]
       }
     }
-  ],
-  "semantics": {
-    "SOURCE": [
-      "data"
-    ]
-  }
+  ]
 }

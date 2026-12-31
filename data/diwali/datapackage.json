@@ -10,7 +10,7 @@
   ],
   "sources": [
     {
-      "title": "holidays 0.111, Vacanza Team, MIT licence, citing timeanddate.com",
+      "title": "Vacanza Team's holidays",
       "path": "https://pypi.org/project/holidays/0.111/"
     }
   ],
@@ -27,7 +27,6 @@
           {
             "name": "year",
             "type": "year",
-            "description": "The calendar year.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
@@ -39,7 +38,7 @@
           {
             "name": "date",
             "type": "date",
-            "description": "The day of Diwali in India, as timeanddate.com gives it. Years still to come are the dates almanacs give ahead.",
+            "description": "Years still to come are the dates almanacs give ahead.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant"
@@ -48,7 +47,6 @@
           {
             "name": "month",
             "type": "string",
-            "description": "The month Diwali falls in.",
             "categories": [
               "October",
               "November"
@@ -65,10 +63,5 @@
         ]
       }
     }
-  ],
-  "semantics": {
-    "SOURCE": [
-      "data"
-    ]
-  }
+  ]
 }

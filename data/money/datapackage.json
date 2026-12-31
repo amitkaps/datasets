@@ -2,7 +2,7 @@
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "money",
   "title": "Money",
-  "description": "The value of India's notes and coins in circulation, by denomination, each year from 1987-88. It covers the 1,000-rupee note's return and withdrawal, and the 2,000-rupee note's life.",
+  "description": "The value of India's notes and coins in circulation, each year from 1987-88. It covers the 1,000-rupee note's return and withdrawal, and the 2,000-rupee note's life.",
   "licenses": [
     {
       "name": "other-open"
@@ -10,7 +10,7 @@
   ],
   "sources": [
     {
-      "title": "Reserve Bank of India, Handbook of Statistics on the Indian Economy, Table 151",
+      "title": "Reserve Bank of India",
       "path": "https://www.rbi.org.in/Scripts/AnnualPublications.aspx?head=Handbook%20of%20Statistics%20on%20Indian%20Economy"
     }
   ],
@@ -27,7 +27,7 @@
           {
             "name": "year",
             "type": "year",
-            "description": "The financial year, named by the year it ends in on 31 March, so 2026 is 2025-26.",
+            "description": "The financial year, by the year it ends in on 31 March, so 2026 is 2025-26.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
@@ -39,7 +39,6 @@
           {
             "name": "form",
             "type": "string",
-            "description": "Whether the piece is a coin or a note.",
             "constraints": {
               "enum": [
                 "coin",
@@ -54,7 +53,7 @@
           {
             "name": "denomination",
             "type": "string",
-            "description": "The piece's face value in rupees. Small coins are those below a rupee, together.",
+            "description": "In rupees. Small coins are those below a rupee, together.",
             "categories": [
               "small",
               "1",
@@ -77,8 +76,8 @@
           },
           {
             "name": "value",
-            "type": "integer",
-            "description": "The value in circulation, in crore rupees. A 0 is a piece withdrawn but still counted. The 2- and 5-rupee coins count those minted.",
+            "type": "number",
+            "description": "A 0 is a piece withdrawn but still counted. The 2- and 5-rupee coins count those minted.",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
@@ -91,15 +90,9 @@
         "primaryKey": [
           "form",
           "denomination",
-          "by",
           "year"
         ]
       }
     }
-  ],
-  "semantics": {
-    "SOURCE": [
-      "data"
-    ]
-  }
+  ]
 }

@@ -1,20 +1,13 @@
-DATA metro
-  SOURCE data
-  LABEL "Metro"
-  ABOUT "The 88 stations of Bangalore's Namma Metro in December 2026, in the order each of its four lines runs. Join a line's stops in order for its map, true or straightened like Harry Beck's of the London Underground."
-  CREDIT "Vonter's timetable feed, from the Bangalore Metro Rail Corporation and OpenStreetMap contributors, Open Database Licence" at https://github.com/Vonter/bmrcl-gtfs
+DATA
+  SOURCE metro.csv
+  LABEL Metro
+  ABOUT "The 88 stations of Bangalore's Namma Metro in December 2026. Join a line's stops in order for its map, true or straightened like Harry Beck's of the London Underground."
+  CREDIT "Vonter, BMRCL and OpenStreetMap contributors" at https://github.com/Vonter/bmrcl-gtfs
   LICENSE ODbL-1.0
-  FIELD line is categorical nominal in Purple, Green, Yellow, Pink
-    ABOUT "The line, which is also its colour on the official map."
-  FIELD stop is categorical ordinal
-    ABOUT "The station's place in the line's order, from 1 at one end."
-    DATATYPE integer
-  FIELD station is categorical nominal
-    ABOUT "The station's official name. Three stations are on two lines, so each has two rows, and that's where the lines meet."
-  FIELD code is categorical nominal
-    ABOUT "The operator's short code for the station."
+  FIELD line is categorical nominal ABOUT "Also its colour on the official map."
+  FIELD stop is categorical rank ABOUT "Its place along the line, from 1 at one end."
+  FIELD station is categorical nominal ABOUT "Three are on two lines, so each has two rows, and that's where the lines meet."
+  FIELD code is categorical nominal ABOUT "The operator's own."
   FIELD latitude is geographic latitude
-    ABOUT "How far north the station is, in degrees."
   FIELD longitude is geographic longitude
-    ABOUT "How far east the station is, in degrees."
-  KEY line stop
+  KEY line, stop

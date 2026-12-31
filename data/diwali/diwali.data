@@ -1,14 +1,10 @@
-DATA diwali
-  SOURCE data
-  LABEL "Diwali"
+DATA
+  SOURCE diwali.csv
+  LABEL Diwali
   ABOUT "The day of Diwali in India each year from 2001 to 2035, to mark the festival on a series such as onion prices."
-  CREDIT "holidays 0.111, Vacanza Team, MIT licence, citing timeanddate.com" at https://pypi.org/project/holidays/0.111/
+  CREDIT "Vacanza Team's holidays" at https://pypi.org/project/holidays/0.111/
   LICENSE MIT
   FIELD year is temporal instant GRAIN year
-    ABOUT "The calendar year."
-  FIELD date is temporal instant
-    ABOUT "The day of Diwali in India, as timeanddate.com gives it. Years still to come are the dates almanacs give ahead."
-  FIELD month is categorical ordinal
-    ABOUT "The month Diwali falls in."
-    ORDER October, November
+  FIELD date is temporal instant ABOUT "Years still to come are the dates almanacs give ahead."
+  FIELD month is categorical ordinal ORDER October, November
   KEY year

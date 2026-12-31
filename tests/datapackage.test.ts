@@ -9,17 +9,13 @@ import { dataPackage } from "../pipeline/datapackage.ts";
 import { parseDescriptor } from "../pipeline/descriptor.ts";
 
 const fieldsOf = (lines: string): unknown => {
-  const pkg = dataPackage(parseDescriptor(`DATA x\n${lines}`));
+  const pkg = dataPackage(parseDescriptor(`DATA\n  SOURCE x.csv\n${lines}`));
   const [resource] = pkg.resources as { schema: { fields: unknown } }[];
   return resource?.schema.fields;
 };
 
-test("types a measure as a number, or an integer when its DATATYPE says so", () => {
-  expect(
-    fieldsOf(
-      "  FIELD a is quantitative amount\n  FIELD b is quantitative count DATATYPE integer\n",
-    ),
-  ).toEqual([
+test("types a measure as a number, and a count as an integer", () => {
+  expect(fieldsOf("  FIELD a is quantitative amount\n  FIELD b is quantitative count\n")).toEqual([
     { name: "a", type: "number", semantics: { family: "quantitative", meaning: "amount" } },
     { name: "b", type: "integer", semantics: { family: "quantitative", meaning: "count" } },
   ]);
@@ -84,7 +80,7 @@ test("refuses a family no Data Package type stands for", () => {
 test("maps the dataset's statements, and its credit to a source", () => {
   const pkg = dataPackage(
     parseDescriptor(
-      'DATA x\n  LABEL "X"\n  LICENSE CC0-1.0\n  CREDIT "Us" at https://example.org\n  ROLLUP a to b\n',
+      'DATA\n  SOURCE x.csv\n  LABEL "X"\n  LICENSE CC0-1.0\n  CREDIT "Us" at https://example.org\n  ROLLUP a to b\n',
     ),
   );
   expect(pkg).toMatchObject({
@@ -105,4 +101,15 @@ test("maps a field's valid values, stated with in, to an enum constraint", () =>
       semantics: { family: "categorical", meaning: "nominal" },
     },
   ]);
+});
+
+test("maps a number's bounds, stated with in, to a least and a most", () => {
+  expect(fieldsOf("  FIELD n is quantitative number in 1 to 100\n")).toMatchObject([
+    { constraints: { minimum: 1, maximum: 100 } },
+  ]);
+});
+
+test("leaves the by of a KEY out of the primary key", () => {
+  const pkg = dataPackage(parseDescriptor("DATA\n  SOURCE x.csv\n  KEY a, b by year\n"));
+  expect(pkg).toMatchObject({ resources: [{ schema: { primaryKey: ["a", "b", "year"] } }] });
 });

@@ -1,6 +1,6 @@
 # Weather
 
-The highest and lowest temperature, rain, wind and sky each day in Bangalore, Delhi and Mumbai, from 2020 to 2023. Delhi swings between hot and cold, Mumbai takes most of its rain in four months, and Bangalore stays mild.
+The temperature, rain, wind and sky each day in three Indian cities, from 2020 to 2023. Delhi swings between hot and cold, Mumbai gets most rain in four months, and Bangalore stays mild.
 
 |  |  |
 | --- | --- |
@@ -17,13 +17,13 @@ The highest and lowest temperature, rain, wind and sky each day in Bangalore, De
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `city` | categorical nominal |  | The city. The stations are Bangalore's city observatory, Safdarjung in Delhi and Mumbai's airport. |
-| `date` | temporal instant |  | The day, by Greenwich time, so rain can fall on the day beside its Indian date. A day with no record has empty cells. |
-| `high` | quantitative reading | °C | The day's highest temperature. |
-| `low` | quantitative reading | °C | The day's lowest temperature. |
-| `rain` | quantitative amount | mm | The day's rain. A 0 can also mean that the station reported no rain figure and saw none. It's empty where the source says it doesn't know. |
-| `wind` | quantitative amount | km/h | The day's mean wind speed. |
-| `sky` | categorical nominal |  | The day's weather, which is thunder, rain, fog or dry, the first of them that was seen. |
+| `city` | categorical nominal |  | The stations are Bangalore's city observatory, Safdarjung in Delhi and Mumbai's airport. |
+| `date` | temporal instant |  | By Greenwich time, so rain can fall on the day beside its Indian date. A day with no record has empty cells. |
+| `high` | quantitative reading | °C |  |
+| `low` | quantitative reading | °C |  |
+| `rain` | quantitative amount | mm | A 0 can also mean that the station reported no figure and saw none. Empty where the source says it doesn't know. |
+| `wind` | quantitative amount | km/h | The day's mean. |
+| `sky` | categorical nominal |  | The first of thunder, rain and fog that was seen, or dry. |
 
 ## First rows
 

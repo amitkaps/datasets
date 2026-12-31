@@ -1,6 +1,6 @@
 # Gapminder
 
-The income, life expectancy and population of 195 countries, every five years from 1950 to 2025. Richer countries live longer, and most countries have moved up on both. India's life expectancy went from 39 years to 72.
+The income, life expectancy and population of 195 countries, every five years from 1950 to 2025. Richer countries live longer, and most have moved up on both.
 
 |  |  |
 | --- | --- |
@@ -8,7 +8,8 @@ The income, life expectancy and population of 195 countries, every five years fr
 | Shape | panel |
 | Good for | correlation, trend, groups, distribution |
 | Watch for | a rate that needs a weight, skew, estimates beside records |
-| Source | [Free data from Gapminder.org, Fast Track, CC BY 4.0, with income rounded](https://github.com/open-numbers/ddf--gapminder--fasttrack) |
+| Source | [Free data from Gapminder.org](https://github.com/open-numbers/ddf--gapminder--fasttrack) |
+| Cited in full | Free data from Gapminder.org, Fast Track, CC BY 4.0, with income rounded. |
 | Licence | CC-BY-4.0 |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/gapminder/gapminder.csv), or read [its descriptor](gapminder.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#gapminder).
@@ -17,12 +18,12 @@ The income, life expectancy and population of 195 countries, every five years fr
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `country` | geographic region |  | The country, by Gapminder's name for it, in its present borders. |
-| `region` | categorical nominal |  | Gapminder's region of the world. Asia holds Oceania and the Middle East. |
-| `year` | temporal instant |  | The year. Early years are often Gapminder's own estimates, and the latest can be a forecast. |
-| `income` | quantitative rate |  | GDP per person in a year, in international dollars at 2021 prices, so countries and years compare. Steps of doubling fit it better than equal steps. |
-| `life` | quantitative rate | years | The years a newborn would live if the death rates of that year stayed the same. It dips with wars and famines. |
-| `population` | quantitative count |  | How many people lived in the country. |
+| `country` | geographic region |  | In its present borders. |
+| `region` | categorical nominal |  | Gapminder's own. Asia holds Oceania and the Middle East. |
+| `year` | temporal instant |  | Early years are often Gapminder's own estimates, and the latest can be a forecast. |
+| `income` | quantitative rate | USD | GDP per person in a year, at 2021 prices in international dollars, so countries and years compare. Rounded here. |
+| `life` | quantitative rate | years | The years a newborn would live if that year's death rates stayed the same. |
+| `population` | quantitative count |  |  |
 
 ## First rows
 

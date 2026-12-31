@@ -17,8 +17,8 @@ Five zones of India, each with its sales and profit. The smallest dataset, for a
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `country` | categorical nominal |  | The country, India in every row. |
-| `zone` | categorical nominal |  | A zone of India, a group of states. |
+| `country` | categorical nominal |  |  |
+| `zone` | categorical nominal |  |  |
 | `sales` | quantitative amount |  |  |
 | `profit` | quantitative amount |  |  |
 

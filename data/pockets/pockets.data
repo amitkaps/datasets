@@ -1,38 +1,38 @@
-DATA pockets
-  SOURCE data
-  LABEL "Pockets"
-  ABOUT "The pockets of 80 pairs of jeans from 20 brands, measured in shops in 2018, half women's and half men's, all for a 32 inch waist. The women's front pockets go 14 cm deep on average, and the men's 23."
-  CREDIT "The Pudding, Women's Pockets are Inferior, by Jan Diehm and Amber Thomas, MIT licence" at https://pudding.cool/2018/08/pockets/
+DATA
+  SOURCE pockets.csv
+  LABEL Pockets
+  ABOUT "The pockets of 80 pairs of jeans from 20 brands, measured in 2018, all for a 32 inch waist. The women's front pockets go 14 cm deep on average, and the men's 23."
+  CREDIT "The Pudding" at https://pudding.cool/2018/08/pockets/
   LICENSE MIT
   FIELD brand is categorical nominal
-    ABOUT "The brand. Each has two pairs of women's jeans and two of men's."
-  FIELD gender is categorical nominal in women, men
-    ABOUT "Whether the jeans were sold as women's or men's."
-  FIELD style is categorical nominal in skinny, straight
-    ABOUT "The cut. Slim counts as skinny, and boot-cut and regular as straight."
-  FIELD name is categorical nominal
-    ABOUT "The name on the tag."
+  FIELD gender is categorical nominal
+    ABOUT "Who the jeans were sold for."
+    in women, men
+  FIELD style is categorical nominal
+    ABOUT "Slim counts as skinny, and boot-cut and regular as straight."
+    in skinny, straight
+  FIELD name is categorical nominal ABOUT "As on the tag."
   FIELD price is quantitative amount
-    ABOUT "The price in a US shop in 2018."
+    ABOUT "In a US shop in 2018."
     UNIT USD
   FIELD front_depth is quantitative amount
     LABEL "Front depth"
-    ABOUT "How deep the front pocket goes, from its top rivet to its lowest point."
+    ABOUT "From the pocket's top rivet to its lowest point."
     UNIT cm
     SUMS none
   FIELD front_width is quantitative amount
     LABEL "Front width"
-    ABOUT "How wide the front pocket is at its widest."
+    ABOUT "At its widest."
     UNIT cm
     SUMS none
   FIELD back_depth is quantitative amount
     LABEL "Back depth"
-    ABOUT "How deep the back pocket goes at its deepest."
+    ABOUT "At its deepest."
     UNIT cm
     SUMS none
   FIELD back_width is quantitative amount
     LABEL "Back width"
-    ABOUT "How wide the back pocket is at its opening."
+    ABOUT "At its opening."
     UNIT cm
     SUMS none
-  KEY brand gender name
+  KEY brand, gender, name

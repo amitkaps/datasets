@@ -1,34 +1,22 @@
-DATA shades
-  SOURCE data
-  LABEL "Shades"
-  ABOUT "The 625 shades of 39 foundations sold in the United States, Nigeria, Japan and India in 2018, each with the colour of its swatch. India's best sellers offer 57 shades between them, and Fenty alone offers 40."
-  CREDIT "The Pudding, Beauty Brawl, by Jason Li and others, MIT licence" at https://pudding.cool/2018/06/makeup-shades/
+DATA
+  SOURCE shades.csv
+  LABEL Shades
+  ABOUT "The 625 shades of 39 foundations sold in the United States, Nigeria, Japan and India in 2018. India's best sellers offer 57 shades between them, and Fenty alone offers 40."
+  CREDIT "The Pudding" at https://pudding.cool/2018/06/makeup-shades/
   LICENSE MIT
-  FIELD brand is categorical nominal
-    ABOUT "The brand. Maybelline and L'Oréal are in both the United States and India, with different foundations."
-  FIELD product is categorical nominal
-    ABOUT "The brand's foundation with the most shades when The Pudding looked."
-  FIELD country is geographic region of country
-    ABOUT "The country whose lists of best sellers or recommended brands it came from, not where it's made."
-  FIELD group is categorical nominal in Fenty, "Make Up For Ever", "Best seller", "BIPOC founder", "White founder"
-    ABOUT "Why it was picked. Two foundations stand alone, and the rest are best sellers, or brands recommended to people of colour, split by who founded them."
-  FIELD shade is categorical ordinal
-    ABOUT "The shade's place in its foundation, where 1 is the lightest."
-    DATATYPE integer
+  FIELD brand is categorical nominal ABOUT "Maybelline and L'Oréal are in both the United States and India, with different foundations."
+  FIELD product is categorical nominal ABOUT "The brand's foundation with the most shades."
+  FIELD country is geographic region of country ABOUT "Where it was listed as a best seller or a recommended brand, not where it's made."
+  FIELD group is categorical nominal ABOUT "Why it was picked. Two stand alone, and the rest are best sellers, or brands recommended to people of colour, split by who founded them."
+  FIELD shade is categorical rank ABOUT "Its place in its foundation, where 1 is the lightest."
   FIELD color is categorical nominal
-    LABEL "Colour"
-    ABOUT "The colour of the swatch on the maker's site, as a hex code. A few swatches share one."
-  FIELD hue is quantitative amount
-    ABOUT "The hue, as degrees around the colour wheel, where 30 is orange."
-    DATATYPE integer
-    SUMS none
-  FIELD saturation is quantitative fraction
-    ABOUT "How strong the colour is, from 0 for grey to 1."
-  FIELD value is quantitative fraction
-    ABOUT "How bright the colour is, from 0 for black to 1."
+    LABEL Colour
+    ABOUT "The swatch on the maker's site, as a hex code. A few share one."
+  FIELD hue is quantitative direction ABOUT "In degrees around the colour wheel, where 30 is orange."
+  FIELD saturation is quantitative fraction ABOUT "From 0 for grey to 1."
+  FIELD value is quantitative fraction ABOUT "How bright, from 0 for black to 1."
   FIELD lightness is quantitative amount
-    ABOUT "How light the colour looks, from 0 for black to 100 for white, on the CIE Lab scale."
-    DATATYPE integer
+    ABOUT "How light it looks, from 0 for black to 100 for white, on the CIE Lab scale."
+    in 0 to 100
     SUMS none
-  KEY brand product shade
-  ROLLUP product to brand
+  KEY brand, product, shade

@@ -10,7 +10,7 @@
   ],
   "sources": [
     {
-      "title": "The Pudding, How many high school stars make it in the NBA, from Basketball Reference",
+      "title": "The Pudding",
       "path": "https://pudding.cool/2019/03/hype/"
     }
   ],
@@ -38,8 +38,8 @@
           },
           {
             "name": "place",
-            "type": "integer",
-            "description": "Their place among that year's players, by rank. Players who share a rank get places of their own, so each has a spot on an axis.",
+            "type": "number",
+            "description": "Their place in that year's players, by rank. Those who share a rank get places of their own, so each has a spot on an axis.",
             "semantics": {
               "family": "quantitative",
               "meaning": "number"
@@ -48,7 +48,7 @@
           {
             "name": "name",
             "type": "string",
-            "description": "The player's name. Eight names belong to two players each.",
+            "description": "Eight names belong to two players each.",
             "semantics": {
               "family": "id",
               "meaning": "name"
@@ -56,8 +56,8 @@
           },
           {
             "name": "rank",
-            "type": "integer",
-            "description": "Their rank at high school, from 1 to 100, on an index that joins the lists of several scouts.",
+            "type": "number",
+            "description": "At high school, on an index that joins the lists of several scouts.",
             "semantics": {
               "family": "quantitative",
               "meaning": "number"
@@ -66,7 +66,7 @@
           {
             "name": "level",
             "type": "string",
-            "description": "The highest level they reached. Under 2 years is their time in the NBA. The four after it rate their best five seasons, where a superstar is among the top 30 players.",
+            "description": "Under 2 years is their time in the NBA. The four after it rate their best five seasons, where a superstar is among the top 30 players.",
             "categories": [
               "High school",
               "College",
@@ -85,15 +85,10 @@
           }
         ],
         "primaryKey": [
-          "year",
-          "place"
+          "place",
+          "year"
         ]
       }
     }
-  ],
-  "semantics": {
-    "SOURCE": [
-      "data"
-    ]
-  }
+  ]
 }

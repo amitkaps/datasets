@@ -1,6 +1,6 @@
 # Metro
 
-The 88 stations of Bangalore's Namma Metro in December 2026, in the order each of its four lines runs. Join a line's stops in order for its map, true or straightened like Harry Beck's of the London Underground.
+The 88 stations of Bangalore's Namma Metro in December 2026. Join a line's stops in order for its map, true or straightened like Harry Beck's of the London Underground.
 
 |  |  |
 | --- | --- |
@@ -8,7 +8,8 @@ The 88 stations of Bangalore's Namma Metro in December 2026, in the order each o
 | Shape | network |
 | Good for | spatial, flow, overview |
 | Watch for | an order to join by, stations on two lines, long names |
-| Source | [Vonter's timetable feed, from the Bangalore Metro Rail Corporation and OpenStreetMap contributors, Open Database Licence](https://github.com/Vonter/bmrcl-gtfs) |
+| Source | [Vonter, BMRCL and OpenStreetMap contributors](https://github.com/Vonter/bmrcl-gtfs) |
+| Cited in full | Vonter's timetable feed, from the Bangalore Metro Rail Corporation and OpenStreetMap contributors, under the Open Database Licence. |
 | Licence | ODbL-1.0 |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/metro/metro.csv), or read [its descriptor](metro.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#metro).
@@ -17,12 +18,12 @@ The 88 stations of Bangalore's Namma Metro in December 2026, in the order each o
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `line` | categorical nominal |  | The line, which is also its colour on the official map. |
-| `stop` | categorical ordinal |  | The station's place in the line's order, from 1 at one end. |
-| `station` | categorical nominal |  | The station's official name. Three stations are on two lines, so each has two rows, and that's where the lines meet. |
-| `code` | categorical nominal |  | The operator's short code for the station. |
-| `latitude` | geographic latitude |  | How far north the station is, in degrees. |
-| `longitude` | geographic longitude |  | How far east the station is, in degrees. |
+| `line` | categorical nominal |  | Also its colour on the official map. |
+| `stop` | categorical rank |  | Its place along the line, from 1 at one end. |
+| `station` | categorical nominal |  | Three are on two lines, so each has two rows, and that's where the lines meet. |
+| `code` | categorical nominal |  | The operator's own. |
+| `latitude` | geographic latitude |  |  |
+| `longitude` | geographic longitude |  |  |
 
 ## First rows
 

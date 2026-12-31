@@ -8,7 +8,8 @@ India's average temperature each month from 1901 to 2021, with how far each mont
 | Shape | time series |
 | Good for | trend, extremes, distribution |
 | Watch for | a slow trend under a strong season, values on both sides of 0 |
-| Source | [India Meteorological Department, Ministry of Earth Sciences, via data.gov.in, Monthly, Seasonal and Annual Mean and Minimum Temperature Series, 1901-2021](https://api.data.gov.in/resource/08d46edd-f960-43b9-912b-271e22836976) |
+| Source | [India Meteorological Department](https://api.data.gov.in/resource/08d46edd-f960-43b9-912b-271e22836976) |
+| Cited in full | India Meteorological Department, Ministry of Earth Sciences, Monthly, Seasonal and Annual Mean and Minimum Temperature Series, 1901-2021, via data.gov.in. |
 | Licence | GODL-India |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/heat/heat.csv), or read [its descriptor](heat.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#heat).
@@ -17,11 +18,11 @@ India's average temperature each month from 1901 to 2021, with how far each mont
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `month` | temporal instant |  | The month, written as its first day. |
-| `season` | categorical ordinal |  | IMD's season: winter is January and February, pre-monsoon March to May, monsoon June to September and post-monsoon October to December. |
-| `mean` | quantitative reading | °C | The month's mean temperature over India. |
-| `low` | quantitative reading | °C | The daily lowest temperature, averaged over the month and over India. |
-| `change` | quantitative amount | °C | How much warmer the month was than the same month's average over 1961 to 1990, or cooler, below 0. The season is out of it, so the warming shows. |
+| `month` | temporal instant |  |  |
+| `season` | categorical ordinal |  | Winter is January and February, pre-monsoon March to May, monsoon June to September and post-monsoon October to December. |
+| `mean` | quantitative reading | °C |  |
+| `low` | quantitative reading | °C | Each day's lowest, averaged over the month. |
+| `change` | quantitative difference | °C | Against the same month's average over 1961 to 1990. The season is out of it, so the warming shows. |
 
 ## First rows
 

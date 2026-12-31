@@ -1,12 +1,11 @@
-DATA alphabet
-  SOURCE data
-  LABEL "Alphabet"
-  ABOUT "How often each letter of the alphabet appears in English, counted in the three million letters of six novels. One letter in eight is an E, and Z is the rarest."
-  CREDIT "Counted from six novels in the public domain, on Project Gutenberg" at https://www.gutenberg.org
+DATA
+  SOURCE alphabet.csv
+  LABEL Alphabet
+  ABOUT "How often each letter appears in English, counted in the three million letters of six novels. One in eight is an E, and Z is the rarest."
+  CREDIT "Project Gutenberg" at https://www.gutenberg.org
   LICENSE CC0-1.0
-  FIELD letter is categorical nominal
-    ABOUT "The letter. A small one and its capital count together."
+  FIELD letter is categorical nominal ABOUT "A small letter and its capital count together."
   FIELD share is quantitative amount
-    ABOUT "How much of all the letters it makes up."
+    ABOUT "Its share of all the letters."
     UNIT %
   KEY letter

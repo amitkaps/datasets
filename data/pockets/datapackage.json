@@ -2,7 +2,7 @@
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "pockets",
   "title": "Pockets",
-  "description": "The pockets of 80 pairs of jeans from 20 brands, measured in shops in 2018, half women's and half men's, all for a 32 inch waist. The women's front pockets go 14 cm deep on average, and the men's 23.",
+  "description": "The pockets of 80 pairs of jeans from 20 brands, measured in 2018, all for a 32 inch waist. The women's front pockets go 14 cm deep on average, and the men's 23.",
   "licenses": [
     {
       "name": "MIT"
@@ -10,7 +10,7 @@
   ],
   "sources": [
     {
-      "title": "The Pudding, Women's Pockets are Inferior, by Jan Diehm and Amber Thomas, MIT licence",
+      "title": "The Pudding",
       "path": "https://pudding.cool/2018/08/pockets/"
     }
   ],
@@ -27,7 +27,6 @@
           {
             "name": "brand",
             "type": "string",
-            "description": "The brand. Each has two pairs of women's jeans and two of men's.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -36,13 +35,7 @@
           {
             "name": "gender",
             "type": "string",
-            "description": "Whether the jeans were sold as women's or men's.",
-            "constraints": {
-              "enum": [
-                "women",
-                "men"
-              ]
-            },
+            "description": "Who the jeans were sold for.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -51,13 +44,7 @@
           {
             "name": "style",
             "type": "string",
-            "description": "The cut. Slim counts as skinny, and boot-cut and regular as straight.",
-            "constraints": {
-              "enum": [
-                "skinny",
-                "straight"
-              ]
-            },
+            "description": "Slim counts as skinny, and boot-cut and regular as straight.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -66,7 +53,7 @@
           {
             "name": "name",
             "type": "string",
-            "description": "The name on the tag.",
+            "description": "As on the tag.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -75,19 +62,20 @@
           {
             "name": "price",
             "type": "number",
-            "description": "The price in a US shop in 2018.",
+            "description": "In a US shop in 2018.",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
-              "UNIT": [],
-              "USD": []
+              "UNIT": [
+                "USD"
+              ]
             }
           },
           {
             "name": "front_depth",
             "type": "number",
             "title": "Front depth",
-            "description": "How deep the front pocket goes, from its top rivet to its lowest point.",
+            "description": "From the pocket's top rivet to its lowest point.",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
@@ -103,7 +91,7 @@
             "name": "front_width",
             "type": "number",
             "title": "Front width",
-            "description": "How wide the front pocket is at its widest.",
+            "description": "At its widest.",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
@@ -119,7 +107,7 @@
             "name": "back_depth",
             "type": "number",
             "title": "Back depth",
-            "description": "How deep the back pocket goes at its deepest.",
+            "description": "At its deepest.",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
@@ -135,7 +123,7 @@
             "name": "back_width",
             "type": "number",
             "title": "Back width",
-            "description": "How wide the back pocket is at its opening.",
+            "description": "At its opening.",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
@@ -155,10 +143,5 @@
         ]
       }
     }
-  ],
-  "semantics": {
-    "SOURCE": [
-      "data"
-    ]
-  }
+  ]
 }

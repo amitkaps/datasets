@@ -8,7 +8,8 @@ The day of Diwali in India each year from 2001 to 2035, to mark the festival on 
 | Shape | time series |
 | Good for | distribution |
 | Watch for | dates still to come |
-| Source | [holidays 0.111, Vacanza Team, MIT licence, citing timeanddate.com](https://pypi.org/project/holidays/0.111/) |
+| Source | [Vacanza Team's holidays](https://pypi.org/project/holidays/0.111/) |
+| Cited in full | The holidays package, version 0.111, by Vacanza Team, which cites timeanddate.com. |
 | Licence | MIT |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/diwali/diwali.csv), or read [its descriptor](diwali.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#diwali).
@@ -17,9 +18,9 @@ The day of Diwali in India each year from 2001 to 2035, to mark the festival on 
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `year` | temporal instant |  | The calendar year. |
-| `date` | temporal instant |  | The day of Diwali in India, as timeanddate.com gives it. Years still to come are the dates almanacs give ahead. |
-| `month` | categorical ordinal |  | The month Diwali falls in. |
+| `year` | temporal instant |  |  |
+| `date` | temporal instant |  | Years still to come are the dates almanacs give ahead. |
+| `month` | categorical ordinal |  |  |
 
 ## First rows
 

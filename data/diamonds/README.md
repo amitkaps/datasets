@@ -1,6 +1,6 @@
 # Diamonds
 
-The price, cut, colour, clarity and size of 5,000 round diamonds, drawn from ggplot2's 53,940. The best cut, Ideal, costs the least on average, since those stones tend to be smaller.
+The price, cut, colour, clarity and size of 5,000 round diamonds. The best cut, Ideal, costs the least on average, since those stones tend to be smaller.
 
 |  |  |
 | --- | --- |
@@ -8,7 +8,8 @@ The price, cut, colour, clarity and size of 5,000 round diamonds, drawn from ggp
 | Shape | cross-section |
 | Good for | correlation, distribution, groups |
 | Watch for | skew, points on top of each other, grades whose order isn't alphabetical |
-| Source | [ggplot2, MIT licence](https://github.com/tidyverse/ggplot2/blob/v4.0.0/data-raw/diamonds.csv) |
+| Source | [ggplot2](https://github.com/tidyverse/ggplot2/blob/v4.0.0/data-raw/diamonds.csv) |
+| Cited in full | The diamonds table of ggplot2 4.0.0. The 5,000 rows are drawn from its 53,940. |
 | Licence | MIT |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/diamonds/diamonds.csv), or read [its descriptor](diamonds.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#diamonds).
@@ -17,16 +18,16 @@ The price, cut, colour, clarity and size of 5,000 round diamonds, drawn from ggp
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `carat` | quantitative amount | carat | The diamond's weight, in carats of 0.2 grams. Weights bunch just above round numbers like 1. |
-| `cut` | categorical ordinal |  | The quality of its cut, from Fair to Ideal. |
-| `color` | categorical ordinal |  | Its colour grade, from J, the most tinted, to D, the clearest. |
-| `clarity` | categorical ordinal |  | How free of flaws it is, from I1, the most flawed, to IF, flawless inside. |
+| `carat` | quantitative amount | carat | Weights bunch just above round numbers like 1. A carat is 0.2 grams. |
+| `cut` | categorical ordinal |  |  |
+| `color` | categorical ordinal |  | From J, the most tinted, to D, the clearest. |
+| `clarity` | categorical ordinal |  | From I1, the most flawed, to IF, flawless inside. |
 | `depth` | quantitative fraction | % | Its height as a share of its mean width. |
 | `table` | quantitative fraction | % | The width of its flat top as a share of its widest point. |
-| `price` | quantitative amount |  | Its price in US dollars. |
-| `x` | quantitative amount | mm | Its length, empty where it wasn't recorded. |
-| `y` | quantitative amount | mm | Its width, empty where it wasn't recorded. |
-| `z` | quantitative amount | mm | Its height, empty where it wasn't recorded. |
+| `price` | quantitative amount | USD |  |
+| `x` | quantitative amount | mm |  |
+| `y` | quantitative amount | mm |  |
+| `z` | quantitative amount | mm |  |
 
 ## First rows
 

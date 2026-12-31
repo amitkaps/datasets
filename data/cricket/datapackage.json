@@ -2,7 +2,7 @@
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "cricket",
   "title": "Cricket",
-  "description": "Every player's batting and bowling in each season of the Indian Premier League, from 2008 to 2026. Join a player's seasons to see how a career rises and falls.",
+  "description": "Every player's batting and bowling in each season of the Indian Premier League, from 2008 to 2026. Join a player's seasons to see a career rise and fall.",
   "licenses": [
     {
       "name": "ODC-By-1.0"
@@ -10,7 +10,7 @@
   ],
   "sources": [
     {
-      "title": "Cricsheet, ball-by-ball data of the Indian Premier League, Open Data Commons Attribution Licence",
+      "title": "Cricsheet",
       "path": "https://cricsheet.org"
     }
   ],
@@ -27,7 +27,7 @@
           {
             "name": "player",
             "type": "string",
-            "description": "The player's name as on a scorecard, mostly initials and a surname, like V Kohli.",
+            "description": "As on a scorecard, mostly initials and a surname, like V Kohli.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -36,7 +36,6 @@
           {
             "name": "year",
             "type": "year",
-            "description": "The year of the season.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
@@ -47,17 +46,17 @@
           },
           {
             "name": "season",
-            "type": "string",
-            "description": "Which season of the player's own it is, where 1 is the first they played in. So careers that began in different years can start together.",
+            "type": "integer",
+            "description": "Which season of the player's own it is, where 1 is their first. So careers that began in different years can start together.",
             "semantics": {
               "family": "categorical",
-              "meaning": "ordinal"
+              "meaning": "rank"
             }
           },
           {
             "name": "team",
             "type": "string",
-            "description": "The team, by its name that year. Delhi, Punjab and Bangalore have each changed theirs.",
+            "description": "By its name that year. Delhi, Punjab and Bangalore have each changed theirs.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -66,7 +65,6 @@
           {
             "name": "matches",
             "type": "integer",
-            "description": "How many matches the player was in.",
             "semantics": {
               "family": "quantitative",
               "meaning": "count"
@@ -75,16 +73,16 @@
           {
             "name": "runs",
             "type": "integer",
-            "description": "The runs they scored with the bat.",
+            "description": "Scored with the bat.",
             "semantics": {
               "family": "quantitative",
-              "meaning": "amount"
+              "meaning": "count"
             }
           },
           {
             "name": "balls",
             "type": "integer",
-            "description": "How many balls they faced. Runs for each 100 balls is the strike rate.",
+            "description": "Balls faced. Runs for each 100 is the strike rate.",
             "semantics": {
               "family": "quantitative",
               "meaning": "count"
@@ -93,7 +91,6 @@
           {
             "name": "fours",
             "type": "integer",
-            "description": "How many times they scored four off a ball. A few were run and not hit to the rope.",
             "semantics": {
               "family": "quantitative",
               "meaning": "count"
@@ -102,7 +99,6 @@
           {
             "name": "sixes",
             "type": "integer",
-            "description": "How many times they scored six off a ball.",
             "semantics": {
               "family": "quantitative",
               "meaning": "count"
@@ -111,7 +107,7 @@
           {
             "name": "outs",
             "type": "integer",
-            "description": "How many times they were out. Runs for each out is the batting average.",
+            "description": "Times out. Runs for each is the batting average.",
             "semantics": {
               "family": "quantitative",
               "meaning": "count"
@@ -120,7 +116,7 @@
           {
             "name": "wickets",
             "type": "integer",
-            "description": "How many batters they got out as the bowler, so not by a run out.",
+            "description": "Batters out to their bowling, so not by a run out.",
             "semantics": {
               "family": "quantitative",
               "meaning": "count"
@@ -129,7 +125,7 @@
           {
             "name": "bowled",
             "type": "integer",
-            "description": "How many balls they bowled, without wides and no-balls. It's 0 for a player who didn't bowl.",
+            "description": "Balls bowled, without wides and no-balls.",
             "semantics": {
               "family": "quantitative",
               "meaning": "count"
@@ -138,24 +134,18 @@
           {
             "name": "conceded",
             "type": "integer",
-            "description": "The runs scored off their bowling, with wides and no-balls. Conceded for each six bowled is the economy rate.",
+            "description": "Runs scored off their bowling, with wides and no-balls. Runs for each six balls bowled is the economy rate.",
             "semantics": {
               "family": "quantitative",
-              "meaning": "amount"
+              "meaning": "count"
             }
           }
         ],
         "primaryKey": [
           "player",
-          "by",
           "year"
         ]
       }
     }
-  ],
-  "semantics": {
-    "SOURCE": [
-      "data"
-    ]
-  }
+  ]
 }

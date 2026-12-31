@@ -1,27 +1,25 @@
-DATA gapminder
-  SOURCE data
-  LABEL "Gapminder"
-  ABOUT "The income, life expectancy and population of 195 countries, every five years from 1950 to 2025. Richer countries live longer, and most countries have moved up on both. India's life expectancy went from 39 years to 72."
-  CREDIT "Free data from Gapminder.org, Fast Track, CC BY 4.0, with income rounded" at https://github.com/open-numbers/ddf--gapminder--fasttrack
+DATA
+  SOURCE gapminder.csv
+  LABEL Gapminder
+  ABOUT "The income, life expectancy and population of 195 countries, every five years from 1950 to 2025. Richer countries live longer, and most have moved up on both."
+  CREDIT "Free data from Gapminder.org" at https://github.com/open-numbers/ddf--gapminder--fasttrack
   LICENSE CC-BY-4.0
-  FIELD country is geographic region of country
-    ABOUT "The country, by Gapminder's name for it, in its present borders."
-  FIELD region is categorical nominal in Africa, Americas, Asia, Europe
-    ABOUT "Gapminder's region of the world. Asia holds Oceania and the Middle East."
-  FIELD year is temporal instant GRAIN year
-    ABOUT "The year. Early years are often Gapminder's own estimates, and the latest can be a forecast."
+  FIELD country is geographic region of country ABOUT "In its present borders."
+  FIELD region is categorical nominal
+    ABOUT "Gapminder's own. Asia holds Oceania and the Middle East."
+    in Africa, Americas, Asia, Europe
+  FIELD year is temporal instant
+    ABOUT "Early years are often Gapminder's own estimates, and the latest can be a forecast."
+    GRAIN year
   FIELD income is quantitative rate
-    ABOUT "GDP per person in a year, in international dollars at 2021 prices, so countries and years compare. Steps of doubling fit it better than equal steps."
-    DATATYPE integer
+    ABOUT "GDP per person in a year, at 2021 prices in international dollars, so countries and years compare. Rounded here."
     UNIT USD
     WEIGHT population
   FIELD life is quantitative rate
     LABEL "Life expectancy"
-    ABOUT "The years a newborn would live if the death rates of that year stayed the same. It dips with wars and famines."
+    ABOUT "The years a newborn would live if that year's death rates stayed the same."
     UNIT years
     WEIGHT population
   FIELD population is quantitative count
-    ABOUT "How many people lived in the country."
-    DATATYPE integer
   KEY country by year
   ROLLUP country to region

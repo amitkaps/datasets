@@ -8,7 +8,8 @@
 import { describe, expect, test } from "vite-plus/test";
 import { parseDescriptor } from "../pipeline/descriptor.ts";
 
-const TEXT = `DATA penguins
+const TEXT = `DATA
+  SOURCE penguins.csv
   LABEL "Palmer Penguins"
   CREDIT "Palmer Station LTER" at https://example.org/penguins.json
   LICENSE CC0-1.0
@@ -59,21 +60,30 @@ describe("parseDescriptor", () => {
   });
 
   test("refuses a descriptor with no name", () => {
-    expect(() => parseDescriptor("  LABEL x\n")).toThrow("no DATA line");
+    expect(() => parseDescriptor("  LABEL x\n")).toThrow("no SOURCE line");
   });
 
   test("refuses a FIELD that doesn't say what it is", () => {
-    expect(() => parseDescriptor("DATA x\n  FIELD a categorical\n")).toThrow("FIELD <name> is");
+    expect(() => parseDescriptor("DATA\n  SOURCE x.csv\n  FIELD a categorical\n")).toThrow(
+      "FIELD <name> is",
+    );
   });
 
   test("refuses a quote that isn't closed", () => {
-    expect(() => parseDescriptor('DATA x\n  LABEL "open\n')).toThrow("isn't closed");
+    expect(() => parseDescriptor('DATA\n  SOURCE x.csv\n  LABEL "open\n')).toThrow("isn't closed");
   });
 
   test("reads a comma as a break between values, except inside quotes", () => {
     const [field] = parseDescriptor(
-      'DATA x\n  FIELD a is categorical ordinal\n    ORDER S,M, "L, XL"\n',
+      'DATA\n  SOURCE x.csv\n  FIELD a is categorical ordinal\n    ORDER S,M, "L, XL"\n',
     ).fields;
     expect(field?.statements.ORDER).toEqual(["S", "M", "L, XL"]);
+  });
+
+  test("reads a word in capitals that opens no statement as a value", () => {
+    const [field] = parseDescriptor(
+      "DATA\n  SOURCE x.csv\n  FIELD a is quantitative amount\n    UNIT USD\n    SUMS none\n",
+    ).fields;
+    expect(field?.statements).toEqual({ UNIT: ["USD"], SUMS: ["none"] });
   });
 });

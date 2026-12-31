@@ -1,6 +1,6 @@
 # Languages
 
-The mother tongues of the 506 Indian cities and towns of at least 100,000 people in Census 2011, with each language common there. A language is the census's group, so Bhojpuri and Rajasthani count as Hindi.
+The mother tongues of the 506 Indian cities and towns of at least 100,000 people in 2011. A language is the census's group, so Bhojpuri and Rajasthani count as Hindi.
 
 |  |  |
 | --- | --- |
@@ -8,7 +8,8 @@ The mother tongues of the 506 Indian cities and towns of at least 100,000 people
 | Shape | cross-section |
 | Good for | groups, distribution, extremes |
 | Watch for | a list in one column, groups that overlap, a city's name in two states |
-| Source | [Office of the Registrar General and Census Commissioner, India, Census 2011 Table C-16, via data.gov.in](https://api.data.gov.in/lists?filters%5Btitle%5D=Population%20by%20Mother%20Tongue,%202011) |
+| Source | [Census of India](https://api.data.gov.in/lists?filters%5Btitle%5D=Population%20by%20Mother%20Tongue,%202011) |
+| Cited in full | Office of the Registrar General and Census Commissioner, India, Census 2011 Table C-16, via data.gov.in. |
 | Licence | GODL-India |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/languages/languages.csv), or read [its descriptor](languages.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#languages).
@@ -17,12 +18,12 @@ The mother tongues of the 506 Indian cities and towns of at least 100,000 people
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `city` | categorical nominal |  | The city or town's name, as the census writes it, without its civic status. |
-| `state` | categorical nominal |  | The state or union territory it lay in, in 2011. Andhra Pradesh includes Telangana, which was made in 2014. |
-| `people` | quantitative amount |  | How many people the census counted in it. |
-| `language` | categorical nominal |  | The language most of its people have as their mother tongue, or the largest group do. |
-| `share` | quantitative amount | % | How much of its people have that language as their mother tongue. |
-| `languages` | categorical nominal |  | Each language that 5% or more of its people have as their mother tongue, the most common first, joined by a bar. |
+| `city` | categorical nominal |  |  |
+| `state` | categorical nominal |  | As of 2011, so Andhra Pradesh includes Telangana. |
+| `people` | quantitative count |  |  |
+| `language` | categorical nominal |  | The mother tongue of the most people there. |
+| `share` | quantitative fraction | % | How much of its people have that language. |
+| `languages` | categorical nominal |  | Each mother tongue of 5% or more of its people, the most common first. |
 
 ## First rows
 

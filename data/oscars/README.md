@@ -1,6 +1,6 @@
 # Oscars
 
-Every film that won the Academy Award for Best Picture, from the first ceremony in 1929 to the 98th in 2026, with its length and its genres. Most films have two or more genres, so the genres overlap.
+Every film that won the Academy Award for Best Picture, from 1929 to 2026, with its length and its genres. Most have two or more genres, so the genres overlap.
 
 |  |  |
 | --- | --- |
@@ -17,10 +17,10 @@ Every film that won the Academy Award for Best Picture, from the first ceremony 
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `film` | categorical nominal |  | The film's title in English. |
-| `year` | temporal instant |  | The year of the ceremony that gave the award, mostly the year after the film's release. Two were held in 1930 and none in 1933. |
-| `length` | quantitative amount | min | How long the film runs, in minutes, as the cut shown in cinemas where Wikidata marks one. |
-| `genres` | categorical nominal |  | The film's genres, joined by a bar, each one of 12 broad genres that Wikidata's finer ones fold into. |
+| `film` | categorical nominal |  |  |
+| `year` | temporal instant |  | The year of the ceremony, mostly the year after the film's release. Two were held in 1930 and none in 1933. |
+| `length` | quantitative amount | min | As the cut shown in cinemas, where Wikidata marks one. |
+| `genres` | categorical nominal |  | Of 12 broad genres that Wikidata's finer ones fold into. |
 
 ## First rows
 

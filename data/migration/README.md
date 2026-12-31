@@ -1,6 +1,6 @@
 # Migration
 
-How many people each Indian state or union territory counted in Census 2001 had last lived in another, by their reason for moving. Uttar Pradesh and Bihar sent the most, and Maharashtra and Delhi took in the most.
+How many people each Indian state counted in 2001 had last lived in another, by their reason for moving. Uttar Pradesh and Bihar sent the most, and Maharashtra and Delhi took in the most.
 
 |  |  |
 | --- | --- |
@@ -8,7 +8,8 @@ How many people each Indian state or union territory counted in Census 2001 had 
 | Shape | network |
 | Good for | flow, extremes, composition |
 | Watch for | 35 categories at each end, state names of 2001, skew |
-| Source | [Office of the Registrar General and Census Commissioner, India, Census 2001 Table D-3, via data.gov.in](https://api.data.gov.in/lists?filters%5Btitle%5D=Migrants%20By%20Place%20of%20Last%20Residence,%20Duration%20of%20Residence%20and%20Reason%20for%20Migration,%202001) |
+| Source | [Census of India](https://api.data.gov.in/lists?filters%5Btitle%5D=Migrants%20By%20Place%20of%20Last%20Residence,%20Duration%20of%20Residence%20and%20Reason%20for%20Migration,%202001) |
+| Cited in full | Office of the Registrar General and Census Commissioner, India, Census 2001 Table D-3, via data.gov.in. |
 | Licence | GODL-India |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/migration/migration.csv), or read [its descriptor](migration.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#migration).
@@ -17,16 +18,16 @@ How many people each Indian state or union territory counted in Census 2001 had 
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `destination` | categorical nominal |  | The state or union territory people were counted in, by its 2001 name. |
-| `origin` | categorical nominal |  | The state or union territory they last lived in, by its 2001 name. |
-| `migrants` | quantitative amount |  | How many people counted in the state had last lived in the other, however long ago they moved. |
-| `work` | quantitative amount |  | Those of them who moved for work or employment. |
-| `business` | quantitative amount |  | Those who moved for business. |
-| `education` | quantitative amount |  | Those who moved for education. |
-| `marriage` | quantitative amount |  | Those who moved on marriage. |
-| `birth` | quantitative amount |  | Those who moved after birth, born away from their mother's home. |
-| `household` | quantitative amount |  | Those who moved with their household. |
-| `other` | quantitative amount |  | Those who moved for any other reason. |
+| `destination` | categorical nominal |  | The state or union territory they were counted in, by its 2001 name. |
+| `origin` | categorical nominal |  | The one they last lived in. |
+| `migrants` | quantitative count |  | However long ago they moved. |
+| `work` | quantitative count |  |  |
+| `business` | quantitative count |  |  |
+| `education` | quantitative count |  |  |
+| `marriage` | quantitative count |  |  |
+| `birth` | quantitative count |  | Those who moved after birth, born away from their mother's home. |
+| `household` | quantitative count |  | Those who moved with their household. |
+| `other` | quantitative count |  |  |
 
 ## First rows
 

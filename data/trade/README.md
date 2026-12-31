@@ -1,6 +1,6 @@
 # Trade
 
-India's trade in goods with the United States, Russia, China and the European Union, each financial year from 2004-05 to 2021-22. India sells more to the United States than it buys, and buys far more from China.
+India's trade in goods with the United States, Russia, China and the European Union, from 2004-05 to 2021-22. India sells more to the United States than it buys, and buys far more from China.
 
 |  |  |
 | --- | --- |
@@ -8,7 +8,8 @@ India's trade in goods with the United States, Russia, China and the European Un
 | Shape | panel |
 | Good for | trend, composition, groups |
 | Watch for | values on both sides of 0, financial years |
-| Source | [Ministry of Commerce and Industry, in reply to the Rajya Sabha, via data.gov.in](https://api.data.gov.in/resource/316ea4dc-aef6-4e87-a2de-b1150ab18d1d) |
+| Source | [Ministry of Commerce and Industry, India](https://api.data.gov.in/resource/316ea4dc-aef6-4e87-a2de-b1150ab18d1d) |
+| Cited in full | Ministry of Commerce and Industry, in reply to the Rajya Sabha, via data.gov.in. |
 | Licence | GODL-India |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/trade/trade.csv), or read [its descriptor](trade.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#trade).
@@ -17,11 +18,11 @@ India's trade in goods with the United States, Russia, China and the European Un
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `year` | temporal instant |  | The financial year, named by the year it ends in on 31 March, so 2022 is 2021-22. |
-| `partner` | categorical nominal |  | The country or union India traded with. The European Union counts the UK until it left in 2020. |
-| `exports` | quantitative amount | USD million | Goods India sold to the partner, in millions of US dollars. |
-| `imports` | quantitative amount | USD million | Goods India bought from the partner, in millions of US dollars. |
-| `balance` | quantitative amount | USD million | Exports less imports, a surplus above 0 and a deficit below, as the source rounds it. |
+| `year` | temporal instant |  | The financial year, by the year it ends in on 31 March, so 2022 is 2021-22. |
+| `partner` | categorical nominal |  | The European Union counts the UK until it left in 2020. |
+| `exports` | quantitative amount | USD million |  |
+| `imports` | quantitative amount | USD million |  |
+| `balance` | quantitative difference | USD million | Exports less imports, as the source rounds it. |
 
 ## First rows
 

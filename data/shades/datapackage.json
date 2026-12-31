@@ -2,7 +2,7 @@
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "shades",
   "title": "Shades",
-  "description": "The 625 shades of 39 foundations sold in the United States, Nigeria, Japan and India in 2018, each with the colour of its swatch. India's best sellers offer 57 shades between them, and Fenty alone offers 40.",
+  "description": "The 625 shades of 39 foundations sold in the United States, Nigeria, Japan and India in 2018. India's best sellers offer 57 shades between them, and Fenty alone offers 40.",
   "licenses": [
     {
       "name": "MIT"
@@ -10,7 +10,7 @@
   ],
   "sources": [
     {
-      "title": "The Pudding, Beauty Brawl, by Jason Li and others, MIT licence",
+      "title": "The Pudding",
       "path": "https://pudding.cool/2018/06/makeup-shades/"
     }
   ],
@@ -27,7 +27,7 @@
           {
             "name": "brand",
             "type": "string",
-            "description": "The brand. Maybelline and L'Oréal are in both the United States and India, with different foundations.",
+            "description": "Maybelline and L'Oréal are in both the United States and India, with different foundations.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -36,7 +36,7 @@
           {
             "name": "product",
             "type": "string",
-            "description": "The brand's foundation with the most shades when The Pudding looked.",
+            "description": "The brand's foundation with the most shades.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -45,7 +45,7 @@
           {
             "name": "country",
             "type": "string",
-            "description": "The country whose lists of best sellers or recommended brands it came from, not where it's made.",
+            "description": "Where it was listed as a best seller or a recommended brand, not where it's made.",
             "semantics": {
               "family": "geographic",
               "meaning": "region",
@@ -58,16 +58,7 @@
           {
             "name": "group",
             "type": "string",
-            "description": "Why it was picked. Two foundations stand alone, and the rest are best sellers, or brands recommended to people of colour, split by who founded them.",
-            "constraints": {
-              "enum": [
-                "Fenty",
-                "Make Up For Ever",
-                "Best seller",
-                "BIPOC founder",
-                "White founder"
-              ]
-            },
+            "description": "Why it was picked. Two stand alone, and the rest are best sellers, or brands recommended to people of colour, split by who founded them.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -75,18 +66,18 @@
           },
           {
             "name": "shade",
-            "type": "string",
-            "description": "The shade's place in its foundation, where 1 is the lightest.",
+            "type": "integer",
+            "description": "Its place in its foundation, where 1 is the lightest.",
             "semantics": {
               "family": "categorical",
-              "meaning": "ordinal"
+              "meaning": "rank"
             }
           },
           {
             "name": "color",
             "type": "string",
             "title": "Colour",
-            "description": "The colour of the swatch on the maker's site, as a hex code. A few swatches share one.",
+            "description": "The swatch on the maker's site, as a hex code. A few share one.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -94,20 +85,17 @@
           },
           {
             "name": "hue",
-            "type": "integer",
-            "description": "The hue, as degrees around the colour wheel, where 30 is orange.",
+            "type": "number",
+            "description": "In degrees around the colour wheel, where 30 is orange.",
             "semantics": {
               "family": "quantitative",
-              "meaning": "amount",
-              "SUMS": [
-                "none"
-              ]
+              "meaning": "direction"
             }
           },
           {
             "name": "saturation",
             "type": "number",
-            "description": "How strong the colour is, from 0 for grey to 1.",
+            "description": "From 0 for grey to 1.",
             "semantics": {
               "family": "quantitative",
               "meaning": "fraction"
@@ -116,7 +104,7 @@
           {
             "name": "value",
             "type": "number",
-            "description": "How bright the colour is, from 0 for black to 1.",
+            "description": "How bright, from 0 for black to 1.",
             "semantics": {
               "family": "quantitative",
               "meaning": "fraction"
@@ -124,8 +112,8 @@
           },
           {
             "name": "lightness",
-            "type": "integer",
-            "description": "How light the colour looks, from 0 for black to 100 for white, on the CIE Lab scale.",
+            "type": "number",
+            "description": "How light it looks, from 0 for black to 100 for white, on the CIE Lab scale.",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
@@ -142,15 +130,5 @@
         ]
       }
     }
-  ],
-  "semantics": {
-    "SOURCE": [
-      "data"
-    ],
-    "ROLLUP": [
-      "product",
-      "to",
-      "brand"
-    ]
-  }
+  ]
 }

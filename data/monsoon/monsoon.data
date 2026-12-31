@@ -1,14 +1,12 @@
-DATA monsoon
-  SOURCE data
-  LABEL "Monsoon"
-  ABOUT "India's rainfall each month from 1901 to 2015, averaged over the country's area, with IMD's season for each month. The monsoon, June to September, brings about three quarters of the year's rain."
-  CREDIT "India Meteorological Department, Ministry of Earth Sciences, via data.gov.in, All India area weighted monthly, seasonal and annual rainfall from 1901-2015" at https://api.data.gov.in/resource/722e2530-dcb1-4104-bd8f-5a0b22e68999
+DATA
+  SOURCE monsoon.csv
+  LABEL Monsoon
+  ABOUT "India's rainfall each month from 1901 to 2015, averaged over the country's area. The monsoon, June to September, brings about three quarters of the year's rain."
+  CREDIT "India Meteorological Department" at https://api.data.gov.in/resource/722e2530-dcb1-4104-bd8f-5a0b22e68999
   LICENSE GODL-India
   FIELD month is temporal instant GRAIN month
-    ABOUT "The month, written as its first day."
-  FIELD season is categorical ordinal in winter, pre-monsoon, monsoon, post-monsoon
-    ABOUT "IMD's season: winter is January and February, pre-monsoon March to May, monsoon June to September and post-monsoon October to December."
-  FIELD rain is quantitative amount
-    ABOUT "The month's rainfall, averaged over India's area, in millimetres."
-    UNIT mm
+  FIELD season is categorical ordinal
+    ABOUT "Winter is January and February, pre-monsoon March to May, monsoon June to September and post-monsoon October to December."
+    ORDER winter, pre-monsoon, monsoon, post-monsoon
+  FIELD rain is quantitative amount UNIT mm
   KEY month

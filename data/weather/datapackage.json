@@ -2,7 +2,7 @@
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "weather",
   "title": "Weather",
-  "description": "The highest and lowest temperature, rain, wind and sky each day in Bangalore, Delhi and Mumbai, from 2020 to 2023. Delhi swings between hot and cold, Mumbai takes most of its rain in four months, and Bangalore stays mild.",
+  "description": "The temperature, rain, wind and sky each day in three Indian cities, from 2020 to 2023. Delhi swings between hot and cold, Mumbai gets most rain in four months, and Bangalore stays mild.",
   "licenses": [
     {
       "name": "other-open"
@@ -27,14 +27,7 @@
           {
             "name": "city",
             "type": "string",
-            "description": "The city. The stations are Bangalore's city observatory, Safdarjung in Delhi and Mumbai's airport.",
-            "constraints": {
-              "enum": [
-                "Bangalore",
-                "Delhi",
-                "Mumbai"
-              ]
-            },
+            "description": "The stations are Bangalore's city observatory, Safdarjung in Delhi and Mumbai's airport.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -43,7 +36,7 @@
           {
             "name": "date",
             "type": "date",
-            "description": "The day, by Greenwich time, so rain can fall on the day beside its Indian date. A day with no record has empty cells.",
+            "description": "By Greenwich time, so rain can fall on the day beside its Indian date. A day with no record has empty cells.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
@@ -56,15 +49,11 @@
             "name": "high",
             "type": "number",
             "title": "Highest temperature",
-            "description": "The day's highest temperature.",
             "semantics": {
               "family": "quantitative",
               "meaning": "reading",
               "UNIT": [
                 "°C"
-              ],
-              "SUMS": [
-                "none"
               ]
             }
           },
@@ -72,15 +61,11 @@
             "name": "low",
             "type": "number",
             "title": "Lowest temperature",
-            "description": "The day's lowest temperature.",
             "semantics": {
               "family": "quantitative",
               "meaning": "reading",
               "UNIT": [
                 "°C"
-              ],
-              "SUMS": [
-                "none"
               ],
               "BELOW": [
                 "high"
@@ -90,7 +75,7 @@
           {
             "name": "rain",
             "type": "number",
-            "description": "The day's rain. A 0 can also mean that the station reported no rain figure and saw none. It's empty where the source says it doesn't know.",
+            "description": "A 0 can also mean that the station reported no figure and saw none. Empty where the source says it doesn't know.",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
@@ -103,7 +88,7 @@
             "name": "wind",
             "type": "number",
             "title": "Wind speed",
-            "description": "The day's mean wind speed.",
+            "description": "The day's mean.",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
@@ -118,7 +103,7 @@
           {
             "name": "sky",
             "type": "string",
-            "description": "The day's weather, which is thunder, rain, fog or dry, the first of them that was seen.",
+            "description": "The first of thunder, rain and fog that was seen, or dry.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -127,15 +112,9 @@
         ],
         "primaryKey": [
           "city",
-          "by",
           "date"
         ]
       }
     }
-  ],
-  "semantics": {
-    "SOURCE": [
-      "data"
-    ]
-  }
+  ]
 }

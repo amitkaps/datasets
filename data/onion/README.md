@@ -1,6 +1,6 @@
 # Onion
 
-Onion's wholesale price in 13 large Indian markets each month, from 2001 to October 2025, with each market's state and district. Lasalgaon and Pimpalgaon, in Nashik, set the country's price.
+Onion's wholesale price in 13 large Indian markets each month, from 2001 to October 2025. Lasalgaon and Pimpalgaon, in Nashik, set the country's price.
 
 |  |  |
 | --- | --- |
@@ -8,7 +8,8 @@ Onion's wholesale price in 13 large Indian markets each month, from 2001 to Octo
 | Shape | panel |
 | Good for | trend, extremes, groups |
 | Watch for | months with no row, a rate that doesn't sum |
-| Source | [Agmarknet, Directorate of Marketing and Inspection, via data.gov.in, Variety-wise Daily Market Prices Data of Commodity](https://data.gov.in/catalog/variety-wise-daily-market-prices-data-commodity) |
+| Source | [Agmarknet](https://data.gov.in/catalog/variety-wise-daily-market-prices-data-commodity) |
+| Cited in full | Agmarknet, Directorate of Marketing and Inspection, Variety-wise Daily Market Prices Data of Commodity, via data.gov.in. A daily low or high of 0 is one not reported, and is left out. |
 | Licence | GODL-India |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/onion/onion.csv), or read [its descriptor](onion.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#onion).
@@ -17,14 +18,14 @@ Onion's wholesale price in 13 large Indian markets each month, from 2001 to Octo
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `month` | temporal instant |  | The month, written as its first day. A month a market didn't report has no row. |
-| `state` | categorical nominal |  | The state the market lies in. |
-| `district` | categorical nominal |  | The district the market lies in. |
-| `market` | categorical nominal |  | The wholesale market, by the name Agmarknet gives it. |
-| `low` | quantitative rate | ₹/quintal | The median of the month's daily lowest prices, over every variety and grade, in rupees a quintal. A daily low of 0 is one not reported, and is left out. |
-| `modal` | quantitative rate | ₹/quintal | The median of the month's daily modal prices, the price most lots sold at, over every variety and grade, in rupees a quintal. |
-| `high` | quantitative rate | ₹/quintal | The median of the month's daily highest prices, over every variety and grade, in rupees a quintal. A daily high of 0 is one not reported, and is left out. |
-| `days` | quantitative amount |  | How many days of the month the market reported a price. |
+| `month` | temporal instant |  | A month a market didn't report has no row. |
+| `state` | categorical nominal |  |  |
+| `district` | categorical nominal |  |  |
+| `market` | categorical nominal |  |  |
+| `low` | quantitative rate | ₹/quintal | The median of the month's daily lowest prices. |
+| `modal` | quantitative rate | ₹/quintal | The median of the month's daily modal prices, the price most lots sold at. |
+| `high` | quantitative rate | ₹/quintal | The median of the month's daily highest prices. |
+| `days` | quantitative count |  | How many days the market reported a price. |
 
 ## First rows
 
