@@ -1,0 +1,149 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "penguins",
+  "title": "Penguins",
+  "description": "The size of 344 penguins of three species, measured on three islands near Palmer Station, Antarctica, from 2007 to 2009. Bill depth falls with bill length over them all, and rises within each species.",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dr. Kristen Gorman and Palmer Station Antarctica LTER, via the palmerpenguins package",
+      "path": "https://github.com/allisonhorst/palmerpenguins/tree/v0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "penguins",
+      "path": "penguins.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "species",
+            "type": "string",
+            "description": "The penguin's species.",
+            "constraints": {
+              "enum": [
+                "Adelie",
+                "Chinstrap",
+                "Gentoo"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "island",
+            "type": "string",
+            "description": "The island in the Palmer Archipelago it was measured on. Only Adelies were measured on all three.",
+            "constraints": {
+              "enum": [
+                "Biscoe",
+                "Dream",
+                "Torgersen"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "bill_length",
+            "type": "number",
+            "description": "How long its bill is.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "mm"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "bill_depth",
+            "type": "number",
+            "description": "How deep its bill is, from top to bottom.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "mm"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "flipper",
+            "type": "integer",
+            "description": "How long its flipper is.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "mm"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "mass",
+            "type": "integer",
+            "description": "How heavy it is.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "g"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "Its sex, female or male, empty for the 11 where it wasn't recorded.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "The year it was measured.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "year"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+DATA diamonds
+  SOURCE data
+  LABEL "Diamonds"
+  ABOUT "The price, cut, colour, clarity and size of 5,000 round diamonds, drawn from ggplot2's 53,940. The best cut, Ideal, costs the least on average, since those stones tend to be smaller."
+  CREDIT "ggplot2, MIT licence" at https://github.com/tidyverse/ggplot2/blob/v4.0.0/data-raw/diamonds.csv
+  LICENSE MIT
+  FIELD carat is quantitative amount
+    ABOUT "The diamond's weight, in carats of 0.2 grams. Weights bunch just above round numbers like 1."
+    UNIT carat
+    SUMS none
+  FIELD cut is categorical ordinal
+    ABOUT "The quality of its cut, from Fair to Ideal."
+    ORDER Fair, Good, "Very Good", Premium, Ideal
+  FIELD color is categorical ordinal
+    ABOUT "Its colour grade, from J, the most tinted, to D, the clearest."
+    ORDER J, I, H, G, F, E, D
+  FIELD clarity is categorical ordinal
+    ABOUT "How free of flaws it is, from I1, the most flawed, to IF, flawless inside."
+    ORDER I1, SI2, SI1, VS2, VS1, VVS2, VVS1, IF
+  FIELD depth is quantitative fraction
+    ABOUT "Its height as a share of its mean width."
+    UNIT %
+  FIELD table is quantitative fraction
+    ABOUT "The width of its flat top as a share of its widest point."
+    UNIT %
+  FIELD price is quantitative amount
+    ABOUT "Its price in US dollars."
+    DATATYPE integer
+    UNIT USD
+    SUMS none
+  FIELD x is quantitative amount
+    LABEL "Length"
+    ABOUT "Its length, empty where it wasn't recorded."
+    UNIT mm
+    SUMS none
+  FIELD y is quantitative amount
+    LABEL "Width"
+    ABOUT "Its width, empty where it wasn't recorded."
+    UNIT mm
+    SUMS none
+  FIELD z is quantitative amount
+    LABEL "Height"
+    ABOUT "Its height, empty where it wasn't recorded."
+    UNIT mm
+    SUMS none

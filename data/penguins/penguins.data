@@ -1,0 +1,32 @@
+DATA penguins
+  SOURCE data
+  LABEL "Penguins"
+  ABOUT "The size of 344 penguins of three species, measured on three islands near Palmer Station, Antarctica, from 2007 to 2009. Bill depth falls with bill length over them all, and rises within each species."
+  CREDIT "Dr. Kristen Gorman and Palmer Station Antarctica LTER, via the palmerpenguins package" at https://github.com/allisonhorst/palmerpenguins/tree/v0.1.0
+  LICENSE CC0-1.0
+  FIELD species is categorical nominal in Adelie, Chinstrap, Gentoo
+    ABOUT "The penguin's species."
+  FIELD island is categorical nominal in Biscoe, Dream, Torgersen
+    ABOUT "The island in the Palmer Archipelago it was measured on. Only Adelies were measured on all three."
+  FIELD bill_length is quantitative amount
+    ABOUT "How long its bill is."
+    UNIT mm
+    SUMS none
+  FIELD bill_depth is quantitative amount
+    ABOUT "How deep its bill is, from top to bottom."
+    UNIT mm
+    SUMS none
+  FIELD flipper is quantitative amount
+    ABOUT "How long its flipper is."
+    DATATYPE integer
+    UNIT mm
+    SUMS none
+  FIELD mass is quantitative amount
+    ABOUT "How heavy it is."
+    DATATYPE integer
+    UNIT g
+    SUMS none
+  FIELD sex is categorical nominal
+    ABOUT "Its sex, female or male, empty for the 11 where it wasn't recorded."
+  FIELD year is temporal instant GRAIN year
+    ABOUT "The year it was measured."

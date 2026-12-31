@@ -60,6 +60,11 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
       "state names of 2011",
     ],
   },
+  diamonds: {
+    shape: "cross-section",
+    tasks: ["correlation", "distribution", "groups"],
+    hazards: ["skew", "points on top of each other", "grades whose order isn't alphabetical"],
+  },
   diwali: {
     shape: "time series",
     tasks: ["distribution"],
@@ -84,6 +89,11 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
     shape: "cross-section",
     tasks: ["distribution", "groups", "trend"],
     hazards: ["empty end dates", "ends still to come"],
+  },
+  penguins: {
+    shape: "cross-section",
+    tasks: ["correlation", "distribution", "groups"],
+    hazards: ["a trend that reverses within groups", "empty cells"],
   },
   phones: {
     shape: "cross-section",
