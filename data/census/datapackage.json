@@ -38,6 +38,15 @@
             }
           },
           {
+            "name": "code",
+            "type": "string",
+            "description": "The state's two-letter code, as on its number plates, like UP for Uttar Pradesh. It fits where the name is too long to draw.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
             "name": "zone",
             "type": "string",
             "description": "The zone the state belongs to, by India's Zonal Councils and the North Eastern Council.",

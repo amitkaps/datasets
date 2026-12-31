@@ -29,7 +29,17 @@ const COUNTS = {
   literate: "literates_population_person",
 } as const;
 
-const HEADER = ["state", "zone", "residence", "people", "female", "over_6", "literate", "literacy"];
+const HEADER = [
+  "state",
+  "code",
+  "zone",
+  "residence",
+  "people",
+  "female",
+  "over_6",
+  "literate",
+  "literacy",
+];
 
 type Counts = Record<keyof typeof COUNTS, number>;
 
@@ -80,7 +90,7 @@ export function build(out: string): void {
   if (places.size !== STATES.size) throw new Error(`the source has ${places.size} states`);
   const totals: Counts[] = [];
   const table: Value[][] = [];
-  for (const [name, [state, zone]] of STATES) {
+  for (const [name, [state, code, zone]] of STATES) {
     const place = places.get(name);
     const [rural, urban] = [place?.get("Rural"), place?.get("Urban")];
     if (rural === undefined || urban === undefined) throw new Error(`${name} isn't in two parts`);
@@ -94,6 +104,7 @@ export function build(out: string): void {
       const literacy = Math.round((part.literate / older) * 1000) / 10;
       table.push([
         state,
+        code,
         zone,
         residence,
         part.people,
