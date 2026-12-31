@@ -2,6 +2,8 @@
 
 Datasets for visualisation, each made from its source by a script, with Indian datasets beside the global ones.
 
+Each dataset has a page, listed in [the data](data/README.md).
+
 ## Install
 
 ```sh
