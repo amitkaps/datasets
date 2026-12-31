@@ -30,10 +30,7 @@
             "description": "The surveys came about every five years until 2018, and every year since.",
             "semantics": {
               "family": "temporal",
-              "meaning": "instant",
-              "EVERY": [
-                "year"
-              ]
+              "meaning": "instant"
             }
           },
           {
@@ -68,6 +65,11 @@
               "meaning": "fraction",
               "UNIT": [
                 "%"
+              ],
+              "SUMS": [
+                "across",
+                "industry",
+                "sector"
               ]
             }
           },
@@ -80,6 +82,11 @@
               "meaning": "fraction",
               "UNIT": [
                 "%"
+              ],
+              "SUMS": [
+                "across",
+                "industry",
+                "sector"
               ]
             }
           }

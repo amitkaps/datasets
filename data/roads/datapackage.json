@@ -30,10 +30,7 @@
             "description": "Every ten years to 1990, then every year from 1995, so join the points in this order.",
             "semantics": {
               "family": "temporal",
-              "meaning": "instant",
-              "EVERY": [
-                "year"
-              ]
+              "meaning": "instant"
             }
           },
           {

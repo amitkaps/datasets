@@ -107,6 +107,10 @@ test("finds years that don't keep the step their EVERY states", () => {
     );
   expect(problems("4 years", [2006, 2010, 2014])).toEqual([]);
   expect(problems("year", [1983, 1988, 1994])).toEqual([]);
+  const keyed = parseDescriptor(`${HEAD}  FIELD y is temporal instant EVERY year\n  KEY y\n`);
+  expect(valueProblems(keyed, "y\n1983\n1988\n1994\n")).toEqual([
+    "y is uneven, so it states no EVERY",
+  ]);
   expect(problems("year", [2006, 2010, 2014])).toEqual([
     "y steps by 4 years, not as its EVERY says",
   ]);
