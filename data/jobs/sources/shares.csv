@@ -1,0 +1,396 @@
+chart,year,indicator,sector,value
+4ef52bb52020495287e108420bc45be6,1983,Economy,Agriculture,33.37
+4ef52bb52020495287e108420bc45be6,1983,Economy,Industry,28.54
+4ef52bb52020495287e108420bc45be6,1983,Economy,Services,38.09
+4ef52bb52020495287e108420bc45be6,1983,Employment,Agriculture,68.76
+4ef52bb52020495287e108420bc45be6,1983,Employment,Industry,13.9
+4ef52bb52020495287e108420bc45be6,1983,Employment,Services,17.35
+4ef52bb52020495287e108420bc45be6,1984,Economy,Agriculture,33.99
+4ef52bb52020495287e108420bc45be6,1984,Economy,Industry,28.54
+4ef52bb52020495287e108420bc45be6,1984,Economy,Services,37.46
+4ef52bb52020495287e108420bc45be6,1985,Economy,Agriculture,32.66
+4ef52bb52020495287e108420bc45be6,1985,Economy,Industry,28.97
+4ef52bb52020495287e108420bc45be6,1985,Economy,Services,38.37
+4ef52bb52020495287e108420bc45be6,1986,Economy,Agriculture,31.34
+4ef52bb52020495287e108420bc45be6,1986,Economy,Industry,29.14
+4ef52bb52020495287e108420bc45be6,1986,Economy,Services,39.52
+4ef52bb52020495287e108420bc45be6,1987,Economy,Agriculture,30.12
+4ef52bb52020495287e108420bc45be6,1987,Economy,Industry,29.31
+4ef52bb52020495287e108420bc45be6,1987,Economy,Services,40.56
+4ef52bb52020495287e108420bc45be6,1988,Economy,Agriculture,29.53
+4ef52bb52020495287e108420bc45be6,1988,Economy,Industry,29.33
+4ef52bb52020495287e108420bc45be6,1988,Economy,Services,41.14
+4ef52bb52020495287e108420bc45be6,1988,Employment,Agriculture,65.78
+4ef52bb52020495287e108420bc45be6,1988,Employment,Industry,15.8
+4ef52bb52020495287e108420bc45be6,1988,Employment,Services,18.42
+4ef52bb52020495287e108420bc45be6,1989,Economy,Agriculture,30.58
+4ef52bb52020495287e108420bc45be6,1989,Economy,Industry,29.2
+4ef52bb52020495287e108420bc45be6,1989,Economy,Services,40.22
+4ef52bb52020495287e108420bc45be6,1990,Economy,Agriculture,29.35
+4ef52bb52020495287e108420bc45be6,1990,Economy,Industry,30.05
+4ef52bb52020495287e108420bc45be6,1990,Economy,Services,40.6
+4ef52bb52020495287e108420bc45be6,1991,Economy,Agriculture,29.43
+4ef52bb52020495287e108420bc45be6,1991,Economy,Industry,30.04
+4ef52bb52020495287e108420bc45be6,1991,Economy,Services,40.53
+4ef52bb52020495287e108420bc45be6,1992,Economy,Agriculture,29.85
+4ef52bb52020495287e108420bc45be6,1992,Economy,Industry,28.88
+4ef52bb52020495287e108420bc45be6,1992,Economy,Services,41.27
+4ef52bb52020495287e108420bc45be6,1993,Economy,Agriculture,29.19
+4ef52bb52020495287e108420bc45be6,1993,Economy,Industry,29.32
+4ef52bb52020495287e108420bc45be6,1993,Economy,Services,41.49
+4ef52bb52020495287e108420bc45be6,1994,Economy,Agriculture,29.17
+4ef52bb52020495287e108420bc45be6,1994,Economy,Industry,29.06
+4ef52bb52020495287e108420bc45be6,1994,Economy,Services,41.77
+4ef52bb52020495287e108420bc45be6,1994,Employment,Agriculture,64.89
+4ef52bb52020495287e108420bc45be6,1994,Employment,Industry,14.78
+4ef52bb52020495287e108420bc45be6,1994,Employment,Services,20.33
+4ef52bb52020495287e108420bc45be6,1995,Economy,Agriculture,28.84
+4ef52bb52020495287e108420bc45be6,1995,Economy,Industry,30.19
+4ef52bb52020495287e108420bc45be6,1995,Economy,Services,40.97
+4ef52bb52020495287e108420bc45be6,1996,Economy,Agriculture,26.9
+4ef52bb52020495287e108420bc45be6,1996,Economy,Industry,31.46
+4ef52bb52020495287e108420bc45be6,1996,Economy,Services,41.64
+4ef52bb52020495287e108420bc45be6,1997,Economy,Agriculture,27.92
+4ef52bb52020495287e108420bc45be6,1997,Economy,Industry,30.66
+4ef52bb52020495287e108420bc45be6,1997,Economy,Services,41.42
+4ef52bb52020495287e108420bc45be6,1998,Economy,Agriculture,26.68
+4ef52bb52020495287e108420bc45be6,1998,Economy,Industry,30.5
+4ef52bb52020495287e108420bc45be6,1998,Economy,Services,42.82
+4ef52bb52020495287e108420bc45be6,1999,Economy,Agriculture,26.55
+4ef52bb52020495287e108420bc45be6,1999,Economy,Industry,29.74
+4ef52bb52020495287e108420bc45be6,1999,Economy,Services,43.71
+4ef52bb52020495287e108420bc45be6,2000,Economy,Agriculture,25.13
+4ef52bb52020495287e108420bc45be6,2000,Economy,Industry,28.99
+4ef52bb52020495287e108420bc45be6,2000,Economy,Services,45.88
+4ef52bb52020495287e108420bc45be6,2000,Employment,Agriculture,61.82
+4ef52bb52020495287e108420bc45be6,2000,Employment,Industry,15.6
+4ef52bb52020495287e108420bc45be6,2000,Employment,Services,22.58
+4ef52bb52020495287e108420bc45be6,2001,Economy,Agriculture,23.57
+4ef52bb52020495287e108420bc45be6,2001,Economy,Industry,29.81
+4ef52bb52020495287e108420bc45be6,2001,Economy,Services,46.62
+4ef52bb52020495287e108420bc45be6,2002,Economy,Agriculture,23.52
+4ef52bb52020495287e108420bc45be6,2002,Economy,Industry,28.82
+4ef52bb52020495287e108420bc45be6,2002,Economy,Services,47.66
+4ef52bb52020495287e108420bc45be6,2003,Economy,Agriculture,21.25
+4ef52bb52020495287e108420bc45be6,2003,Economy,Industry,30.09
+4ef52bb52020495287e108420bc45be6,2003,Economy,Services,48.66
+4ef52bb52020495287e108420bc45be6,2004,Economy,Agriculture,21.34
+4ef52bb52020495287e108420bc45be6,2004,Economy,Industry,29.94
+4ef52bb52020495287e108420bc45be6,2004,Economy,Services,48.72
+4ef52bb52020495287e108420bc45be6,2005,Economy,Agriculture,19.54
+4ef52bb52020495287e108420bc45be6,2005,Economy,Industry,32.06
+4ef52bb52020495287e108420bc45be6,2005,Economy,Services,48.4
+4ef52bb52020495287e108420bc45be6,2005,Employment,Agriculture,58.5
+4ef52bb52020495287e108420bc45be6,2005,Employment,Industry,18.02
+4ef52bb52020495287e108420bc45be6,2005,Employment,Services,23.48
+4ef52bb52020495287e108420bc45be6,2006,Economy,Agriculture,19.24
+4ef52bb52020495287e108420bc45be6,2006,Economy,Industry,32.24
+4ef52bb52020495287e108420bc45be6,2006,Economy,Services,48.52
+4ef52bb52020495287e108420bc45be6,2007,Economy,Agriculture,18.31
+4ef52bb52020495287e108420bc45be6,2007,Economy,Industry,33.7
+4ef52bb52020495287e108420bc45be6,2007,Economy,Services,47.99
+4ef52bb52020495287e108420bc45be6,2008,Economy,Agriculture,18.27
+4ef52bb52020495287e108420bc45be6,2008,Economy,Industry,33.71
+4ef52bb52020495287e108420bc45be6,2008,Economy,Services,48.01
+4ef52bb52020495287e108420bc45be6,2009,Economy,Agriculture,17.9
+4ef52bb52020495287e108420bc45be6,2009,Economy,Industry,33.19
+4ef52bb52020495287e108420bc45be6,2009,Economy,Services,48.91
+4ef52bb52020495287e108420bc45be6,2010,Economy,Agriculture,17.84
+4ef52bb52020495287e108420bc45be6,2010,Economy,Industry,33.16
+4ef52bb52020495287e108420bc45be6,2010,Economy,Services,49
+4ef52bb52020495287e108420bc45be6,2011,Economy,Agriculture,18.35
+4ef52bb52020495287e108420bc45be6,2011,Economy,Industry,33.11
+4ef52bb52020495287e108420bc45be6,2011,Economy,Services,48.54
+4ef52bb52020495287e108420bc45be6,2012,Economy,Agriculture,18.53
+4ef52bb52020495287e108420bc45be6,2012,Economy,Industry,32.5
+4ef52bb52020495287e108420bc45be6,2012,Economy,Services,48.97
+4ef52bb52020495287e108420bc45be6,2012,Employment,Agriculture,48.9
+4ef52bb52020495287e108420bc45be6,2012,Employment,Industry,24.26
+4ef52bb52020495287e108420bc45be6,2012,Employment,Services,26.84
+4ef52bb52020495287e108420bc45be6,2013,Economy,Agriculture,18.2
+4ef52bb52020495287e108420bc45be6,2013,Economy,Industry,31.77
+4ef52bb52020495287e108420bc45be6,2013,Economy,Services,50.03
+4ef52bb52020495287e108420bc45be6,2014,Economy,Agriculture,18.59
+4ef52bb52020495287e108420bc45be6,2014,Economy,Industry,30.79
+4ef52bb52020495287e108420bc45be6,2014,Economy,Services,50.62
+4ef52bb52020495287e108420bc45be6,2015,Economy,Agriculture,18.2
+4ef52bb52020495287e108420bc45be6,2015,Economy,Industry,29.97
+4ef52bb52020495287e108420bc45be6,2015,Economy,Services,51.83
+4ef52bb52020495287e108420bc45be6,2016,Economy,Agriculture,17.71
+4ef52bb52020495287e108420bc45be6,2016,Economy,Industry,29.95
+4ef52bb52020495287e108420bc45be6,2016,Economy,Services,52.33
+4ef52bb52020495287e108420bc45be6,2017,Economy,Agriculture,18.04
+4ef52bb52020495287e108420bc45be6,2017,Economy,Industry,29.34
+4ef52bb52020495287e108420bc45be6,2017,Economy,Services,52.63
+4ef52bb52020495287e108420bc45be6,2018,Economy,Agriculture,18.25
+4ef52bb52020495287e108420bc45be6,2018,Economy,Industry,29.21
+4ef52bb52020495287e108420bc45be6,2018,Economy,Services,52.54
+4ef52bb52020495287e108420bc45be6,2018,Employment,Agriculture,43.14
+4ef52bb52020495287e108420bc45be6,2018,Employment,Industry,25.24
+4ef52bb52020495287e108420bc45be6,2018,Employment,Services,31.62
+4ef52bb52020495287e108420bc45be6,2019,Economy,Agriculture,17.64
+4ef52bb52020495287e108420bc45be6,2019,Economy,Industry,29.06
+4ef52bb52020495287e108420bc45be6,2019,Economy,Services,53.29
+4ef52bb52020495287e108420bc45be6,2019,Employment,Agriculture,43.49
+4ef52bb52020495287e108420bc45be6,2019,Employment,Industry,24.48
+4ef52bb52020495287e108420bc45be6,2019,Employment,Services,32.03
+4ef52bb52020495287e108420bc45be6,2020,Economy,Agriculture,18.33
+4ef52bb52020495287e108420bc45be6,2020,Economy,Industry,26.9
+4ef52bb52020495287e108420bc45be6,2020,Economy,Services,54.78
+4ef52bb52020495287e108420bc45be6,2020,Employment,Agriculture,46.4
+4ef52bb52020495287e108420bc45be6,2020,Employment,Industry,23.68
+4ef52bb52020495287e108420bc45be6,2020,Employment,Services,29.92
+4ef52bb52020495287e108420bc45be6,2021,Economy,Agriculture,20.35
+4ef52bb52020495287e108420bc45be6,2021,Economy,Industry,27.39
+4ef52bb52020495287e108420bc45be6,2021,Economy,Services,52.26
+4ef52bb52020495287e108420bc45be6,2021,Employment,Agriculture,46.2
+4ef52bb52020495287e108420bc45be6,2021,Employment,Industry,24.33
+4ef52bb52020495287e108420bc45be6,2021,Employment,Services,29.48
+4ef52bb52020495287e108420bc45be6,2022,Economy,Agriculture,18.95
+4ef52bb52020495287e108420bc45be6,2022,Economy,Industry,28.87
+4ef52bb52020495287e108420bc45be6,2022,Economy,Services,52.19
+4ef52bb52020495287e108420bc45be6,2022,Employment,Agriculture,45.49
+4ef52bb52020495287e108420bc45be6,2022,Employment,Industry,25.46
+4ef52bb52020495287e108420bc45be6,2022,Employment,Services,29.05
+4ef52bb52020495287e108420bc45be6,2023,Economy,Agriculture,18.05
+4ef52bb52020495287e108420bc45be6,2023,Economy,Industry,27.7
+4ef52bb52020495287e108420bc45be6,2023,Economy,Services,54.25
+4ef52bb52020495287e108420bc45be6,2023,Employment,Agriculture,46.11
+4ef52bb52020495287e108420bc45be6,2023,Employment,Industry,24.34
+4ef52bb52020495287e108420bc45be6,2023,Employment,Services,29.55
+4ef52bb52020495287e108420bc45be6,2024,Economy,Agriculture,17.79
+4ef52bb52020495287e108420bc45be6,2024,Economy,Industry,27.8
+4ef52bb52020495287e108420bc45be6,2024,Economy,Services,54.4
+4ef52bb52020495287e108420bc45be6,2024,Employment,Agriculture,44.82
+4ef52bb52020495287e108420bc45be6,2024,Employment,Industry,24.67
+4ef52bb52020495287e108420bc45be6,2024,Employment,Services,30.52
+4ef52bb52020495287e108420bc45be6,2025,Economy,Agriculture,17.94
+4ef52bb52020495287e108420bc45be6,2025,Economy,Industry,27.13
+4ef52bb52020495287e108420bc45be6,2025,Economy,Services,54.93
+4ef52bb52020495287e108420bc45be6,2025,Employment,Agriculture,43.03
+4ef52bb52020495287e108420bc45be6,2025,Employment,Industry,25.12
+4ef52bb52020495287e108420bc45be6,2025,Employment,Services,31.86
+0aae783fdb27481396a0f0fc47677a38,1983,Economy,Construction,5.3
+0aae783fdb27481396a0f0fc47677a38,1983,Economy,Manufacturing,17.87
+0aae783fdb27481396a0f0fc47677a38,1983,Economy,Mining,3.2
+0aae783fdb27481396a0f0fc47677a38,1983,Economy,Utilities,2.18
+0aae783fdb27481396a0f0fc47677a38,1983,Employment,Construction,2.25
+0aae783fdb27481396a0f0fc47677a38,1983,Employment,Manufacturing,10.63
+0aae783fdb27481396a0f0fc47677a38,1983,Employment,Mining,0.59
+0aae783fdb27481396a0f0fc47677a38,1983,Employment,Utilities,0.43
+0aae783fdb27481396a0f0fc47677a38,1988,Economy,Construction,6.11
+0aae783fdb27481396a0f0fc47677a38,1988,Economy,Manufacturing,17.81
+0aae783fdb27481396a0f0fc47677a38,1988,Economy,Mining,2.83
+0aae783fdb27481396a0f0fc47677a38,1988,Economy,Utilities,2.58
+0aae783fdb27481396a0f0fc47677a38,1988,Employment,Construction,3.76
+0aae783fdb27481396a0f0fc47677a38,1988,Employment,Manufacturing,10.89
+0aae783fdb27481396a0f0fc47677a38,1988,Employment,Mining,0.71
+0aae783fdb27481396a0f0fc47677a38,1988,Employment,Utilities,0.43
+0aae783fdb27481396a0f0fc47677a38,1994,Economy,Construction,5.81
+0aae783fdb27481396a0f0fc47677a38,1994,Economy,Manufacturing,17.27
+0aae783fdb27481396a0f0fc47677a38,1994,Economy,Mining,2.77
+0aae783fdb27481396a0f0fc47677a38,1994,Economy,Utilities,3.21
+0aae783fdb27481396a0f0fc47677a38,1994,Employment,Construction,3.11
+0aae783fdb27481396a0f0fc47677a38,1994,Employment,Manufacturing,10.46
+0aae783fdb27481396a0f0fc47677a38,1994,Employment,Mining,0.71
+0aae783fdb27481396a0f0fc47677a38,1994,Employment,Utilities,0.5
+0aae783fdb27481396a0f0fc47677a38,2000,Economy,Construction,6.7
+0aae783fdb27481396a0f0fc47677a38,2000,Economy,Manufacturing,16.6
+0aae783fdb27481396a0f0fc47677a38,2000,Economy,Mining,2.53
+0aae783fdb27481396a0f0fc47677a38,2000,Economy,Utilities,3.16
+0aae783fdb27481396a0f0fc47677a38,2000,Employment,Construction,4.32
+0aae783fdb27481396a0f0fc47677a38,2000,Employment,Manufacturing,10.33
+0aae783fdb27481396a0f0fc47677a38,2000,Employment,Mining,0.56
+0aae783fdb27481396a0f0fc47677a38,2000,Employment,Utilities,0.4
+0aae783fdb27481396a0f0fc47677a38,2005,Economy,Construction,8.8
+0aae783fdb27481396a0f0fc47677a38,2005,Economy,Manufacturing,17.36
+0aae783fdb27481396a0f0fc47677a38,2005,Economy,Mining,3.23
+0aae783fdb27481396a0f0fc47677a38,2005,Economy,Utilities,2.67
+0aae783fdb27481396a0f0fc47677a38,2005,Employment,Construction,5.57
+0aae783fdb27481396a0f0fc47677a38,2005,Employment,Manufacturing,11.51
+0aae783fdb27481396a0f0fc47677a38,2005,Employment,Mining,0.57
+0aae783fdb27481396a0f0fc47677a38,2005,Employment,Utilities,0.37
+0aae783fdb27481396a0f0fc47677a38,2012,Economy,Construction,9.59
+0aae783fdb27481396a0f0fc47677a38,2012,Economy,Manufacturing,17.39
+0aae783fdb27481396a0f0fc47677a38,2012,Economy,Mining,3.22
+0aae783fdb27481396a0f0fc47677a38,2012,Economy,Utilities,2.3
+0aae783fdb27481396a0f0fc47677a38,2012,Employment,Construction,10.6
+0aae783fdb27481396a0f0fc47677a38,2012,Employment,Manufacturing,12.6
+0aae783fdb27481396a0f0fc47677a38,2012,Employment,Mining,0.54
+0aae783fdb27481396a0f0fc47677a38,2012,Employment,Utilities,0.52
+0aae783fdb27481396a0f0fc47677a38,2018,Economy,Construction,7.74
+0aae783fdb27481396a0f0fc47677a38,2018,Economy,Manufacturing,16.55
+0aae783fdb27481396a0f0fc47677a38,2018,Economy,Mining,2.17
+0aae783fdb27481396a0f0fc47677a38,2018,Economy,Utilities,2.75
+0aae783fdb27481396a0f0fc47677a38,2018,Employment,Construction,12
+0aae783fdb27481396a0f0fc47677a38,2018,Employment,Manufacturing,12.23
+0aae783fdb27481396a0f0fc47677a38,2018,Employment,Mining,0.4
+0aae783fdb27481396a0f0fc47677a38,2018,Employment,Utilities,0.6
+0aae783fdb27481396a0f0fc47677a38,2025,Economy,Construction,8.75
+0aae783fdb27481396a0f0fc47677a38,2025,Economy,Manufacturing,13.89
+0aae783fdb27481396a0f0fc47677a38,2025,Economy,Mining,1.8
+0aae783fdb27481396a0f0fc47677a38,2025,Economy,Utilities,2.69
+0aae783fdb27481396a0f0fc47677a38,2025,Employment,Construction,12.04
+0aae783fdb27481396a0f0fc47677a38,2025,Employment,Manufacturing,12.14
+0aae783fdb27481396a0f0fc47677a38,2025,Employment,Mining,0.28
+0aae783fdb27481396a0f0fc47677a38,2025,Employment,Utilities,0.66
+cd0b8cefaef4448181cf87e4efa5b395,1983,Economy,"Real estate, financial, professional and other services",25.75
+cd0b8cefaef4448181cf87e4efa5b395,1983,Economy,Trade & Hotels,7.75
+cd0b8cefaef4448181cf87e4efa5b395,1983,Economy,Transport & Communication,4.6
+cd0b8cefaef4448181cf87e4efa5b395,1983,Employment,"Real estate, financial, professional and other services",8.28
+cd0b8cefaef4448181cf87e4efa5b395,1983,Employment,Trade & Hotels,6.46
+cd0b8cefaef4448181cf87e4efa5b395,1983,Employment,Transport & Communication,2.6
+cd0b8cefaef4448181cf87e4efa5b395,1988,Economy,"Real estate, financial, professional and other services",27.62
+cd0b8cefaef4448181cf87e4efa5b395,1988,Economy,Trade & Hotels,8.04
+cd0b8cefaef4448181cf87e4efa5b395,1988,Economy,Transport & Communication,5.48
+cd0b8cefaef4448181cf87e4efa5b395,1988,Employment,"Real estate, financial, professional and other services",8.59
+cd0b8cefaef4448181cf87e4efa5b395,1988,Employment,Trade & Hotels,7.12
+cd0b8cefaef4448181cf87e4efa5b395,1988,Employment,Transport & Communication,2.71
+cd0b8cefaef4448181cf87e4efa5b395,1994,Economy,"Real estate, financial, professional and other services",27.34
+cd0b8cefaef4448181cf87e4efa5b395,1994,Economy,Trade & Hotels,8.28
+cd0b8cefaef4448181cf87e4efa5b395,1994,Economy,Transport & Communication,6.15
+cd0b8cefaef4448181cf87e4efa5b395,1994,Employment,"Real estate, financial, professional and other services",9.95
+cd0b8cefaef4448181cf87e4efa5b395,1994,Employment,Trade & Hotels,7.42
+cd0b8cefaef4448181cf87e4efa5b395,1994,Employment,Transport & Communication,2.97
+cd0b8cefaef4448181cf87e4efa5b395,2000,Economy,"Real estate, financial, professional and other services",29.95
+cd0b8cefaef4448181cf87e4efa5b395,2000,Economy,Trade & Hotels,9.16
+cd0b8cefaef4448181cf87e4efa5b395,2000,Economy,Transport & Communication,6.77
+cd0b8cefaef4448181cf87e4efa5b395,2000,Employment,"Real estate, financial, professional and other services",8.8
+cd0b8cefaef4448181cf87e4efa5b395,2000,Employment,Trade & Hotels,9.79
+cd0b8cefaef4448181cf87e4efa5b395,2000,Employment,Transport & Communication,4
+cd0b8cefaef4448181cf87e4efa5b395,2005,Economy,"Real estate, financial, professional and other services",30.27
+cd0b8cefaef4448181cf87e4efa5b395,2005,Economy,Trade & Hotels,10.41
+cd0b8cefaef4448181cf87e4efa5b395,2005,Economy,Transport & Communication,7.71
+cd0b8cefaef4448181cf87e4efa5b395,2005,Employment,"Real estate, financial, professional and other services",8.81
+cd0b8cefaef4448181cf87e4efa5b395,2005,Employment,Trade & Hotels,10.24
+cd0b8cefaef4448181cf87e4efa5b395,2005,Employment,Transport & Communication,4.43
+cd0b8cefaef4448181cf87e4efa5b395,2012,Economy,"Real estate, financial, professional and other services",31.54
+cd0b8cefaef4448181cf87e4efa5b395,2012,Economy,Trade & Hotels,10.9
+cd0b8cefaef4448181cf87e4efa5b395,2012,Economy,Transport & Communication,6.53
+cd0b8cefaef4448181cf87e4efa5b395,2012,Employment,"Real estate, financial, professional and other services",11.05
+cd0b8cefaef4448181cf87e4efa5b395,2012,Employment,Trade & Hotels,10.96
+cd0b8cefaef4448181cf87e4efa5b395,2012,Employment,Transport & Communication,4.83
+cd0b8cefaef4448181cf87e4efa5b395,2018,Economy,"Real estate, financial, professional and other services",33.98
+cd0b8cefaef4448181cf87e4efa5b395,2018,Economy,Trade & Hotels,12.13
+cd0b8cefaef4448181cf87e4efa5b395,2018,Economy,Transport & Communication,6.43
+cd0b8cefaef4448181cf87e4efa5b395,2018,Employment,"Real estate, financial, professional and other services",13.69
+cd0b8cefaef4448181cf87e4efa5b395,2018,Employment,Trade & Hotels,12.13
+cd0b8cefaef4448181cf87e4efa5b395,2018,Employment,Transport & Communication,5.8
+cd0b8cefaef4448181cf87e4efa5b395,2024,Economy,"Real estate, financial, professional and other services",36.79
+cd0b8cefaef4448181cf87e4efa5b395,2024,Economy,Trade & Hotels,11.41
+cd0b8cefaef4448181cf87e4efa5b395,2024,Economy,Transport & Communication,6.2
+cd0b8cefaef4448181cf87e4efa5b395,2024,Employment,"Real estate, financial, professional and other services",12.21
+cd0b8cefaef4448181cf87e4efa5b395,2024,Employment,Trade & Hotels,12.53
+cd0b8cefaef4448181cf87e4efa5b395,2024,Employment,Transport & Communication,5.78
+b826a004f1d64e3288a7ceaa3011e88d,1983,Employment,Agriculture,68.71
+b826a004f1d64e3288a7ceaa3011e88d,1983,Employment,Mining,0.59
+b826a004f1d64e3288a7ceaa3011e88d,1983,Employment,Manufacturing,10.66
+b826a004f1d64e3288a7ceaa3011e88d,1983,Employment,Utilities,0.43
+b826a004f1d64e3288a7ceaa3011e88d,1983,Employment,Construction,2.26
+b826a004f1d64e3288a7ceaa3011e88d,1983,Employment,Trade & Hotels,6.46
+b826a004f1d64e3288a7ceaa3011e88d,1983,Employment,Transport & Communication,2.61
+b826a004f1d64e3288a7ceaa3011e88d,1983,Employment,"Real Estate, Financial, Professional & Other Services",8.29
+b826a004f1d64e3288a7ceaa3011e88d,1988,Employment,Agriculture,65.78
+b826a004f1d64e3288a7ceaa3011e88d,1988,Employment,Mining,0.71
+b826a004f1d64e3288a7ceaa3011e88d,1988,Employment,Manufacturing,10.89
+b826a004f1d64e3288a7ceaa3011e88d,1988,Employment,Utilities,0.43
+b826a004f1d64e3288a7ceaa3011e88d,1988,Employment,Construction,3.76
+b826a004f1d64e3288a7ceaa3011e88d,1988,Employment,Trade & Hotels,7.12
+b826a004f1d64e3288a7ceaa3011e88d,1988,Employment,Transport & Communication,2.71
+b826a004f1d64e3288a7ceaa3011e88d,1988,Employment,"Real Estate, Financial, Professional & Other Services",8.59
+b826a004f1d64e3288a7ceaa3011e88d,1994,Employment,Agriculture,64.89
+b826a004f1d64e3288a7ceaa3011e88d,1994,Employment,Mining,0.71
+b826a004f1d64e3288a7ceaa3011e88d,1994,Employment,Manufacturing,10.46
+b826a004f1d64e3288a7ceaa3011e88d,1994,Employment,Utilities,0.5
+b826a004f1d64e3288a7ceaa3011e88d,1994,Employment,Construction,3.11
+b826a004f1d64e3288a7ceaa3011e88d,1994,Employment,Trade & Hotels,7.42
+b826a004f1d64e3288a7ceaa3011e88d,1994,Employment,Transport & Communication,2.97
+b826a004f1d64e3288a7ceaa3011e88d,1994,Employment,"Real Estate, Financial, Professional & Other Services",9.95
+b826a004f1d64e3288a7ceaa3011e88d,2000,Employment,Agriculture,61.82
+b826a004f1d64e3288a7ceaa3011e88d,2000,Employment,Mining,0.56
+b826a004f1d64e3288a7ceaa3011e88d,2000,Employment,Manufacturing,10.33
+b826a004f1d64e3288a7ceaa3011e88d,2000,Employment,Utilities,0.4
+b826a004f1d64e3288a7ceaa3011e88d,2000,Employment,Construction,4.32
+b826a004f1d64e3288a7ceaa3011e88d,2000,Employment,Trade & Hotels,9.79
+b826a004f1d64e3288a7ceaa3011e88d,2000,Employment,Transport & Communication,4
+b826a004f1d64e3288a7ceaa3011e88d,2000,Employment,"Real Estate, Financial, Professional & Other Services",8.8
+b826a004f1d64e3288a7ceaa3011e88d,2005,Employment,Agriculture,58.5
+b826a004f1d64e3288a7ceaa3011e88d,2005,Employment,Mining,0.57
+b826a004f1d64e3288a7ceaa3011e88d,2005,Employment,Manufacturing,11.51
+b826a004f1d64e3288a7ceaa3011e88d,2005,Employment,Utilities,0.37
+b826a004f1d64e3288a7ceaa3011e88d,2005,Employment,Construction,5.57
+b826a004f1d64e3288a7ceaa3011e88d,2005,Employment,Trade & Hotels,10.24
+b826a004f1d64e3288a7ceaa3011e88d,2005,Employment,Transport & Communication,4.43
+b826a004f1d64e3288a7ceaa3011e88d,2005,Employment,"Real Estate, Financial, Professional & Other Services",8.81
+b826a004f1d64e3288a7ceaa3011e88d,2012,Employment,Agriculture,48.9
+b826a004f1d64e3288a7ceaa3011e88d,2012,Employment,Mining,0.54
+b826a004f1d64e3288a7ceaa3011e88d,2012,Employment,Manufacturing,12.6
+b826a004f1d64e3288a7ceaa3011e88d,2012,Employment,Utilities,0.52
+b826a004f1d64e3288a7ceaa3011e88d,2012,Employment,Construction,10.6
+b826a004f1d64e3288a7ceaa3011e88d,2012,Employment,Trade & Hotels,10.96
+b826a004f1d64e3288a7ceaa3011e88d,2012,Employment,Transport & Communication,4.83
+b826a004f1d64e3288a7ceaa3011e88d,2012,Employment,"Real Estate, Financial, Professional & Other Services",11.05
+b826a004f1d64e3288a7ceaa3011e88d,2018,Employment,Agriculture,43.14
+b826a004f1d64e3288a7ceaa3011e88d,2018,Employment,Mining,0.4
+b826a004f1d64e3288a7ceaa3011e88d,2018,Employment,Manufacturing,12.23
+b826a004f1d64e3288a7ceaa3011e88d,2018,Employment,Utilities,0.6
+b826a004f1d64e3288a7ceaa3011e88d,2018,Employment,Construction,12
+b826a004f1d64e3288a7ceaa3011e88d,2018,Employment,Trade & Hotels,12.13
+b826a004f1d64e3288a7ceaa3011e88d,2018,Employment,Transport & Communication,5.8
+b826a004f1d64e3288a7ceaa3011e88d,2018,Employment,"Real Estate, Financial, Professional & Other Services",13.69
+b826a004f1d64e3288a7ceaa3011e88d,2019,Employment,Agriculture,43.49
+b826a004f1d64e3288a7ceaa3011e88d,2019,Employment,Mining,0.36
+b826a004f1d64e3288a7ceaa3011e88d,2019,Employment,Manufacturing,11.72
+b826a004f1d64e3288a7ceaa3011e88d,2019,Employment,Utilities,0.54
+b826a004f1d64e3288a7ceaa3011e88d,2019,Employment,Construction,11.86
+b826a004f1d64e3288a7ceaa3011e88d,2019,Employment,Trade & Hotels,13.26
+b826a004f1d64e3288a7ceaa3011e88d,2019,Employment,Transport & Communication,5.94
+b826a004f1d64e3288a7ceaa3011e88d,2019,Employment,"Real Estate, Financial, Professional & Other Services",12.83
+b826a004f1d64e3288a7ceaa3011e88d,2020,Employment,Agriculture,46.4
+b826a004f1d64e3288a7ceaa3011e88d,2020,Employment,Mining,0.29
+b826a004f1d64e3288a7ceaa3011e88d,2020,Employment,Manufacturing,10.93
+b826a004f1d64e3288a7ceaa3011e88d,2020,Employment,Utilities,0.61
+b826a004f1d64e3288a7ceaa3011e88d,2020,Employment,Construction,11.86
+b826a004f1d64e3288a7ceaa3011e88d,2020,Employment,Trade & Hotels,12.74
+b826a004f1d64e3288a7ceaa3011e88d,2020,Employment,Transport & Communication,5.25
+b826a004f1d64e3288a7ceaa3011e88d,2020,Employment,"Real Estate, Financial, Professional & Other Services",11.92
+b826a004f1d64e3288a7ceaa3011e88d,2021,Employment,Agriculture,46.2
+b826a004f1d64e3288a7ceaa3011e88d,2021,Employment,Mining,0.3
+b826a004f1d64e3288a7ceaa3011e88d,2021,Employment,Manufacturing,11.11
+b826a004f1d64e3288a7ceaa3011e88d,2021,Employment,Utilities,0.57
+b826a004f1d64e3288a7ceaa3011e88d,2021,Employment,Construction,12.35
+b826a004f1d64e3288a7ceaa3011e88d,2021,Employment,Trade & Hotels,11.89
+b826a004f1d64e3288a7ceaa3011e88d,2021,Employment,Transport & Communication,5.61
+b826a004f1d64e3288a7ceaa3011e88d,2021,Employment,"Real Estate, Financial, Professional & Other Services",11.98
+b826a004f1d64e3288a7ceaa3011e88d,2022,Employment,Agriculture,45.49
+b826a004f1d64e3288a7ceaa3011e88d,2022,Employment,Mining,0.33
+b826a004f1d64e3288a7ceaa3011e88d,2022,Employment,Manufacturing,11.2
+b826a004f1d64e3288a7ceaa3011e88d,2022,Employment,Utilities,0.56
+b826a004f1d64e3288a7ceaa3011e88d,2022,Employment,Construction,13.37
+b826a004f1d64e3288a7ceaa3011e88d,2022,Employment,Trade & Hotels,12
+b826a004f1d64e3288a7ceaa3011e88d,2022,Employment,Transport & Communication,5.57
+b826a004f1d64e3288a7ceaa3011e88d,2022,Employment,"Real Estate, Financial, Professional & Other Services",11.48
+b826a004f1d64e3288a7ceaa3011e88d,2023,Employment,Agriculture,46.11
+b826a004f1d64e3288a7ceaa3011e88d,2023,Employment,Mining,0.27
+b826a004f1d64e3288a7ceaa3011e88d,2023,Employment,Manufacturing,11.67
+b826a004f1d64e3288a7ceaa3011e88d,2023,Employment,Utilities,0.57
+b826a004f1d64e3288a7ceaa3011e88d,2023,Employment,Construction,11.83
+b826a004f1d64e3288a7ceaa3011e88d,2023,Employment,Trade & Hotels,12.27
+b826a004f1d64e3288a7ceaa3011e88d,2023,Employment,Transport & Communication,5.51
+b826a004f1d64e3288a7ceaa3011e88d,2023,Employment,"Real Estate, Financial, Professional & Other Services",11.77
+b826a004f1d64e3288a7ceaa3011e88d,2024,Employment,Agriculture,44.82
+b826a004f1d64e3288a7ceaa3011e88d,2024,Employment,Mining,0.25
+b826a004f1d64e3288a7ceaa3011e88d,2024,Employment,Manufacturing,11.59
+b826a004f1d64e3288a7ceaa3011e88d,2024,Employment,Utilities,0.57
+b826a004f1d64e3288a7ceaa3011e88d,2024,Employment,Construction,12.26
+b826a004f1d64e3288a7ceaa3011e88d,2024,Employment,Trade & Hotels,12.53
+b826a004f1d64e3288a7ceaa3011e88d,2024,Employment,Transport & Communication,5.78
+b826a004f1d64e3288a7ceaa3011e88d,2024,Employment,"Real Estate, Financial, Professional & Other Services",12.21
+b826a004f1d64e3288a7ceaa3011e88d,2025,Employment,Agriculture,43.03
+b826a004f1d64e3288a7ceaa3011e88d,2025,Employment,Mining,0.28
+b826a004f1d64e3288a7ceaa3011e88d,2025,Employment,Manufacturing,12.14
+b826a004f1d64e3288a7ceaa3011e88d,2025,Employment,Utilities,0.66
+b826a004f1d64e3288a7ceaa3011e88d,2025,Employment,Construction,12.04
+b826a004f1d64e3288a7ceaa3011e88d,2025,Employment,Trade & Hotels,12.94
+b826a004f1d64e3288a7ceaa3011e88d,2025,Employment,Transport & Communication,5.81
+b826a004f1d64e3288a7ceaa3011e88d,2025,Employment,"Real Estate, Financial, Professional & Other Services",13.11

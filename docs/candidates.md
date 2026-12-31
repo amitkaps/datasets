@@ -353,7 +353,7 @@ India's road accidents and road deaths since 1970, in place of visframe's `drivi
 - The source is a Ministry of Road Transport table on data.gov.in, under the Government Open Data Licence. It gives 1970, 1980 and 1990, then each year from 1995 to 2024, 33 points.
 - It also has the injured, the population and the registered vehicles to 2022, so deaths can be read against vehicles.
 
-**Verdict:** host as `roads`, with `year`, `accidents`, `killed`, `injured`, `people` and `vehicles`. Proposed.
+**Verdict:** host as `roads`, with `year`, `accidents`, `killed`, `injured`, `people` and `vehicles`. Agreed.
 
 {#power}
 
@@ -366,7 +366,7 @@ The electricity each Indian state made from each source, in place of visframe's 
 - Solar more than doubles, from 60 to 144 billion units. Coal grows more in units, from 951 to 1,299, so it stays most of the total.
 - It's five years where Iowa has 17, since no longer table by source was found. The states make up for it.
 
-**Verdict:** host as `power`, with `state`, `code`, `year`, `source`, `kind` and `units`. Proposed.
+**Verdict:** host as `power`, with `state`, `code`, `year`, `source`, `kind` and `units`. Agreed.
 
 {#jobs}
 
@@ -376,10 +376,11 @@ The share of India's workers and of its economy in each industry, from 1983 to 2
 
 - India has no monthly count like it. The nearest is [Data For India's charts](https://www.dataforindia.com/agriculture-shift/), which join forty years of the National Statistics Office's job surveys. They're under CC BY 4.0, and each chart downloads as a CSV.
 - Farming falls from 69% of workers in 1983 to under half by 2025, and still employs the most people. It was a third of the economy in 1983.
-- The surveys came every few years until 2017, so the gaps between points differ. The economy's shares are yearly.
+- The surveys came every few years until 2017, so the gaps between points differ. The set keeps the survey years, so the economy's yearly shares between them are left out.
 - Shares can't be summed over years, unlike the American counts, so a streamgraph isn't its chart.
+- The economy's share of each industry stops at 2018, but for services in 2024 and industry in 2025. The other cells are empty.
 
-**Verdict:** host as `jobs`, with `year`, `sector`, `industry`, `workers` and `economy`, both as shares. Proposed.
+**Verdict:** host as `jobs`, with `year`, `sector`, `industry`, `workers` and `economy`, both as shares. Agreed.
 
 {#pudding}
 
@@ -408,7 +409,7 @@ These stay pinned in visframe, whatever is hosted here. A dataset hosted here ca
 - **Mars weather.** [`weather`](#weather) and [`heat`](#heat) already do its work.
 - **Two of school dress codes, the words Kidz Bop drops and a comedian's captions.** Leave them out. The captions are the comedian's words, and the others mean little outside the United States.
 
-**Verdict:** mix and match. Keep `pockets` and `shades`, and add `cricket`, `tigers`, `day` and `cuts`, each reviewed in full before it lands. Proposed.
+**Verdict:** mix and match. Keep `pockets` and `shades`, and add `cricket`, `tigers`, `day` and `cuts`, each reviewed in full before it lands. Agreed.
 
 {#later}
 

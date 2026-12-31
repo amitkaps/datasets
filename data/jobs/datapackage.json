@@ -1,0 +1,107 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "jobs",
+  "title": "Jobs",
+  "description": "The share of India's workers in each industry from 1983 to 2025, beside its share of the economy. Farming went from 69% of workers to 43%, and still employs the most people. It makes less than a fifth of the economy.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data For India, The move away from agriculture, by Abhishek Waghmare, from the National Statistics Office's surveys, CC BY 4.0",
+      "path": "https://www.dataforindia.com/agriculture-shift/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "jobs",
+      "path": "jobs.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "The year of the survey. The surveys came about every five years until 2018, and every year since.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "year"
+              ]
+            }
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "The sector the industry belongs to.",
+            "constraints": {
+              "enum": [
+                "Agriculture",
+                "Industry",
+                "Services"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "ordinal"
+            }
+          },
+          {
+            "name": "industry",
+            "type": "string",
+            "description": "The industry. Finance and other services also holds real estate, professional services, government, health and education.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "workers",
+            "type": "number",
+            "description": "The share of the country's workers in the industry. A year's shares add up to 100.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "fraction",
+              "UNIT": [
+                "%"
+              ]
+            }
+          },
+          {
+            "name": "economy",
+            "type": "number",
+            "description": "The industry's share of gross value added, the value of what the country makes. It's empty in the years the source gives it only for whole sectors, from 2019 on for most industries.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "fraction",
+              "UNIT": [
+                "%"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "industry",
+          "by",
+          "year"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ],
+    "ROLLUP": [
+      "industry",
+      "to",
+      "sector"
+    ]
+  }
+}

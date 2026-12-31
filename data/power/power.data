@@ -1,0 +1,21 @@
+DATA power
+  SOURCE data
+  LABEL "Power"
+  ABOUT "The electricity made in each Indian state from each source, in the financial years 2020-21 to 2024-25. Solar more than doubled. Coal grew by more units still, and makes about seven of every ten."
+  CREDIT "Ministry of Power, via data.gov.in, State/UT-wise Details of Generation Data from Various Sources from 2020-21 to 2025-26" at https://api.data.gov.in/resource/680a78ee-343a-4ddb-b033-af105f5ff75d
+  LICENSE GODL-India
+  FIELD state is geographic region of state
+    ABOUT "The state or union territory the power was made in, which may not be where it's used. Dadra and Nagar Haveli and Daman and Diu are apart, as in the source, though they merged in 2020."
+  FIELD code is categorical nominal
+    ABOUT "The state's two-letter code, as on its number plates, like UP for Uttar Pradesh. It fits where the name is too long to draw."
+  FIELD year is temporal instant GRAIN year
+    ABOUT "The financial year, named by the year it ends in, so 2025 is April 2024 to March 2025."
+  FIELD source is categorical nominal
+    ABOUT "What the power was made from. Bagasse is the dry pulp left from sugarcane."
+  FIELD kind is categorical nominal in fossil, nuclear, renewable
+    ABOUT "The kind of source. Large hydro counts as renewable, as in the source."
+  FIELD units is quantitative amount
+    ABOUT "How much was made, in millions of units. A unit is a kilowatt-hour, as on an electricity bill."
+    UNIT GWh
+  KEY state source by year
+  ROLLUP source to kind
