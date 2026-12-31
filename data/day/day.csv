@@ -1,0 +1,29 @@
+gender,work,activity,hours
+women,inside,Paid work,4.774
+women,inside,Unpaid work,4.755
+women,inside,Study,0.135
+women,inside,Socialising,1.809
+women,inside,Leisure,1.603
+women,inside,Self-care,2.474
+women,inside,Sleep,8.45
+women,outside,Paid work,0.155
+women,outside,Unpaid work,6.625
+women,outside,Study,1.014
+women,outside,Socialising,2.212
+women,outside,Leisure,2.367
+women,outside,Self-care,2.566
+women,outside,Sleep,9.06
+men,inside,Paid work,7.036
+men,inside,Unpaid work,1.102
+men,inside,Study,0.091
+men,inside,Socialising,2.108
+men,inside,Leisure,2.241
+men,inside,Self-care,2.779
+men,inside,Sleep,8.643
+men,outside,Paid work,0.242
+men,outside,Unpaid work,0.63
+men,outside,Study,5.47
+men,outside,Socialising,1.969
+men,outside,Leisure,3.724
+men,outside,Self-care,2.761
+men,outside,Sleep,9.205

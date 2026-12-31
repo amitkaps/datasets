@@ -1,0 +1,156 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "shades",
+  "title": "Shades",
+  "description": "The 625 shades of 39 foundations sold in the United States, Nigeria, Japan and India in 2018, each with the colour of its swatch. India's best sellers offer 57 shades between them, and Fenty alone offers 40.",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Pudding, Beauty Brawl, by Jason Li and others, MIT licence",
+      "path": "https://pudding.cool/2018/06/makeup-shades/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "shades",
+      "path": "shades.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "brand",
+            "type": "string",
+            "description": "The brand. Maybelline and L'Oréal are in both the United States and India, with different foundations.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "product",
+            "type": "string",
+            "description": "The brand's foundation with the most shades when The Pudding looked.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "The country whose lists of best sellers or recommended brands it came from, not where it's made.",
+            "semantics": {
+              "family": "geographic",
+              "meaning": "region",
+              "qualifier": [
+                "of",
+                "country"
+              ]
+            }
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Why it was picked. Two foundations stand alone, and the rest are best sellers, or brands recommended to people of colour, split by who founded them.",
+            "constraints": {
+              "enum": [
+                "Fenty",
+                "Make Up For Ever",
+                "Best seller",
+                "BIPOC founder",
+                "White founder"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "shade",
+            "type": "string",
+            "description": "The shade's place in its foundation, where 1 is the lightest.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "ordinal"
+            }
+          },
+          {
+            "name": "color",
+            "type": "string",
+            "title": "Colour",
+            "description": "The colour of the swatch on the maker's site, as a hex code. A few swatches share one.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "hue",
+            "type": "integer",
+            "description": "The hue, as degrees around the colour wheel, where 30 is orange.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "saturation",
+            "type": "number",
+            "description": "How strong the colour is, from 0 for grey to 1.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "fraction"
+            }
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "How bright the colour is, from 0 for black to 1.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "fraction"
+            }
+          },
+          {
+            "name": "lightness",
+            "type": "integer",
+            "description": "How light the colour looks, from 0 for black to 100 for white, on the CIE Lab scale.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "SUMS": [
+                "none"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "brand",
+          "product",
+          "shade"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ],
+    "ROLLUP": [
+      "product",
+      "to",
+      "brand"
+    ]
+  }
+}

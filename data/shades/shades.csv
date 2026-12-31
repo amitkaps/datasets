@@ -1,0 +1,626 @@
+brand,product,country,group,shade,color,hue,saturation,value,lightness
+Maybelline,Fit Me,United States,Best seller,1,#ffe3c2,32,0.24,1,92
+Maybelline,Fit Me,United States,Best seller,2,#ffe0cd,23,0.2,1,91
+Maybelline,Fit Me,United States,Best seller,3,#ffd3be,19,0.25,1,88
+Maybelline,Fit Me,United States,Best seller,4,#fbd2ad,28,0.31,0.98,87
+Maybelline,Fit Me,United States,Best seller,5,#f3cfb3,26,0.26,0.95,86
+Maybelline,Fit Me,United States,Best seller,6,#edcfb9,25,0.22,0.93,85
+Maybelline,Fit Me,United States,Best seller,7,#eabda6,20,0.29,0.92,80
+Maybelline,Fit Me,United States,Best seller,8,#f0b996,23,0.38,0.94,80
+Maybelline,Fit Me,United States,Best seller,9,#e8ba8c,30,0.4,0.91,79
+Maybelline,Fit Me,United States,Best seller,10,#f3b584,26,0.46,0.95,79
+Maybelline,Fit Me,United States,Best seller,11,#e1bba7,21,0.26,0.88,79
+Maybelline,Fit Me,United States,Best seller,12,#e2b597,24,0.33,0.89,77
+Maybelline,Fit Me,United States,Best seller,13,#e4b38e,26,0.38,0.89,77
+Maybelline,Fit Me,United States,Best seller,14,#eab181,27,0.45,0.92,77
+Maybelline,Fit Me,United States,Best seller,15,#e3b082,28,0.43,0.89,76
+Maybelline,Fit Me,United States,Best seller,16,#e2aa7b,27,0.46,0.89,74
+Maybelline,Fit Me,United States,Best seller,17,#d09e7c,24,0.4,0.82,69
+Maybelline,Fit Me,United States,Best seller,18,#c1a07e,30,0.35,0.76,68
+Maybelline,Fit Me,United States,Best seller,19,#d99358,27,0.59,0.85,67
+Maybelline,Fit Me,United States,Best seller,20,#c7967d,20,0.37,0.78,66
+Maybelline,Fit Me,United States,Best seller,21,#bd9584,18,0.3,0.74,65
+Maybelline,Fit Me,United States,Best seller,22,#c09578,24,0.38,0.75,65
+Maybelline,Fit Me,United States,Best seller,23,#b18b65,30,0.43,0.69,61
+Maybelline,Fit Me,United States,Best seller,24,#b2856f,20,0.38,0.7,60
+Maybelline,Fit Me,United States,Best seller,25,#c07746,24,0.64,0.75,57
+Maybelline,Fit Me,United States,Best seller,26,#9d7359,23,0.43,0.62,52
+Maybelline,Fit Me,United States,Best seller,27,#9c744f,29,0.49,0.61,52
+Maybelline,Fit Me,United States,Best seller,28,#a86d40,26,0.62,0.66,52
+Maybelline,Fit Me,United States,Best seller,29,#9d6f48,28,0.54,0.62,51
+Maybelline,Fit Me,United States,Best seller,30,#84583f,22,0.52,0.52,42
+Maybelline,Fit Me,United States,Best seller,31,#7f5c3b,29,0.54,0.5,42
+Maybelline,Fit Me,United States,Best seller,32,#7d5c4d,19,0.38,0.49,42
+Maybelline,Fit Me,United States,Best seller,33,#7d5631,29,0.61,0.49,40
+Maybelline,Fit Me,United States,Best seller,34,#735642,24,0.43,0.45,39
+Maybelline,Fit Me,United States,Best seller,35,#6b5041,21,0.39,0.42,37
+Maybelline,Fit Me,United States,Best seller,36,#5e4638,22,0.4,0.37,32
+Maybelline,Fit Me,United States,Best seller,37,#5c4433,25,0.45,0.36,31
+Maybelline,Fit Me,United States,Best seller,38,#643c27,21,0.61,0.39,30
+Maybelline,Fit Me,United States,Best seller,39,#5e3a23,23,0.63,0.37,28
+Maybelline,Fit Me,United States,Best seller,40,#3f2018,12,0.62,0.25,16
+bareMinerals,barePRO,United States,Best seller,1,#edceb2,28,0.25,0.93,85
+bareMinerals,barePRO,United States,Best seller,2,#f0cba1,32,0.33,0.94,84
+bareMinerals,barePRO,United States,Best seller,3,#ebc99c,34,0.34,0.92,83
+bareMinerals,barePRO,United States,Best seller,4,#eac8a3,31,0.3,0.92,83
+bareMinerals,barePRO,United States,Best seller,5,#e9c89e,34,0.32,0.91,83
+bareMinerals,barePRO,United States,Best seller,6,#e6bc94,29,0.36,0.9,79
+bareMinerals,barePRO,United States,Best seller,7,#dcb79a,26,0.3,0.86,77
+bareMinerals,barePRO,United States,Best seller,8,#deb58b,30,0.37,0.87,77
+bareMinerals,barePRO,United States,Best seller,9,#d8b08c,28,0.35,0.85,75
+bareMinerals,barePRO,United States,Best seller,10,#dbae85,29,0.39,0.86,75
+bareMinerals,barePRO,United States,Best seller,11,#d4ad8a,28,0.35,0.83,74
+bareMinerals,barePRO,United States,Best seller,12,#e0ab81,27,0.42,0.88,74
+bareMinerals,barePRO,United States,Best seller,13,#cfa786,27,0.35,0.81,72
+bareMinerals,barePRO,United States,Best seller,14,#d4a97f,30,0.4,0.83,72
+bareMinerals,barePRO,United States,Best seller,15,#d5a275,28,0.45,0.84,71
+bareMinerals,barePRO,United States,Best seller,16,#d1a67e,29,0.4,0.82,71
+bareMinerals,barePRO,United States,Best seller,17,#ca9f75,30,0.42,0.79,69
+bareMinerals,barePRO,United States,Best seller,18,#c69c6c,32,0.45,0.78,68
+bareMinerals,barePRO,United States,Best seller,19,#bd9359,35,0.53,0.74,64
+bareMinerals,barePRO,United States,Best seller,20,#b38355,29,0.53,0.7,59
+bareMinerals,barePRO,United States,Best seller,21,#ad7d59,26,0.49,0.68,57
+bareMinerals,barePRO,United States,Best seller,22,#ab7945,31,0.6,0.67,55
+bareMinerals,barePRO,United States,Best seller,23,#ab7944,31,0.6,0.67,55
+bareMinerals,barePRO,United States,Best seller,24,#a16c38,30,0.65,0.63,51
+bareMinerals,barePRO,United States,Best seller,25,#976236,27,0.64,0.59,47
+bareMinerals,barePRO,United States,Best seller,26,#8d5c31,28,0.65,0.55,44
+bareMinerals,barePRO,United States,Best seller,27,#8a5833,26,0.63,0.54,43
+bareMinerals,barePRO,United States,Best seller,28,#775436,28,0.55,0.47,39
+bareMinerals,barePRO,United States,Best seller,29,#6e4b2f,27,0.57,0.43,35
+Estée Lauder,Double Wear,United States,Best seller,1,#ffd6ba,24,0.27,1,89
+Estée Lauder,Double Wear,United States,Best seller,2,#ffcba6,25,0.35,1,86
+Estée Lauder,Double Wear,United States,Best seller,3,#ffc8a3,24,0.36,1,85
+Estée Lauder,Double Wear,United States,Best seller,4,#fac7a7,23,0.33,0.98,84
+Estée Lauder,Double Wear,United States,Best seller,5,#f2bf91,28,0.4,0.95,81
+Estée Lauder,Double Wear,United States,Best seller,6,#edbe98,27,0.36,0.93,81
+Estée Lauder,Double Wear,United States,Best seller,7,#f2bb96,24,0.38,0.95,80
+Estée Lauder,Double Wear,United States,Best seller,8,#d8bba3,27,0.25,0.85,78
+Estée Lauder,Double Wear,United States,Best seller,9,#e7b79c,22,0.32,0.91,78
+Estée Lauder,Double Wear,United States,Best seller,10,#e5b593,25,0.36,0.9,77
+Estée Lauder,Double Wear,United States,Best seller,11,#ebad81,25,0.45,0.92,76
+Estée Lauder,Double Wear,United States,Best seller,12,#ddb491,28,0.34,0.87,76
+Estée Lauder,Double Wear,United States,Best seller,13,#e5ad8a,23,0.4,0.9,75
+Estée Lauder,Double Wear,United States,Best seller,14,#dea365,31,0.55,0.87,72
+Estée Lauder,Double Wear,United States,Best seller,15,#d8a46d,31,0.5,0.85,71
+Estée Lauder,Double Wear,United States,Best seller,16,#d0a26e,32,0.47,0.82,70
+Estée Lauder,Double Wear,United States,Best seller,17,#d4a066,32,0.52,0.83,70
+Estée Lauder,Double Wear,United States,Best seller,18,#d59a71,25,0.47,0.84,69
+Estée Lauder,Double Wear,United States,Best seller,19,#d7986d,24,0.49,0.84,68
+Estée Lauder,Double Wear,United States,Best seller,20,#da926b,21,0.51,0.85,67
+Estée Lauder,Double Wear,United States,Best seller,21,#d69060,24,0.55,0.84,66
+Estée Lauder,Double Wear,United States,Best seller,22,#c0976b,31,0.44,0.75,66
+Estée Lauder,Double Wear,United States,Best seller,23,#cf905d,27,0.55,0.81,65
+Estée Lauder,Double Wear,United States,Best seller,24,#c48f56,31,0.56,0.77,64
+Estée Lauder,Double Wear,United States,Best seller,25,#bb8046,30,0.63,0.73,59
+Estée Lauder,Double Wear,United States,Best seller,26,#be8058,24,0.54,0.75,59
+Estée Lauder,Double Wear,United States,Best seller,27,#aa6533,25,0.7,0.67,59
+Estée Lauder,Double Wear,United States,Best seller,28,#c27440,24,0.67,0.76,57
+Estée Lauder,Double Wear,United States,Best seller,29,#ad7247,25,0.59,0.68,54
+Estée Lauder,Double Wear,United States,Best seller,30,#b56e38,26,0.69,0.71,54
+Estée Lauder,Double Wear,United States,Best seller,31,#a85f2a,25,0.75,0.66,48
+Estée Lauder,Double Wear,United States,Best seller,32,#a35829,23,0.75,0.64,46
+Estée Lauder,Double Wear,United States,Best seller,33,#99562c,23,0.71,0.6,44
+Estée Lauder,Double Wear,United States,Best seller,34,#8f5c35,26,0.63,0.56,44
+Estée Lauder,Double Wear,United States,Best seller,35,#925b2d,27,0.69,0.57,44
+Estée Lauder,Double Wear,United States,Best seller,36,#895c26,33,0.72,0.54,43
+Estée Lauder,Double Wear,United States,Best seller,37,#8f4d2b,20,0.7,0.56,41
+Estée Lauder,Double Wear,United States,Best seller,38,#864f26,26,0.72,0.53,40
+Estée Lauder,Double Wear,United States,Best seller,39,#7e512d,27,0.64,0.49,39
+Estée Lauder,Double Wear,United States,Best seller,40,#724727,26,0.66,0.45,35
+Estée Lauder,Double Wear,United States,Best seller,41,#77421e,24,0.75,0.47,34
+Estée Lauder,Double Wear,United States,Best seller,42,#5e3617,26,0.76,0.37,27
+Revlon,ColorStay,United States,Best seller,1,#f9caac,23,0.31,0.98,85
+Revlon,ColorStay,United States,Best seller,2,#f8c7a1,26,0.35,0.97,84
+Revlon,ColorStay,United States,Best seller,3,#eec498,31,0.36,0.93,82
+Revlon,ColorStay,United States,Best seller,4,#eec29e,27,0.34,0.93,82
+Revlon,ColorStay,United States,Best seller,5,#f1bc96,25,0.38,0.95,80
+Revlon,ColorStay,United States,Best seller,6,#f1b496,20,0.38,0.95,79
+Revlon,ColorStay,United States,Best seller,7,#e8b29c,17,0.33,0.91,77
+Revlon,ColorStay,United States,Best seller,8,#e2ae8e,23,0.37,0.89,75
+Revlon,ColorStay,United States,Best seller,9,#e4a87f,24,0.44,0.89,74
+Revlon,ColorStay,United States,Best seller,10,#dfa48c,17,0.37,0.87,73
+Revlon,ColorStay,United States,Best seller,11,#e1a681,23,0.43,0.88,73
+Revlon,ColorStay,United States,Best seller,12,#dba787,23,0.38,0.86,73
+Revlon,ColorStay,United States,Best seller,13,#d5a187,20,0.37,0.84,71
+Revlon,ColorStay,United States,Best seller,14,#d5a187,20,0.37,0.84,71
+Revlon,ColorStay,United States,Best seller,15,#d79f86,19,0.38,0.84,70
+Revlon,ColorStay,United States,Best seller,16,#de9a77,20,0.46,0.87,70
+Revlon,ColorStay,United States,Best seller,17,#cb8f6e,21,0.46,0.8,65
+Revlon,ColorStay,United States,Best seller,18,#c68f71,21,0.43,0.78,64
+Revlon,ColorStay,United States,Best seller,19,#c98667,19,0.49,0.79,62
+Revlon,ColorStay,United States,Best seller,20,#ba8568,21,0.44,0.73,60
+Revlon,ColorStay,United States,Best seller,21,#a7745e,18,0.44,0.65,54
+Revlon,ColorStay,United States,Best seller,22,#8e6558,14,0.38,0.56,47
+L'Oréal,Infalliable,United States,Best seller,1,#fadcc8,24,0.2,0.98,90
+L'Oréal,Infalliable,United States,Best seller,2,#fcd6c7,17,0.21,0.99,89
+L'Oréal,Infalliable,United States,Best seller,3,#f7cab1,21,0.28,0.97,85
+L'Oréal,Infalliable,United States,Best seller,4,#f3c6a2,27,0.33,0.95,83
+L'Oréal,Infalliable,United States,Best seller,5,#eeb67e,30,0.47,0.93,78
+L'Oréal,Infalliable,United States,Best seller,6,#e8b481,30,0.44,0.91,77
+L'Oréal,Infalliable,United States,Best seller,7,#e7ad82,26,0.44,0.91,76
+L'Oréal,Infalliable,United States,Best seller,8,#deb09e,17,0.29,0.87,76
+L'Oréal,Infalliable,United States,Best seller,9,#e5ad8b,23,0.39,0.9,75
+L'Oréal,Infalliable,United States,Best seller,10,#daa271,28,0.48,0.85,71
+L'Oréal,Infalliable,United States,Best seller,11,#d1a396,13,0.28,0.82,71
+L'Oréal,Infalliable,United States,Best seller,12,#d49e6c,29,0.49,0.83,70
+L'Oréal,Infalliable,United States,Best seller,13,#da9e6b,28,0.51,0.85,70
+L'Oréal,Infalliable,United States,Best seller,14,#cf9c7d,23,0.4,0.81,69
+L'Oréal,Infalliable,United States,Best seller,15,#d99959,30,0.59,0.85,69
+L'Oréal,Infalliable,United States,Best seller,16,#c0844e,28,0.59,0.75,61
+L'Oréal,Infalliable,United States,Best seller,17,#c27f48,27,0.63,0.76,60
+L'Oréal,Infalliable,United States,Best seller,18,#b87740,27,0.65,0.72,56
+L'Oréal,Infalliable,United States,Best seller,19,#925422,27,0.77,0.57,43
+L'Oréal,Infalliable,United States,Best seller,20,#754728,24,0.66,0.46,35
+L'Oréal,Infalliable,United States,Best seller,21,#4d2c0a,30,0.87,0.3,22
+L'Oréal,Infalliable,United States,Best seller,22,#4d2006,22,0.92,0.3,19
+Covergirl + Olay,Simply Ageless,United States,Best seller,1,#f7dcca,24,0.18,0.97,90
+Covergirl + Olay,Simply Ageless,United States,Best seller,2,#eac7ab,27,0.27,0.92,83
+Covergirl + Olay,Simply Ageless,United States,Best seller,3,#eac4ae,22,0.26,0.92,82
+Covergirl + Olay,Simply Ageless,United States,Best seller,4,#eabe9e,25,0.32,0.92,80
+Covergirl + Olay,Simply Ageless,United States,Best seller,5,#e9b898,24,0.35,0.91,79
+Covergirl + Olay,Simply Ageless,United States,Best seller,6,#e8bb9c,24,0.33,0.91,79
+Covergirl + Olay,Simply Ageless,United States,Best seller,7,#e1b7a0,21,0.29,0.88,78
+Covergirl + Olay,Simply Ageless,United States,Best seller,8,#e7b590,26,0.38,0.91,78
+Covergirl + Olay,Simply Ageless,United States,Best seller,9,#e3b490,26,0.37,0.89,77
+Covergirl + Olay,Simply Ageless,United States,Best seller,10,#e5b39a,20,0.33,0.9,77
+Covergirl + Olay,Simply Ageless,United States,Best seller,11,#deb192,24,0.34,0.87,76
+Covergirl + Olay,Simply Ageless,United States,Best seller,12,#e1ad81,27,0.43,0.88,75
+Fenty,PRO FILT'R,United States,Fenty,1,#fde9de,21,0.12,0.99,94
+Fenty,PRO FILT'R,United States,Fenty,2,#fde7da,22,0.14,0.99,93
+Fenty,PRO FILT'R,United States,Fenty,3,#fde3cc,28,0.19,0.99,92
+Fenty,PRO FILT'R,United States,Fenty,4,#fce1c6,30,0.21,0.99,91
+Fenty,PRO FILT'R,United States,Fenty,5,#fad5b8,26,0.26,0.98,88
+Fenty,PRO FILT'R,United States,Fenty,6,#f2d3b1,31,0.27,0.95,87
+Fenty,PRO FILT'R,United States,Fenty,7,#efd1b7,28,0.23,0.94,86
+Fenty,PRO FILT'R,United States,Fenty,8,#f4cca8,28,0.31,0.96,85
+Fenty,PRO FILT'R,United States,Fenty,9,#e9c39f,29,0.32,0.91,81
+Fenty,PRO FILT'R,United States,Fenty,10,#e8bfa3,24,0.3,0.91,80
+Fenty,PRO FILT'R,United States,Fenty,11,#e8bc99,27,0.34,0.91,80
+Fenty,PRO FILT'R,United States,Fenty,12,#eeba93,26,0.38,0.93,80
+Fenty,PRO FILT'R,United States,Fenty,13,#e7ae85,25,0.42,0.91,76
+Fenty,PRO FILT'R,United States,Fenty,14,#e2ad85,26,0.41,0.89,75
+Fenty,PRO FILT'R,United States,Fenty,15,#dfad89,25,0.39,0.87,75
+Fenty,PRO FILT'R,United States,Fenty,16,#e4ac7c,28,0.46,0.89,75
+Fenty,PRO FILT'R,United States,Fenty,17,#dcb17d,33,0.43,0.86,75
+Fenty,PRO FILT'R,United States,Fenty,18,#dca77d,27,0.43,0.86,73
+Fenty,PRO FILT'R,United States,Fenty,19,#d9a57d,26,0.42,0.85,72
+Fenty,PRO FILT'R,United States,Fenty,20,#d59d6d,28,0.49,0.84,69
+Fenty,PRO FILT'R,United States,Fenty,21,#d39063,24,0.53,0.83,66
+Fenty,PRO FILT'R,United States,Fenty,22,#d39156,28,0.59,0.83,66
+Fenty,PRO FILT'R,United States,Fenty,23,#ca9262,28,0.51,0.79,65
+Fenty,PRO FILT'R,United States,Fenty,24,#d28f58,27,0.58,0.82,65
+Fenty,PRO FILT'R,United States,Fenty,25,#ca875a,24,0.55,0.79,63
+Fenty,PRO FILT'R,United States,Fenty,26,#c98256,23,0.57,0.79,61
+Fenty,PRO FILT'R,United States,Fenty,27,#bd7b45,27,0.63,0.74,58
+Fenty,PRO FILT'R,United States,Fenty,28,#b67849,26,0.6,0.71,56
+Fenty,PRO FILT'R,United States,Fenty,29,#ac7752,25,0.52,0.67,55
+Fenty,PRO FILT'R,United States,Fenty,30,#a86b3f,25,0.63,0.66,51
+Fenty,PRO FILT'R,United States,Fenty,31,#ab6939,25,0.67,0.67,51
+Fenty,PRO FILT'R,United States,Fenty,32,#a65e23,27,0.79,0.65,48
+Fenty,PRO FILT'R,United States,Fenty,33,#9d5d2d,26,0.71,0.62,46
+Fenty,PRO FILT'R,United States,Fenty,34,#9b5b35,22,0.66,0.61,46
+Fenty,PRO FILT'R,United States,Fenty,35,#894f29,24,0.7,0.54,40
+Fenty,PRO FILT'R,United States,Fenty,36,#824f30,23,0.63,0.51,39
+Fenty,PRO FILT'R,United States,Fenty,37,#7d452c,19,0.65,0.49,36
+Fenty,PRO FILT'R,United States,Fenty,38,#6d3b20,21,0.71,0.43,31
+Fenty,PRO FILT'R,United States,Fenty,39,#683a20,22,0.69,0.41,30
+Fenty,PRO FILT'R,United States,Fenty,40,#583218,24,0.73,0.35,25
+Iman,Second to None,United States,BIPOC founder,1,#e1bea4,26,0.27,0.88,80
+Iman,Second to None,United States,BIPOC founder,2,#e5ae86,25,0.41,0.9,76
+Iman,Second to None,United States,BIPOC founder,3,#c38e63,27,0.49,0.76,64
+Iman,Second to None,United States,BIPOC founder,4,#ac703d,28,0.65,0.67,53
+Iman,Second to None,United States,BIPOC founder,5,#9e6209,36,0.94,0.62,47
+Iman,Second to None,United States,BIPOC founder,6,#855723,32,0.74,0.52,41
+Iman,Second to None,United States,BIPOC founder,7,#793f0d,28,0.89,0.47,34
+Iman,Second to None,United States,BIPOC founder,8,#64300a,25,0.9,0.39,27
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,1,#f9ecc5,45,0.21,0.98,94
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,2,#f9ebcd,41,0.18,0.98,94
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,3,#f5e8d7,34,0.12,0.96,93
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,4,#f6e2c7,34,0.19,0.96,91
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,5,#f3e2ce,32,0.15,0.95,91
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,6,#f4dfc9,31,0.18,0.96,90
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,7,#f5dab6,34,0.26,0.96,89
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,8,#f2dac1,31,0.2,0.95,89
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,9,#f2dbbb,35,0.23,0.95,89
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,10,#f3dabc,33,0.23,0.95,89
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,11,#f3dbbc,34,0.23,0.95,89
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,12,#f2cea2,33,0.33,0.95,85
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,13,#edcbab,29,0.28,0.93,84
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,14,#f1c78e,35,0.41,0.95,83
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,15,#e9c096,30,0.36,0.91,81
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,16,#d6a878,31,0.44,0.84,72
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,17,#d0a37f,27,0.39,0.82,71
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,18,#cc9561,29,0.52,0.8,66
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,19,#b47c57,24,0.52,0.71,57
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,20,#ba7246,23,0.62,0.73,55
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,21,#a16f4c,25,0.53,0.63,52
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,22,#a86d46,24,0.58,0.66,52
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,23,#a86738,25,0.67,0.66,50
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,24,#a4683b,26,0.64,0.64,50
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,25,#a4683b,26,0.64,0.64,50
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,26,#985223,24,0.77,0.6,43
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,27,#8e532b,24,0.7,0.56,42
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,28,#623f2c,21,0.55,0.38,30
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,29,#532e1e,18,0.64,0.33,24
+Beauty Bakerie,#1 CAKE MIX,United States,BIPOC founder,30,#4e2a1a,18,0.67,0.31,22
+Black Up,Matifying Fluid,United States,BIPOC founder,1,#eed1b5,29,0.24,0.93,86
+Black Up,Matifying Fluid,United States,BIPOC founder,2,#daaa80,28,0.41,0.85,73
+Black Up,Matifying Fluid,United States,BIPOC founder,3,#d7a778,30,0.44,0.84,72
+Black Up,Matifying Fluid,United States,BIPOC founder,4,#dfa46f,28,0.5,0.87,72
+Black Up,Matifying Fluid,United States,BIPOC founder,5,#d28f66,23,0.51,0.82,66
+Black Up,Matifying Fluid,United States,BIPOC founder,6,#c98c60,25,0.52,0.79,64
+Black Up,Matifying Fluid,United States,BIPOC founder,7,#bf7a43,27,0.65,0.75,58
+Black Up,Matifying Fluid,United States,BIPOC founder,8,#b97245,23,0.63,0.73,55
+Black Up,Matifying Fluid,United States,BIPOC founder,9,#ac734c,24,0.56,0.67,54
+Black Up,Matifying Fluid,United States,BIPOC founder,10,#ad6d41,24,0.62,0.68,52
+Black Up,Matifying Fluid,United States,BIPOC founder,11,#9e5a35,21,0.66,0.62,46
+Black Up,Matifying Fluid,United States,BIPOC founder,12,#a0522c,20,0.73,0.63,44
+Black Up,Matifying Fluid,United States,BIPOC founder,13,#97472e,14,0.7,0.59,41
+Black Up,Matifying Fluid,United States,BIPOC founder,14,#7e3e2a,14,0.67,0.49,34
+Black Up,Matifying Fluid,United States,BIPOC founder,15,#7b3625,12,0.7,0.48,32
+Black Up,Matifying Fluid,United States,BIPOC founder,16,#653129,8,0.59,0.4,27
+Black Up,Matifying Fluid,United States,BIPOC founder,17,#3b2218,17,0.59,0.23,16
+Black Up,Matifying Fluid,United States,BIPOC founder,18,#352315,26,0.6,0.21,16
+Black Opal,True Color,United States,BIPOC founder,1,#b77d57,24,0.52,0.72,65
+Black Opal,True Color,United States,BIPOC founder,2,#bc835b,25,0.52,0.74,60
+Black Opal,True Color,United States,BIPOC founder,3,#b77d53,25,0.55,0.72,58
+Black Opal,True Color,United States,BIPOC founder,4,#b67753,22,0.54,0.71,56
+Black Opal,True Color,United States,BIPOC founder,5,#81523e,18,0.52,0.51,40
+Black Opal,True Color,United States,BIPOC founder,6,#7a523a,23,0.52,0.48,39
+Black Opal,True Color,United States,BIPOC founder,7,#7b4e34,22,0.58,0.48,38
+Black Opal,True Color,United States,BIPOC founder,8,#71412d,18,0.6,0.44,33
+Black Opal,True Color,United States,BIPOC founder,9,#6a4338,13,0.47,0.42,33
+Black Opal,True Color,United States,BIPOC founder,10,#5d3e2e,20,0.51,0.36,30
+Black Opal,True Color,United States,BIPOC founder,11,#543022,17,0.6,0.33,24
+Black Opal,True Color,United States,BIPOC founder,12,#4c2e22,17,0.55,0.3,23
+Laws of Nature,Foxy Finish,United States,BIPOC founder,1,#dfb9af,12,0.22,0.87,78
+Laws of Nature,Foxy Finish,United States,BIPOC founder,2,#deb399,23,0.31,0.87,76
+Laws of Nature,Foxy Finish,United States,BIPOC founder,3,#cc9d72,29,0.44,0.8,68
+Laws of Nature,Foxy Finish,United States,BIPOC founder,4,#bb8f7f,16,0.32,0.73,63
+Laws of Nature,Foxy Finish,United States,BIPOC founder,5,#b19277,28,0.33,0.69,63
+Laws of Nature,Foxy Finish,United States,BIPOC founder,6,#b68e6f,26,0.39,0.71,62
+Laws of Nature,Foxy Finish,United States,BIPOC founder,7,#be784d,23,0.59,0.75,57
+Laws of Nature,Foxy Finish,United States,BIPOC founder,8,#b7743c,27,0.67,0.72,55
+Laws of Nature,Foxy Finish,United States,BIPOC founder,9,#a37452,25,0.5,0.64,53
+Laws of Nature,Foxy Finish,United States,BIPOC founder,10,#a3724a,27,0.55,0.64,53
+Laws of Nature,Foxy Finish,United States,BIPOC founder,11,#a66c4b,22,0.55,0.65,51
+Laws of Nature,Foxy Finish,United States,BIPOC founder,12,#a66c49,23,0.56,0.65,51
+Laws of Nature,Foxy Finish,United States,BIPOC founder,13,#924829,18,0.72,0.57,40
+Laws of Nature,Foxy Finish,United States,BIPOC founder,14,#6c4529,25,0.62,0.42,33
+Laws of Nature,Foxy Finish,United States,BIPOC founder,15,#742b13,15,0.84,0.45,29
+Laws of Nature,Foxy Finish,United States,BIPOC founder,16,#592d24,10,0.6,0.35,24
+Laws of Nature,Foxy Finish,United States,BIPOC founder,17,#321407,18,0.86,0.2,11
+Lancôme,Teint Idole,United States,White founder,1,#fdece4,19,0.1,0.99,95
+Lancôme,Teint Idole,United States,White founder,2,#f4d1ab,31,0.3,0.96,86
+Lancôme,Teint Idole,United States,White founder,3,#f3c796,32,0.38,0.95,83
+Lancôme,Teint Idole,United States,White founder,4,#eec1a0,25,0.33,0.93,82
+Lancôme,Teint Idole,United States,White founder,5,#eac398,31,0.35,0.92,81
+Lancôme,Teint Idole,United States,White founder,6,#f3bf90,28,0.41,0.95,81
+Lancôme,Teint Idole,United States,White founder,7,#e9be9e,26,0.32,0.91,80
+Lancôme,Teint Idole,United States,White founder,8,#deba96,30,0.32,0.87,78
+Lancôme,Teint Idole,United States,White founder,9,#e4ba8c,31,0.39,0.89,78
+Lancôme,Teint Idole,United States,White founder,10,#e2b78f,29,0.37,0.89,78
+Lancôme,Teint Idole,United States,White founder,11,#dcb190,26,0.35,0.86,76
+Lancôme,Teint Idole,United States,White founder,12,#ddb391,27,0.34,0.87,76
+Lancôme,Teint Idole,United States,White founder,13,#e5b189,26,0.4,0.9,76
+Lancôme,Teint Idole,United States,White founder,14,#e1af8c,25,0.38,0.88,76
+Lancôme,Teint Idole,United States,White founder,15,#ddb184,30,0.4,0.87,75
+Lancôme,Teint Idole,United States,White founder,16,#dca77d,27,0.43,0.86,73
+Lancôme,Teint Idole,United States,White founder,17,#dda876,29,0.47,0.87,73
+Lancôme,Teint Idole,United States,White founder,18,#d6a77d,28,0.42,0.84,72
+Lancôme,Teint Idole,United States,White founder,19,#e39f72,24,0.5,0.89,72
+Lancôme,Teint Idole,United States,White founder,20,#e0a16b,28,0.52,0.88,72
+Lancôme,Teint Idole,United States,White founder,21,#d7a17f,23,0.41,0.84,71
+Lancôme,Teint Idole,United States,White founder,22,#d7a17d,24,0.42,0.84,71
+Lancôme,Teint Idole,United States,White founder,23,#d29e6d,29,0.48,0.82,69
+Lancôme,Teint Idole,United States,White founder,24,#d0975d,30,0.55,0.82,67
+Lancôme,Teint Idole,United States,White founder,25,#cf9162,26,0.53,0.81,66
+Lancôme,Teint Idole,United States,White founder,26,#ce9163,26,0.52,0.81,66
+Lancôme,Teint Idole,United States,White founder,27,#c9925e,29,0.53,0.79,65
+Lancôme,Teint Idole,United States,White founder,28,#ce8c5c,25,0.55,0.81,64
+Lancôme,Teint Idole,United States,White founder,29,#bd7f56,24,0.54,0.74,59
+Lancôme,Teint Idole,United States,White founder,30,#bb7e44,29,0.64,0.73,58
+Lancôme,Teint Idole,United States,White founder,31,#bc7c56,22,0.54,0.74,58
+Lancôme,Teint Idole,United States,White founder,32,#aa6941,23,0.62,0.67,51
+Lancôme,Teint Idole,United States,White founder,33,#9b5e41,19,0.58,0.61,46
+Lancôme,Teint Idole,United States,White founder,34,#935427,25,0.73,0.58,43
+Lancôme,Teint Idole,United States,White founder,35,#8a4d30,19,0.65,0.54,40
+Lancôme,Teint Idole,United States,White founder,36,#7c3f2c,14,0.65,0.49,34
+Lancôme,Teint Idole,United States,White founder,37,#7b3c11,24,0.86,0.48,33
+Lancôme,Teint Idole,United States,White founder,38,#703e23,21,0.69,0.44,32
+Lancôme,Teint Idole,United States,White founder,39,#502716,18,0.73,0.31,21
+Lancôme,Teint Idole,United States,White founder,40,#391b11,15,0.7,0.22,14
+MAC,Studio Fix,United States,White founder,1,#ffdbc2,25,0.24,1,90
+MAC,Studio Fix,United States,White founder,2,#ffd7b4,28,0.29,1,89
+MAC,Studio Fix,United States,White founder,3,#ffc9a9,22,0.34,1,85
+MAC,Studio Fix,United States,White founder,4,#e5d1be,29,0.17,0.9,85
+MAC,Studio Fix,United States,White founder,5,#fbbe91,25,0.42,0.98,82
+MAC,Studio Fix,United States,White founder,6,#dfc7a8,34,0.25,0.87,82
+MAC,Studio Fix,United States,White founder,7,#e0c8ae,31,0.22,0.88,82
+MAC,Studio Fix,United States,White founder,8,#e0c1a2,30,0.28,0.88,80
+MAC,Studio Fix,United States,White founder,9,#dcbca2,27,0.26,0.86,79
+MAC,Studio Fix,United States,White founder,10,#dabc96,34,0.31,0.85,78
+MAC,Studio Fix,United States,White founder,11,#dbbc9f,29,0.27,0.86,78
+MAC,Studio Fix,United States,White founder,12,#d9b88f,33,0.34,0.85,77
+MAC,Studio Fix,United States,White founder,13,#d8b593,30,0.32,0.85,76
+MAC,Studio Fix,United States,White founder,14,#d4b588,36,0.36,0.83,76
+MAC,Studio Fix,United States,White founder,15,#d3b18a,32,0.35,0.83,75
+MAC,Studio Fix,United States,White founder,16,#d9b28d,29,0.35,0.85,75
+MAC,Studio Fix,United States,White founder,17,#d5b293,28,0.31,0.84,75
+MAC,Studio Fix,United States,White founder,18,#d2ae88,31,0.35,0.82,74
+MAC,Studio Fix,United States,White founder,19,#d5ad89,28,0.36,0.84,74
+MAC,Studio Fix,United States,White founder,20,#d0ae84,33,0.37,0.82,73
+MAC,Studio Fix,United States,White founder,21,#d1ac7f,33,0.39,0.82,73
+MAC,Studio Fix,United States,White founder,22,#d0a87f,30,0.39,0.82,72
+MAC,Studio Fix,United States,White founder,23,#d0a97b,32,0.41,0.82,72
+MAC,Studio Fix,United States,White founder,24,#d1a88a,25,0.34,0.82,72
+MAC,Studio Fix,United States,White founder,25,#cfa67d,30,0.4,0.81,71
+MAC,Studio Fix,United States,White founder,26,#cba275,31,0.42,0.8,70
+MAC,Studio Fix,United States,White founder,27,#c9a177,31,0.41,0.79,69
+MAC,Studio Fix,United States,White founder,28,#d79051,28,0.62,0.84,66
+MAC,Studio Fix,United States,White founder,29,#c5986d,29,0.45,0.77,66
+MAC,Studio Fix,United States,White founder,30,#c39368,28,0.47,0.76,65
+MAC,Studio Fix,United States,White founder,31,#db864d,24,0.65,0.86,64
+MAC,Studio Fix,United States,White founder,32,#d5844b,25,0.65,0.84,63
+MAC,Studio Fix,United States,White founder,33,#b5855a,28,0.5,0.71,60
+MAC,Studio Fix,United States,White founder,34,#b9855a,27,0.51,0.73,60
+MAC,Studio Fix,United States,White founder,35,#b38456,30,0.52,0.7,59
+MAC,Studio Fix,United States,White founder,36,#b28050,29,0.55,0.7,58
+MAC,Studio Fix,United States,White founder,37,#b27949,27,0.59,0.7,56
+MAC,Studio Fix,United States,White founder,38,#ae7a50,27,0.54,0.68,56
+MAC,Studio Fix,United States,White founder,39,#a9734e,24,0.54,0.66,54
+MAC,Studio Fix,United States,White founder,40,#a77246,27,0.58,0.65,53
+MAC,Studio Fix,United States,White founder,41,#a0714d,26,0.52,0.63,52
+MAC,Studio Fix,United States,White founder,42,#724a32,23,0.56,0.45,36
+Bobbi Brown,Skin Long-Wear,United States,White founder,1,#f5e0c8,32,0.18,0.96,90
+Bobbi Brown,Skin Long-Wear,United States,White founder,2,#efcfaf,30,0.27,0.94,85
+Bobbi Brown,Skin Long-Wear,United States,White founder,3,#e9c9aa,30,0.27,0.91,83
+Bobbi Brown,Skin Long-Wear,United States,White founder,4,#eac49f,30,0.32,0.92,82
+Bobbi Brown,Skin Long-Wear,United States,White founder,5,#ecc3a1,27,0.32,0.93,82
+Bobbi Brown,Skin Long-Wear,United States,White founder,6,#e8bca4,21,0.29,0.91,80
+Bobbi Brown,Skin Long-Wear,United States,White founder,7,#e5bc92,30,0.36,0.9,79
+Bobbi Brown,Skin Long-Wear,United States,White founder,8,#debe97,33,0.32,0.87,79
+Bobbi Brown,Skin Long-Wear,United States,White founder,9,#e2b996,28,0.34,0.89,78
+Bobbi Brown,Skin Long-Wear,United States,White founder,10,#d9a779,29,0.44,0.85,72
+Bobbi Brown,Skin Long-Wear,United States,White founder,11,#d7a770,32,0.48,0.84,72
+Bobbi Brown,Skin Long-Wear,United States,White founder,12,#d29e7b,24,0.41,0.82,70
+Bobbi Brown,Skin Long-Wear,United States,White founder,13,#d6a075,27,0.45,0.84,70
+Bobbi Brown,Skin Long-Wear,United States,White founder,14,#d29d71,27,0.46,0.82,69
+Bobbi Brown,Skin Long-Wear,United States,White founder,15,#d3996f,25,0.47,0.83,68
+Bobbi Brown,Skin Long-Wear,United States,White founder,16,#ca9450,33,0.6,0.79,66
+Bobbi Brown,Skin Long-Wear,United States,White founder,17,#cc9357,31,0.57,0.8,66
+Bobbi Brown,Skin Long-Wear,United States,White founder,18,#ca8f63,26,0.51,0.79,65
+Bobbi Brown,Skin Long-Wear,United States,White founder,19,#d09059,28,0.57,0.82,65
+Bobbi Brown,Skin Long-Wear,United States,White founder,20,#b27c3b,33,0.67,0.7,57
+Bobbi Brown,Skin Long-Wear,United States,White founder,21,#b87840,28,0.65,0.72,57
+Bobbi Brown,Skin Long-Wear,United States,White founder,22,#aa6a2f,29,0.72,0.67,51
+Bobbi Brown,Skin Long-Wear,United States,White founder,23,#a86829,30,0.76,0.66,50
+Bobbi Brown,Skin Long-Wear,United States,White founder,24,#9b5127,22,0.75,0.61,43
+Bobbi Brown,Skin Long-Wear,United States,White founder,25,#9a4e28,20,0.74,0.6,42
+Bobbi Brown,Skin Long-Wear,United States,White founder,26,#81562f,29,0.64,0.51,41
+Bobbi Brown,Skin Long-Wear,United States,White founder,27,#8e4922,22,0.76,0.56,39
+Bobbi Brown,Skin Long-Wear,United States,White founder,28,#7e462d,19,0.64,0.49,36
+Bobbi Brown,Skin Long-Wear,United States,White founder,29,#7b2800,20,1,0.48,29
+Bobbi Brown,Skin Long-Wear,United States,White founder,30,#623726,17,0.61,0.38,28
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,1,#f9e3d5,23,0.14,0.98,92
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,2,#f9d5c3,20,0.22,0.98,88
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,3,#f6d2bb,23,0.24,0.96,87
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,4,#efd2b8,28,0.23,0.94,86
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,5,#f2ccb7,21,0.24,0.95,85
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,6,#ebcab0,26,0.25,0.92,84
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,7,#f7c3b3,14,0.28,0.97,83
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,8,#deccaf,37,0.21,0.87,83
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,9,#f7bcb7,5,0.26,0.97,82
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,10,#e8c6a3,30,0.3,0.91,82
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,11,#e1c2a8,27,0.25,0.88,81
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,12,#eac1ac,20,0.26,0.92,81
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,13,#e4bd9c,27,0.32,0.89,79
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,14,#e3b391,25,0.36,0.89,77
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,15,#e3b296,22,0.34,0.89,77
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,16,#dcb59c,23,0.29,0.86,77
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,17,#e7b391,24,0.37,0.91,77
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,18,#ddb395,25,0.33,0.87,76
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,19,#daad90,24,0.34,0.85,74
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,20,#d8ab8b,25,0.36,0.85,74
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,21,#dca795,15,0.32,0.86,73
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,22,#d9a586,22,0.38,0.85,72
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,23,#d4a689,23,0.35,0.83,72
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,24,#d79e89,16,0.36,0.84,70
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,25,#d69b81,18,0.4,0.84,69
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,26,#d59682,14,0.39,0.84,68
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,27,#d19578,20,0.43,0.82,67
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,28,#c99980,21,0.36,0.79,67
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,29,#c7977b,22,0.38,0.78,67
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,30,#c98567,18,0.49,0.79,62
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,31,#c78569,18,0.47,0.78,62
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,32,#be8470,15,0.41,0.75,61
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,33,#b68069,18,0.42,0.71,59
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,34,#b17862,17,0.45,0.69,56
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,35,#996754,17,0.45,0.6,49
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,36,#9c624a,18,0.53,0.61,48
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,37,#8e5642,16,0.54,0.56,43
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,38,#895852,7,0.4,0.54,43
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,39,#784a42,9,0.45,0.47,37
+Make Up For Ever,Ultra HD,United States,Make Up For Ever,40,#644136,14,0.46,0.39,31
+Hegai and Ester,Photo Perfect,Nigeria,Best seller,1,#eebb7a,34,0.49,0.93,80
+Hegai and Ester,Photo Perfect,Nigeria,Best seller,2,#f6a762,28,0.6,0.96,75
+Hegai and Ester,Photo Perfect,Nigeria,Best seller,3,#ea8944,25,0.71,0.92,67
+Hegai and Ester,Photo Perfect,Nigeria,Best seller,4,#d76b4c,13,0.65,0.84,58
+Hegai and Ester,Photo Perfect,Nigeria,Best seller,5,#c86835,21,0.74,0.78,55
+Hegai and Ester,Photo Perfect,Nigeria,Best seller,6,#bf6b44,19,0.64,0.75,55
+Hegai and Ester,Photo Perfect,Nigeria,Best seller,7,#ad543d,12,0.65,0.68,47
+Hegai and Ester,Photo Perfect,Nigeria,Best seller,8,#92524e,4,0.47,0.57,43
+Hegai and Ester,Photo Perfect,Nigeria,Best seller,9,#915831,24,0.66,0.57,43
+Hegai and Ester,Photo Perfect,Nigeria,Best seller,10,#904134,8,0.64,0.56,38
+House of Tara,Oil Free,Nigeria,Best seller,1,#b68358,27,0.52,0.71,59
+House of Tara,Oil Free,Nigeria,Best seller,2,#ae7748,28,0.59,0.68,55
+House of Tara,Oil Free,Nigeria,Best seller,3,#a77546,29,0.58,0.65,54
+House of Tara,Oil Free,Nigeria,Best seller,4,#a36c3b,28,0.64,0.64,51
+House of Tara,Oil Free,Nigeria,Best seller,5,#9a572c,23,0.71,0.6,44
+House of Tara,Oil Free,Nigeria,Best seller,6,#89562c,27,0.68,0.54,42
+House of Tara,Oil Free,Nigeria,Best seller,7,#904d2e,19,0.68,0.56,41
+House of Tara,Oil Free,Nigeria,Best seller,8,#783f23,20,0.71,0.47,34
+House of Tara,Oil Free,Nigeria,Best seller,9,#75391c,20,0.76,0.46,32
+House of Tara,Oil Free,Nigeria,Best seller,10,#602d18,18,0.75,0.38,25
+House of Tara,Oil Free,Nigeria,Best seller,11,#5b2717,14,0.75,0.36,23
+Trim & Prissy,Flawless Finish,Nigeria,Best seller,1,#e2ac7c,28,0.45,0.89,75
+Trim & Prissy,Flawless Finish,Nigeria,Best seller,2,#d89757,30,0.6,0.85,68
+Trim & Prissy,Flawless Finish,Nigeria,Best seller,3,#c48b58,28,0.55,0.77,63
+Trim & Prissy,Flawless Finish,Nigeria,Best seller,4,#b17e4f,29,0.55,0.69,57
+Trim & Prissy,Flawless Finish,Nigeria,Best seller,5,#b0704d,21,0.56,0.69,54
+Trim & Prissy,Flawless Finish,Nigeria,Best seller,6,#8c5b3d,23,0.56,0.55,44
+Trim & Prissy,Hi - Def,Nigeria,Best seller,1,#fcd1a7,30,0.34,0.99,87
+Trim & Prissy,Hi - Def,Nigeria,Best seller,2,#e2ac7c,28,0.45,0.89,75
+Trim & Prissy,Hi - Def,Nigeria,Best seller,3,#b17e51,28,0.54,0.69,57
+Trim & Prissy,Hi - Def,Nigeria,Best seller,4,#b0704d,21,0.56,0.69,54
+Trim & Prissy,Hi - Def,Nigeria,Best seller,5,#9d6d49,26,0.54,0.62,51
+Trim & Prissy,Hi - Def,Nigeria,Best seller,6,#8c5b3d,23,0.56,0.55,44
+Trim & Prissy,Hi - Def,Nigeria,Best seller,7,#795340,20,0.47,0.47,39
+Elsas Pro,Full Coverage,Nigeria,Best seller,1,#d9ab88,26,0.37,0.85,74
+Elsas Pro,Full Coverage,Nigeria,Best seller,2,#d49a74,24,0.45,0.83,69
+Elsas Pro,Full Coverage,Nigeria,Best seller,3,#cf8a60,23,0.54,0.81,64
+Elsas Pro,Full Coverage,Nigeria,Best seller,4,#ba8261,22,0.48,0.73,60
+Elsas Pro,Full Coverage,Nigeria,Best seller,5,#906656,17,0.4,0.56,47
+Elsas Pro,Full Coverage,Nigeria,Best seller,6,#8b614b,21,0.46,0.55,45
+Elsas Pro,Full Coverage,Nigeria,Best seller,7,#88614d,20,0.43,0.53,45
+Elsas Pro,Full Coverage,Nigeria,Best seller,8,#815d51,15,0.37,0.51,43
+Elsas Pro,Full Coverage,Nigeria,Best seller,9,#845949,16,0.45,0.52,42
+Elsas Pro,Full Coverage,Nigeria,Best seller,10,#774c43,10,0.44,0.47,37
+Elsas Pro,Full Coverage,Nigeria,Best seller,11,#734b41,12,0.43,0.45,36
+Kuddy,Matte Wear,Nigeria,Best seller,1,#e0a260,31,0.57,0.88,72
+Kuddy,Matte Wear,Nigeria,Best seller,2,#cc8b65,22,0.5,0.8,64
+Kuddy,Matte Wear,Nigeria,Best seller,3,#c78660,22,0.52,0.78,62
+Kuddy,Matte Wear,Nigeria,Best seller,4,#c78660,22,0.52,0.78,62
+Kuddy,Matte Wear,Nigeria,Best seller,5,#b2724f,21,0.56,0.7,54
+RMK,RMK Liquid,Japan,Best seller,1,#fddcbb,30,0.26,0.99,90
+RMK,RMK Liquid,Japan,Best seller,2,#fcdba8,36,0.33,0.99,89
+RMK,RMK Liquid,Japan,Best seller,3,#fbd099,34,0.39,0.98,86
+RMK,RMK Liquid,Japan,Best seller,4,#f9c89f,27,0.36,0.98,84
+RMK,RMK Liquid,Japan,Best seller,5,#f3c095,27,0.39,0.95,82
+RMK,RMK Liquid,Japan,Best seller,6,#f7be87,29,0.45,0.97,81
+RMK,RMK Liquid,Japan,Best seller,7,#f0a762,29,0.59,0.94,75
+RMK,RMK Liquid,Japan,Best seller,8,#e8a463,29,0.57,0.91,73
+RMK,RMK Liquid,Japan,Best seller,9,#c17663,12,0.49,0.76,58
+Addiction,The Foundation,Japan,Best seller,1,#ffdcbe,28,0.25,1,90
+Addiction,The Foundation,Japan,Best seller,2,#ffd8b9,27,0.27,1,89
+Addiction,The Foundation,Japan,Best seller,3,#fdd5b4,27,0.29,0.99,88
+Addiction,The Foundation,Japan,Best seller,4,#fdcfad,25,0.32,0.99,87
+Addiction,The Foundation,Japan,Best seller,5,#fdcba6,26,0.34,0.99,85
+Addiction,The Foundation,Japan,Best seller,6,#fcc59e,25,0.37,0.99,84
+Addiction,The Foundation,Japan,Best seller,7,#f8bf88,29,0.45,0.97,82
+Addiction,The Foundation,Japan,Best seller,8,#f3bc86,30,0.45,0.95,80
+Addiction,The Foundation,Japan,Best seller,9,#eab17a,29,0.48,0.92,77
+Addiction,The Foundation,Japan,Best seller,10,#e9b079,29,0.48,0.91,76
+Addiction,The Foundation,Japan,Best seller,11,#dfaa76,30,0.47,0.87,74
+Addiction,The Foundation,Japan,Best seller,12,#dda376,26,0.47,0.87,72
+Addiction,The Foundation,Japan,Best seller,13,#daa272,28,0.48,0.85,71
+Addiction,The Foundation,Japan,Best seller,14,#db9e70,26,0.49,0.86,70
+Addiction,The Foundation,Japan,Best seller,15,#d69668,25,0.51,0.84,68
+Addiction,The Foundation,Japan,Best seller,16,#c38355,25,0.56,0.76,61
+Addiction,The Foundation,Japan,Best seller,17,#c37f4e,25,0.6,0.76,60
+Shu Uemera,Petal Skin Fluid,Japan,Best seller,1,#f9dabd,29,0.24,0.98,89
+Shu Uemera,Petal Skin Fluid,Japan,Best seller,2,#f4d6a4,38,0.33,0.96,87
+Shu Uemera,Petal Skin Fluid,Japan,Best seller,3,#fac6a1,25,0.36,0.98,84
+Shu Uemera,Petal Skin Fluid,Japan,Best seller,4,#ebc095,30,0.37,0.92,81
+Shu Uemera,Petal Skin Fluid,Japan,Best seller,5,#e5bf81,37,0.44,0.9,80
+Shu Uemera,Petal Skin Fluid,Japan,Best seller,6,#e9a986,21,0.42,0.91,75
+Shu Uemera,Petal Skin Fluid,Japan,Best seller,7,#e0aa7c,28,0.45,0.88,74
+Shu Uemera,Petal Skin Fluid,Japan,Best seller,8,#dbab6d,34,0.5,0.86,73
+Shu Uemera,Petal Skin Fluid,Japan,Best seller,9,#c99e76,29,0.41,0.79,68
+Shu Uemera,Petal Skin Fluid,Japan,Best seller,10,#c89a5e,34,0.53,0.78,67
+Shu Uemera,Petal Skin Fluid,Japan,Best seller,11,#af8749,36,0.58,0.69,59
+Shiseido,Synchro Skin,Japan,Best seller,1,#edb899,22,0.35,0.93,79
+Shiseido,Synchro Skin,Japan,Best seller,2,#ebb68c,27,0.4,0.92,78
+Shiseido,Synchro Skin,Japan,Best seller,3,#e8b193,21,0.37,0.91,77
+Shiseido,Synchro Skin,Japan,Best seller,4,#e9b085,26,0.43,0.91,76
+Shiseido,Synchro Skin,Japan,Best seller,5,#d69e7b,23,0.43,0.84,70
+Shiseido,Synchro Skin,Japan,Best seller,6,#cb9068,24,0.49,0.8,65
+Kate,Secret Skin Maker Zero,Japan,Best seller,1,#f7d5bb,26,0.24,0.97,88
+Kate,Secret Skin Maker Zero,Japan,Best seller,2,#ebbd88,32,0.42,0.92,80
+Kate,Secret Skin Maker Zero,Japan,Best seller,3,#e8b793,25,0.37,0.91,78
+Kate,Secret Skin Maker Zero,Japan,Best seller,4,#dca67e,26,0.43,0.86,73
+Kate,Secret Skin Maker Zero,Japan,Best seller,5,#d19c72,27,0.45,0.82,69
+Kate,Secret Skin Maker Zero,Japan,Best seller,6,#c28660,23,0.51,0.76,61
+IPSA,Liquid Foundation,Japan,Best seller,1,#efc9a5,29,0.31,0.94,84
+IPSA,Liquid Foundation,Japan,Best seller,2,#edc69f,30,0.33,0.93,83
+IPSA,Liquid Foundation,Japan,Best seller,3,#edc0a3,24,0.31,0.93,81
+IPSA,Liquid Foundation,Japan,Best seller,4,#ecbb9a,24,0.35,0.93,80
+IPSA,Liquid Foundation,Japan,Best seller,5,#e9b494,23,0.36,0.91,78
+IPSA,Liquid Foundation,Japan,Best seller,6,#e7aa8d,19,0.39,0.91,75
+Dior,Diorskin Forever,Japan,Best seller,1,#e7cbac,32,0.26,0.91,83
+Dior,Diorskin Forever,Japan,Best seller,2,#edc8af,24,0.26,0.93,83
+Dior,Diorskin Forever,Japan,Best seller,3,#e6c6ad,26,0.25,0.9,82
+Dior,Diorskin Forever,Japan,Best seller,4,#e4bf9a,30,0.32,0.89,80
+Dior,Diorskin Forever,Japan,Best seller,5,#e2bda2,25,0.28,0.89,79
+Dior,Diorskin Forever,Japan,Best seller,6,#d7a98a,24,0.36,0.84,73
+NARS,Velvet Matte,Japan,Best seller,1,#fad8a7,35,0.33,0.98,88
+NARS,Velvet Matte,Japan,Best seller,2,#f6d0a1,33,0.35,0.96,86
+NARS,Velvet Matte,Japan,Best seller,3,#efbf99,27,0.36,0.94,81
+NARS,Velvet Matte,Japan,Best seller,4,#ecb98c,28,0.41,0.93,79
+NARS,Velvet Matte,Japan,Best seller,5,#e6b685,30,0.42,0.9,78
+NARS,Velvet Matte,Japan,Best seller,6,#e7ab74,29,0.5,0.91,75
+NARS,Velvet Matte,Japan,Best seller,7,#e4aa7c,27,0.46,0.89,74
+NARS,Velvet Matte,Japan,Best seller,8,#dfa575,27,0.48,0.87,73
+NARS,Velvet Matte,Japan,Best seller,9,#e4a36a,28,0.54,0.89,72
+NARS,Velvet Matte,Japan,Best seller,10,#dd9e6d,26,0.51,0.87,71
+NARS,Velvet Matte,Japan,Best seller,11,#da9b5a,30,0.59,0.85,69
+NARS,Velvet Matte,Japan,Best seller,12,#ca8a55,27,0.58,0.79,63
+NARS,Velvet Matte,Japan,Best seller,13,#ce8440,29,0.69,0.81,62
+Lakmé,Invisible Finish,India,Best seller,1,#deaf91,23,0.35,0.87,75
+Lakmé,Invisible Finish,India,Best seller,2,#c39d76,30,0.39,0.76,68
+Lakmé,Invisible Finish,India,Best seller,3,#c88f72,20,0.43,0.78,65
+Lakmé,Invisible Finish,India,Best seller,4,#bc8b63,27,0.47,0.74,62
+Colorbar,Perfect Match,India,Best seller,1,#ecc3a5,25,0.3,0.93,82
+Colorbar,Perfect Match,India,Best seller,2,#e5ae87,25,0.41,0.9,76
+Colorbar,Perfect Match,India,Best seller,3,#cd9d77,27,0.42,0.8,69
+Bharat & Doris,Liquid Foundation,India,Best seller,1,#eec693,34,0.38,0.93,83
+Bharat & Doris,Liquid Foundation,India,Best seller,2,#d7c499,42,0.29,0.84,80
+Bharat & Doris,Liquid Foundation,India,Best seller,3,#e3b385,29,0.41,0.89,77
+Bharat & Doris,Liquid Foundation,India,Best seller,4,#d7b182,33,0.4,0.84,75
+Bharat & Doris,Liquid Foundation,India,Best seller,5,#d7ac7a,32,0.43,0.84,73
+Bharat & Doris,Liquid Foundation,India,Best seller,6,#cba167,35,0.49,0.8,69
+Bharat & Doris,Liquid Foundation,India,Best seller,7,#ce9c6a,30,0.49,0.81,68
+Olivia,Foundation,India,Best seller,1,#ef9a5a,26,0.62,0.94,72
+Olivia,Foundation,India,Best seller,2,#eb893e,26,0.74,0.92,67
+Olivia,Foundation,India,Best seller,3,#d0803b,28,0.72,0.82,61
+Olivia,Foundation,India,Best seller,4,#b76f47,21,0.61,0.72,54
+Blue Heaven,X Factor,India,Best seller,1,#e8b684,30,0.43,0.91,78
+Blue Heaven,X Factor,India,Best seller,2,#ebb08a,24,0.41,0.92,77
+Lotus Herbals,Make-Up Ecostay,India,Best seller,1,#eec1a2,24,0.32,0.93,82
+Lotus Herbals,Make-Up Ecostay,India,Best seller,2,#f0c092,29,0.39,0.94,81
+Lotus Herbals,Make-Up Ecostay,India,Best seller,3,#b7a597,26,0.17,0.72,69
+Lotus Herbals,Make-Up Ecostay,India,Best seller,4,#d0985f,30,0.54,0.82,67
+Nykaa,SKINgenius,India,Best seller,1,#ebc7af,24,0.26,0.92,83
+Nykaa,SKINgenius,India,Best seller,2,#dfab86,25,0.4,0.87,74
+Nykaa,SKINgenius,India,Best seller,3,#d4ac93,23,0.31,0.83,74
+Nykaa,SKINgenius,India,Best seller,4,#d19676,21,0.44,0.82,67
+Nykaa,SKINgenius,India,Best seller,5,#cb9070,21,0.45,0.8,65
+Maybelline,Fit Me Matte,India,Best seller,1,#f7d1bc,21,0.24,0.97,87
+Maybelline,Fit Me Matte,India,Best seller,2,#f9d0b0,26,0.29,0.98,86
+Maybelline,Fit Me Matte,India,Best seller,3,#fbd5bd,23,0.25,0.98,86
+Maybelline,Fit Me Matte,India,Best seller,4,#ebbf93,30,0.37,0.92,81
+Maybelline,Fit Me Matte,India,Best seller,5,#f3b989,27,0.44,0.95,80
+Maybelline,Fit Me Matte,India,Best seller,6,#f0ba81,31,0.46,0.94,80
+Maybelline,Fit Me Matte,India,Best seller,7,#ebba8a,30,0.41,0.92,79
+Maybelline,Fit Me Matte,India,Best seller,8,#e7b9a2,20,0.3,0.91,79
+Maybelline,Fit Me Matte,India,Best seller,9,#efb793,23,0.38,0.94,79
+Maybelline,Fit Me Matte,India,Best seller,10,#ebba8a,30,0.41,0.92,79
+Maybelline,Fit Me Matte,India,Best seller,11,#e6b898,25,0.34,0.9,78
+Maybelline,Fit Me Matte,India,Best seller,12,#f3b27d,27,0.49,0.95,78
+Maybelline,Fit Me Matte,India,Best seller,13,#dcb297,23,0.31,0.86,76
+Maybelline,Fit Me Matte,India,Best seller,14,#d69c74,24,0.46,0.84,69
+L'Oréal,True Match,India,Best seller,1,#eecfba,24,0.22,0.93,85
+L'Oréal,True Match,India,Best seller,2,#f0cbb9,20,0.23,0.94,85
+L'Oréal,True Match,India,Best seller,3,#e7cbb5,26,0.22,0.91,84
+L'Oréal,True Match,India,Best seller,4,#f0c7b3,20,0.25,0.94,83
+L'Oréal,True Match,India,Best seller,5,#e8c7b8,19,0.21,0.91,83
+L'Oréal,True Match,India,Best seller,6,#e9c4b1,20,0.24,0.91,82
+L'Oréal,True Match,India,Best seller,7,#eebfa3,22,0.32,0.93,81
+L'Oréal,True Match,India,Best seller,8,#eabea1,24,0.31,0.92,80
+L'Oréal,True Match,India,Best seller,9,#ddb496,25,0.32,0.87,76
+L'Oréal,True Match,India,Best seller,10,#dcb29a,22,0.3,0.86,76
+L'Oréal,True Match,India,Best seller,11,#c29979,26,0.38,0.76,67
+L'Oréal,True Match,India,Best seller,12,#b07555,21,0.52,0.69,55
+L'Oréal,True Match,India,Best seller,13,#bc6d4e,17,0.59,0.74,55
+L'Oréal,True Match,India,Best seller,14,#693720,19,0.7,0.41,29

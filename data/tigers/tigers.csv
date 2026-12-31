@@ -1,0 +1,94 @@
+state,code,landscape,year,tigers
+Uttarakhand,UK,Shivalik,2006,178
+Uttarakhand,UK,Shivalik,2010,227
+Uttarakhand,UK,Shivalik,2014,340
+Uttarakhand,UK,Shivalik,2018,442
+Uttarakhand,UK,Shivalik,2022,560
+Uttar Pradesh,UP,Shivalik,2006,109
+Uttar Pradesh,UP,Shivalik,2010,118
+Uttar Pradesh,UP,Shivalik,2014,117
+Uttar Pradesh,UP,Shivalik,2018,173
+Uttar Pradesh,UP,Shivalik,2022,205
+Bihar,BR,Shivalik,2006,10
+Bihar,BR,Shivalik,2010,8
+Bihar,BR,Shivalik,2014,28
+Bihar,BR,Shivalik,2018,31
+Bihar,BR,Shivalik,2022,54
+Andhra Pradesh,AP,Central,2006,95
+Andhra Pradesh,AP,Central,2010,72
+Andhra Pradesh,AP,Central,2014,68
+Andhra Pradesh,AP,Central,2018,48
+Andhra Pradesh,AP,Central,2022,63
+Telangana,TG,Central,2018,26
+Telangana,TG,Central,2022,21
+Chhattisgarh,CG,Central,2006,26
+Chhattisgarh,CG,Central,2010,26
+Chhattisgarh,CG,Central,2014,46
+Chhattisgarh,CG,Central,2018,19
+Chhattisgarh,CG,Central,2022,17
+Madhya Pradesh,MP,Central,2006,300
+Madhya Pradesh,MP,Central,2010,257
+Madhya Pradesh,MP,Central,2014,308
+Madhya Pradesh,MP,Central,2018,526
+Madhya Pradesh,MP,Central,2022,785
+Maharashtra,MH,Central,2006,103
+Maharashtra,MH,Central,2010,169
+Maharashtra,MH,Central,2014,190
+Maharashtra,MH,Central,2018,312
+Maharashtra,MH,Central,2022,444
+Odisha,OD,Central,2006,45
+Odisha,OD,Central,2010,32
+Odisha,OD,Central,2014,28
+Odisha,OD,Central,2018,28
+Odisha,OD,Central,2022,20
+Rajasthan,RJ,Central,2006,32
+Rajasthan,RJ,Central,2010,36
+Rajasthan,RJ,Central,2014,45
+Rajasthan,RJ,Central,2018,69
+Rajasthan,RJ,Central,2022,88
+Jharkhand,JH,Central,2010,10
+Jharkhand,JH,Central,2014,3
+Jharkhand,JH,Central,2018,5
+Jharkhand,JH,Central,2022,1
+Karnataka,KA,Western Ghats,2006,290
+Karnataka,KA,Western Ghats,2010,300
+Karnataka,KA,Western Ghats,2014,406
+Karnataka,KA,Western Ghats,2018,524
+Karnataka,KA,Western Ghats,2022,563
+Kerala,KL,Western Ghats,2006,46
+Kerala,KL,Western Ghats,2010,71
+Kerala,KL,Western Ghats,2014,136
+Kerala,KL,Western Ghats,2018,190
+Kerala,KL,Western Ghats,2022,213
+Tamil Nadu,TN,Western Ghats,2006,76
+Tamil Nadu,TN,Western Ghats,2010,163
+Tamil Nadu,TN,Western Ghats,2014,229
+Tamil Nadu,TN,Western Ghats,2018,264
+Tamil Nadu,TN,Western Ghats,2022,306
+Goa,GA,Western Ghats,2014,5
+Goa,GA,Western Ghats,2018,3
+Goa,GA,Western Ghats,2022,5
+Assam,AS,North-East,2006,70
+Assam,AS,North-East,2010,143
+Assam,AS,North-East,2014,167
+Assam,AS,North-East,2018,190
+Assam,AS,North-East,2022,229
+Arunachal Pradesh,AR,North-East,2006,14
+Arunachal Pradesh,AR,North-East,2014,28
+Arunachal Pradesh,AR,North-East,2018,29
+Arunachal Pradesh,AR,North-East,2022,9
+Mizoram,MZ,North-East,2006,6
+Mizoram,MZ,North-East,2010,5
+Mizoram,MZ,North-East,2014,3
+Mizoram,MZ,North-East,2018,0
+Mizoram,MZ,North-East,2022,0
+Nagaland,NL,North-East,2018,0
+Nagaland,NL,North-East,2022,0
+West Bengal,WB,North-East,2006,10
+West Bengal,WB,North-East,2014,3
+West Bengal,WB,North-East,2018,0
+West Bengal,WB,North-East,2022,2
+West Bengal,WB,Sundarbans,2010,70
+West Bengal,WB,Sundarbans,2014,76
+West Bengal,WB,Sundarbans,2018,88
+West Bengal,WB,Sundarbans,2022,101

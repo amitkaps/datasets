@@ -1,0 +1,81 @@
+brand,gender,style,name,price,front_depth,front_width,back_depth,back_width
+Arizona,women,skinny,Fave Super Skinny,42,14.5,16.5,15,13.7
+Arizona,women,straight,Perfect Boot,42,14.5,16,15.5,13
+Ralph Lauren,women,skinny,Modern Skinny Slimming Fit,89.5,13,14.5,15.5,13.5
+Ralph Lauren,women,straight,Premier Straight Slimming Fit,89.5,13,14.5,14.5,13
+Uniqlo,women,skinny,Skinny Fit,39.9,13,14,14,14.2
+Uniqlo,women,straight,High-Rise Straight,39.9,15.5,16.5,14.5,12.5
+Calvin Klein,women,skinny,Midrise Skinny,79.5,12,14.5,16.5,13
+Calvin Klein,women,straight,Straight,69.5,14,15.5,15,14
+Lucky,women,skinny,Ava Mid Rise Skinny,99,13,13.5,16,14.5
+Lucky,women,straight,Sweet Boot,79.5,15,15.5,14.5,13
+Levi's,women,skinny,711 Skinny,54.5,12.5,15,14.5,12
+Levi's,women,straight,Classic Bootcut,54.5,12.2,17,15.5,12.5
+Lee,women,skinny,Riders Midrise Skinny,19.94,13.7,18.5,14.5,14
+Lee,women,straight,Riders Midrise Straight,19.94,13.5,17,15,14.5
+7 for All Mankind,women,skinny,The Ankle Skinny,199,13,15,16.5,12.5
+7 for All Mankind,women,straight,Bootcut,159,14,15,15.5,12.5
+True Religion,women,skinny,Stella,179,14,15,13,11.5
+True Religion,women,straight,Slim Straight,249,14.5,14,14.7,13
+Guess,women,skinny,Power Stretch Skinny,98,11.5,14.5,14.7,12.5
+Guess,women,straight,Tailored Mini Boot,89,12.5,14,14.5,13.5
+Tommy Hilfiger,women,skinny,Greenwich Skinny,69.5,12.5,16,14,13
+Tommy Hilfiger,women,straight,Tribeca Straight,69.5,15,16.7,15.5,15
+Express,women,skinny,Skinny Midrise,79.9,15.7,16,16.5,14
+Express,women,straight,Barely Boot Midrise,79.9,15.5,15.2,15.5,15
+H&M,women,straight,Vintage Fit High Waist,49.99,14.5,14,16,13
+H&M,women,skinny,Skinny Ankle High Waist,9.99,19,14.5,15,12.5
+Old Navy,women,straight,Original Boot Cut,29.99,12,14.5,15,13.5
+Old Navy,women,skinny,Original Skinny,29.99,14.5,14,16.5,13
+J. Crew,women,straight,Vintage Straight,125,14,15.5,15,14.5
+J. Crew,women,skinny,"8"" Tooth Pick",110,11.5,15,14.5,13.5
+Gap,women,straight,Perfect Boot,69.95,14,12,15,13.5
+Gap,women,skinny,True Skinny Mid-Rise,69.95,13,12.5,15.5,13
+American Eagle,women,skinny,Ne(x)t Level Stretch Skinny,39.95,19,14,15,12.5
+American Eagle,women,straight,Super Stretch Kick Boot,39.95,16,13.5,15,13
+Abercrombie,women,skinny,Simone High Rise Slim,88,21.5,15.5,16,12.5
+Abercrombie,women,straight,Simone High Rise Ankle Straight,78,18,18.5,16,14
+Wrangler,women,skinny,Born Ready Skinny Jean,99,14,17,15,14.5
+Wrangler,women,straight,Acid Wash Fringe Hem Crop,99,15,15,16,13.2
+Arizona,men,skinny,Skinny Fit,50,26,17,17,14
+Arizona,men,straight,Original Bootcut,50,24.5,18,16,15.2
+Ralph Lauren,men,skinny,Varick Slim Straight,89.5,23,15.5,16,15
+Ralph Lauren,men,straight,Hampton Straight,89.5,24,17.5,17,15
+Guess,men,skinny,Skinny,98,22.5,14,17,14.5
+Guess,men,straight,Regular Straight,98,25.5,17.5,16,14
+Calvin Klein,men,skinny,Skinny,89.5,22,15,16.5,14.2
+Calvin Klein,men,straight,Straight,69.5,21.5,18,17,15.5
+Levi's,men,skinny,510 Skinny,69.5,25.5,14.5,16.5,13
+Levi's,men,straight,569 Loose Straight,59.5,26,16.5,15,13.2
+Uniqlo,men,skinny,Skinny Ultra Stretch,49.9,22.5,15.5,14.5,13
+Uniqlo,men,straight,Regular,49.9,21.5,16,15,14
+Express,men,skinny,Super Skinny Stretch,88,20.5,15.5,16,14
+Express,men,straight,Classic Boot Stretch,79.9,21.5,16,16.2,13.5
+Lucky,men,skinny,121 Slim,99,21,16.7,15.2,14.5
+Lucky,men,straight,363 New Vintage Straight,129,22.5,17,16.2,13
+7 for All Mankind,men,skinny,Paxtyn,209,21,16.5,15.5,14.5
+7 for All Mankind,men,straight,The Straight,179,21.5,16.5,16,14
+True Religion,men,skinny,Geno Slim,159,26.2,15.2,15,13
+True Religion,men,straight,Ricky Relaxed Straight,179,21,16.5,16,13.5
+J. Crew,men,skinny,484 Slim,98,25,17,15,12.5
+J. Crew,men,straight,770 Straight,98,22.5,14.5,15.5,13.5
+Old Navy,men,skinny,Skinny,39.99,24.5,15.5,15.5,13
+Old Navy,men,straight,boot-cut,39.99,24.5,17,14,12
+Gap,men,straight,Original Boot,59.95,23,17.5,15.5,14
+Gap,men,skinny,Skinny,69.95,22,17.5,15.5,13.5
+H&M,men,skinny,Skinny,39.99,20,14.5,16.5,13.5
+H&M,men,straight,Straight,49.99,21.5,16.5,16,14.5
+American Eagle,men,skinny,NE(X)T Level Flex Skinny,49.95,21,14.5,15,11.5
+American Eagle,men,straight,Straight,49.95,22,16.5,17,13.5
+Abercrombie,men,straight,Kennan Straight,78,22.5,16,16,13
+Abercrombie,men,skinny,Langdon Slim,78,22,17,17.5,14
+Tommy Hilfiger,men,skinny,Slim,59.5,25,17,15,12.5
+Tommy Hilfiger,men,straight,Bootcut,59.5,22.5,18.2,17,13
+Lee,men,skinny,Modern Series Slim Tapered Leg,48,25.5,16.5,16.5,14
+Lee,men,straight,Modern Series Straight Leg,48,24.5,16.2,17.5,15
+Wrangler,men,skinny,Slim Fit,58,27.5,17.5,17,13
+Wrangler,men,straight,Regular Fit,48,28,13,16.7,14.5
+Buckle Black,women,straight,Fit No. 76 Bootcut Mid-Rise Curvy,89.95,15,16,14.5,13.5
+Buckle Black,women,skinny,Fit No. 53 Straight Mid-Rise Slim,92.95,14.5,16,14,14
+Buckle Black,men,straight,Fit No. 9 Bootleg,94.95,21,18.5,16,13
+Buckle Black,men,skinny,Fit No. 3 Straight Leg Slim Fit,94.95,21,19,16,14

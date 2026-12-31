@@ -388,28 +388,90 @@ The share of India's workers and of its economy in each industry, from 1983 to 2
 
 Visframe uses 15 files of [The Pudding](https://github.com/the-pudding/data), two in its examples and 13 to test its profiler. All are under the MIT licence. That covers The Pudding's own work, and not always what it was gathered from. So the rule is to keep what The Pudding measured itself, and to tell the rest with Indian data.
 
-{#pudding-examples}
+**Verdict:** mix and match. Keep `pockets` and `shades`, and add `tigers`, `day`, `cuts` and `cricket`. Agreed.
 
-### In the examples
+{#pockets}
 
-- **`films`, film against digital.** Its facts came from IMDb and The Numbers. The Indian match is `cuts`, what the censor board asked films to remove, from [CBFC Watch](https://github.com/diagram-chasing/censor-board-cuts). It has over a lakh of cuts since 2017 under the Open Database Licence, so a sample would carry that licence too. It tells another story, since no table of what Indian films were shot on was found.
-- **`players`, from school star to the NBA.** Its facts came from Basketball Reference. The Indian match is `cricket`, how players' careers in the Indian Premier League run, from [Cricsheet](https://cricsheet.org/licensing/). It has every ball of 1,243 matches, under the Open Data Commons Attribution Licence. Tell this one with cricket.
+### pockets
 
-{#pudding-tests}
+The pockets of 80 pairs of jeans, which two of The Pudding's writers measured in shops in 2018. It's kept as it is, since it's iconic and its own.
 
-### In the profiler's tests
+- Women's front pockets are 14 cm deep on average, and men's 23. Only one of the women's is deeper than the shallowest of the men's, so the two groups hardly overlap.
+- Each of the 20 brands has two pairs for women and two for men, all for a 32 inch waist. So brands and prices compare fairly.
+- The source also has the narrowest and shallowest measures, the rivets and the fabric. They're left out, since they only served to draw the pocket's shape.
 
-These stay pinned in visframe, whatever is hosted here. A dataset hosted here can also reach visframe's gallery, so a test file that moves should be swapped for a fresh one there.
+**Verdict:** host as `pockets`, with `brand`, `gender`, `style`, `name`, `price` and the depth and width of the front and back pockets. Agreed.
 
-- **`pockets`.** The pockets of 80 pairs of jeans, measured in shops by The Pudding's writers. Keep it, since it's iconic and its own.
-- **`shades`.** The colour of 625 foundation shades, gathered from the makers' sites, with India's best sellers among them. Keep it, for the same reason.
-- **Whales and dolphins in captivity.** The Indian match is `tigers`, the count in each state every four years from 2006 to 2022, on data.gov.in. India's tigers go from 1,411 to 3,682.
-- **Women in headlines.** The Indian match is `day`, how women and men spend the 24 hours, from the Time Use Survey of 2024 through [Data For India](https://www.dataforindia.com/time-use/), under CC BY 4.0. Among those aged 15 to 59 in the labour force, women do over four hours of unpaid work and men about one.
-- **Boy bands, one-hit wonders in sport and clutch basketball.** `cricket` can serve the last two. No open Indian match was found for the bands.
+{#shades}
+
+### shades
+
+The 625 shades of 39 foundations, which The Pudding gathered from makers' sites in 2018. It's kept too, since it's its own work and has India's best sellers beside those of the United States, Nigeria and Japan.
+
+- It's the one set here whose data is a colour, so a mark can be drawn in the value it stands for.
+- The source's group mixes a country with a reason for being picked, so it's split in two.
+- One foundation has no hue, saturation or value in the source. All three are worked out from the hex code, and agree with the source elsewhere.
+
+**Verdict:** host as `shades`, with `brand`, `product`, `country`, `group`, `shade`, `color`, `hue`, `saturation`, `value` and `lightness`. Agreed.
+
+{#tigers}
+
+### tigers
+
+India's tigers in each state every four years from 2006 to 2022, in place of The Pudding's whales and dolphins in captivity.
+
+- The source is a table on data.gov.in, under the Government Open Data Licence. The tigers go from 1,411 to 3,682.
+- It suits a slope or a line for each state. Madhya Pradesh and Karnataka climb, while Odisha and Chhattisgarh fall.
+- A state not assessed in a year has no row, which differs from the 0 of Mizoram.
+- Three of the source's totals are 1 to 4 off the parts they're made of. The build states each, and stops on any other.
+
+**Verdict:** host as `tigers`, with `state`, `code`, `landscape`, `year` and `tigers`. Agreed.
+
+{#day}
+
+### day
+
+How women and men spend the 24 hours of a day, in place of The Pudding's women in headlines.
+
+- The source is the National Statistics Office's Time Use Survey of 2024, through [Data For India](https://www.dataforindia.com/time-use/), under CC BY 4.0.
+- In the labour force, women do 4.8 hours of unpaid work a day and men 1.1. Outside it, women do 6.6 and men 0.6.
+- Each group's seven activities add up to 24, so it's a composition that every reader knows the whole of.
+- The article's other charts split activities in other ways, so they can't join this one. The survey's own files could give states and ages, and would be a review of their own.
+
+**Verdict:** host as `day`, with `gender`, `work`, `activity` and `hours`, 28 rows. Agreed.
+
+{#cuts}
+
+### cuts
+
+What India's censor board asked films to remove or change, in place of visframe's `films`. That's film against digital, whose facts came from IMDb and The Numbers.
+
+- The source is [CBFC Watch](https://github.com/diagram-chasing/censor-board-cuts), a table of 102,983 cuts read from the board's site. It's under the Open Database Licence, so this one dataset carries that licence too.
+- It tells another story than `films`, since no table of what Indian films were shot on was found.
+- 5,000 are drawn from the 49,000 certified from 2018 to 2024 that have a reason. A language model sorted the reasons, so some are wrong.
+- The board's words for each cut are left out, since many are the swearing itself. So are the names of the officers and applicants.
+
+**Verdict:** host as `cuts`, with `film`, `language`, `date`, `rating`, `cut`, `action`, `medium`, `reasons` and `seconds`. Agreed.
+
+{#cricket}
+
+### cricket
+
+How players' careers in the Indian Premier League run, in place of three basketball files. Those are `players`, from school star to the NBA, one-hit wonders and clutch shooting. Their facts came from Basketball Reference.
+
+- The source is [Cricsheet](https://cricsheet.org/licensing/), which has every ball of 1,243 matches under the Open Data Commons Attribution Licence.
+
+**Verdict:** host as `cricket`, a row for each player's season. Agreed.
+
+{#pudding-out}
+
+### Not matched
+
 - **Mars weather.** [`weather`](#weather) and [`heat`](#heat) already do its work.
-- **Two of school dress codes, the words Kidz Bop drops and a comedian's captions.** Leave them out. The captions are the comedian's words, and the others mean little outside the United States.
+- **Boy bands and top films.** No open Indian match was found.
+- **Two of school dress codes, the words Kidz Bop drops and a comedian's captions.** The captions are the comedian's words, and the others mean little outside the United States.
 
-**Verdict:** mix and match. Keep `pockets` and `shades`, and add `cricket`, `tigers`, `day` and `cuts`, each reviewed in full before it lands. Agreed.
+The files visframe tests its profiler with stay pinned there. A dataset hosted here can reach visframe's gallery, so a test file that moves should be swapped for a fresh one there.
 
 {#later}
 
