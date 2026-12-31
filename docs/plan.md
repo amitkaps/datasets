@@ -6,6 +6,7 @@ What's next, in order, and what works now.
 
 - [ ] Draw the [coverage](design.md#coverage) matrix on the site, from [each dataset's stated coverage](../pipeline/coverage.ts).
 - [ ] Review [the later batches](candidates.md#later), by shape.
+- [ ] Add [test pairs](design.md#pairs) for groups and for two numbers, like a subgroup that reverses a trend and categories that are renamed.
 
 ## Where it is
 
@@ -13,6 +14,8 @@ What's next, in order, and what works now.
 - **Made from source.** Each dataset's script writes its CSV, and [the checks](../tests/data.test.ts) rebuild each one and its Data Package and compare the bytes, as [built and checked](design.md#built-checked) says.
 - **A page each.** Each dataset has [its page](design.md#pages) on the site, and [the index](../data/README.md) lists them.
 - **Ten datasets.** [`sample`](candidates.md#sample), [`money`](candidates.md#money), [`updates`](candidates.md#updates), [`phones`](candidates.md#phones), [`diwali`](candidates.md#diwali) and [`onion`](candidates.md#onion) are made and checked. Money reads its pinned XLSX, and `updates` reads files from one commit of endoflife.date. Phones is compiled, with a quote for each figure, and checked against the list of models in `updates`. Diwali reads a table that Python extracted, run with uv. Onion reads a gzipped snapshot of data.gov.in's daily prices for 13 markets. [`monsoon`](candidates.md#monsoon), [`migration`](candidates.md#migration) and [`languages`](candidates.md#languages) read snapshots of data.gov.in's tables, and [`oscars`](candidates.md#oscars) one of Wikidata's.
+
+- **Ten test pairs.** Six of one number and four of a number over time, each [checked in its rows](design.md#pair-check).
 
 ## Later
 
