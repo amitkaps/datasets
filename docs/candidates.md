@@ -342,11 +342,79 @@ The income, life expectancy and population of each country, which most people kn
 
 **Verdict:** host as `gapminder`, with `country`, `region`, `year`, `income`, `life` and `population`. Agreed.
 
+{#roads}
+
+### roads
+
+India's road accidents and road deaths since 1970, in place of visframe's `driving`. That's the set for a connected scatter plot, where a path through two measures says what two lines don't.
+
+- Visframe's `driving` is miles driven and the price of petrol in the United States. Vega-datasets states no licence for it.
+- Accidents and deaths rose together until 2010, to about 5 lakh accidents. Then accidents levelled off and deaths kept rising, from 1.35 lakh to 1.77 lakh in 2024. So the path turns upward, with a sharp loop in 2020.
+- The source is a Ministry of Road Transport table on data.gov.in, under the Government Open Data Licence. It gives 1970, 1980 and 1990, then each year from 1995 to 2024, 33 points.
+- It also has the injured, the population and the registered vehicles to 2022, so deaths can be read against vehicles.
+
+**Verdict:** host as `roads`, with `year`, `accidents`, `killed`, `injured`, `people` and `vehicles`. Proposed.
+
+{#power}
+
+### power
+
+The electricity each Indian state made from each source, in place of visframe's `iowa-electricity`. It fills a composition over time, and adds a place to it.
+
+- The source is a table of the Ministry of Power on data.gov.in, under the Government Open Data Licence. The states add up to its all-India total, for every source and year.
+- It runs from 2020-21 to 2024-25. The part year to February 2026 is left out.
+- Solar more than doubles, from 60 to 144 billion units. Coal grows more in units, from 951 to 1,299, so it stays most of the total.
+- It's five years where Iowa has 17, since no longer table by source was found. The states make up for it.
+
+**Verdict:** host as `power`, with `state`, `code`, `year`, `source`, `kind` and `units`. Proposed.
+
+{#jobs}
+
+### jobs
+
+The share of India's workers and of its economy in each industry, from 1983 to 2025, in place of visframe's `industries`. That's the monthly unemployed of the United States by industry, from the Bureau of Labor Statistics.
+
+- India has no monthly count like it. The nearest is [Data For India's charts](https://www.dataforindia.com/agriculture-shift/), which join forty years of the National Statistics Office's job surveys. They're under CC BY 4.0, and each chart downloads as a CSV.
+- Farming falls from 69% of workers in 1983 to under half by 2025, and still employs the most people. It was a third of the economy in 1983.
+- The surveys came every few years until 2017, so the gaps between points differ. The economy's shares are yearly.
+- Shares can't be summed over years, unlike the American counts, so a streamgraph isn't its chart.
+
+**Verdict:** host as `jobs`, with `year`, `sector`, `industry`, `workers` and `economy`, both as shares. Proposed.
+
+{#pudding}
+
+## The Pudding's datasets
+
+Visframe uses 15 files of [The Pudding](https://github.com/the-pudding/data), two in its examples and 13 to test its profiler. All are under the MIT licence. That covers The Pudding's own work, and not always what it was gathered from. So the rule is to keep what The Pudding measured itself, and to tell the rest with Indian data.
+
+{#pudding-examples}
+
+### In the examples
+
+- **`films`, film against digital.** Its facts came from IMDb and The Numbers. The Indian match is `cuts`, what the censor board asked films to remove, from [CBFC Watch](https://github.com/diagram-chasing/censor-board-cuts). It has over a lakh of cuts since 2017 under the Open Database Licence, so a sample would carry that licence too. It tells another story, since no table of what Indian films were shot on was found.
+- **`players`, from school star to the NBA.** Its facts came from Basketball Reference. The Indian match is `cricket`, how players' careers in the Indian Premier League run, from [Cricsheet](https://cricsheet.org/licensing/). It has every ball of 1,243 matches, under the Open Data Commons Attribution Licence. Tell this one with cricket.
+
+{#pudding-tests}
+
+### In the profiler's tests
+
+These stay pinned in visframe, whatever is hosted here. A dataset hosted here can also reach visframe's gallery, so a test file that moves should be swapped for a fresh one there.
+
+- **`pockets`.** The pockets of 80 pairs of jeans, measured in shops by The Pudding's writers. Keep it, since it's iconic and its own.
+- **`shades`.** The colour of 625 foundation shades, gathered from the makers' sites, with India's best sellers among them. Keep it, for the same reason.
+- **Whales and dolphins in captivity.** The Indian match is `tigers`, the count in each state every four years from 2006 to 2022, on data.gov.in. India's tigers go from 1,411 to 3,682.
+- **Women in headlines.** The Indian match is `day`, how women and men spend the 24 hours, from the Time Use Survey of 2024 through [Data For India](https://www.dataforindia.com/time-use/), under CC BY 4.0. Among those aged 15 to 59 in the labour force, women do over four hours of unpaid work and men about one.
+- **Boy bands, one-hit wonders in sport and clutch basketball.** `cricket` can serve the last two. No open Indian match was found for the bands.
+- **Mars weather.** [`weather`](#weather) and [`heat`](#heat) already do its work.
+- **Two of school dress codes, the words Kidz Bop drops and a comedian's captions.** Leave them out. The captions are the comedian's words, and the others mean little outside the United States.
+
+**Verdict:** mix and match. Keep `pockets` and `shades`, and add `cricket`, `tigers`, `day` and `cuts`, each reviewed in full before it lands. Proposed.
+
 {#later}
 
 ## Later batches
 
-- **Visframe's other samples.** The 8 in `static/sample-data` not yet reviewed, each with its descriptor, reviewed as [the first ones](#visframe) were.
+- **Visframe's other samples.** The 5 in `static/sample-data` not yet reviewed, each with its descriptor, reviewed as [the first ones](#visframe) were.
 - **Visframe's labelled and benchmark files.** These are mostly pinned, since several can't be shared again. The hand labels stay in visframe, since the profiler is scored against them.
-- **New Indian sources.** These are monsoon rainfall by subdivision, electricity by source, migration between states and the tree of states, districts and sub-districts. Cyclone tracks, crop production and election results follow, each with its licence checked.
+- **New Indian sources.** These are monsoon rainfall by subdivision, migration between states and the tree of states, districts and sub-districts. Cyclone tracks, crop production and election results follow, each with its licence checked.
 - **Generators.** One for each cell no real dataset fills, and for the hazards.
