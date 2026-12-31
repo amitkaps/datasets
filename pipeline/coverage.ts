@@ -105,6 +105,26 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
     tasks: ["trend", "composition", "extremes"],
     hazards: ["a long series with a strong season"],
   },
+  heat: {
+    shape: "time series",
+    tasks: ["trend", "extremes", "distribution"],
+    hazards: ["a slow trend under a strong season", "values on both sides of 0"],
+  },
+  weather: {
+    shape: "panel",
+    tasks: ["trend", "groups", "extremes", "distribution"],
+    hazards: ["days with no record", "a 0 that can mean not reported", "skew"],
+  },
+  flights: {
+    shape: "network",
+    tasks: ["flow", "extremes", "composition", "hierarchy"],
+    hazards: ["skew", "many categories at each end", "airlines with no passengers"],
+  },
+  gapminder: {
+    shape: "panel",
+    tasks: ["correlation", "trend", "groups", "distribution"],
+    hazards: ["a rate that needs a weight", "skew", "estimates beside records"],
+  },
   sample: {
     shape: "cross-section",
     tasks: ["groups", "composition"],

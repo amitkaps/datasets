@@ -1,0 +1,553 @@
+airline,city,country,india,arriving,leaving,freight_in,freight_out
+Aeroflot,Moscow,Russia,Delhi,69020,76133,348.5,2489.8
+AeroLogic,Ashgabat,Turkmenistan,Delhi,0,0,0.3,0
+AeroLogic,Bahrain,Bahrain,Bangalore,0,0,4.1,0
+AeroLogic,Bahrain,Bahrain,Delhi,0,0,0.1,0
+AeroLogic,Dhaka,Bangladesh,Delhi,0,0,0,0.3
+AeroLogic,Frankfurt,Germany,Bangalore,0,0,0,2.7
+AeroLogic,Frankfurt,Germany,Chennai,0,0,3.1,1.1
+AeroLogic,Frankfurt,Germany,Delhi,0,0,1,0.8
+AeroLogic,Frankfurt,Germany,Mumbai,0,0,3.6,3.8
+AeroLogic,Hong Kong,Hong Kong,Bangalore,0,0,0,2.1
+AeroLogic,Hong Kong,Hong Kong,Chennai,0,0,0,0.4
+AeroLogic,Leipzig,Germany,Bangalore,0,0,0,14.1
+AeroLogic,Leipzig,Germany,Delhi,0,0,0,0.1
+AeroLogic,Singapore,Singapore,Bangalore,0,0,13.7,0
+Air Arabia,Sharjah,United Arab Emirates,Ahmedabad,54134,55183,25.1,731.1
+Air Arabia,Sharjah,United Arab Emirates,Bangalore,54346,54350,99.4,841
+Air Arabia,Sharjah,United Arab Emirates,Chennai,55263,57252,33,838.2
+Air Arabia,Sharjah,United Arab Emirates,Coimbatore,40426,40629,18.6,642.4
+Air Arabia,Sharjah,United Arab Emirates,Delhi,110603,114769,481.6,1720.6
+Air Arabia,Sharjah,United Arab Emirates,Goa,28760,30617,47.8,265.1
+Air Arabia,Sharjah,United Arab Emirates,Hyderabad,58356,57585,76.1,684.5
+Air Arabia,Sharjah,United Arab Emirates,Jaipur,56513,57519,11.5,270.3
+Air Arabia,Sharjah,United Arab Emirates,Kochi,116897,115884,82.4,2005.3
+Air Arabia,Sharjah,United Arab Emirates,Kozhikode,58820,58442,34.9,990
+Air Arabia,Sharjah,United Arab Emirates,Mumbai,100126,115048,164.3,1662.8
+Air Arabia,Sharjah,United Arab Emirates,Nagpur,34214,38283,6.6,491.2
+Air Arabia,Sharjah,United Arab Emirates,Trivandrum,116381,116467,66.2,2257.9
+Air Astana,Almaty,Kazakhstan,Delhi,25910,27645,15.4,376.8
+Air Austral,Bangkok,Thailand,Chennai,938,1016,39.1,7.7
+Air Austral,Réunion,France,Chennai,1826,1675,0.1,16.5
+Air Canada,Toronto,Canada,Delhi,24055,23381,1903.6,799
+Air China,Beijing,China,Delhi,40363,42297,1450.9,1840.7
+Air France,Paris,France,Bangalore,62121,63495,2587.8,3613.7
+Air France,Paris,France,Delhi,83090,89438,3407.2,5239.8
+Air France,Paris,France,Mumbai,61365,67721,2804,4777
+Air India,Abu Dhabi,United Arab Emirates,Delhi,20548,15776,13.6,14.7
+Air India,Abu Dhabi,United Arab Emirates,Mumbai,28761,34348,68.9,201.6
+Air India,Bahrain,Bahrain,Delhi,17986,18159,0.5,92.1
+Air India,Bangkok,Thailand,Ahmedabad,9493,0,1.6,0
+Air India,Bangkok,Thailand,Delhi,76827,71978,1477.4,643.1
+Air India,Bangkok,Thailand,Mumbai,55007,58579,2511.9,1387.7
+Air India,Birmingham,United Kingdom,Amritsar,25252,24029,0.3,0
+Air India,Birmingham,United Kingdom,Delhi,43024,43741,722.3,550.1
+Air India,Chicago,United States,Delhi,70459,76857,1190.2,996.5
+Air India,Chicago,United States,Hyderabad,21518,25208,3.6,0
+Air India,Cologne,Germany,Delhi,228,217,0,0
+Air India,Colombo,Sri Lanka,Chennai,48321,48743,289.9,167.4
+Air India,Colombo,Sri Lanka,Delhi,35867,43142,339.4,66.6
+Air India,Dammam,Saudi Arabia,Delhi,52930,47173,441,33.6
+Air India,Dhaka,Bangladesh,Kolkata,39748,48054,430.6,216.4
+Air India,Dubai,United Arab Emirates,Bangalore,4644,4464,11,8.1
+Air India,Dubai,United Arab Emirates,Chennai,50422,49638,27.2,876.9
+Air India,Dubai,United Arab Emirates,Delhi,81244,81249,1624.9,4053
+Air India,Dubai,United Arab Emirates,Goa,22919,18598,14.9,0
+Air India,Dubai,United Arab Emirates,Hyderabad,39763,36924,8.5,371.2
+Air India,Dubai,United Arab Emirates,Kochi,9111,12566,0.9,187.5
+Air India,Dubai,United Arab Emirates,Kozhikode,60386,56094,7.1,853.5
+Air India,Dubai,United Arab Emirates,Mumbai,49413,50511,135.9,1035.9
+Air India,Dubai,United Arab Emirates,Visakhapatnam,17419,16825,1.6,0
+Air India,Frankfurt,Germany,Amritsar,0,9,0,0
+Air India,Frankfurt,Germany,Delhi,70647,65590,1877.1,1778.8
+Air India,Hong Kong,Hong Kong,Delhi,39696,45093,3566.2,1927.8
+Air India,Hong Kong,Hong Kong,Kolkata,120,0,0,0
+Air India,Hong Kong,Hong Kong,Mumbai,13163,10791,5.5,0
+Air India,Jeddah,Saudi Arabia,Delhi,40135,32096,996.3,1305.8
+Air India,Jeddah,Saudi Arabia,Hyderabad,23438,23910,8.2,59.1
+Air India,Jeddah,Saudi Arabia,Kochi,62209,60232,10.3,2920
+Air India,Jeddah,Saudi Arabia,Kozhikode,7721,7796,5.2,220.5
+Air India,Jeddah,Saudi Arabia,Lucknow,7244,6261,0,0
+Air India,Jeddah,Saudi Arabia,Mumbai,56286,52091,254.3,1950.2
+Air India,Kabul,Afghanistan,Delhi,19774,14181,249,394.9
+Air India,Kathmandu,Nepal,Delhi,91524,87285,14.6,421.1
+Air India,Kathmandu,Nepal,Kolkata,15117,15649,0,34.6
+Air India,Kathmandu,Nepal,Varanasi,671,1114,0,1.3
+Air India,Kuwait City,Kuwait,Ahmedabad,7939,7238,33.6,1
+Air India,Kuwait City,Kuwait,Chennai,20055,17323,13.4,9.8
+Air India,Kuwait City,Kuwait,Goa,8727,8221,59.4,1
+Air India,Kuwait City,Kuwait,Hyderabad,8471,7725,31,0.1
+Air India,Kuwait City,Kuwait,Mumbai,0,2539,0,0.7
+Air India,London,United Kingdom,Ahmedabad,14268,20309,11.5,1.2
+Air India,London,United Kingdom,Amritsar,0,7826,0,0
+Air India,London,United Kingdom,Delhi,169411,159248,6778.1,7000.9
+Air India,London,United Kingdom,Mumbai,59197,48187,2594.8,3497.2
+Air India,Malé,Maldives,Bangalore,29255,31368,1.7,209.3
+Air India,Malé,Maldives,Chennai,2008,1982,0,0.9
+Air India,Malé,Maldives,Trivandrum,24799,26600,9.2,969
+Air India,Melbourne,Australia,Delhi,28986,34500,330.3,468.5
+Air India,Milan,Italy,Delhi,30569,27558,590.9,344.1
+Air India,Moscow,Russia,Delhi,19024,23101,606.2,786
+Air India,Moscow,Russia,Goa,1940,2191,0,0
+Air India,Muscat,Oman,Bangalore,2112,2027,0,3.3
+Air India,Muscat,Oman,Chennai,31241,28426,2.3,83.6
+Air India,Muscat,Oman,Delhi,45650,43955,90.3,203.8
+Air India,Muscat,Oman,Hyderabad,13319,15273,1,0
+Air India,Muscat,Oman,Mumbai,38975,48975,7.1,81.2
+Air India,New York,United States,Delhi,78617,86012,1066.8,926.6
+Air India,New York,United States,Mumbai,9056,15348,29,42.6
+Air India,Newark,United States,Ahmedabad,27873,31382,0.1,0
+Air India,Newark,United States,Mumbai,62557,68912,616.2,663.3
+Air India,Osaka,Japan,Delhi,6045,6682,75.5,67.6
+Air India,Osaka,Japan,Kolkata,29,0,0,0
+Air India,Osaka,Japan,Mumbai,912,638,0,0
+Air India,Paris,France,Chennai,7445,6323,0,0
+Air India,Paris,France,Delhi,63144,60610,1318.6,1280.5
+Air India,Riyadh,Saudi Arabia,Delhi,38096,32242,1100.1,2153.1
+Air India,Riyadh,Saudi Arabia,Hyderabad,202,0,0.1,0
+Air India,Riyadh,Saudi Arabia,Kochi,24492,24217,26.1,874
+Air India,Riyadh,Saudi Arabia,Kozhikode,3172,4353,4.3,114.5
+Air India,Riyadh,Saudi Arabia,Mumbai,78172,91760,917.5,3121.7
+Air India,Riyadh,Saudi Arabia,Trivandrum,23296,26504,13.1,611.5
+Air India,Rome,Italy,Delhi,31079,24934,78,282.4
+Air India,San Francisco,United States,Bangalore,398,597,0,0
+Air India,San Francisco,United States,Delhi,9431,10833,11.1,112.9
+Air India,Seoul,South Korea,Delhi,14046,15032,46.9,46.3
+Air India,Seoul,South Korea,Mumbai,1833,1453,0,0
+Air India,Shanghai,China,Delhi,35355,34461,2932.8,765
+Air India,Shanghai,China,Mumbai,11613,12003,65,37
+Air India,Sharjah,United Arab Emirates,Chennai,4299,11607,0,0.9
+Air India,Sharjah,United Arab Emirates,Kochi,33423,37412,6.7,646.9
+Air India,Sharjah,United Arab Emirates,Kozhikode,57531,52846,26.3,1076
+Air India,Sharjah,United Arab Emirates,Mumbai,0,49,0,0
+Air India,Sharjah,United Arab Emirates,Trivandrum,40275,32910,9.7,585
+Air India,Singapore,Singapore,Chennai,55172,62666,1635.3,494.7
+Air India,Singapore,Singapore,Delhi,68004,72805,2612.8,2696.5
+Air India,Singapore,Singapore,Mumbai,64151,69667,2487.3,2684.5
+Air India,Sydney,Australia,Delhi,34311,41957,356.8,914.6
+Air India,Tokyo,Japan,Delhi,29895,29811,1310.3,996
+Air India,Yangon,Myanmar,Delhi,2597,2504,0,0.2
+Air India,Yangon,Myanmar,Gaya,5958,5008,1.2,0.5
+Air India,Yangon,Myanmar,Kolkata,5949,7048,0.5,74.4
+Air India Express,Abu Dhabi,United Arab Emirates,Kochi,53489,60694,1,42.4
+Air India Express,Abu Dhabi,United Arab Emirates,Kozhikode,52421,60951,3.4,0
+Air India Express,Abu Dhabi,United Arab Emirates,Mangalore,23276,28007,0.3,0.3
+Air India Express,Abu Dhabi,United Arab Emirates,Trivandrum,54655,59713,2.6,126.9
+Air India Express,Al Ain,United Arab Emirates,Kozhikode,7354,8402,0,0
+Air India Express,Bahrain,Bahrain,Kochi,5849,10742,0,0
+Air India Express,Bahrain,Bahrain,Kozhikode,21856,28148,0,138.9
+Air India Express,Bahrain,Bahrain,Mangalore,9296,13625,0,0.8
+Air India Express,Dammam,Saudi Arabia,Kochi,1059,1732,0,0
+Air India Express,Dammam,Saudi Arabia,Kozhikode,26066,26541,15.3,102.2
+Air India Express,Dammam,Saudi Arabia,Mangalore,22848,25807,13.4,0
+Air India Express,Doha,Qatar,Kochi,8684,7360,0,0
+Air India Express,Doha,Qatar,Kozhikode,29824,32288,0.9,115.8
+Air India Express,Doha,Qatar,Mangalore,10936,15056,0.7,0.1
+Air India Express,Doha,Qatar,Mumbai,18745,24577,0.1,19.8
+Air India Express,Dubai,United Arab Emirates,Amritsar,55769,62259,2.1,6.2
+Air India Express,Dubai,United Arab Emirates,Jaipur,28681,33034,1,0.2
+Air India Express,Dubai,United Arab Emirates,Kochi,52403,59755,4.8,524.2
+Air India Express,Dubai,United Arab Emirates,Kozhikode,59222,62026,9.3,212.3
+Air India Express,Dubai,United Arab Emirates,Lucknow,59161,59904,2.5,6.3
+Air India Express,Dubai,United Arab Emirates,Mangalore,111367,118708,11.3,11
+Air India Express,Dubai,United Arab Emirates,Pune,16074,21317,0,13.2
+Air India Express,Dubai,United Arab Emirates,Tiruchirappalli,59238,61192,2.1,126.1
+Air India Express,Dubai,United Arab Emirates,Trivandrum,37639,40923,3.6,266.2
+Air India Express,Kuala Lumpur,Malaysia,Chennai,18081,22728,5.7,6.3
+Air India Express,Kuala Lumpur,Malaysia,Tiruchirappalli,7947,9511,0,0
+Air India Express,Kuwait City,Kuwait,Kochi,574,647,0.7,0
+Air India Express,Kuwait City,Kuwait,Kozhikode,23143,24098,32.1,36.2
+Air India Express,Kuwait City,Kuwait,Mangalore,12681,11250,6,0
+Air India Express,Muscat,Oman,Kochi,35280,38054,0,250.2
+Air India Express,Muscat,Oman,Kozhikode,53995,57355,0.1,326.6
+Air India Express,Muscat,Oman,Mangalore,20253,22130,0,1.2
+Air India Express,Muscat,Oman,Trivandrum,29457,28844,0.4,187.3
+Air India Express,Ras Al Khaimah,United Arab Emirates,Kozhikode,171,144,0,0
+Air India Express,Salalah,Oman,Kochi,4811,4412,0,0
+Air India Express,Salalah,Oman,Kozhikode,10076,11123,0,1
+Air India Express,Salalah,Oman,Trivandrum,3068,4249,0,19.9
+Air India Express,Sharjah,United Arab Emirates,Kochi,48705,60124,10.5,471.2
+Air India Express,Sharjah,United Arab Emirates,Kozhikode,57002,62932,18.9,312.3
+Air India Express,Sharjah,United Arab Emirates,Mumbai,377,372,0,0
+Air India Express,Sharjah,United Arab Emirates,Trivandrum,21504,25096,1.7,119.6
+Air India Express,Sharjah,United Arab Emirates,Varanasi,14376,16581,0.4,0
+Air India Express,Singapore,Singapore,Chennai,8064,7810,0,0
+Air India Express,Singapore,Singapore,Tiruchirappalli,53423,55598,3.9,190.6
+Air Manas,Bishkek,Kyrgyzstan,Delhi,7233,8237,18.1,481.1
+Air Mauritius,Mauritius,Mauritius,Bangalore,7302,6476,12.1,79.9
+Air Mauritius,Mauritius,Mauritius,Chennai,5795,6700,9.4,169.4
+Air Mauritius,Mauritius,Mauritius,Delhi,23742,24984,162.1,522
+Air Mauritius,Mauritius,Mauritius,Mumbai,48160,51193,98.4,1983.7
+Air Seychelles,Seychelles,Seychelles,Mumbai,21577,20748,2.8,34.9
+AirAsia,Kuala Lumpur,Malaysia,Goa,1250,1017,15.6,10.9
+AirAsia,Kuala Lumpur,Malaysia,Hyderabad,28201,26228,93.2,239.9
+AirAsia,Kuala Lumpur,Malaysia,Kochi,68244,68260,104.7,332.5
+AirAsia,Kuala Lumpur,Malaysia,Kolkata,50178,45027,198.9,585.9
+AirAsia,Kuala Lumpur,Malaysia,Tiruchirappalli,163980,161760,0.8,2490.2
+AirAsia,Kuala Lumpur,Malaysia,Visakhapatnam,8284,8801,60.9,111.2
+AirAsia X,Kuala Lumpur,Malaysia,Delhi,14762,5550,462.1,184.6
+All Nippon Airways,Tokyo,Japan,Delhi,36252,47711,2558,3555.9
+All Nippon Airways,Tokyo,Japan,Mumbai,10784,11873,109,422.1
+Ariana Afghan Airlines,Kabul,Afghanistan,Delhi,17351,19069,253.5,756.9
+Ariana Afghan Airlines,Kandahar,Afghanistan,Delhi,1451,1313,0,0
+Asiana Airlines,Seoul,South Korea,Delhi,32568,33942,510.2,973.9
+Austrian Airlines,Vienna,Austria,Delhi,51785,58132,1917.5,2610.8
+Bangkok Airways,Bangkok,Thailand,Mumbai,45324,46525,33.1,640.4
+Bhutan Airlines,Bangkok,Thailand,Kolkata,14447,15042,0,0
+Bhutan Airlines,Paro,Bhutan,Kolkata,9115,7589,0,0.6
+Biman Bangladesh Airlines,Chittagong,Bangladesh,Kolkata,3546,9586,0,0.4
+Biman Bangladesh Airlines,Dhaka,Bangladesh,Kolkata,46042,47587,7.3,19.6
+British Airways,Istanbul,Turkey,Mumbai,0,269,0,18
+British Airways,London,United Kingdom,Bangalore,79830,87221,3188,5062
+British Airways,London,United Kingdom,Chennai,60847,64335,2146,4072
+British Airways,London,United Kingdom,Delhi,140068,153653,4559,10031
+British Airways,London,United Kingdom,Hyderabad,63575,68605,1894,3519
+British Airways,London,United Kingdom,Mumbai,151345,170955,6482,11421
+British Airways,Manchester,United Kingdom,Delhi,0,207,0,13
+Buddha Air,Kathmandu,Nepal,Varanasi,200,165,0,0
+Cathay Pacific,Amsterdam,Netherlands,Delhi,0,0,0,692
+Cathay Pacific,Amsterdam,Netherlands,Mumbai,0,0,91,0
+Cathay Pacific,Frankfurt,Germany,Delhi,0,0,0,1775.8
+Cathay Pacific,Frankfurt,Germany,Mumbai,0,0,2597.8,37.1
+Cathay Pacific,Hong Kong,Hong Kong,Bangalore,0,0,1910.7,2571.4
+Cathay Pacific,Hong Kong,Hong Kong,Chennai,70323,68641,18688.9,14523.1
+Cathay Pacific,Hong Kong,Hong Kong,Delhi,150413,159674,42338.1,8352.2
+Cathay Pacific,Hong Kong,Hong Kong,Hyderabad,37567,40098,2265,4591.7
+Cathay Pacific,Hong Kong,Hong Kong,Kolkata,0,0,1938.1,1580.7
+Cathay Pacific,Hong Kong,Hong Kong,Mumbai,108591,112662,14848.8,12251.5
+Cathay Pacific,London,United Kingdom,Delhi,0,0,0,1080.6
+Cathay Pacific,London,United Kingdom,Mumbai,0,0,1042.3,40
+Cathay Pacific,Milan,Italy,Mumbai,0,0,63.4,77.1
+Cathay Pacific,Paris,France,Delhi,0,0,500.9,0
+Cathay Pacific,Paris,France,Mumbai,0,0,0,723.7
+China Airlines,Rome,Italy,Delhi,4812,24335,145.1,423.3
+China Airlines,Taipei,Taiwan,Delhi,11836,31544,784.8,740.1
+China Eastern Airlines,Beijing,China,Delhi,61370,59350,2502.3,1741
+China Eastern Airlines,Kunming,China,Kolkata,31010,32463,197.7,384.9
+China Southern Airlines,Guangzhou,China,Delhi,83838,85073,1691.6,528.5
+Dragonair,Hong Kong,Hong Kong,Bangalore,80047,75985,1840.8,2074.2
+Dragonair,Hong Kong,Hong Kong,Kolkata,18469,19076,55.7,86.7
+Drukair,Bangkok,Thailand,Kolkata,2145,1347,0,0
+Drukair,Kathmandu,Nepal,Delhi,3162,1135,0.1,0.2
+Drukair,Paro,Bhutan,Delhi,19908,21211,6.8,48.3
+Drukair,Paro,Bhutan,Kolkata,12444,11170,0.5,16.7
+Drukair,Singapore,Singapore,Kolkata,6908,5483,0,0
+EgyptAir,Cairo,Egypt,Mumbai,14180,16474,100,101.5
+El Al,Tel Aviv,Israel,Mumbai,28543,29780,740.5,1265.6
+Emirates,Dubai,United Arab Emirates,Ahmedabad,119360,120481,2117.7,6185.2
+Emirates,Dubai,United Arab Emirates,Bangalore,305082,302236,10808.3,18588.6
+Emirates,Dubai,United Arab Emirates,Chennai,316310,340043,12571,18423
+Emirates,Dubai,United Arab Emirates,Delhi,453631,454366,11813.2,27021.1
+Emirates,Dubai,United Arab Emirates,Hyderabad,319412,333035,3435.8,13286
+Emirates,Dubai,United Arab Emirates,Kochi,247632,265566,2110.8,16554.1
+Emirates,Dubai,United Arab Emirates,Kolkata,149105,155216,3852.7,9147.3
+Emirates,Dubai,United Arab Emirates,Kozhikode,12949,14532,44,668
+Emirates,Dubai,United Arab Emirates,Mumbai,555314,595725,16346.1,32710.6
+Emirates,Dubai,United Arab Emirates,Trivandrum,154518,167333,578,11417.5
+Ethiopian Airlines,Addis Ababa,Ethiopia,Chennai,0,0,125.4,1601.8
+Ethiopian Airlines,Addis Ababa,Ethiopia,Delhi,37960,39292,126.9,170.7
+Ethiopian Airlines,Addis Ababa,Ethiopia,Mumbai,15006,14434,208.8,2378.3
+Ethiopian Airlines,Hong Kong,Hong Kong,Chennai,0,0,2395.8,277.8
+Etihad Airways,Abu Dhabi,United Arab Emirates,Ahmedabad,42727,45551,210.5,438.3
+Etihad Airways,Abu Dhabi,United Arab Emirates,Bangalore,86703,93951,362.6,832.7
+Etihad Airways,Abu Dhabi,United Arab Emirates,Chennai,113434,118858,150.2,1612.5
+Etihad Airways,Abu Dhabi,United Arab Emirates,Delhi,132591,159495,5321.6,7236.2
+Etihad Airways,Abu Dhabi,United Arab Emirates,Hyderabad,119982,125620,455.9,1017.3
+Etihad Airways,Abu Dhabi,United Arab Emirates,Jaipur,34112,37755,92.3,175.2
+Etihad Airways,Abu Dhabi,United Arab Emirates,Kochi,145848,138371,171.9,2040.9
+Etihad Airways,Abu Dhabi,United Arab Emirates,Kolkata,26368,29455,20.8,347.2
+Etihad Airways,Abu Dhabi,United Arab Emirates,Kozhikode,127413,122934,792.4,1560.7
+Etihad Airways,Abu Dhabi,United Arab Emirates,Mumbai,272551,225549,6716.7,13400.4
+Etihad Airways,Abu Dhabi,United Arab Emirates,Trivandrum,58837,64630,54.1,1199.7
+FedEx,Dubai,United Arab Emirates,Bangalore,0,0,2311.4,5349.6
+FedEx,Dubai,United Arab Emirates,Delhi,0,0,30.7,7228.8
+FedEx,Dubai,United Arab Emirates,Mumbai,0,0,1914.2,8934.1
+FedEx,Guangzhou,China,Delhi,0,0,5969,1126.2
+FedEx,Guangzhou,China,Mumbai,0,0,0,1302.9
+FedEx,Paris,France,Delhi,0,0,2808.5,0
+FedEx,Paris,France,Mumbai,0,0,852.4,0
+Finnair,Helsinki,Finland,Delhi,41282,43242,1741.8,2826.8
+flydubai,Dubai,United Arab Emirates,Ahmedabad,12446,15856,2.4,176
+flydubai,Dubai,United Arab Emirates,Chennai,21273,23775,10,293
+flydubai,Dubai,United Arab Emirates,Delhi,41279,41539,102.5,628.2
+flydubai,Dubai,United Arab Emirates,Hyderabad,34694,34106,5.9,507.4
+flydubai,Dubai,United Arab Emirates,Kochi,32029,31935,9.5,441.3
+flydubai,Dubai,United Arab Emirates,Lucknow,26357,25795,2.6,104.8
+flydubai,Dubai,United Arab Emirates,Mumbai,35150,40782,118.5,458.3
+flydubai,Dubai,United Arab Emirates,Trivandrum,23146,24686,17,437.2
+Gulf Air,Bahrain,Bahrain,Chennai,67951,65890,49.8,966.8
+Gulf Air,Bahrain,Bahrain,Delhi,110470,102791,442,1651.6
+Gulf Air,Bahrain,Bahrain,Hyderabad,39238,40031,7,0.2
+Gulf Air,Bahrain,Bahrain,Kochi,55822,49449,66.5,1193.5
+Gulf Air,Bahrain,Bahrain,Mumbai,89330,106258,371,2953.3
+Gulf Air,Bahrain,Bahrain,Trivandrum,53523,47345,191.4,987.8
+IndiGo,Bangkok,Thailand,Kolkata,114802,105506,115.8,560.1
+IndiGo,Dubai,United Arab Emirates,Bangalore,47027,50236,65.5,709.7
+IndiGo,Dubai,United Arab Emirates,Chennai,47019,54123,57.4,654.5
+IndiGo,Dubai,United Arab Emirates,Delhi,119403,124690,231.4,868.4
+IndiGo,Dubai,United Arab Emirates,Hyderabad,51084,56893,0.6,255.1
+IndiGo,Dubai,United Arab Emirates,Kochi,57783,57079,2.2,1257
+IndiGo,Dubai,United Arab Emirates,Kozhikode,56098,54872,2,723.4
+IndiGo,Dubai,United Arab Emirates,Mumbai,96920,114665,149.1,1271.3
+IndiGo,Dubai,United Arab Emirates,Trivandrum,58115,59892,152.1,1113.6
+IndiGo,Kathmandu,Nepal,Delhi,56669,57012,42.8,421.1
+IndiGo,Muscat,Oman,Mumbai,43985,58595,88.4,996.9
+IndiGo,Singapore,Singapore,Chennai,52245,55522,212.8,1286.7
+Iran Air,Tehran,Iran,Mumbai,17353,17404,30.7,443.6
+Iraqi Airways,Baghdad,Iraq,Delhi,2586,3641,0,0
+Iraqi Airways,Basra,Iraq,Delhi,993,986,0,0
+Island Aviation Services,Dhaka,Bangladesh,Chennai,10685,9655,76.8,364
+Island Aviation Services,Haa Dhaalu Atoll,Maldives,Trivandrum,2394,3692,0,3.5
+Island Aviation Services,Malé,Maldives,Chennai,5529,6824,6.8,196.9
+Island Aviation Services,Malé,Maldives,Trivandrum,27158,27092,1.4,304.5
+Japan Airlines,Tokyo,Japan,Delhi,46379,51461,4784.3,2524.3
+Jet Airways,Abu Dhabi,United Arab Emirates,Ahmedabad,44534,47541,70.8,163.2
+Jet Airways,Abu Dhabi,United Arab Emirates,Bangalore,49523,43930,121.7,461.4
+Jet Airways,Abu Dhabi,United Arab Emirates,Chennai,43527,41361,16.8,237.2
+Jet Airways,Abu Dhabi,United Arab Emirates,Delhi,55212,52652,170.1,222.9
+Jet Airways,Abu Dhabi,United Arab Emirates,Goa,6953,7910,12.4,7.6
+Jet Airways,Abu Dhabi,United Arab Emirates,Hyderabad,41503,44585,7.4,129.3
+Jet Airways,Abu Dhabi,United Arab Emirates,Kochi,48576,52701,21.4,509.7
+Jet Airways,Abu Dhabi,United Arab Emirates,Lucknow,54309,50454,3.8,388.8
+Jet Airways,Abu Dhabi,United Arab Emirates,Mangalore,46656,49720,11.6,26
+Jet Airways,Abu Dhabi,United Arab Emirates,Mumbai,101179,104406,295.2,905.7
+Jet Airways,Abu Dhabi,United Arab Emirates,Pune,37497,47257,0,0
+Jet Airways,Amsterdam,Netherlands,Delhi,644,469,19.1,27
+Jet Airways,Amsterdam,Netherlands,Mumbai,1019,1334,34.2,29.2
+Jet Airways,Bahrain,Bahrain,Mumbai,45299,46958,178,1036.1
+Jet Airways,Bangkok,Thailand,Delhi,55744,54392,416.4,500.3
+Jet Airways,Bangkok,Thailand,Mumbai,123558,120272,1032.2,1845.8
+Jet Airways,Brussels,Belgium,Delhi,36191,39158,2223,2517.8
+Jet Airways,Brussels,Belgium,Mumbai,47721,48231,2859.5,2312.1
+Jet Airways,Colombo,Sri Lanka,Mumbai,96232,98400,755.3,839.6
+Jet Airways,Dammam,Saudi Arabia,Delhi,54055,52861,61.9,604.2
+Jet Airways,Dammam,Saudi Arabia,Hyderabad,5885,5723,0,0
+Jet Airways,Dammam,Saudi Arabia,Kochi,40915,45762,72.9,966.9
+Jet Airways,Dammam,Saudi Arabia,Kozhikode,44053,46092,21.6,743.5
+Jet Airways,Dammam,Saudi Arabia,Mumbai,49070,54385,128.8,575.3
+Jet Airways,Dammam,Saudi Arabia,Trivandrum,50411,53863,17.4,845.7
+Jet Airways,Dhaka,Bangladesh,Delhi,42213,43475,750.4,740.8
+Jet Airways,Dhaka,Bangladesh,Kolkata,53731,53609,510.5,697.7
+Jet Airways,Dhaka,Bangladesh,Mumbai,38607,41132,859.6,721.7
+Jet Airways,Doha,Qatar,Delhi,55020,54203,29.7,215.7
+Jet Airways,Doha,Qatar,Kochi,49498,54084,2.1,673.7
+Jet Airways,Doha,Qatar,Kozhikode,41261,44853,0.5,801.1
+Jet Airways,Doha,Qatar,Mumbai,84544,95509,101.3,997.9
+Jet Airways,Doha,Qatar,Trivandrum,25574,28288,0,473.2
+Jet Airways,Dubai,United Arab Emirates,Delhi,109719,108989,432.1,1257.8
+Jet Airways,Dubai,United Arab Emirates,Kochi,48311,50700,4.1,817.7
+Jet Airways,Dubai,United Arab Emirates,Mangalore,55019,56298,4.5,440.3
+Jet Airways,Dubai,United Arab Emirates,Mumbai,246488,260769,615.2,3565.5
+Jet Airways,Ho Chi Minh City,Vietnam,Delhi,1344,760,0,88.3
+Jet Airways,Ho Chi Minh City,Vietnam,Mumbai,6192,4553,2.2,138.8
+Jet Airways,Hong Kong,Hong Kong,Delhi,75427,76927,5709,3067.8
+Jet Airways,Hong Kong,Hong Kong,Mumbai,95343,92437,7345.3,5231.6
+Jet Airways,Jeddah,Saudi Arabia,Mumbai,60147,53233,1.2,446.4
+Jet Airways,Kathmandu,Nepal,Delhi,100780,90204,449.7,420.6
+Jet Airways,Kathmandu,Nepal,Mumbai,44948,39211,142.3,180.6
+Jet Airways,Kuwait City,Kuwait,Chennai,3864,4261,0.5,129.7
+Jet Airways,Kuwait City,Kuwait,Mumbai,104649,108913,266.9,1176.9
+Jet Airways,London,United Kingdom,Delhi,115516,108181,4988.6,6377.7
+Jet Airways,London,United Kingdom,Mumbai,223005,226972,8917.7,12893.5
+Jet Airways,Muscat,Oman,Delhi,1318,1201,11.3,3.4
+Jet Airways,Muscat,Oman,Kochi,47116,52253,217.6,960.7
+Jet Airways,Muscat,Oman,Mumbai,50677,52651,170.9,642.1
+Jet Airways,Muscat,Oman,Trivandrum,50495,48180,23.4,834.6
+Jet Airways,New York,United States,Mumbai,29208,28609,146.8,586
+Jet Airways,Newark,United States,Mumbai,9621,10942,19.7,202.1
+Jet Airways,Paris,France,Mumbai,76563,67376,3864.1,3879.3
+Jet Airways,Riyadh,Saudi Arabia,Mumbai,61288,59686,0,633
+Jet Airways,Sharjah,United Arab Emirates,Kochi,51938,54527,67.2,967.4
+Jet Airways,Singapore,Singapore,Chennai,44953,52637,425.5,600.3
+Jet Airways,Singapore,Singapore,Delhi,61358,59579,1069.4,847.9
+Jet Airways,Singapore,Singapore,Hyderabad,251,249,0,0
+Jet Airways,Singapore,Singapore,Mumbai,102222,103542,663.1,696.2
+Jet Airways,Toronto,Canada,Delhi,48302,53226,403.5,289.5
+Kalitta Air,Hong Kong,Hong Kong,Delhi,0,0,8458.2,1325.3
+Kalitta Air,Leipzig,Germany,Delhi,0,0,4099.1,10024.3
+Kam Air,Kabul,Afghanistan,Delhi,32381,28944,0,1053.1
+Kenya Airways,Nairobi,Kenya,Mumbai,90141,97586,903.4,1975.7
+KLM,Amsterdam,Netherlands,Delhi,97212,102380,2243.2,4489
+Korean Air,Seoul,South Korea,Mumbai,23938,24878,1033.4,999.4
+Kuwait Airways,Kuwait City,Kuwait,Ahmedabad,9149,8503,0.7,0
+Kuwait Airways,Kuwait City,Kuwait,Bangalore,7864,8601,1.8,0
+Kuwait Airways,Kuwait City,Kuwait,Chennai,35235,37401,245.2,2183.4
+Kuwait Airways,Kuwait City,Kuwait,Delhi,47965,50243,812.4,1358
+Kuwait Airways,Kuwait City,Kuwait,Kochi,71005,75217,370.6,2201.9
+Kuwait Airways,Kuwait City,Kuwait,Mumbai,58639,79983,671,5779.3
+Kuwait Airways,Kuwait City,Kuwait,Trivandrum,31458,32588,170.7,1301.8
+Lufthansa,Frankfurt,Germany,Bangalore,92785,93651,8951.4,5174.4
+Lufthansa,Frankfurt,Germany,Chennai,75810,80704,5125.1,4497.5
+Lufthansa,Frankfurt,Germany,Delhi,138778,147755,2002.1,3404.2
+Lufthansa,Frankfurt,Germany,Hyderabad,0,0,1323.1,5405.4
+Lufthansa,Frankfurt,Germany,Mumbai,100947,108805,14493.9,9318
+Lufthansa,Frankfurt,Germany,Pune,12605,12698,0,0
+Lufthansa,Hong Kong,Hong Kong,Mumbai,0,0,0,143.2
+Lufthansa,Munich,Germany,Delhi,66433,70062,3105.3,4108.5
+Lufthansa,Munich,Germany,Mumbai,63757,67081,5143.8,4312
+Lufthansa,Sharjah,United Arab Emirates,Chennai,0,0,0,35.4
+Lufthansa,Sharjah,United Arab Emirates,Hyderabad,0,0,0,47.8
+Mahan Air,Tehran,Iran,Delhi,17288,16477,128.1,842.4
+Malaysia Airlines,Kuala Lumpur,Malaysia,Bangalore,76434,71957,1536.8,1802.8
+Malaysia Airlines,Kuala Lumpur,Malaysia,Chennai,82793,88179,3891.6,2727
+Malaysia Airlines,Kuala Lumpur,Malaysia,Delhi,108380,111805,4175.1,4574
+Malaysia Airlines,Kuala Lumpur,Malaysia,Hyderabad,41723,42838,529.2,527.8
+Malaysia Airlines,Kuala Lumpur,Malaysia,Kochi,8443,8146,14.6,33.1
+Malaysia Airlines,Kuala Lumpur,Malaysia,Mumbai,104465,99391,2251.6,2685.1
+Malindo Air,Kuala Lumpur,Malaysia,Amritsar,8339,8037,0,0
+Malindo Air,Kuala Lumpur,Malaysia,Delhi,62271,59882,105.8,300.4
+Malindo Air,Kuala Lumpur,Malaysia,Kochi,50119,50058,0,21.1
+Malindo Air,Kuala Lumpur,Malaysia,Mumbai,39971,40087,0,0
+Malindo Air,Kuala Lumpur,Malaysia,Tiruchirappalli,84084,74832,0,460.8
+Malindo Air,Kuala Lumpur,Malaysia,Trivandrum,12209,10218,0,13.3
+Malindo Air,Kuala Lumpur,Malaysia,Visakhapatnam,15428,14465,0,0
+Mihin Lanka,Colombo,Sri Lanka,Chennai,17074,17314,370.9,90.6
+Mihin Lanka,Colombo,Sri Lanka,Gaya,5399,5240,0,0
+Mihin Lanka,Colombo,Sri Lanka,Kolkata,12820,14155,7.2,31.9
+Mihin Lanka,Colombo,Sri Lanka,Madurai,46325,49067,0,0
+Mihin Lanka,Colombo,Sri Lanka,Varanasi,5148,5749,0,0.2
+Myanmar Airways International,Yangon,Myanmar,Gaya,7653,7836,0,0
+Nepal Airlines,Kathmandu,Nepal,Bangalore,0,5,0,0
+Nepal Airlines,Kathmandu,Nepal,Delhi,43766,44411,0.1,169.5
+Oman Air,Muscat,Oman,Bangalore,51155,50184,117.2,902.2
+Oman Air,Muscat,Oman,Chennai,90421,95191,118.4,1315.9
+Oman Air,Muscat,Oman,Delhi,91010,97011,655.4,1384.7
+Oman Air,Muscat,Oman,Goa,27817,31029,20.1,89
+Oman Air,Muscat,Oman,Hyderabad,100974,99716,213.7,933.6
+Oman Air,Muscat,Oman,Jaipur,43843,50075,186.4,182.6
+Oman Air,Muscat,Oman,Kochi,64078,62677,66.4,1140.1
+Oman Air,Muscat,Oman,Kozhikode,90813,50036,80,1134
+Oman Air,Muscat,Oman,Lucknow,59117,60425,101.8,501.3
+Oman Air,Muscat,Oman,Mumbai,89296,106775,0,1465.6
+Oman Air,Muscat,Oman,Trivandrum,46983,52728,137.1,824.7
+Pakistan International Airlines,Karachi,Pakistan,Delhi,3180,6326,6.9,24.3
+Pakistan International Airlines,Karachi,Pakistan,Mumbai,6807,11859,11.3,280.8
+Pakistan International Airlines,Lahore,Pakistan,Delhi,2091,6640,43.8,24.6
+Qatar Airways,Dhaka,Bangladesh,Kolkata,0,0,0,1042.6
+Qatar Airways,Doha,Qatar,Ahmedabad,54033,56901,865.1,4337.7
+Qatar Airways,Doha,Qatar,Amritsar,54094,54837,19.4,142.9
+Qatar Airways,Doha,Qatar,Bangalore,86472,92528,5625.3,9666
+Qatar Airways,Doha,Qatar,Chennai,97889,102121,11499.4,15062.8
+Qatar Airways,Doha,Qatar,Delhi,166820,159871,9110.4,16059.4
+Qatar Airways,Doha,Qatar,Goa,51143,53787,20.2,658.1
+Qatar Airways,Doha,Qatar,Hyderabad,58633,59627,1158.2,3775.2
+Qatar Airways,Doha,Qatar,Kochi,144395,141500,482.7,8644.3
+Qatar Airways,Doha,Qatar,Kolkata,53404,54619,2710.8,2955.5
+Qatar Airways,Doha,Qatar,Kozhikode,58746,58631,16.7,731.4
+Qatar Airways,Doha,Qatar,Mumbai,94913,104426,13318.9,16662.2
+Qatar Airways,Doha,Qatar,Nagpur,4668,8496,1.2,17.4
+Qatar Airways,Doha,Qatar,Trivandrum,58156,57642,16.8,1038.4
+Regent Airways,Chittagong,Bangladesh,Kolkata,30596,30092,0,0
+Regent Airways,Dhaka,Bangladesh,Kolkata,31093,34273,0,0.1
+Safi Airways,Kabul,Afghanistan,Delhi,26988,25160,111.3,588.4
+Saudia,Dammam,Saudi Arabia,Bangalore,4011,3563,0.7,209.6
+Saudia,Dammam,Saudi Arabia,Chennai,10496,9208,51.6,425.6
+Saudia,Dammam,Saudi Arabia,Delhi,1570,2872,0,62.4
+Saudia,Dammam,Saudi Arabia,Hyderabad,6606,7357,14.2,82
+Saudia,Dammam,Saudi Arabia,Kochi,7137,5941,8.3,298.7
+Saudia,Dammam,Saudi Arabia,Kozhikode,67,115,0,19.5
+Saudia,Dammam,Saudi Arabia,Mumbai,2316,2969,0,69.3
+Saudia,Jeddah,Saudi Arabia,Bangalore,22175,24460,176.6,1077.5
+Saudia,Jeddah,Saudi Arabia,Chennai,26274,28920,524.4,1824.2
+Saudia,Jeddah,Saudi Arabia,Delhi,59348,64020,79.6,2227
+Saudia,Jeddah,Saudi Arabia,Hyderabad,45539,48809,77.9,1552.3
+Saudia,Jeddah,Saudi Arabia,Kochi,85202,92372,120.6,5211.6
+Saudia,Jeddah,Saudi Arabia,Kozhikode,6143,6325,1.7,178.2
+Saudia,Jeddah,Saudi Arabia,Lucknow,41310,49989,86.8,186
+Saudia,Jeddah,Saudi Arabia,Mumbai,67899,91711,112.8,3405.8
+Saudia,Medina,Saudi Arabia,Delhi,8033,5725,0.3,7.4
+Saudia,Medina,Saudi Arabia,Hyderabad,421,0,0,0
+Saudia,Medina,Saudi Arabia,Mumbai,10132,4713,0.4,28.6
+Saudia,Riyadh,Saudi Arabia,Bangalore,8104,7454,0.8,353.7
+Saudia,Riyadh,Saudi Arabia,Chennai,31833,31814,208.9,1723.7
+Saudia,Riyadh,Saudi Arabia,Delhi,50473,57152,57.3,2059.1
+Saudia,Riyadh,Saudi Arabia,Hyderabad,39161,40974,97.1,1124
+Saudia,Riyadh,Saudi Arabia,Kochi,71599,70555,138.7,4328.5
+Saudia,Riyadh,Saudi Arabia,Kozhikode,2934,3263,5.5,130.3
+Saudia,Riyadh,Saudi Arabia,Lucknow,36910,41603,70.6,1383.6
+Saudia,Riyadh,Saudi Arabia,Mumbai,36688,40559,33.4,1557.8
+SCAT Airlines,Almaty,Kazakhstan,Goa,3518,3479,0,0
+Shandong Airlines,Kunming,China,Delhi,4836,4931,0,0
+SilkAir,Singapore,Singapore,Bangalore,24564,24585,265.1,278.7
+SilkAir,Singapore,Singapore,Chennai,14587,16976,61.7,251.5
+SilkAir,Singapore,Singapore,Coimbatore,22854,24725,28.2,370.6
+SilkAir,Singapore,Singapore,Hyderabad,49998,55963,382.8,565
+SilkAir,Singapore,Singapore,Kochi,49204,53589,119.2,460.1
+SilkAir,Singapore,Singapore,Kolkata,21803,22306,132.7,425.7
+SilkAir,Singapore,Singapore,Trivandrum,20903,23504,21.5,214.1
+SilkAir,Singapore,Singapore,Visakhapatnam,10214,11318,12.7,17.4
+Singapore Airlines,Singapore,Singapore,Ahmedabad,34086,35566,1805.9,2305.5
+Singapore Airlines,Singapore,Singapore,Bangalore,75638,77318,5589,5849.9
+Singapore Airlines,Singapore,Singapore,Chennai,72225,81449,6715.2,6043.7
+Singapore Airlines,Singapore,Singapore,Delhi,192423,192455,12633.2,9811.3
+Singapore Airlines,Singapore,Singapore,Kolkata,32062,32085,1812.4,2958.4
+Singapore Airlines,Singapore,Singapore,Mumbai,180076,183137,11687.9,9757.7
+SpiceJet,Bangkok,Thailand,Chennai,14933,15948,39.6,1.1
+SpiceJet,Bangkok,Thailand,Kolkata,65184,65389,0,537.3
+SpiceJet,Colombo,Sri Lanka,Chennai,24988,25601,30.7,18.6
+SpiceJet,Colombo,Sri Lanka,Madurai,24439,25702,0,0
+SpiceJet,Dubai,United Arab Emirates,Ahmedabad,58074,59300,0.7,349.9
+SpiceJet,Dubai,United Arab Emirates,Amritsar,22946,22210,0.1,43
+SpiceJet,Dubai,United Arab Emirates,Delhi,62846,64219,169,944.4
+SpiceJet,Dubai,United Arab Emirates,Hyderabad,5187,7436,0,41.6
+SpiceJet,Dubai,United Arab Emirates,Jaipur,4948,5648,0,0.3
+SpiceJet,Dubai,United Arab Emirates,Kochi,55331,57795,37.5,575.3
+SpiceJet,Dubai,United Arab Emirates,Kozhikode,23407,23449,53.3,229.9
+SpiceJet,Dubai,United Arab Emirates,Madurai,57488,60655,0,0
+SpiceJet,Dubai,United Arab Emirates,Mumbai,52684,65969,27.3,397.1
+SpiceJet,Dubai,United Arab Emirates,Pune,43267,53277,0,0
+SpiceJet,Kabul,Afghanistan,Delhi,19853,19449,83.9,429.5
+SpiceJet,Kathmandu,Nepal,Delhi,11606,10564,0,44.1
+SpiceJet,Malé,Maldives,Kochi,21243,21697,0,172.7
+SpiceJet,Muscat,Oman,Ahmedabad,27975,41031,0.4,31
+SpiceJet,Sharjah,United Arab Emirates,Pune,648,1204,0,0
+SriLankan Airlines,Colombo,Sri Lanka,Bangalore,69388,68938,1912.2,2070.5
+SriLankan Airlines,Colombo,Sri Lanka,Chennai,257332,275239,4143.2,7932.5
+SriLankan Airlines,Colombo,Sri Lanka,Delhi,48250,47528,844,724.2
+SriLankan Airlines,Colombo,Sri Lanka,Kochi,84716,86590,105.2,1798
+SriLankan Airlines,Colombo,Sri Lanka,Mumbai,44992,46656,463.4,732.8
+SriLankan Airlines,Colombo,Sri Lanka,Tiruchirappalli,86338,96159,32.9,1756.4
+SriLankan Airlines,Colombo,Sri Lanka,Trivandrum,56112,45152,133.5,1351.6
+Swiss,Zurich,Switzerland,Delhi,70320,75547,4017,5187.6
+Swiss,Zurich,Switzerland,Mumbai,64603,77165,5185.9,5758.7
+Tajik Air,Dushanbe,Tajikistan,Delhi,2689,2461,3.3,37.7
+Thai AirAsia,Bangkok,Thailand,Bangalore,15352,14683,96.9,133.1
+Thai AirAsia,Bangkok,Thailand,Chennai,35160,34997,334.4,377.5
+Thai Airways,Bangkok,Thailand,Bangalore,92650,98592,3739.7,3319.7
+Thai Airways,Bangkok,Thailand,Chennai,70231,76559,4171.7,4394.1
+Thai Airways,Bangkok,Thailand,Delhi,220281,243235,9941.6,2431.2
+Thai Airways,Bangkok,Thailand,Gaya,13228,8602,0,0
+Thai Airways,Bangkok,Thailand,Hyderabad,54790,58311,1792.7,2039.8
+Thai Airways,Bangkok,Thailand,Kolkata,86245,92260,2469,2800.4
+Thai Airways,Bangkok,Thailand,Mumbai,101533,110242,4854.4,2906.9
+Thai Airways,Bangkok,Thailand,Varanasi,2504,7918,0,0
+Thomas Cook Airlines,London,United Kingdom,Goa,10203,10692,0.8,121.4
+Thomas Cook Airlines,Manchester,United Kingdom,Goa,11296,13683,2.5,59.8
+Tigerair,Singapore,Singapore,Bangalore,58747,56386,561.4,657.2
+Tigerair,Singapore,Singapore,Chennai,91457,89900,451.9,1092.1
+Tigerair,Singapore,Singapore,Hyderabad,43064,40286,193.2,178
+Tigerair,Singapore,Singapore,Kochi,28088,25739,59.5,163.5
+Tigerair,Singapore,Singapore,Lucknow,6726,6872,0,0
+Tigerair,Singapore,Singapore,Tiruchirappalli,106868,105629,0.4,1325.2
+Transaero Airlines,Moscow,Russia,Delhi,11651,11730,4.6,460.4
+Transaero Airlines,Moscow,Russia,Goa,2983,4112,0.2,19.8
+Turkish Airlines,Istanbul,Turkey,Delhi,96549,98289,4455.9,4367
+Turkish Airlines,Istanbul,Turkey,Mumbai,105862,108821,6009,8377.4
+Turkmenistan Airlines,Ashgabat,Turkmenistan,Amritsar,29493,29504,1.9,75.3
+Turkmenistan Airlines,Ashgabat,Turkmenistan,Delhi,11614,11101,0,135.9
+United Airlines,Newark,United States,Delhi,78074,79677,1293.3,2392.9
+United Airlines,Newark,United States,Mumbai,79296,81798,1582.6,1068.2
+United Airways Bangladesh,Chittagong,Bangladesh,Kolkata,4444,6125,0,0
+United Airways Bangladesh,Dhaka,Bangladesh,Kolkata,2024,4822,0,0
+UPS,Bangkok,Thailand,Mumbai,0,0,5769.9,0
+UPS,Cologne,Germany,Mumbai,0,0,17.9,4559.2
+UPS,Dubai,United Arab Emirates,Mumbai,0,0,0,525.7
+UPS,Shenzhen,China,Mumbai,0,0,0,3.4
+UPS,Taipei,Taiwan,Mumbai,0,0,335.2,0
+Uzbekistan Airways,Navoi,Uzbekistan,Delhi,0,0,3508.2,4735.8
+Uzbekistan Airways,Navoi,Uzbekistan,Mumbai,0,0,2245.4,1203.2
+Uzbekistan Airways,Tashkent,Uzbekistan,Amritsar,11566,11924,4.7,67.2
+Uzbekistan Airways,Tashkent,Uzbekistan,Delhi,40430,38197,177.5,1698.1
+Virgin Atlantic,London,United Kingdom,Delhi,73899,79551,3046.4,4290.5
+Yemenia,Aden,Yemen,Mumbai,21,627,0,3.5
+Yemenia,Sanaa,Yemen,Mumbai,103,1007,0,3.3

@@ -1,0 +1,138 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "flights",
+  "title": "Flights",
+  "description": "The passengers and freight each airline carried between Indian cities and cities abroad, in the financial year 2015-16. Dubai is the busiest city abroad, and Mumbai to Dubai the busiest route.",
+  "licenses": [
+    {
+      "name": "GODL-India"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ministry of Civil Aviation, via data.gov.in, Airline-wise City-Pair wise Scheduled International Passengers and Freight, 2015-16",
+      "path": "https://api.data.gov.in/resource/cc70f2ff-a08a-4fb5-a87f-71d009eb045a"
+    }
+  ],
+  "resources": [
+    {
+      "name": "flights",
+      "path": "flights.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "airline",
+            "type": "string",
+            "description": "The airline. A few carry only freight.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "title": "City abroad",
+            "description": "The city abroad. A city's airports are counted together, but Newark is apart from New York.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "The country or territory the city is in.",
+            "semantics": {
+              "family": "geographic",
+              "meaning": "region",
+              "qualifier": [
+                "of",
+                "country"
+              ]
+            }
+          },
+          {
+            "name": "india",
+            "type": "string",
+            "title": "Indian city",
+            "description": "The Indian city.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "arriving",
+            "type": "integer",
+            "description": "How many passengers flew from the city abroad to the Indian city.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "count"
+            }
+          },
+          {
+            "name": "leaving",
+            "type": "integer",
+            "description": "How many passengers flew from the Indian city to the city abroad.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "count"
+            }
+          },
+          {
+            "name": "freight_in",
+            "type": "number",
+            "title": "Freight in",
+            "description": "Freight flown from the city abroad to the Indian city.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "tonne"
+              ]
+            }
+          },
+          {
+            "name": "freight_out",
+            "type": "number",
+            "title": "Freight out",
+            "description": "Freight flown from the Indian city to the city abroad.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "tonne"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "airline",
+          "city",
+          "india"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ],
+    "LINK": [
+      "from",
+      "india",
+      "to",
+      "city"
+    ],
+    "ROLLUP": [
+      "city",
+      "to",
+      "country"
+    ]
+  }
+}

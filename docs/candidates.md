@@ -280,11 +280,27 @@ The daily heat, rain and wind of Delhi, Mumbai and Bangalore from 2020 to 2023, 
 - The stations are Safdarjung, Mumbai's airport and Bangalore's city observatory. They're measured, where NASA's POWER is a model over squares of about 50 km, and its square for Mumbai runs well inland.
 - NOAA's longer daily record, GHCN-Daily, was looked at first. It lacks most of Mumbai's highest temperatures from 2016.
 - 2020 to 2023 misses 3 to 5 days a city, where 2024 misses 13 to 16. A missing day keeps its row with empty cells, so a line breaks there.
-- Rain is empty on 90 more days. On about half the days the station sent no rain figure and saw none, and NOAA writes 0. Those stay 0, and the field says so.
+- Rain is empty on 90 more days. On more than half the days the station sent no rain figure and saw none, and NOAA writes 0. Those stay 0, and the field says so.
 - NOAA's day runs on Greenwich time, so rain can fall on the day beside its Indian date.
 - The units are turned from Fahrenheit, inches and knots into °C, mm and km/h.
+- It isn't made longer to show climate change. NOAA has these stations from 1973, but the early years lack many days of rain, and a growing city warms its own station. [`heat`](#heat) shows it instead.
 
-**Verdict:** host as `weather`, with `city`, `date`, `high`, `low`, `rain`, `wind` and `sky`, which is thunder, rain, fog or dry. It has 4,383 rows. Proposed.
+**Verdict:** host as `weather`, with `city`, `date`, `high`, `low`, `rain`, `wind` and `sky`, which is thunder, rain, fog or dry. It has 4,383 rows. Agreed.
+
+{#heat}
+
+### heat
+
+India's average temperature each month from 1901 to 2021, asked for as a longer series beside [`weather`](#weather) that shows climate change. It fills a slow trend under a strong season.
+
+- The sources are IMD's monthly mean and minimum tables on data.gov.in, under the Government Open Data Licence. Each year's months average to the annual figure the source states, and the build checks it.
+- It's for the whole country, so no one city's growth is in it. The 2010s were 0.8 °C warmer than the 1900s.
+- `change` is each month against the same month's average over 1961 to 1990. The World Meteorological Organization keeps that base for long-term change.
+- An older IMD table, to 2019, starts more than a degree cooler, so it would show nearly twice the warming. The newer one is used.
+- IMD's matching table of highest temperatures wasn't found to 2021, so it's left out.
+- It pairs with [`monsoon`](#monsoon), which has the same months and seasons to 2015.
+
+**Verdict:** host as `heat`, with `month`, `season`, `mean`, `low` and `change`. Built on the ask for a longer series, and open to change.
 
 {#movies}
 
@@ -296,7 +312,7 @@ The budget, takings and ratings of about 3,200 films, from vega-datasets. It's a
 - [`oscars`](#oscars) already covers films, from Wikidata, which is open.
 - What it loses is a wide table with many empty cells, which is still a gap here.
 
-**Verdict:** not hosted, since its licence doesn't allow it. Proposed.
+**Verdict:** not hosted, since its licence doesn't allow it. Agreed.
 
 {#flights}
 
@@ -311,7 +327,7 @@ The number of flights between each pair of twelve US airports, 132 rows, from ve
 - City names need tidying, like Brusells and Muenchen. Three pairs of rows share an airline and a route, so they would be added together. Routes between two foreign cities have a subtotal of their own, so they would be left out.
 - No table of flights within India turned up there.
 
-**Verdict:** host as `flights`, from the Indian table, with `airline`, `abroad`, `india`, `arriving`, `leaving` and the freight each way. Proposed.
+**Verdict:** host as `flights`, from the Indian table, with `airline`, `city` and `country` abroad, `india`, `arriving`, `leaving` and the freight each way. Agreed.
 
 {#gapminder}
 
@@ -324,7 +340,7 @@ The income, life expectancy and population of each country, which most people kn
 - Every five years from 1950 to 2025 gives 16 points a country and about 3,100 rows. India goes from a life of 39 years to 72.
 - Recent years are partly Gapminder's own estimates, and the tables run on to 2100, so the projections are left out.
 
-**Verdict:** host as `gapminder`, with `country`, `region`, `year`, `income`, `life` and `population`. Proposed.
+**Verdict:** host as `gapminder`, with `country`, `region`, `year`, `income`, `life` and `population`. Agreed.
 
 {#later}
 

@@ -1,0 +1,127 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "gapminder",
+  "title": "Gapminder",
+  "description": "The income, life expectancy and population of 195 countries, every five years from 1950 to 2025. Richer countries live longer, and most countries have moved up on both. India's life expectancy went from 39 years to 72.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Free data from Gapminder.org, Fast Track, CC BY 4.0, with income rounded",
+      "path": "https://github.com/open-numbers/ddf--gapminder--fasttrack"
+    }
+  ],
+  "resources": [
+    {
+      "name": "gapminder",
+      "path": "gapminder.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "The country, by Gapminder's name for it, in its present borders.",
+            "semantics": {
+              "family": "geographic",
+              "meaning": "region",
+              "qualifier": [
+                "of",
+                "country"
+              ]
+            }
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Gapminder's region of the world. Asia holds Oceania and the Middle East.",
+            "constraints": {
+              "enum": [
+                "Africa",
+                "Americas",
+                "Asia",
+                "Europe"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "The year. Early years are often Gapminder's own estimates, and the latest can be a forecast.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "year"
+              ]
+            }
+          },
+          {
+            "name": "income",
+            "type": "integer",
+            "description": "GDP per person in a year, in international dollars at 2021 prices, so countries and years compare. Steps of doubling fit it better than equal steps.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "rate",
+              "UNIT": [],
+              "USD": [],
+              "WEIGHT": [
+                "population"
+              ]
+            }
+          },
+          {
+            "name": "life",
+            "type": "number",
+            "title": "Life expectancy",
+            "description": "The years a newborn would live if the death rates of that year stayed the same. It dips with wars and famines.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "rate",
+              "UNIT": [
+                "years"
+              ],
+              "WEIGHT": [
+                "population"
+              ]
+            }
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "How many people lived in the country.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "count"
+            }
+          }
+        ],
+        "primaryKey": [
+          "country",
+          "by",
+          "year"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ],
+    "ROLLUP": [
+      "country",
+      "to",
+      "region"
+    ]
+  }
+}
