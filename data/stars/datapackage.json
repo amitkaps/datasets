@@ -1,0 +1,99 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "stars",
+  "title": "Stars",
+  "description": "The 1,535 best high school basketball players in the US from 1998 to 2013, and the highest level each had reached by 2019. Two in three stopped at college, and only 31 became superstars.",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Pudding, How many high school stars make it in the NBA, from Basketball Reference",
+      "path": "https://pudding.cool/2019/03/hype/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "stars",
+      "path": "stars.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "The year they left high school.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "year"
+              ]
+            }
+          },
+          {
+            "name": "place",
+            "type": "integer",
+            "description": "Their place among that year's players, by rank. Players who share a rank get places of their own, so each has a spot on an axis.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "number"
+            }
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "The player's name. Eight names belong to two players each.",
+            "semantics": {
+              "family": "id",
+              "meaning": "name"
+            }
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Their rank at high school, from 1 to 100, on an index that joins the lists of several scouts.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "number"
+            }
+          },
+          {
+            "name": "level",
+            "type": "string",
+            "description": "The highest level they reached. Under 2 years is their time in the NBA. The four after it rate their best five seasons, where a superstar is among the top 30 players.",
+            "categories": [
+              "High school",
+              "College",
+              "Drafted",
+              "Under 2 years",
+              "Below average",
+              "Mediocre",
+              "Great",
+              "Superstar"
+            ],
+            "categoriesOrdered": true,
+            "semantics": {
+              "family": "categorical",
+              "meaning": "ordinal"
+            }
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "place"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}

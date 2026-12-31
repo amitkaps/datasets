@@ -1,0 +1,19 @@
+DATA stars
+  SOURCE data
+  LABEL "Stars"
+  ABOUT "The 1,535 best high school basketball players in the US from 1998 to 2013, and the highest level each had reached by 2019. Two in three stopped at college, and only 31 became superstars."
+  CREDIT "The Pudding, How many high school stars make it in the NBA, from Basketball Reference" at https://pudding.cool/2019/03/hype/
+  LICENSE MIT
+  FIELD year is temporal instant GRAIN year
+    ABOUT "The year they left high school."
+  FIELD place is quantitative number
+    ABOUT "Their place among that year's players, by rank. Players who share a rank get places of their own, so each has a spot on an axis."
+    DATATYPE integer
+  FIELD name is id name
+    ABOUT "The player's name. Eight names belong to two players each."
+  FIELD rank is quantitative number
+    ABOUT "Their rank at high school, from 1 to 100, on an index that joins the lists of several scouts."
+    DATATYPE integer
+  FIELD level is categorical ordinal ORDER "High school", College, Drafted, "Under 2 years", "Below average", Mediocre, Great, Superstar
+    ABOUT "The highest level they reached. Under 2 years is their time in the NBA. The four after it rate their best five seasons, where a superstar is among the top 30 players."
+  KEY year place
