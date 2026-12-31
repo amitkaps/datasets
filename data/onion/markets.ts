@@ -1,7 +1,7 @@
 /** @prose
  * # Onion's markets
  *
- * The markets [onion-monthly](make.ts) keeps, and where their snapshot sits. Each is a large
+ * The markets [onion](make.ts) keeps, and where their snapshot sits. Each is a large
  * wholesale market with onion prices from about 2002, and together they span the country. Lasalgaon
  * and Pimpalgaon, in Nashik, set the country's price. The rest are the big markets of the regions
  * that eat it, by the name data.gov.in gives each.

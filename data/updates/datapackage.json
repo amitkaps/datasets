@@ -1,7 +1,7 @@
 {
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
-  "name": "phone-support",
-  "title": "Phone support",
+  "name": "updates",
+  "title": "Updates",
   "description": "How long each phone of six makers gets Android upgrades and security updates, from its release, as endoflife.date records it.",
   "licenses": [
     {
@@ -16,8 +16,8 @@
   ],
   "resources": [
     {
-      "name": "phone-support",
-      "path": "phone-support.csv",
+      "name": "updates",
+      "path": "updates.csv",
       "type": "table",
       "format": "csv",
       "mediatype": "text/csv",

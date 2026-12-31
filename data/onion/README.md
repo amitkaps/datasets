@@ -1,4 +1,4 @@
-# Onion prices by month
+# Onion
 
 Onion's wholesale price in 13 large Indian markets each month, from 2001 to October 2025, with each market's state and district. Lasalgaon and Pimpalgaon, in Nashik, set the country's price.
 
@@ -11,7 +11,7 @@ Onion's wholesale price in 13 large Indian markets each month, from 2001 to Octo
 | Source | [Agmarknet, Directorate of Marketing and Inspection, via data.gov.in, Variety-wise Daily Market Prices Data of Commodity](https://data.gov.in/catalog/variety-wise-daily-market-prices-data-commodity) |
 | Licence | GODL-India |
 
-[Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/onion-monthly/onion-monthly.csv), or read [its descriptor](onion-monthly.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#onion).
+[Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/onion/onion.csv), or read [its descriptor](onion.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#onion).
 
 ## Fields
 

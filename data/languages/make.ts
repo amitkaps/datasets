@@ -1,9 +1,9 @@
 /** @prose
- * # city-languages
+ * # languages
  *
  * Every Indian city or town of at least 100,000 people in Census 2011, with its most common mother
  * tongue. Beside it is each language that 5% of its people or more have as theirs, as
- * [its review](../../docs/candidates.md#city-languages) agreed. The source is the census's C-16
+ * [its review](../../docs/candidates.md#languages) agreed. The source is the census's C-16
  * table, which [fetch.ts](fetch.ts) keeps as a snapshot, and this script pins it.
  *
  * A language is the census's group of mother tongues, so Bhojpuri and Rajasthani count as Hindi. The
@@ -134,7 +134,7 @@ function rowOf({ city, state, counts }: Town, people: number): Value[] {
   ];
 }
 
-/** Writes `city-languages.csv` into the folder `out`, the largest city first. */
+/** Writes `languages.csv` into the folder `out`, the largest city first. */
 export function build(out: string): void {
   const { towns, urban } = read(readCsv(gunzipSync(pinned(SOURCE)).toString("utf8")));
   checkUrban(towns, urban);
@@ -149,7 +149,7 @@ export function build(out: string): void {
     names.add(name);
   }
   writeCsv(
-    join(out, "city-languages.csv"),
+    join(out, "languages.csv"),
     HEADER,
     cities.map(({ town, people }) => rowOf(town, people)),
   );

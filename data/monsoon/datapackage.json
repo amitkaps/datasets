@@ -1,7 +1,7 @@
 {
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
-  "name": "rainfall-india",
-  "title": "India's rainfall by month",
+  "name": "monsoon",
+  "title": "Monsoon",
   "description": "India's rainfall each month from 1901 to 2015, averaged over the country's area, with IMD's season for each month. The monsoon, June to September, brings about three quarters of the year's rain.",
   "licenses": [
     {
@@ -16,8 +16,8 @@
   ],
   "resources": [
     {
-      "name": "rainfall-india",
-      "path": "rainfall-india.csv",
+      "name": "monsoon",
+      "path": "monsoon.csv",
       "type": "table",
       "format": "csv",
       "mediatype": "text/csv",

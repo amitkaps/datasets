@@ -17,12 +17,6 @@ const RAW = "https://raw.githubusercontent.com/amitkaps/datasets/main";
 /** How many of a dataset's rows its page shows. */
 const SHOWN = 8;
 
-/** Where a dataset's review sits in the candidates, when it isn't under its slug. */
-const REVIEWS: Readonly<Record<string, string>> = {
-  "onion-monthly": "onion",
-  "rainfall-india": "monsoon",
-};
-
 const escaped = (text: string): string => text.replaceAll(/[\\|*_[\]<>`$]/g, "\\$&");
 
 /** A Markdown table, its cells already Markdown. */
@@ -69,7 +63,7 @@ ${escaped(statement(descriptor, "ABOUT"))}
 
 ${table(["", ""], facts)}
 
-[Download the CSV](${RAW}/data/${name}/${name}.csv), or read [its descriptor](${name}.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#${REVIEWS[name] ?? name}).
+[Download the CSV](${RAW}/data/${name}/${name}.csv), or read [its descriptor](${name}.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#${name}).
 
 ## Fields
 
