@@ -36,10 +36,20 @@ export function shares(count: number, random: Random): number[] {
   return Array.from({ length: count }, (_, i) => (i + random()) / count);
 }
 
-/** The items in a random order, as a new list. */
+/**
+ * The items in a random order, as a new list. The datasets drawn as samples read it too, so another
+ * way to shuffle would change their committed rows.
+ */
 export function shuffled<T>(items: readonly T[], random: Random): T[] {
   return items
     .map((item) => ({ item, at: random() }))
     .toSorted((a, b) => a.at - b.at)
     .map(({ item }) => item);
+}
+
+/** The stream for one name under a seed, so what one name draws never moves another's draws. */
+export function streamOf(seed: number, name: string): Random {
+  let hash = 0x811c9dc5;
+  for (const char of name) hash = Math.imul(hash ^ (char.codePointAt(0) ?? 0), 0x01000193);
+  return seeded(Math.imul(seed, 0x9e3779b1) ^ hash);
 }

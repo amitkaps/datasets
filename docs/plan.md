@@ -6,7 +6,7 @@ What's next, in order, and what works now.
 
 - [ ] Draw the [coverage](design.md#coverage) matrix on the site, from [each dataset's stated coverage](../pipeline/coverage.ts).
 - [ ] Review [the later batches](candidates.md#later), by shape.
-- [ ] Add [test pairs](design.md#pairs) for groups and for two numbers, like a subgroup that reverses a trend and categories that are renamed.
+- [ ] Draw every [test pair](design.md#pairs) on the site, before and after, with what to look for.
 
 ## Where it is
 
@@ -14,8 +14,7 @@ What's next, in order, and what works now.
 - **Made from source.** Each dataset's script writes its CSV, and [the checks](../tests/data.test.ts) rebuild each one and its Data Package and compare the bytes, as [built and checked](design.md#built-checked) says.
 - **A page each.** Each dataset has [its page](design.md#pages) on the site, and [the index](../data/README.md) lists them.
 - **Thirty-three datasets.** [`sample`](candidates.md#sample), [`money`](candidates.md#money), [`updates`](candidates.md#updates), [`phones`](candidates.md#phones), [`diwali`](candidates.md#diwali) and [`onion`](candidates.md#onion) are made and checked. Money reads its pinned XLSX, and `updates` reads files from one commit of endoflife.date. Phones is compiled, with a quote for each figure, and checked against the list of models in `updates`. Diwali reads a table that Python extracted, run with uv. Onion reads a gzipped snapshot of data.gov.in's daily prices for 13 markets. [`monsoon`](candidates.md#monsoon), [`migration`](candidates.md#migration), [`languages`](candidates.md#languages), [`census`](candidates.md#census) and [`trade`](candidates.md#trade) read snapshots of data.gov.in's tables, and [`oscars`](candidates.md#oscars) one of Wikidata's. [`penguins`](candidates.md#penguins) and [`diamonds`](candidates.md#diamonds) read tables committed from the R packages that made them known. [`heat`](candidates.md#heat) and [`flights`](candidates.md#flights) read data.gov.in too, [`weather`](candidates.md#weather) reads NOAA's daily summaries, and [`gapminder`](candidates.md#gapminder) one commit of Gapminder's tables. [`roads`](candidates.md#roads) and [`power`](candidates.md#power) read data.gov.in, and [`jobs`](candidates.md#jobs) the values of Data For India's charts, as [`hours`](candidates.md#hours) does. [`tigers`](candidates.md#tigers) reads data.gov.in, [`pockets`](candidates.md#pockets) and [`shades`](candidates.md#shades) The Pudding's tables, and [`censor`](candidates.md#censor) a sample of CBFC Watch's. [`cricket`](candidates.md#cricket) adds up Cricsheet's record of every ball. [`metro`](candidates.md#metro) reads one commit of a timetable feed, and [`stars`](candidates.md#stars) The Pudding's table. [`tongues`](candidates.md#tongues) reads a table from the census's site, and [`mughals`](candidates.md#mughals) one from Wikidata. [`alphabet`](candidates.md#alphabet) and [`mahabharata`](candidates.md#mahabharata) are counted from books in the public domain.
-
-- **Ten test pairs.** Six of one number and four of a number over time, each [checked in its rows](design.md#pair-check).
+- **One generator.** [Fields, parts and recipes](design.md#generator) make any table from a size and a seed. [Test pairs](design.md#pairs) cover eleven families of data, each pair checked in its rows.
 
 ## Later
 
