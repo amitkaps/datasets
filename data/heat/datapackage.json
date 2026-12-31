@@ -1,0 +1,120 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "heat",
+  "title": "Heat",
+  "description": "India's average temperature each month from 1901 to 2021, with how far each month is from its usual. The 2010s were about 0.8 °C warmer than the 1900s.",
+  "licenses": [
+    {
+      "name": "GODL-India"
+    }
+  ],
+  "sources": [
+    {
+      "title": "India Meteorological Department, Ministry of Earth Sciences, via data.gov.in, Monthly, Seasonal and Annual Mean and Minimum Temperature Series, 1901-2021",
+      "path": "https://api.data.gov.in/resource/08d46edd-f960-43b9-912b-271e22836976"
+    }
+  ],
+  "resources": [
+    {
+      "name": "heat",
+      "path": "heat.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "date",
+            "description": "The month, written as its first day.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "month"
+              ]
+            }
+          },
+          {
+            "name": "season",
+            "type": "string",
+            "description": "IMD's season: winter is January and February, pre-monsoon March to May, monsoon June to September and post-monsoon October to December.",
+            "constraints": {
+              "enum": [
+                "winter",
+                "pre-monsoon",
+                "monsoon",
+                "post-monsoon"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "ordinal"
+            }
+          },
+          {
+            "name": "mean",
+            "type": "number",
+            "title": "Mean temperature",
+            "description": "The month's mean temperature over India.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "reading",
+              "UNIT": [
+                "°C"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "low",
+            "type": "number",
+            "title": "Lowest temperature",
+            "description": "The daily lowest temperature, averaged over the month and over India.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "reading",
+              "UNIT": [
+                "°C"
+              ],
+              "SUMS": [
+                "none"
+              ],
+              "BELOW": [
+                "mean"
+              ]
+            }
+          },
+          {
+            "name": "change",
+            "type": "number",
+            "title": "Change from usual",
+            "description": "How much warmer the month was than the same month's average over 1961 to 1990, or cooler, below 0. The season is out of it, so the warming shows.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "SIGNED": [],
+              "UNIT": [
+                "°C"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "month"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}

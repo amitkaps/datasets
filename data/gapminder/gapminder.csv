@@ -1,0 +1,3121 @@
+country,region,year,income,life,population
+Afghanistan,Asia,1950,1729,49.1,7776176
+Afghanistan,Asia,1955,2010,50.8,8326979
+Afghanistan,Asia,1960,2278,52.3,9035043
+Afghanistan,Asia,1965,2360,53.6,10036008
+Afghanistan,Asia,1970,2478,54.8,11290128
+Afghanistan,Asia,1975,2228,55.6,12773954
+Afghanistan,Asia,1980,2251,51.4,13169311
+Afghanistan,Asia,1985,3068,46.5,11426852
+Afghanistan,Asia,1990,2413,59,12045660
+Afghanistan,Asia,1995,1689,60.3,17065836
+Afghanistan,Asia,2000,1427,61.2,20130327
+Afghanistan,Asia,2005,1855,63.8,24404567
+Afghanistan,Asia,2010,2849,65.6,28284089
+Afghanistan,Asia,2015,2968,66.3,33831764
+Afghanistan,Asia,2020,2770,64.6,39068979
+Afghanistan,Asia,2025,2093,69.02,43844111
+Albania,Europe,1950,2169,55.1,1247851
+Albania,Europe,1955,2396,58,1418850
+Albania,Europe,1960,2898,61.8,1649387
+Albania,Europe,1965,3293,64.6,1894312
+Albania,Europe,1970,3877,67,2181220
+Albania,Europe,1975,4249,69.7,2454859
+Albania,Europe,1980,4417,71.3,2735416
+Albania,Europe,1985,5162,71.4,3026242
+Albania,Europe,1990,5490,71.9,3277966
+Albania,Europe,1995,5096,73.6,3258567
+Albania,Europe,2000,6558,75.1,3166148
+Albania,Europe,2005,8978,76.3,3076159
+Albania,Europe,2010,11828,78.1,2928722
+Albania,Europe,2015,13156,78.5,2898632
+Albania,Europe,2020,14663,77.4,2871954
+Albania,Europe,2025,20362,80,2771508
+Algeria,Africa,1950,3025,36.1,9018426
+Algeria,Africa,1955,3267,36.4,10247424
+Algeria,Africa,1960,4817,40.1,11424922
+Algeria,Africa,1965,4328,46.7,12365976
+Algeria,Africa,1970,5262,50.6,13783719
+Algeria,Africa,1975,5946,55,15678596
+Algeria,Africa,1980,7361,59.7,18607174
+Algeria,Africa,1985,9521,65.2,22008544
+Algeria,Africa,1990,9808,68.4,25375810
+Algeria,Africa,1995,9650,70.2,28470191
+Algeria,Africa,2000,11175,72.2,30903893
+Algeria,Africa,2005,13708,73.7,33109249
+Algeria,Africa,2010,14496,74.5,36188236
+Algeria,Africa,2015,15240,75.1,40019529
+Algeria,Africa,2020,14194,74.7,44042091
+Algeria,Africa,2025,16189,76.4,47435312
+Andorra,Europe,1950,9703,70,5996
+Andorra,Europe,1955,14616,71.6,6165
+Andorra,Europe,1960,22017,72.9,9510
+Andorra,Europe,1965,33160,74.1,13634
+Andorra,Europe,1970,49939,75.4,19977
+Andorra,Europe,1975,52278,76.7,27773
+Andorra,Europe,1980,50135,77.8,35782
+Andorra,Europe,1985,44393,78.6,43825
+Andorra,Europe,1990,46236,79.4,52597
+Andorra,Europe,1995,42152,80.1,63912
+Andorra,Europe,2000,52815,80.8,65685
+Andorra,Europe,2005,64176,82.1,77421
+Andorra,Europe,2010,58285,82.7,80706
+Andorra,Europe,2015,62105,83.4,72174
+Andorra,Europe,2020,55488,82.7,77380
+Andorra,Europe,2025,67385,84.2,82904
+Angola,Africa,1950,2491,40.8,4551869
+Angola,Africa,1955,2867,41.4,4832764
+Angola,Africa,1960,3299,41.9,5231654
+Angola,Africa,1965,4432,41.3,5521981
+Angola,Africa,1970,5178,43,5852788
+Angola,Africa,1975,4131,44.9,6842947
+Angola,Africa,1980,3729,46.4,8133872
+Angola,Africa,1985,4028,47.7,9779120
+Angola,Africa,1990,4975,49.7,11626360
+Angola,Africa,1995,4176,51.6,13699778
+Angola,Africa,2000,5352,54,16194869
+Angola,Africa,2005,7592,57.1,19291161
+Angola,Africa,2010,9673,60,23294825
+Angola,Africa,2015,9981,62.7,28157798
+Angola,Africa,2020,7557,62.8,33451132
+Angola,Africa,2025,7457,64.7,39040039
+Antigua and Barbuda,Americas,1950,4271,59.3,45444
+Antigua and Barbuda,Americas,1955,4621,60.5,50374
+Antigua and Barbuda,Americas,1960,5001,63.1,55603
+Antigua and Barbuda,Americas,1965,5676,65.9,59970
+Antigua and Barbuda,Americas,1970,6432,68.3,64528
+Antigua and Barbuda,Americas,1975,7466,69.6,63839
+Antigua and Barbuda,Americas,1980,8642,70.9,64513
+Antigua and Barbuda,Americas,1985,13665,72.3,64591
+Antigua and Barbuda,Americas,1990,21697,73.3,63066
+Antigua and Barbuda,Americas,1995,22043,73.8,68189
+Antigua and Barbuda,Americas,2000,25853,75.1,74912
+Antigua and Barbuda,Americas,2005,27830,76.1,79611
+Antigua and Barbuda,Americas,2010,25827,77.5,85320
+Antigua and Barbuda,Americas,2015,25734,77.7,89409
+Antigua and Barbuda,Americas,2020,23931,77.3,91846
+Antigua and Barbuda,Americas,2025,30871,78.1,94209
+Argentina,Americas,1950,10448,63.2,17018036
+Argentina,Americas,1955,10860,64.3,18716029
+Argentina,Americas,1960,11546,65.2,20386045
+Argentina,Americas,1965,12917,65.9,22112629
+Argentina,Americas,1970,14600,66.3,23878327
+Argentina,Americas,1975,15711,67.2,25874107
+Argentina,Americas,1980,15887,70,28011596
+Argentina,Americas,1985,15348,71.7,30336441
+Argentina,Americas,1990,15986,72.3,32755901
+Argentina,Americas,1995,20053,73.2,35070020
+Argentina,Americas,2000,21811,74.2,37213984
+Argentina,Americas,2005,23053,75.2,39216789
+Argentina,Americas,2010,28056,75.7,41288694
+Argentina,Americas,2015,28669,76.6,43477012
+Argentina,Americas,2020,23877,76.4,45191965
+Argentina,Americas,2025,28467,77.9,45851378
+Armenia,Europe,1950,4747,58.8,1382895
+Armenia,Europe,1955,5572,59.4,1581508
+Armenia,Europe,1960,6665,61.3,1863705
+Armenia,Europe,1965,7585,64.6,2183635
+Armenia,Europe,1970,8805,67.1,2475633
+Armenia,Europe,1975,8890,68.5,2743660
+Armenia,Europe,1980,8112,70.7,3107415
+Armenia,Europe,1985,8681,71.4,3260432
+Armenia,Europe,1990,7591,70.4,3552128
+Armenia,Europe,1995,3950,70.2,3307581
+Armenia,Europe,2000,4861,72.6,3125628
+Armenia,Europe,2005,8511,73.2,3006351
+Armenia,Europe,2010,10439,74,2931078
+Armenia,Europe,2015,13113,75.8,2921177
+Armenia,Europe,2020,15053,70.7,2890892
+Armenia,Europe,2025,21539,79.92,2952365
+Australia,Asia,1950,14958,69.3,8176750
+Australia,Asia,1955,15796,70.3,9205181
+Australia,Asia,1960,16712,71,10280813
+Australia,Asia,1965,18628,71,11357477
+Australia,Asia,1970,21583,71,12599411
+Australia,Asia,1975,22732,72.3,13893989
+Australia,Asia,1980,24128,74.4,14721347
+Australia,Asia,1985,29896,75.4,15835747
+Australia,Asia,1990,36305,76.8,17126298
+Australia,Asia,1995,39087,78.1,18095344
+Australia,Asia,2000,45546,79.6,19132471
+Australia,Asia,2005,50324,81.2,20294490
+Australia,Asia,2010,52590,82,22141581
+Australia,Asia,2015,55692,82.6,23948002
+Australia,Asia,2020,57060,83.8,25743791
+Australia,Asia,2025,61943,84.2,26974026
+Austria,Europe,1950,7705,65.4,6936449
+Austria,Europe,1955,10303,67.7,6946655
+Austria,Europe,1960,13102,68.9,7047274
+Austria,Europe,1965,15304,69.9,7270415
+Austria,Europe,1970,19019,70,7466319
+Austria,Europe,1975,22384,71.3,7577830
+Austria,Europe,1980,26040,72.7,7548406
+Austria,Europe,1985,32425,74.1,7564309
+Austria,Europe,1990,41071,75.8,7679624
+Austria,Europe,1995,45066,76.8,7950322
+Austria,Europe,2000,52517,78.3,8012928
+Austria,Europe,2005,56454,79.5,8229204
+Austria,Europe,2010,59803,80.4,8365092
+Austria,Europe,2015,61026,81.2,8644039
+Austria,Europe,2020,60350,81.3,8921405
+Austria,Europe,2025,64665,82.2,9113574
+Azerbaijan,Europe,1950,4124,46.8,3131972
+Azerbaijan,Europe,1955,4940,48.1,3464086
+Azerbaijan,Europe,1960,6044,51.2,3982706
+Azerbaijan,Europe,1965,7262,56.5,4630313
+Azerbaijan,Europe,1970,8933,60.6,5183825
+Azerbaijan,Europe,1975,9899,62.2,5669260
+Azerbaijan,Europe,1980,10058,64.3,6284708
+Azerbaijan,Europe,1985,12089,65.4,6799814
+Azerbaijan,Europe,1990,10510,66.1,7231077
+Azerbaijan,Europe,1995,4167,65,7719282
+Azerbaijan,Europe,2000,5653,68.5,8174785
+Azerbaijan,Europe,2005,10057,69.7,8597248
+Azerbaijan,Europe,2010,19925,71.5,9146851
+Azerbaijan,Europe,2015,20679,72.4,9752850
+Azerbaijan,Europe,2020,19126,70.1,10181730
+Azerbaijan,Europe,2025,23178,72.89,10397713
+Bahamas,Americas,1950,13554,60.8,83487
+Bahamas,Americas,1955,16078,61.9,93922
+Bahamas,Americas,1960,19051,63.6,116317
+Bahamas,Americas,1965,24396,62.3,147952
+Bahamas,Americas,1970,26749,66.4,184982
+Bahamas,Americas,1975,17214,67.6,209886
+Bahamas,Americas,1980,26066,68.2,232526
+Bahamas,Americas,1985,31461,70.4,253154
+Bahamas,Americas,1990,35266,71,275945
+Bahamas,Americas,1995,31608,71.1,301461
+Bahamas,Americas,2000,35810,71.2,323835
+Bahamas,Americas,2005,35913,71.8,343894
+Bahamas,Americas,2010,32711,72.4,367478
+Bahamas,Americas,2015,32777,72.6,385346
+Bahamas,Americas,2020,26453,71.2,395863
+Bahamas,Americas,2025,37464,73.09,403033
+Bahrain,Asia,1950,5225,48.9,117263
+Bahrain,Asia,1955,6754,52.3,137070
+Bahrain,Asia,1960,8236,55.7,165477
+Bahrain,Asia,1965,9929,59.3,200866
+Bahrain,Asia,1970,12801,62.7,224809
+Bahrain,Asia,1975,14168,66.1,283243
+Bahrain,Asia,1980,17827,68.4,358978
+Bahrain,Asia,1985,22946,69.6,430358
+Bahrain,Asia,1990,26752,69.9,514797
+Bahrain,Asia,1995,40336,70.5,593222
+Bahrain,Asia,2000,50713,70.7,669581
+Bahrain,Asia,2005,51743,72.7,932604
+Bahrain,Asia,2010,50705,74.9,1213244
+Bahrain,Asia,2015,54150,76.3,1369650
+Bahrain,Asia,2020,53814,76.1,1483077
+Bahrain,Asia,2025,60839,77.48,1643332
+Bangladesh,Asia,1950,1186,43.1,41206856
+Bangladesh,Asia,1955,1133,45.1,45767684
+Bangladesh,Asia,1960,1234,47,51828660
+Bangladesh,Asia,1965,1328,42.9,59902519
+Bangladesh,Asia,1970,1371,42.2,69058894
+Bangladesh,Asia,1975,1135,50.8,77854351
+Bangladesh,Asia,1980,1206,52.5,88016432
+Bangladesh,Asia,1985,1505,54.3,100253825
+Bangladesh,Asia,1990,1829,57,111633717
+Bangladesh,Asia,1995,2160,60.4,122600370
+Bangladesh,Asia,2000,2594,63.6,134544304
+Bangladesh,Asia,2005,3179,66.1,144715786
+Bangladesh,Asia,2010,4125,68.3,152201981
+Bangladesh,Asia,2015,5353,69.9,159383179
+Bangladesh,Asia,2020,7015,69.6,166298024
+Bangladesh,Asia,2025,8950,71.58,175686899
+Barbados,Americas,1950,4239,57.5,209917
+Barbados,Americas,1955,5000,59.5,223290
+Barbados,Americas,1960,6223,65.2,230893
+Barbados,Americas,1965,7324,67.9,242417
+Barbados,Americas,1970,11007,69.3,249387
+Barbados,Americas,1975,10565,70.6,251175
+Barbados,Americas,1980,12795,72.7,251524
+Barbados,Americas,1985,14109,73.8,255820
+Barbados,Americas,1990,17083,74,258582
+Barbados,Americas,1995,15794,74.1,262039
+Barbados,Americas,2000,18548,75.3,262063
+Barbados,Americas,2005,19260,76.1,268706
+Barbados,Americas,2010,19253,77.1,275243
+Barbados,Americas,2015,18465,77.3,278990
+Barbados,Americas,2020,15749,76.5,281698
+Barbados,Americas,2025,21036,77,282623
+Belarus,Europe,1950,4871,67.7,7127595
+Belarus,Europe,1955,5579,69.1,7560676
+Belarus,Europe,1960,6528,70.2,8207998
+Belarus,Europe,1965,7581,72.4,8679929
+Belarus,Europe,1970,9212,72.1,9014897
+Belarus,Europe,1975,10379,71.8,9324281
+Belarus,Europe,1980,11205,70.9,9603171
+Belarus,Europe,1985,12794,71,9944186
+Belarus,Europe,1990,13134,71,10186261
+Belarus,Europe,1995,8320,68.5,10197463
+Belarus,Europe,2000,11318,68.5,9991313
+Belarus,Europe,2005,16600,69,9667838
+Belarus,Europe,2010,24013,70.6,9490752
+Belarus,Europe,2015,25513,73.8,9487293
+Belarus,Europe,2020,26731,74.2,9350944
+Belarus,Europe,2025,28457,74.9,8997603
+Belgium,Europe,1950,11123,68.5,8617441
+Belgium,Europe,1955,12524,68.9,8835493
+Belgium,Europe,1960,13588,70,9102171
+Belgium,Europe,1965,16389,70.6,9399858
+Belgium,Europe,1970,19910,70.9,9630504
+Belgium,Europe,1975,22879,72,9748476
+Belgium,Europe,1980,25986,73.2,9833093
+Belgium,Europe,1985,31278,74.4,9880337
+Belgium,Europe,1990,40148,76,9960968
+Belgium,Europe,1995,43182,76.9,10137265
+Belgium,Europe,2000,49661,77.9,10251717
+Belgium,Europe,2005,53931,79.1,10478886
+Belgium,Europe,2010,56265,80,10936626
+Belgium,Europe,2015,57534,80.9,11275335
+Belgium,Europe,2020,57359,80.4,11540107
+Belgium,Europe,2025,65096,82.4,11758603
+Belize,Americas,1950,2576,58.5,69073
+Belize,Americas,1955,2706,59.7,79856
+Belize,Americas,1960,2839,63.2,91318
+Belize,Americas,1965,3067,65.7,104675
+Belize,Americas,1970,3591,67.9,120736
+Belize,Americas,1975,3882,69.4,130387
+Belize,Americas,1980,4194,70.9,145062
+Belize,Americas,1985,4503,72.5,163796
+Belize,Americas,1990,7813,73.2,183076
+Belize,Americas,1995,9573,72.6,204146
+Belize,Americas,2000,11032,70.3,240799
+Belize,Americas,2005,12530,72.2,279731
+Belize,Americas,2010,11868,73.8,320245
+Belize,Americas,2015,12339,74.1,356333
+Belize,Americas,2020,10033,73.2,390812
+Belize,Americas,2025,13848,75.51,422924
+Benin,Africa,1950,2053,43.5,2250476
+Benin,Africa,1955,1808,43.7,2353646
+Benin,Africa,1960,1766,44.5,2517286
+Benin,Africa,1965,1771,46.1,2757936
+Benin,Africa,1970,1803,47.6,3065057
+Benin,Africa,1975,1812,48.9,3445407
+Benin,Africa,1980,1927,50.6,3925251
+Benin,Africa,1985,2174,52.1,4538012
+Benin,Africa,1990,2266,54.2,5281479
+Benin,Africa,1995,2332,56.3,6226773
+Benin,Africa,2000,2538,58,7221619
+Benin,Africa,2005,2623,61,8426144
+Benin,Africa,2010,2734,62.5,9797484
+Benin,Africa,2015,2952,63.1,11360681
+Benin,Africa,2020,3318,65.1,13070169
+Benin,Africa,2025,4143,66.53,14814460
+Bhutan,Asia,1950,1079,36.7,169982
+Bhutan,Asia,1955,1115,38.5,194748
+Bhutan,Asia,1960,1152,40.5,224084
+Bhutan,Asia,1965,1216,42.9,261200
+Bhutan,Asia,1970,1284,45.6,308528
+Bhutan,Asia,1975,1142,48.2,365791
+Bhutan,Asia,1980,1318,51.3,433404
+Bhutan,Asia,1985,1923,55.5,508392
+Bhutan,Asia,1990,3333,59.4,589287
+Bhutan,Asia,1995,4231,61.5,547989
+Bhutan,Asia,2000,5181,63.4,596863
+Bhutan,Asia,2005,6795,66.4,661865
+Bhutan,Asia,2010,9985,69.4,701632
+Bhutan,Asia,2015,12400,71.1,740618
+Bhutan,Asia,2020,12980,72.3,770006
+Bhutan,Asia,2025,16921,73.1,796682
+Bolivia,Americas,1950,4062,36.2,3089969
+Bolivia,Americas,1955,3965,40,3358004
+Bolivia,Americas,1960,3485,43.3,3702323
+Bolivia,Americas,1965,3943,46.8,4109796
+Bolivia,Americas,1970,4216,50.6,4590010
+Bolivia,Americas,1975,4864,54.1,5137539
+Bolivia,Americas,1980,4821,57.5,5758900
+Bolivia,Americas,1985,4462,60.8,6416185
+Bolivia,Americas,1990,4992,63,7130142
+Bolivia,Americas,1995,5558,65,7874676
+Bolivia,Americas,2000,6061,66.8,8606326
+Bolivia,Americas,2005,6531,68,9360754
+Bolivia,Americas,2010,7572,69.4,10182345
+Bolivia,Americas,2015,9142,70.6,11014705
+Bolivia,Americas,2020,9001,63.8,11816299
+Bolivia,Americas,2025,10090,72.21,12581843
+Bosnia and Herzegovina,Europe,1950,2305,51.9,2690410
+Bosnia and Herzegovina,Europe,1955,2348,57.4,2952173
+Bosnia and Herzegovina,Europe,1960,2735,62.1,3281381
+Bosnia and Herzegovina,Europe,1965,3125,64.5,3562834
+Bosnia and Herzegovina,Europe,1970,3421,65.9,3773247
+Bosnia and Herzegovina,Europe,1975,3880,68.2,3965743
+Bosnia and Herzegovina,Europe,1980,4477,69.5,4148426
+Bosnia and Herzegovina,Europe,1985,4294,70.9,4330364
+Bosnia and Herzegovina,Europe,1990,3383,72.4,4448652
+Bosnia and Herzegovina,Europe,1995,3320,62.1,3715564
+Bosnia and Herzegovina,Europe,2000,8042,74.8,4159771
+Bosnia and Herzegovina,Europe,2005,9876,75.3,4096493
+Bosnia and Herzegovina,Europe,2010,12139,76.2,3811472
+Bosnia and Herzegovina,Europe,2015,14220,76.8,3518541
+Bosnia and Herzegovina,Europe,2020,16746,75.8,3299349
+Bosnia and Herzegovina,Europe,2025,21621,78,3140095
+Botswana,Africa,1950,652,46.2,413697
+Botswana,Africa,1955,705,47,463926
+Botswana,Africa,1960,751,48.1,516165
+Botswana,Africa,1965,824,49.5,574664
+Botswana,Africa,1970,1234,51.8,590334
+Botswana,Africa,1975,2361,55.3,720380
+Botswana,Africa,1980,3353,58.7,937485
+Botswana,Africa,1985,5465,62.4,1121945
+Botswana,Africa,1990,9378,64.4,1305696
+Botswana,Africa,1995,10731,59.5,1498836
+Botswana,Africa,2000,12805,48.8,1677382
+Botswana,Africa,2005,14267,60.8,1839877
+Botswana,Africa,2010,14545,65.8,2033111
+Botswana,Africa,2015,15995,68,2203273
+Botswana,Africa,2020,16289,69,2365894
+Botswana,Africa,2025,18189,70.3,2562122
+Brazil,Americas,1950,2858,52.8,53408551
+Brazil,Americas,1955,3349,55.4,62101388
+Brazil,Americas,1960,4109,57.5,72388126
+Brazil,Americas,1965,4490,59.3,83817583
+Brazil,Americas,1970,5615,61.5,95375651
+Brazil,Americas,1975,7882,63.7,107619565
+Brazil,Americas,1980,9747,65.9,121207461
+Brazil,Americas,1985,10746,67.9,135515595
+Brazil,Americas,1990,11974,69.7,149143223
+Brazil,Americas,1995,13192,70.7,161735073
+Brazil,Americas,2000,13877,72.4,174018282
+Brazil,Americas,2005,15212,74,184688101
+Brazil,Americas,2010,18062,74.9,193701929
+Brazil,Americas,2015,18357,75.8,201675532
+Brazil,Americas,2020,17328,75.2,208660842
+Brazil,Americas,2025,20500,77.31,212812405
+Brunei,Asia,1950,77433,52.9,48297
+Brunei,Asia,1955,85245,52.9,65210
+Brunei,Asia,1960,93770,55.2,88347
+Brunei,Asia,1965,102963,60.2,110838
+Brunei,Asia,1970,112970,63.9,135138
+Brunei,Asia,1975,132420,66.9,158070
+Brunei,Asia,1980,176249,68.8,186111
+Brunei,Asia,1985,124412,70.5,218919
+Brunei,Asia,1990,116695,71.8,255292
+Brunei,Asia,1995,107109,73,291195
+Brunei,Asia,2000,101599,74.1,326424
+Brunei,Asia,2005,100545,75.3,358916
+Brunei,Asia,2010,88587,76.5,392332
+Brunei,Asia,2015,81910,77.3,422212
+Brunei,Asia,2020,80281,78,447404
+Brunei,Asia,2025,82693,78.51,466330
+Bulgaria,Europe,1950,3106,59.9,7248511
+Bulgaria,Europe,1955,3799,64.6,7533654
+Bulgaria,Europe,1960,4842,68.3,7862926
+Bulgaria,Europe,1965,6017,70.7,8202416
+Bulgaria,Europe,1970,7013,70.7,8490825
+Bulgaria,Europe,1975,8678,70.9,8723148
+Bulgaria,Europe,1980,9839,71.1,8859537
+Bulgaria,Europe,1985,12675,71.2,8958854
+Bulgaria,Europe,1990,14014,71.3,8822365
+Bulgaria,Europe,1995,13095,70.8,8357574
+Bulgaria,Europe,2000,12360,71.6,8000520
+Bulgaria,Europe,2005,17523,72.6,7695050
+Bulgaria,Europe,2010,21716,74,7437599
+Bulgaria,Europe,2015,24553,75,7177517
+Bulgaria,Europe,2020,28546,74.2,6933652
+Bulgaria,Europe,2025,36211,76.3,6714560
+Burkina Faso,Africa,1950,906,44,4213152
+Burkina Faso,Africa,1955,975,44.5,4469053
+Burkina Faso,Africa,1960,1037,45,4778621
+Burkina Faso,Africa,1965,1002,45.4,5152833
+Burkina Faso,Africa,1970,1022,45.8,5610304
+Burkina Faso,Africa,1975,962,46.6,6147569
+Burkina Faso,Africa,1980,993,48.5,6947900
+Burkina Faso,Africa,1985,1151,50.1,7999935
+Burkina Faso,Africa,1990,1256,50,9159356
+Burkina Faso,Africa,1995,1261,50.7,10386722
+Burkina Faso,Africa,2000,1465,53.3,11925546
+Burkina Faso,Africa,2005,1671,57.9,13932123
+Burkina Faso,Africa,2010,1874,63.1,16176498
+Burkina Faso,Africa,2015,2102,66.3,18777487
+Burkina Faso,Africa,2020,2381,67.2,21478690
+Burkina Faso,Africa,2025,2661,68.14,24074580
+Burundi,Africa,1950,738,40.6,2254938
+Burundi,Africa,1955,806,41.8,2504649
+Burundi,Africa,1960,844,43.1,2764258
+Burundi,Africa,1965,786,44.1,3141367
+Burundi,Africa,1970,969,45.6,3530432
+Burundi,Africa,1975,917,46.7,3796612
+Burundi,Africa,1980,976,48.1,4383706
+Burundi,Africa,1985,1239,48.8,5034042
+Burundi,Africa,1990,1425,48,5587052
+Burundi,Africa,1995,1156,42.9,6066316
+Burundi,Africa,2000,988,45.4,6470194
+Burundi,Africa,2005,937,51.5,7587299
+Burundi,Africa,2010,948,59,9376444
+Burundi,Africa,2015,919,60.8,11047580
+Burundi,Africa,2020,834,61.2,12617036
+Burundi,Africa,2025,848,62.09,14390003
+Cambodia,Asia,1950,1188,44.1,4375257
+Cambodia,Asia,1955,1374,46.5,4890372
+Cambodia,Asia,1960,1916,49.1,5449966
+Cambodia,Asia,1965,2109,51.5,6072289
+Cambodia,Asia,1970,2137,45,6639182
+Cambodia,Asia,1975,1733,26.8,6581371
+Cambodia,Asia,1980,1850,53.2,5199872
+Cambodia,Asia,1985,1961,55.4,6043783
+Cambodia,Asia,1990,2398,58.3,7374752
+Cambodia,Asia,1995,1723,59.5,10018497
+Cambodia,Asia,2000,1961,62.4,12462336
+Cambodia,Asia,2005,2788,66.6,13439202
+Cambodia,Asia,2010,3712,70.1,14500726
+Cambodia,Asia,2015,4969,72.2,15623251
+Cambodia,Asia,2020,6129,73.4,16725474
+Cambodia,Asia,2025,7412,73.41,17847982
+Cameroon,Africa,1950,1446,39.9,4330084
+Cameroon,Africa,1955,1634,42.3,4700257
+Cameroon,Africa,1960,1813,24.7,5159057
+Cameroon,Africa,1965,1931,46.6,5704686
+Cameroon,Africa,1970,2068,48.4,6449793
+Cameroon,Africa,1975,2184,49.7,7397120
+Cameroon,Africa,1980,2719,51,8512219
+Cameroon,Africa,1985,4404,53.3,9761730
+Cameroon,Africa,1990,3848,55,11331821
+Cameroon,Africa,1995,3188,54.1,13058516
+Cameroon,Africa,2000,3622,51.8,14912631
+Cameroon,Africa,2005,4097,53.5,17074594
+Cameroon,Africa,2010,4287,55.7,19668066
+Cameroon,Africa,2015,4699,57.7,22763414
+Cameroon,Africa,2020,4763,60.2,26210558
+Cameroon,Africa,2025,5107,62.49,29879337
+Canada,Americas,1950,14765,68.6,13741747
+Canada,Americas,1955,16181,70.3,15728274
+Canada,Americas,1960,16868,71,17898790
+Canada,Americas,1965,19669,71.8,19685518
+Canada,Americas,1970,22081,72.7,21440022
+Canada,Americas,1975,25046,73.6,23148986
+Canada,Americas,1980,27605,75.1,24533776
+Canada,Americas,1985,34270,76.3,25927465
+Canada,Americas,1990,40389,77.4,27789443
+Canada,Americas,1995,41665,78.1,29459131
+Canada,Americas,2000,48532,79.3,30891803
+Canada,Americas,2005,52477,80.4,32440173
+Canada,Americas,2010,52558,81.5,34196899
+Canada,Americas,2015,55661,82,35962234
+Canada,Americas,2020,54093,81.6,38171902
+Canada,Americas,2025,58422,82.2,40126723
+Cape Verde,Africa,1950,1195,58.8,184972
+Cape Verde,Africa,1955,1158,58.3,195614
+Cape Verde,Africa,1960,1198,58.2,210024
+Cape Verde,Africa,1965,1150,59,244856
+Cape Verde,Africa,1970,1349,60.9,287885
+Cape Verde,Africa,1975,1164,63.3,305847
+Cape Verde,Africa,1980,1214,65.6,323301
+Cape Verde,Africa,1985,1721,67.7,347365
+Cape Verde,Africa,1990,2043,69.6,375428
+Cape Verde,Africa,1995,2864,68.1,418104
+Cape Verde,Africa,2000,4549,72.2,453317
+Cape Verde,Africa,2005,5610,73.5,485115
+Cape Verde,Africa,2010,7072,75,509784
+Cape Verde,Africa,2015,7560,75,512394
+Cape Verde,Africa,2020,7208,73.3,514679
+Cape Verde,Africa,2025,10625,76,527326
+Central African Republic,Africa,1950,1603,41.8,1438057
+Central African Republic,Africa,1955,1718,42.5,1559363
+Central African Republic,Africa,1960,1765,43.5,1702346
+Central African Republic,Africa,1965,1576,44.5,1877854
+Central African Republic,Africa,1970,1557,45.6,2097505
+Central African Republic,Africa,1975,1331,46.7,2313916
+Central African Republic,Africa,1980,1203,47.8,2450535
+Central African Republic,Africa,1985,1350,48.6,2600932
+Central African Republic,Africa,1990,1447,48.5,2871910
+Central African Republic,Africa,1995,1328,45,3348052
+Central African Republic,Africa,2000,1252,44.4,3833416
+Central African Republic,Africa,2005,1214,47.3,4288810
+Central African Republic,Africa,2010,1479,50.8,4492995
+Central African Republic,Africa,2015,1044,52.4,4629320
+Central African Republic,Africa,2020,1137,53.8,5026628
+Central African Republic,Africa,2025,1136,55.48,5513282
+Chad,Africa,1950,1107,44.2,2525454
+Chad,Africa,1955,1242,44.6,2764249
+Chad,Africa,1960,1345,45.2,3049838
+Chad,Africa,1965,1308,45.6,3374220
+Chad,Africa,1970,1304,45.2,3727828
+Chad,Africa,1975,1430,46.3,4167234
+Chad,Africa,1980,885,46.3,4515453
+Chad,Africa,1985,1162,47,5096269
+Chad,Africa,1990,1431,48.1,5982833
+Chad,Africa,1995,1416,49.5,7089064
+Chad,Africa,2000,1407,49.7,8512093
+Chad,Africa,2005,2607,51.6,10328092
+Chad,Africa,2010,2718,54.4,12312575
+Chad,Africa,2015,2823,56,14647621
+Chad,Africa,2020,2513,56.5,17224679
+Chad,Africa,2025,2646,58.32,21003705
+Chile,Americas,1950,7143,50.7,6628577
+Chile,Americas,1955,7339,55.3,7332301
+Chile,Americas,1960,7538,55.2,8153350
+Chile,Americas,1965,7677,58.7,9012938
+Chile,Americas,1970,8360,62.3,9845344
+Chile,Americas,1975,6582,66.5,10671559
+Chile,Americas,1980,8417,69.8,11508550
+Chile,Americas,1985,8433,72.1,12395274
+Chile,Americas,1990,11658,73.5,13437176
+Chile,Americas,1995,15581,75.3,14527381
+Chile,Americas,2000,17899,77,15503635
+Chile,Americas,2005,21053,78.1,16348778
+Chile,Americas,2010,24117,78.8,17181464
+Chile,Americas,2015,27811,79.8,18047625
+Chile,Americas,2020,26249,79.4,19370624
+Chile,Americas,2025,31425,81.1,19859921
+China,Asia,1950,849,47.6,544044358
+China,Asia,1955,1064,52,603547007
+China,Asia,1960,913,26.4,654802069
+China,Asia,1965,954,56.6,723415733
+China,Asia,1970,947,58.4,823308967
+China,Asia,1975,967,60.8,916116793
+China,Asia,1980,1041,62.8,983163542
+China,Asia,1985,1617,65.6,1059807820
+China,Asia,1990,2138,66.8,1153582724
+China,Asia,1995,3223,68.4,1220133927
+China,Asia,2000,4330,70.3,1269581175
+China,Asia,2005,6453,73,1310027136
+China,Asia,2010,10476,76,1351561514
+China,Asia,2015,14857,78.4,1396134174
+China,Asia,2020,19215,80.7,1426106093
+China,Asia,2025,25505,80.51,1416096094
+Colombia,Americas,1950,4312,53.7,11766988
+Colombia,Americas,1955,4632,57.2,13473060
+Colombia,Americas,1960,4667,58.4,15606209
+Colombia,Americas,1965,4847,61,18169050
+Colombia,Americas,1970,5415,65.5,20811782
+Colombia,Americas,1975,6148,65.3,23344644
+Colombia,Americas,1980,6949,69.3,26104498
+Colombia,Americas,1985,8095,68.3,29268470
+Colombia,Americas,1990,10077,71.9,32440069
+Colombia,Americas,1995,11361,73.2,35804662
+Colombia,Americas,2000,10888,73.8,39089934
+Colombia,Americas,2005,12049,76.3,42128977
+Colombia,Americas,2010,14037,78,44777319
+Colombia,Americas,2015,16821,79.3,46969940
+Colombia,Americas,2020,15861,77.5,50629997
+Colombia,Americas,2025,19302,80.51,53425635
+Comoros,Africa,1950,703,51.4,161938
+Comoros,Africa,1955,778,51.4,179587
+Comoros,Africa,1960,880,51.4,197700
+Comoros,Africa,1965,1143,52.1,214967
+Comoros,Africa,1970,1251,53.6,244185
+Comoros,Africa,1975,1372,55.9,287692
+Comoros,Africa,1980,1430,59,337721
+Comoros,Africa,1985,1835,63.1,388352
+Comoros,Africa,1990,2070,66.5,444596
+Comoros,Africa,1995,2072,68.7,490586
+Comoros,Africa,2000,2273,70.1,536080
+Comoros,Africa,2005,2378,72.7,592677
+Comoros,Africa,2010,2652,74.8,654836
+Comoros,Africa,2015,3106,75.1,726682
+Comoros,Africa,2020,3425,74.3,802163
+Comoros,Africa,2025,3718,76.76,882847
+"Congo, Dem. Rep.",Africa,1950,1278,42.8,12294287
+"Congo, Dem. Rep.",Africa,1955,1710,44.1,13630351
+"Congo, Dem. Rep.",Africa,1960,1809,44.9,15264846
+"Congo, Dem. Rep.",Africa,1965,1790,45.6,17427802
+"Congo, Dem. Rep.",Africa,1970,1912,47.4,20137436
+"Congo, Dem. Rep.",Africa,1975,1937,49.2,23021101
+"Congo, Dem. Rep.",Africa,1980,1583,50.5,26711099
+"Congo, Dem. Rep.",Africa,1985,1778,51.3,31264816
+"Congo, Dem. Rep.",Africa,1990,1782,52.2,36684063
+"Congo, Dem. Rep.",Africa,1995,1094,52.1,44433704
+"Congo, Dem. Rep.",Africa,2000,829,52.5,50507442
+"Congo, Dem. Rep.",Africa,2005,897,54.6,58775724
+"Congo, Dem. Rep.",Africa,2010,1031,57.1,68563038
+"Congo, Dem. Rep.",Africa,2015,1268,59.4,81035531
+"Congo, Dem. Rep.",Africa,2020,1278,59.6,95989998
+"Congo, Dem. Rep.",Africa,2025,1566,61.6,112832473
+"Congo, Rep.",Africa,1950,2227,37.3,835261
+"Congo, Rep.",Africa,1955,2421,38.7,934432
+"Congo, Rep.",Africa,1960,2591,40.4,1056732
+"Congo, Rep.",Africa,1965,2705,42.4,1207880
+"Congo, Rep.",Africa,1970,3377,44.7,1397638
+"Congo, Rep.",Africa,1975,3880,47.8,1627032
+"Congo, Rep.",Africa,1980,4369,50.7,1828985
+"Congo, Rep.",Africa,1985,5816,54.4,2059311
+"Congo, Rep.",Africa,1990,7454,55.2,2380560
+"Congo, Rep.",Africa,1995,7028,54,2749461
+"Congo, Rep.",Africa,2000,7243,55.2,3151345
+"Congo, Rep.",Africa,2005,7764,59.2,3696393
+"Congo, Rep.",Africa,2010,8584,62,4462290
+"Congo, Rep.",Africa,2015,8978,63.4,5097581
+"Congo, Rep.",Africa,2020,6351,62.7,5752791
+"Congo, Rep.",Africa,2025,6377,64.09,6484437
+Costa Rica,Americas,1950,3993,59.1,926758
+Costa Rica,Americas,1955,4947,62.6,1103049
+Costa Rica,Americas,1960,5331,64.9,1327496
+Costa Rica,Americas,1965,5924,66.2,1586208
+Costa Rica,Americas,1970,6900,68.4,1838949
+Costa Rica,Americas,1975,7924,72,2092719
+Costa Rica,Americas,1980,8706,74.9,2390633
+Costa Rica,Americas,1985,8810,75.8,2741894
+Costa Rica,Americas,1990,10704,76.7,3121706
+Costa Rica,Americas,1995,12340,76.7,3535176
+Costa Rica,Americas,2000,13783,77.6,3937739
+Costa Rica,Americas,2005,15557,79.1,4261240
+Costa Rica,Americas,2010,18661,79.8,4555962
+Costa Rica,Americas,2015,21255,80,4818038
+Costa Rica,Americas,2020,22212,79.4,5034320
+Costa Rica,Americas,2025,28390,79.79,5152950
+Cote d'Ivoire,Africa,1950,2244,41.7,2735180
+Cote d'Ivoire,Africa,1955,2444,42.7,3136628
+Cote d'Ivoire,Africa,1960,2742,44.3,3673666
+Cote d'Ivoire,Africa,1965,3442,46.6,4442377
+Cote d'Ivoire,Africa,1970,4073,48.9,5411567
+Cote d'Ivoire,Africa,1975,4233,51.5,6776297
+Cote d'Ivoire,Africa,1980,4406,53.9,8220714
+Cote d'Ivoire,Africa,1985,4441,55.4,10040483
+Cote d'Ivoire,Africa,1990,4382,54.5,12189778
+Cote d'Ivoire,Africa,1995,4137,52,14855565
+Cote d'Ivoire,Africa,2000,4549,52,17699004
+Cote d'Ivoire,Africa,2005,3956,56.1,20068458
+Cote d'Ivoire,Africa,2010,4339,59.6,22488065
+Cote d'Ivoire,Africa,2015,5111,61.1,25246342
+Cote d'Ivoire,Africa,2020,5788,63.1,28915449
+Cote d'Ivoire,Africa,2025,7143,64.72,32711547
+Croatia,Europe,1950,4146,56.4,3864990
+Croatia,Europe,1955,5342,60.1,4080735
+Croatia,Europe,1960,7377,64.6,4200264
+Croatia,Europe,1965,10029,67.5,4346706
+Croatia,Europe,1970,13304,68.8,4462673
+Croatia,Europe,1975,17171,70.5,4552730
+Croatia,Europe,1980,22530,71.1,4643896
+Croatia,Europe,1985,22818,71.2,4754555
+Croatia,Europe,1990,21461,72.5,4835065
+Croatia,Europe,1995,16595,72.8,4619360
+Croatia,Europe,2000,20744,74.4,4326105
+Croatia,Europe,2005,27321,75.5,4313946
+Croatia,Europe,2010,28705,76.6,4301145
+Croatia,Europe,2015,29472,77.8,4183729
+Croatia,Europe,2020,32494,77.7,3953958
+Croatia,Europe,2025,45156,78.9,3848160
+Cuba,Americas,1950,3739,69.5,5924511
+Cuba,Americas,1955,3851,70.2,6543100
+Cuba,Americas,1960,4503,70.7,7238081
+Cuba,Americas,1965,4784,70.7,8030797
+Cuba,Americas,1970,4750,71.6,8824382
+Cuba,Americas,1975,6138,73.5,9479726
+Cuba,Americas,1980,6955,74,9804796
+Cuba,Americas,1985,8934,74.8,10157228
+Cuba,Americas,1990,8472,75.3,10631799
+Cuba,Americas,1995,5298,75.6,10925362
+Cuba,Americas,2000,7648,77.2,11109109
+Cuba,Americas,2005,9264,78.1,11262554
+Cuba,Americas,2010,13317,78.5,11297409
+Cuba,Americas,2015,15971,78.4,11275065
+Cuba,Americas,2020,14940,77.8,11176354
+Cuba,Americas,2025,15296,78.4,10937203
+Cyprus,Europe,1950,3674,62.1,493871
+Cyprus,Europe,1955,4233,61.7,533865
+Cyprus,Europe,1960,4327,64.3,586490
+Cyprus,Europe,1965,5791,66.5,617736
+Cyprus,Europe,1970,7794,68.9,647446
+Cyprus,Europe,1975,7059,69.7,659405
+Cyprus,Europe,1980,11911,71.7,683076
+Cyprus,Europe,1985,17245,73.6,731277
+Cyprus,Europe,1990,25494,75,788351
+Cyprus,Europe,1995,29909,76,862695
+Cyprus,Europe,2000,35146,77.1,947667
+Cyprus,Europe,2005,40868,78.2,1036151
+Cyprus,Europe,2010,42103,79.3,1127816
+Cyprus,Europe,2015,37903,80.1,1219502
+Cyprus,Europe,2020,44204,80.1,1302247
+Cyprus,Europe,2025,55720,80.89,1370754
+Czech Republic,Europe,1950,7864,65.1,8916711
+Czech Republic,Europe,1955,8671,68.6,9289421
+Czech Republic,Europe,1960,11089,70.2,9541605
+Czech Republic,Europe,1965,11926,70.3,9706847
+Czech Republic,Europe,1970,13798,69.6,9801252
+Czech Republic,Europe,1975,17763,70.4,10030774
+Czech Republic,Europe,1980,20567,70.6,10275403
+Czech Republic,Europe,1985,22035,71,10305145
+Czech Republic,Europe,1990,24986,71.5,10301988
+Czech Republic,Europe,1995,25066,73.3,10312042
+Czech Republic,Europe,2000,28370,75,10236804
+Czech Republic,Europe,2005,35071,76.3,10280153
+Czech Republic,Europe,2010,39097,77.6,10464035
+Czech Republic,Europe,2015,42067,78.8,10524416
+Czech Republic,Europe,2020,45120,78.3,10550129
+Czech Republic,Europe,2025,50180,80.2,10609239
+Denmark,Europe,1950,14103,70.4,4268404
+Denmark,Europe,1955,14700,71.8,4438838
+Denmark,Europe,1960,17159,72.3,4579342
+Denmark,Europe,1965,20862,72.4,4758836
+Denmark,Europe,1970,24047,73.4,4928668
+Denmark,Europe,1975,25135,74,5060400
+Denmark,Europe,1980,27653,74.2,5123081
+Denmark,Europe,1985,36700,74.6,5113880
+Denmark,Europe,1990,43848,75,5141025
+Denmark,Europe,1995,49167,75.4,5233360
+Denmark,Europe,2000,56640,76.9,5339658
+Denmark,Europe,2005,60326,78.1,5419555
+Denmark,Europe,2010,59696,79.3,5547863
+Denmark,Europe,2015,61893,80.8,5683701
+Denmark,Europe,2020,65205,81.5,5831530
+Denmark,Europe,2025,77337,81.8,6002507
+Djibouti,Africa,1950,4808,50.2,62331
+Djibouti,Africa,1955,5339,51.6,73004
+Djibouti,Africa,1960,5913,53.3,86024
+Djibouti,Africa,1965,5973,55.1,109092
+Djibouti,Africa,1970,7189,56.7,145175
+Djibouti,Africa,1975,6825,58.5,209908
+Djibouti,Africa,1980,4396,59.9,325815
+Djibouti,Africa,1985,3981,60.6,402687
+Djibouti,Africa,1990,3045,61.5,579538
+Djibouti,Africa,1995,2749,62.6,633074
+Djibouti,Africa,2000,2522,63,747318
+Djibouti,Africa,2005,2969,63.8,839167
+Djibouti,Africa,2010,3762,64.9,930251
+Djibouti,Africa,2015,4962,66.4,1020313
+Djibouti,Africa,2020,5791,67,1105188
+Djibouti,Africa,2025,7353,68.81,1184076
+Dominica,Americas,1950,1411,56.7,50196
+Dominica,Americas,1955,1690,57,52952
+Dominica,Americas,1960,1933,60.9,59372
+Dominica,Americas,1965,1940,64.7,63505
+Dominica,Americas,1970,2498,66.7,68908
+Dominica,Americas,1975,3446,72,71570
+Dominica,Americas,1980,3962,74.2,73083
+Dominica,Americas,1985,5838,74.8,71744
+Dominica,Americas,1990,9089,74.5,69627
+Dominica,Americas,1995,10633,74.3,69469
+Dominica,Americas,2000,12875,75.1,68511
+Dominica,Americas,2005,14528,75.4,68734
+Dominica,Americas,2010,17517,75.5,68859
+Dominica,Americas,2015,16921,74.4,70410
+Dominica,Americas,2020,14920,75.3,67573
+Dominica,Americas,2025,19949,76.53,65871
+Dominican Republic,Americas,1950,2121,55.6,2379894
+Dominican Republic,Americas,1955,2406,56.6,2777628
+Dominican Republic,Americas,1960,2685,57.9,3268336
+Dominican Republic,Americas,1965,2608,57.2,3808963
+Dominican Republic,Americas,1970,3244,61.4,4399290
+Dominican Republic,Americas,1975,4362,63.7,5046776
+Dominican Republic,Americas,1980,4933,66.1,5729037
+Dominican Republic,Americas,1985,5645,68.7,6430404
+Dominican Republic,Americas,1990,6666,70.9,7151166
+Dominican Republic,Americas,1995,8157,72.7,7888115
+Dominican Republic,Americas,2000,10614,74,8584190
+Dominican Republic,Americas,2005,11938,74.7,9225034
+Dominican Republic,Americas,2010,14975,75,9820175
+Dominican Republic,Americas,2015,17973,74,10434829
+Dominican Republic,Americas,2020,19545,72,11008300
+Dominican Republic,Americas,2025,25663,73.3,11520487
+Ecuador,Americas,1950,3808,50.9,3516791
+Ecuador,Americas,1955,4251,53.1,4006188
+Ecuador,Americas,1960,4519,55.8,4590891
+Ecuador,Americas,1965,4902,59,5303963
+Ecuador,Americas,1970,5236,60.7,6155387
+Ecuador,Americas,1975,6577,63.8,7118251
+Ecuador,Americas,1980,7321,66.4,8165877
+Ecuador,Americas,1985,8197,69.3,9311154
+Ecuador,Americas,1990,8870,70.9,10473673
+Ecuador,Americas,1995,9483,72,11590514
+Ecuador,Americas,2000,9189,71.8,12689206
+Ecuador,Americas,2005,10686,73.3,13846163
+Ecuador,Americas,2010,11666,75.8,15076695
+Ecuador,Americas,2015,13882,78.5,16266225
+Ecuador,Americas,2020,12440,73.7,17546065
+Ecuador,Americas,2025,14443,77.1,18289896
+Egypt,Africa,1950,1890,39.7,21148164
+Egypt,Africa,1955,1820,44.4,23795229
+Egypt,Africa,1960,2037,48.7,26896479
+Egypt,Africa,1965,2461,50.2,30629174
+Egypt,Africa,1970,2693,51.4,34623990
+Egypt,Africa,1975,2932,54.6,38875327
+Egypt,Africa,1980,4203,58.4,43950413
+Egypt,Africa,1985,5921,59.6,50734968
+Egypt,Africa,1990,7144,63.8,58396618
+Egypt,Africa,1995,8015,65.9,65652622
+Egypt,Africa,2000,9805,67.4,73083284
+Egypt,Africa,2005,10701,68,81101004
+Egypt,Africa,2010,13129,68.7,89196072
+Egypt,Africa,2015,13426,69,99597342
+Egypt,Africa,2020,15309,69.1,109315124
+Egypt,Africa,2025,17541,70.39,118365995
+El Salvador,Americas,1950,3114,47.8,2183506
+El Salvador,Americas,1955,3392,48.9,2456595
+El Salvador,Americas,1960,3608,53.6,2791459
+El Salvador,Americas,1965,4220,56.4,3199466
+El Salvador,Americas,1970,4350,57.4,3668796
+El Salvador,Americas,1975,4966,60.8,4120449
+El Salvador,Americas,1980,4646,60,4540382
+El Salvador,Americas,1985,4786,64.8,4894706
+El Salvador,Americas,1990,5515,68.5,5399726
+El Salvador,Americas,1995,6848,70.1,5762131
+El Salvador,Americas,2000,7498,71.9,5943366
+El Salvador,Americas,2005,8089,72.5,6005578
+El Salvador,Americas,2010,8649,73.5,6068249
+El Salvador,Americas,2015,9646,70.7,6183676
+El Salvador,Americas,2020,9692,71.3,6234673
+El Salvador,Americas,2025,12221,73.51,6365503
+Equatorial Guinea,Africa,1950,921,34.1,226563
+Equatorial Guinea,Africa,1955,984,35.2,247215
+Equatorial Guinea,Africa,1960,1101,36.5,269807
+Equatorial Guinea,Africa,1965,1468,38.8,298238
+Equatorial Guinea,Africa,1970,1365,41.2,320803
+Equatorial Guinea,Africa,1975,1893,43.2,287901
+Equatorial Guinea,Africa,1980,1617,45.4,288644
+Equatorial Guinea,Africa,1985,1652,47.4,385547
+Equatorial Guinea,Africa,1990,1528,49,474274
+Equatorial Guinea,Africa,1995,2277,50.6,571264
+Equatorial Guinea,Africa,2000,12428,54.3,703279
+Equatorial Guinea,Africa,2005,32249,57.4,947367
+Equatorial Guinea,Africa,2010,33669,59.4,1189085
+Equatorial Guinea,Africa,2015,27798,61.8,1453923
+Equatorial Guinea,Africa,2020,17089,60.1,1716468
+Equatorial Guinea,Africa,2025,14768,61.68,1938431
+Eritrea,Africa,1950,942,35.2,814866
+Eritrea,Africa,1955,951,36.2,886237
+Eritrea,Africa,1960,925,37.4,972547
+Eritrea,Africa,1965,1014,35.9,1098335
+Eritrea,Africa,1970,1071,37.7,1243453
+Eritrea,Africa,1975,987,36.6,1408210
+Eritrea,Africa,1980,949,39,1605797
+Eritrea,Africa,1985,775,41.9,1807816
+Eritrea,Africa,1990,827,45,2032737
+Eritrea,Africa,1995,1424,53.5,2025267
+Eritrea,Africa,2000,1470,55.8,2247031
+Eritrea,Africa,2005,1406,58.8,2661215
+Eritrea,Africa,2010,1306,60,2945186
+Eritrea,Africa,2015,1603,61.5,3105546
+Eritrea,Africa,2020,1912,62.1,3291271
+Eritrea,Africa,2025,2442,63.45,3607003
+Estonia,Europe,1950,8172,67,1102042
+Estonia,Europe,1955,9272,68.2,1166871
+Estonia,Europe,1960,10743,69.2,1220453
+Estonia,Europe,1965,12600,70.5,1292804
+Estonia,Europe,1970,15120,70.2,1361866
+Estonia,Europe,1975,16892,70.1,1423504
+Estonia,Europe,1980,18192,69.5,1476463
+Estonia,Europe,1985,19756,70,1525280
+Estonia,Europe,1990,20345,70,1570303
+Estonia,Europe,1995,15335,68.7,1452777
+Estonia,Europe,2000,20975,70.9,1396997
+Estonia,Europe,2005,30445,72.7,1354848
+Estonia,Europe,2010,30379,75.5,1331448
+Estonia,Europe,2015,36730,77.6,1314576
+Estonia,Europe,2020,41341,78.5,1329669
+Estonia,Europe,2025,42892,79,1344232
+Eswatini,Africa,1950,766,37.8,271655
+Eswatini,Africa,1955,819,38.8,307217
+Eswatini,Africa,1960,943,40,345337
+Eswatini,Africa,1965,1549,42.4,388336
+Eswatini,Africa,1970,1949,44.9,441216
+Eswatini,Africa,1975,3162,48,507673
+Eswatini,Africa,1980,3172,50.9,596644
+Eswatini,Africa,1985,3456,53.6,706196
+Eswatini,Africa,1990,5423,56.4,872428
+Eswatini,Africa,1995,5789,57,970433
+Eswatini,Africa,2000,6238,50,1041414
+Eswatini,Africa,2005,7234,40.4,1079022
+Eswatini,Africa,2010,8211,48.1,1111650
+Eswatini,Africa,2015,9253,56.1,1142813
+Eswatini,Africa,2020,9728,57,1192729
+Eswatini,Africa,2025,11070,61.08,1256174
+Ethiopia,Africa,1950,750,42.2,17670412
+Ethiopia,Africa,1955,799,42.7,19419770
+Ethiopia,Africa,1960,813,42.9,21376693
+Ethiopia,Africa,1965,937,43.1,24310612
+Ethiopia,Africa,1970,968,43.6,27829128
+Ethiopia,Africa,1975,914,43.2,31723252
+Ethiopia,Africa,1980,901,44.4,34428514
+Ethiopia,Africa,1985,832,45.4,39842136
+Ethiopia,Africa,1990,962,44.5,47609755
+Ethiopia,Africa,1995,805,47.3,57537335
+Ethiopia,Africa,2000,839,49.7,67411494
+Ethiopia,Africa,2005,962,55.9,78367470
+Ethiopia,Africa,2010,1381,60.5,90538514
+Ethiopia,Africa,2015,1957,63.2,103867135
+Ethiopia,Africa,2020,2517,63.7,118917671
+Ethiopia,Africa,2025,3107,65.28,135472051
+Fiji,Asia,1950,3191,59.8,309514
+Fiji,Asia,1955,3446,61,349070
+Fiji,Asia,1960,3716,62.2,404887
+Fiji,Asia,1965,3587,63.8,472575
+Fiji,Asia,1970,4424,64.9,531188
+Fiji,Asia,1975,5239,65.8,575906
+Fiji,Asia,1980,5586,66.4,641975
+Fiji,Asia,1985,6082,67,723761
+Fiji,Asia,1990,8052,67.4,773316
+Fiji,Asia,1995,8818,67.2,798746
+Fiji,Asia,2000,9351,67.2,840909
+Fiji,Asia,2005,10112,67.4,882379
+Fiji,Asia,2010,10167,67.3,910419
+Fiji,Asia,2015,12131,67.8,918578
+Fiji,Asia,2020,11255,68,914963
+Fiji,Asia,2025,14766,68,933154
+Finland,Europe,1950,8612,64.8,4008407
+Finland,Europe,1955,10326,67.6,4235197
+Finland,Europe,1960,11953,69,4429624
+Finland,Europe,1965,14339,69.4,4564150
+Finland,Europe,1970,17453,70.2,4606305
+Finland,Europe,1975,20464,71.9,4711168
+Finland,Europe,1980,22818,73.7,4779350
+Finland,Europe,1985,29460,74.6,4902261
+Finland,Europe,1990,37954,75.2,4986575
+Finland,Europe,1995,36482,76.7,5107922
+Finland,Europe,2000,46481,77.9,5176202
+Finland,Europe,2005,52477,79.2,5246082
+Finland,Europe,2010,54018,80.1,5363350
+Finland,Europe,2015,52782,81.3,5479717
+Finland,Europe,2020,55425,81.9,5529612
+Finland,Europe,2025,57574,82,5623329
+France,Europe,1950,10319,67.1,41883119
+France,Europe,1955,11953,69.3,44136090
+France,Europe,1960,13827,71.1,46428134
+France,Europe,1965,16622,71.8,48772830
+France,Europe,1970,20138,72.7,50813075
+France,Europe,1975,22449,73.4,52746325
+France,Europe,1980,25027,74.7,53941061
+France,Europe,1985,30237,75.8,55467150
+France,Europe,1990,38341,77.3,56990238
+France,Europe,1995,40292,78.3,58192203
+France,Europe,2000,45734,79.2,59483717
+France,Europe,2005,48196,80.5,61625032
+France,Europe,2010,49130,81.5,63417363
+France,Europe,2015,50683,82.4,64916336
+France,Europe,2020,49311,82.3,65905277
+France,Europe,2025,56113,82.9,66650804
+Gabon,Africa,1950,3882,39.9,472842
+Gabon,Africa,1955,4472,40.8,488817
+Gabon,Africa,1960,5136,42.4,512316
+Gabon,Africa,1965,6635,44.8,546308
+Gabon,Africa,1970,8420,48.8,595846
+Gabon,Africa,1975,16430,53.2,662197
+Gabon,Africa,1980,14105,57.5,748389
+Gabon,Africa,1985,17064,60.7,856726
+Gabon,Africa,1990,18736,62,983734
+Gabon,Africa,1995,21328,61.9,1123213
+Gabon,Africa,2000,20440,61.5,1275572
+Gabon,Africa,2005,20089,63.1,1463495
+Gabon,Africa,2010,18531,64.7,1719879
+Gabon,Africa,2015,20148,65.9,2040989
+Gabon,Africa,2020,18681,65.4,2322539
+Gabon,Africa,2025,19543,67.39,2593130
+Gambia,Africa,1950,1372,48.8,306736
+Gambia,Africa,1955,1535,49.1,348789
+Gambia,Africa,1960,1707,49.6,398060
+Gambia,Africa,1965,1946,50.4,455952
+Gambia,Africa,1970,1976,51.5,524105
+Gambia,Africa,1975,2099,53.2,606821
+Gambia,Africa,1980,1846,55.6,713913
+Gambia,Africa,1985,2196,58.7,858874
+Gambia,Africa,1990,2401,60.8,1054696
+Gambia,Africa,1995,2286,61.4,1264313
+Gambia,Africa,2000,2539,62.8,1455084
+Gambia,Africa,2005,2606,63.5,1667037
+Gambia,Africa,2010,2824,65.8,1926630
+Gambia,Africa,2015,2496,67.2,2224529
+Gambia,Africa,2020,2702,64.4,2515733
+Gambia,Africa,2025,3199,67.71,2822093
+Georgia,Europe,1950,4242,58.9,3497441
+Georgia,Europe,1955,5236,59.8,3734030
+Georgia,Europe,1960,6567,61,4053800
+Georgia,Europe,1965,7781,63.1,4429322
+Georgia,Europe,1970,10394,65,4804055
+Georgia,Europe,1975,11620,65.3,4979409
+Georgia,Europe,1980,12337,67.4,5165546
+Georgia,Europe,1985,16003,68.4,5376896
+Georgia,Europe,1990,13783,69.2,5448868
+Georgia,Europe,1995,3968,70.3,4925743
+Georgia,Europe,2000,5818,69.5,4328358
+Georgia,Europe,2005,8531,71.5,4026131
+Georgia,Europe,2010,11294,71.7,3895925
+Georgia,Europe,2015,14937,72.8,3791573
+Georgia,Europe,2020,17031,73.2,3795678
+Georgia,Europe,2025,27205,75,3806671
+Germany,Europe,1950,7854,67.7,69847782
+Germany,Europe,1955,11506,68.8,70334152
+Germany,Europe,1960,15009,69.3,72811640
+Germany,Europe,1965,17631,70.4,75966964
+Germany,Europe,1970,20366,70.4,78205102
+Germany,Europe,1975,22282,71.6,78701865
+Germany,Europe,1980,25806,73.2,78315375
+Germany,Europe,1985,31941,74.7,77863424
+Germany,Europe,1990,39760,75.6,79707959
+Germany,Europe,1995,43965,76.7,82019890
+Germany,Europe,2000,49166,78.3,81797258
+Germany,Europe,2005,51074,79.4,82046731
+Germany,Europe,2010,54865,80.3,80830924
+Germany,Europe,2015,59699,80.8,82077550
+Germany,Europe,2020,60343,81,83628708
+Germany,Europe,2025,64355,81.2,84075075
+Ghana,Africa,1950,2121,45.4,5080664
+Ghana,Africa,1955,2346,46.5,5914923
+Ghana,Africa,1960,2664,47.7,6961215
+Ghana,Africa,1965,2628,49,7882606
+Ghana,Africa,1970,2668,50.1,8925813
+Ghana,Africa,1975,2305,51.7,10294308
+Ghana,Africa,1980,2120,53.2,11941448
+Ghana,Africa,1985,2068,54.3,13661229
+Ghana,Africa,1990,2624,56.2,15394648
+Ghana,Africa,1995,2910,57.5,17399017
+Ghana,Africa,2000,3247,58.6,19637087
+Ghana,Africa,2005,3683,60.6,22449438
+Ghana,Africa,2010,4496,62.6,25474995
+Ghana,Africa,2015,5607,63.9,28696068
+Ghana,Africa,2020,6413,64.3,31887809
+Ghana,Africa,2025,7404,65.8,35064272
+Greece,Europe,1950,4046,68.3,7651079
+Greece,Europe,1955,5209,71.3,7984711
+Greece,Europe,1960,6441,72.3,8384492
+Greece,Europe,1965,9291,72.7,8521363
+Greece,Europe,1970,12904,73.6,8747776
+Greece,Europe,1975,15882,74.4,9016967
+Greece,Europe,1980,18240,75.2,9653414
+Greece,Europe,1985,21281,76,10037037
+Greece,Europe,1990,25182,77.1,10258487
+Greece,Europe,1995,26553,77.6,10519235
+Greece,Europe,2000,30878,78.3,10782635
+Greece,Europe,2005,37901,79.4,10981334
+Greece,Europe,2010,37567,80.3,11124670
+Greece,Europe,2015,31348,80.8,10820903
+Greece,Europe,2020,30487,81.2,10699369
+Greece,Europe,2025,39621,81.3,9938844
+Grenada,Americas,1950,2009,55.6,77261
+Grenada,Americas,1955,2142,57.4,83635
+Grenada,Americas,1960,2284,60.9,94058
+Grenada,Americas,1965,2468,64.4,98067
+Grenada,Americas,1970,2667,66.4,98414
+Grenada,Americas,1975,3667,68,98126
+Grenada,Americas,1980,4789,68.7,94538
+Grenada,Americas,1985,5966,69.5,96111
+Grenada,Americas,1990,9105,70.6,99957
+Grenada,Americas,1995,8911,72,103869
+Grenada,Americas,2000,11784,73.1,107451
+Grenada,Americas,2005,14316,74,109734
+Grenada,Americas,2010,13363,75.1,111586
+Grenada,Americas,2015,15146,75.5,114676
+Grenada,Americas,2020,14657,74.6,116341
+Grenada,Americas,2025,18821,75.5,117303
+Guatemala,Americas,1950,4229,44,3097198
+Guatemala,Americas,1955,3939,45.1,3533307
+Guatemala,Americas,1960,4241,48.4,4063655
+Guatemala,Americas,1965,4619,49.3,4704965
+Guatemala,Americas,1970,5379,49.5,5396966
+Guatemala,Americas,1975,6079,54.2,6128731
+Guatemala,Americas,1980,6932,58.3,6900212
+Guatemala,Americas,1985,6621,60.5,7849693
+Guatemala,Americas,1990,7389,62.2,9024773
+Guatemala,Americas,1995,8006,65,10312996
+Guatemala,Americas,2000,8629,67.7,11697592
+Guatemala,Americas,2005,9031,69.3,13087629
+Guatemala,Americas,2010,9825,71.3,14500112
+Guatemala,Americas,2015,10786,72.2,15971743
+Guatemala,Americas,2020,11097,71.2,17357325
+Guatemala,Americas,2025,13329,73.5,18687881
+Guinea,Africa,1950,779,37.7,3013177
+Guinea,Africa,1955,949,38.8,3267860
+Guinea,Africa,1960,1159,40.3,3556749
+Guinea,Africa,1965,1325,42,3890716
+Guinea,Africa,1970,1322,43.4,4277535
+Guinea,Africa,1975,1489,44.5,4653876
+Guinea,Africa,1980,1597,45.6,5047419
+Guinea,Africa,1985,1608,46.6,5610373
+Guinea,Africa,1990,1771,48.5,6434374
+Guinea,Africa,1995,1916,50.7,7553249
+Guinea,Africa,2000,2189,53.5,8428832
+Guinea,Africa,2005,2421,56.6,9245844
+Guinea,Africa,2010,2595,58.6,10396086
+Guinea,Africa,2015,2870,59.4,11767070
+Guinea,Africa,2020,3631,61.1,13371183
+Guinea,Africa,2025,4321,62.91,15099727
+Guinea-Bissau,Africa,1950,648,38,543627
+Guinea-Bissau,Africa,1955,893,39.5,564068
+Guinea-Bissau,Africa,1960,1177,41.7,577633
+Guinea-Bissau,Africa,1965,1558,40.4,575005
+Guinea-Bissau,Africa,1970,1576,42.6,584403
+Guinea-Bissau,Africa,1975,1634,47,650966
+Guinea-Bissau,Africa,1980,1395,47.8,829303
+Guinea-Bissau,Africa,1985,1596,49,897697
+Guinea-Bissau,Africa,1990,1870,50.7,973669
+Guinea-Bissau,Africa,1995,1925,52.3,1119949
+Guinea-Bissau,Africa,2000,1904,53.6,1234741
+Guinea-Bissau,Africa,2005,2004,53.9,1381585
+Guinea-Bissau,Africa,2010,2138,57.6,1566347
+Guinea-Bissau,Africa,2015,2203,59.2,1786457
+Guinea-Bissau,Africa,2020,2414,59.3,2013255
+Guinea-Bissau,Africa,2025,2838,61.49,2249515
+Guyana,Americas,1950,5315,53.3,418038
+Guyana,Americas,1955,4597,55.9,484363
+Guyana,Americas,1960,3976,59.5,569143
+Guyana,Americas,1965,3990,61.5,635128
+Guyana,Americas,1970,4471,62.9,702705
+Guyana,Americas,1975,5071,62.6,745393
+Guyana,Americas,1980,4717,63.4,774367
+Guyana,Americas,1985,4569,64.5,771477
+Guyana,Americas,1990,4686,64.8,749894
+Guyana,Americas,1995,6643,65.5,758388
+Guyana,Americas,2000,7729,66.4,764832
+Guyana,Americas,2005,8100,66.7,760914
+Guyana,Americas,2010,10374,67.8,749256
+Guyana,Americas,2015,12040,68.6,758781
+Guyana,Americas,2020,19234,69.6,807481
+Guyana,Americas,2025,79371,69.2,835986
+Haiti,Americas,1950,2440,39.2,3265707
+Haiti,Americas,1955,2446,41.3,3533744
+Haiti,Americas,1960,2517,43.2,3858443
+Haiti,Americas,1965,2270,44.8,4223820
+Haiti,Americas,1970,2243,46,4635124
+Haiti,Americas,1975,2504,47.3,5099086
+Haiti,Americas,1980,3023,48.8,5614493
+Haiti,Americas,1985,3177,50.7,6190862
+Haiti,Americas,1990,3313,51.4,6854441
+Haiti,Americas,1995,2813,53.1,7562546
+Haiti,Americas,2000,3044,56.1,8303151
+Haiti,Americas,2005,3056,58.3,9061273
+Haiti,Americas,2010,3195,31,9803294
+Haiti,Americas,2015,3422,61,10523242
+Haiti,Americas,2020,3229,61.6,11243848
+Haiti,Americas,2025,2809,61.38,11906095
+Honduras,Americas,1950,2664,41.2,1558938
+Honduras,Americas,1955,2501,45.2,1789390
+Honduras,Americas,1960,2694,49.5,2062060
+Honduras,Americas,1965,2816,53.5,2377157
+Honduras,Americas,1970,2825,57.2,2750715
+Honduras,Americas,1975,3021,60.7,3193234
+Honduras,Americas,1980,3528,64.7,3727173
+Honduras,Americas,1985,3757,68.6,4323342
+Honduras,Americas,1990,4286,70.5,4980488
+Honduras,Americas,1995,4412,71.3,5739637
+Honduras,Americas,2000,4562,72.2,6577773
+Honduras,Americas,2005,5063,73.3,7478355
+Honduras,Americas,2010,5396,74.1,8365878
+Honduras,Americas,2015,5813,72.9,9237305
+Honduras,Americas,2020,5603,72.6,10119640
+Honduras,Americas,2025,6863,76.41,11005850
+"Hong Kong, China",Asia,1950,5015,62.12,1978342
+"Hong Kong, China",Asia,1955,5044,64.54,2478198
+"Hong Kong, China",Asia,1960,5752,67.45,3094840
+"Hong Kong, China",Asia,1965,8097,69.96,3855421
+"Hong Kong, China",Asia,1970,9475,71.89,3739916
+"Hong Kong, China",Asia,1975,11298,73.49,4438378
+"Hong Kong, China",Asia,1980,16140,74.93,4962484
+"Hong Kong, China",Asia,1985,22163,76.28,5393122
+"Hong Kong, China",Asia,1990,33142,77.52,5560597
+"Hong Kong, China",Asia,1995,38877,78.72,6177104
+"Hong Kong, China",Asia,2000,40407,80.36,6704664
+"Hong Kong, China",Asia,2005,48152,81.92,6908486
+"Hong Kong, China",Asia,2010,56355,82.84,7101617
+"Hong Kong, China",Asia,2015,62780,83.73,7366409
+"Hong Kong, China",Asia,2020,61329,,7490235
+"Hong Kong, China",Asia,2025,68662,,7396076
+Hungary,Europe,1950,5062,63,9337880
+Hungary,Europe,1955,6137,66.1,9823207
+Hungary,Europe,1960,7142,67.9,9983374
+Hungary,Europe,1965,8453,69.4,10141119
+Hungary,Europe,1970,9439,69.3,10315143
+Hungary,Europe,1975,11471,69.5,10515652
+Hungary,Europe,1980,12729,69.1,10695367
+Hungary,Europe,1985,16087,69,10547265
+Hungary,Europe,1990,18794,69.4,10381281
+Hungary,Europe,1995,17651,69.9,10322788
+Hungary,Europe,2000,21396,71.8,10190600
+Hungary,Europe,2005,27497,73,10065706
+Hungary,Europe,2010,27802,74.6,9979129
+Hungary,Europe,2015,31486,75.9,9839211
+Hungary,Europe,2020,36120,75.7,9749457
+Hungary,Europe,2025,42499,77.1,9632287
+Iceland,Europe,1950,10755,71.4,142667
+Iceland,Europe,1955,12507,72.6,157746
+Iceland,Europe,1960,13178,73.2,175560
+Iceland,Europe,1965,16518,73.3,192333
+Iceland,Europe,1970,16924,73.7,204478
+Iceland,Europe,1975,21066,75.2,218028
+Iceland,Europe,1980,26582,76.3,228144
+Iceland,Europe,1985,32292,77.2,241402
+Iceland,Europe,1990,39621,77.9,254833
+Iceland,Europe,1995,38208,78.4,267510
+Iceland,Europe,2000,47246,79.8,281280
+Iceland,Europe,2005,54980,81,296834
+Iceland,Europe,2010,54589,81.7,318158
+Iceland,Europe,2015,59978,82.2,330952
+Iceland,Europe,2020,59627,82.7,366614
+Iceland,Europe,2025,67444,83,398266
+India,Asia,1950,1197,39.2,346278821
+India,Asia,1955,1247,41.5,387700887
+India,Asia,1960,1319,43.4,435990338
+India,Asia,1965,1310,43.8,490140146
+India,Asia,1970,1418,46.9,545864268
+India,Asia,1975,1398,49.5,611309535
+India,Asia,1980,1393,54.2,687354025
+India,Asia,1985,1804,56.1,772647793
+India,Asia,1990,2356,58.5,864972221
+India,Asia,1995,2661,61.4,960301044
+India,Asia,2000,3176,63.6,1057922733
+India,Asia,2005,3925,66.2,1154676322
+India,Asia,2010,5059,67.6,1243481564
+India,Asia,2015,6488,69.4,1328024498
+India,Asia,2020,7400,70.3,1402617695
+India,Asia,2025,10608,72.1,1463865525
+Indonesia,Asia,1950,1565,41.8,68799025
+Indonesia,Asia,1955,1798,44.7,77273507
+Indonesia,Asia,1960,1805,46.9,88296070
+Indonesia,Asia,1965,1692,49.1,101365130
+Indonesia,Asia,1970,1868,51.8,115657495
+Indonesia,Asia,1975,2278,55.2,131843848
+Indonesia,Asia,1980,2772,58.3,148950540
+Indonesia,Asia,1985,3504,61.8,166776185
+Indonesia,Asia,1990,5005,65,183501098
+Indonesia,Asia,1995,6520,67.6,199888057
+Indonesia,Asia,2000,6207,69.1,216077790
+Indonesia,Asia,2005,7240,69.7,230871650
+Indonesia,Asia,2010,8848,70.2,246305322
+Indonesia,Asia,2015,10894,71.5,261799249
+Indonesia,Asia,2020,12389,71.4,274814866
+Indonesia,Asia,2025,15391,72.81,285721236
+Iran,Asia,1950,3907,39.4,16510553
+Iran,Asia,1955,3528,42.3,18700802
+Iran,Asia,1960,5430,45.9,21470434
+Iran,Asia,1965,7280,49.2,25036978
+Iran,Asia,1970,8908,55,29145100
+Iran,Asia,1975,11966,59,33802973
+Iran,Asia,1980,7399,57.1,39842324
+Iran,Asia,1985,8863,61.7,49582289
+Iran,Asia,1990,8576,66.4,58380092
+Iran,Asia,1995,9733,70.9,62205567
+Iran,Asia,2000,11079,72.7,66418659
+Iran,Asia,2005,13333,74.7,71828455
+Iran,Asia,2010,14737,76.4,77420842
+Iran,Asia,2015,13905,77.2,82619362
+Iran,Asia,2020,14397,74.2,87723443
+Iran,Asia,2025,16540,79.21,92417681
+Iraq,Asia,1950,2916,55.5,5653350
+Iraq,Asia,1955,4925,57.9,6366279
+Iraq,Asia,1960,5875,60,7022052
+Iraq,Asia,1965,7078,60.5,8202140
+Iraq,Asia,1970,7493,61.8,9735611
+Iraq,Asia,1975,9486,61.8,11543639
+Iraq,Asia,1980,14456,61.6,13591992
+Iraq,Asia,1985,9333,61.3,15683430
+Iraq,Asia,1990,8742,66.6,17581206
+Iraq,Asia,1995,5023,66.7,20825860
+Iraq,Asia,2000,11077,67.5,24424056
+Iraq,Asia,2005,9965,66.2,28407448
+Iraq,Asia,2010,11817,68.4,31045366
+Iraq,Asia,2015,13516,68.2,37560535
+Iraq,Asia,2020,12828,67.5,42116605
+Iraq,Asia,2025,12554,71.3,47020774
+Ireland,Europe,1950,7202,65.9,2912654
+Ireland,Europe,1955,8083,68.5,2899538
+Ireland,Europe,1960,8656,70.1,2827689
+Ireland,Europe,1965,10156,70.7,2873153
+Ireland,Europe,1970,12299,71.2,2961403
+Ireland,Europe,1975,14336,71.7,3180119
+Ireland,Europe,1980,16463,72.6,3415240
+Ireland,Europe,1985,20313,73.6,3531271
+Ireland,Europe,1990,28252,74.9,3514018
+Ireland,Europe,1995,35306,75.7,3610697
+Ireland,Europe,2000,53466,76.7,3802585
+Ireland,Europe,2005,63910,79,4155284
+Ireland,Europe,2010,59286,80.6,4559080
+Ireland,Europe,2015,81053,81.5,4702487
+Ireland,Europe,2020,101971,82.2,4982606
+Ireland,Europe,2025,119406,82.8,5308039
+Israel,Asia,1950,5680,68,1289236
+Israel,Asia,1955,7269,69,1599497
+Israel,Asia,1960,8927,71.1,1891935
+Israel,Asia,1965,11277,71.2,2331451
+Israel,Asia,1970,14147,71.5,2864778
+Israel,Asia,1975,17008,72.3,3318089
+Israel,Asia,1980,17286,74.2,3721665
+Israel,Asia,1985,21034,75.6,4105359
+Israel,Asia,1990,26021,77.3,4544999
+Israel,Asia,1995,29837,78,5354739
+Israel,Asia,2000,33489,79.1,6111190
+Israel,Asia,2005,33569,80.5,6728206
+Israel,Asia,2010,37722,82,7336735
+Israel,Asia,2015,40967,82.7,8052908
+Israel,Asia,2020,42916,83,8800376
+Israel,Asia,2025,49539,83.7,9517181
+Italy,Europe,1950,7150,65.7,46391673
+Italy,Europe,1955,9264,68.4,48130818
+Italy,Europe,1960,11440,69.7,49514555
+Italy,Europe,1965,14181,70.6,51480728
+Italy,Europe,1970,18366,71.6,53390236
+Italy,Europe,1975,20134,72.7,55166045
+Italy,Europe,1980,24146,74,56412084
+Italy,Europe,1985,30887,75.6,56855501
+Italy,Europe,1990,40222,77,57031454
+Italy,Europe,1995,43779,78.1,57403344
+Italy,Europe,2000,49343,79.6,57272196
+Italy,Europe,2005,51210,80.8,58519693
+Italy,Europe,2010,49302,81.9,60164213
+Italy,Europe,2015,47312,82.4,60575316
+Italy,Europe,2020,45505,82,59912769
+Italy,Europe,2025,54774,83.3,59146260
+Jamaica,Americas,1950,2753,58.2,1407206
+Jamaica,Americas,1955,4133,62.1,1553711
+Jamaica,Americas,1960,5312,64.1,1650005
+Jamaica,Americas,1965,6054,65.7,1769192
+Jamaica,Americas,1970,7135,68.5,1878196
+Jamaica,Americas,1975,7001,70.6,2018981
+Jamaica,Americas,1980,5498,72.8,2145658
+Jamaica,Americas,1985,6429,72.7,2290656
+Jamaica,Americas,1990,8541,74.9,2379877
+Jamaica,Americas,1995,9826,74.9,2500151
+Jamaica,Americas,2000,9400,74.4,2607826
+Jamaica,Americas,2005,10070,76.9,2687066
+Jamaica,Americas,2010,9654,77.3,2748568
+Jamaica,Americas,2015,9778,75.4,2802534
+Jamaica,Americas,2020,9178,74.5,2830739
+Jamaica,Americas,2025,10741,76.31,2837077
+Japan,Asia,1950,3801,59.1,86443277
+Japan,Asia,1955,5227,65.6,92425478
+Japan,Asia,1960,7245,67.8,96399754
+Japan,Asia,1965,10339,70.4,100916019
+Japan,Asia,1970,16116,72.3,106712368
+Japan,Asia,1975,18037,74.5,113321196
+Japan,Asia,1980,20466,76.3,118358756
+Japan,Asia,1985,27038,77.9,120832163
+Japan,Asia,1990,36562,79.2,123399765
+Japan,Asia,1995,38489,79.9,125672665
+Japan,Asia,2000,39728,81.3,127027789
+Japan,Asia,2005,41445,82.2,127913330
+Japan,Asia,2010,40882,83.1,128185275
+Japan,Asia,2015,43387,84.1,127275872
+Japan,Asia,2020,42992,84.8,126304543
+Japan,Asia,2025,47815,84.4,123103479
+Jordan,Asia,1950,3491,46,438802
+Jordan,Asia,1955,3297,49.7,625567
+Jordan,Asia,1960,4843,53.5,853471
+Jordan,Asia,1965,6479,57.7,1099440
+Jordan,Asia,1970,4873,60.7,1565163
+Jordan,Asia,1975,4557,64.6,1899055
+Jordan,Asia,1980,7488,67.4,2234186
+Jordan,Asia,1985,8951,69.8,2778810
+Jordan,Asia,1990,7724,70.7,3621908
+Jordan,Asia,1995,8072,71,4752096
+Jordan,Asia,2000,8357,71.7,5386945
+Jordan,Asia,2005,10047,72.8,6029587
+Jordan,Asia,2010,10954,74.9,7297043
+Jordan,Asia,2015,9582,76.6,9544729
+Jordan,Asia,2020,9023,75.3,10865228
+Jordan,Asia,2025,9977,78.8,11520684
+Kazakhstan,Asia,1950,7342,60,6787149
+Kazakhstan,Asia,1955,8636,61.3,7993631
+Kazakhstan,Asia,1960,10375,61.8,9429981
+Kazakhstan,Asia,1965,12333,64.2,10993183
+Kazakhstan,Asia,1970,15160,65.1,12419057
+Kazakhstan,Asia,1975,16615,65.2,13700843
+Kazakhstan,Asia,1980,16434,66.3,15152949
+Kazakhstan,Asia,1985,16012,67.4,16031090
+Kazakhstan,Asia,1990,16557,67.7,17154054
+Kazakhstan,Asia,1995,10524,64.2,16730536
+Kazakhstan,Asia,2000,12863,65.8,15501103
+Kazakhstan,Asia,2005,20550,65.7,15968117
+Kazakhstan,Asia,2010,26375,68.7,16836810
+Kazakhstan,Asia,2015,30894,71.9,18084169
+Kazakhstan,Asia,2020,32012,71.7,19482117
+Kazakhstan,Asia,2025,38238,75.2,20843754
+Kenya,Africa,1950,1464,47.5,5769185
+Kenya,Africa,1955,1643,48.6,6529297
+Kenya,Africa,1960,1695,51.5,7695307
+Kenya,Africa,1965,1781,53.3,9338078
+Kenya,Africa,1970,2052,54.9,11368791
+Kenya,Africa,1975,2126,57,13511671
+Kenya,Africa,1980,2398,59.4,16018459
+Kenya,Africa,1985,2785,61.5,19201768
+Kenya,Africa,1990,3556,62,22892651
+Kenya,Africa,1995,3505,59.2,26601751
+Kenya,Africa,2000,3556,57.2,30642890
+Kenya,Africa,2005,3766,59.7,35796484
+Kenya,Africa,2010,4212,64.4,41598567
+Kenya,Africa,2015,4680,67,47088526
+Kenya,Africa,2020,5057,66.6,52217334
+Kenya,Africa,2025,6159,70.34,57532493
+Kiribati,Asia,1950,2529,48.4,37846
+Kiribati,Asia,1955,2878,50.5,42041
+Kiribati,Asia,1960,3273,52.7,47157
+Kiribati,Asia,1965,3716,55.4,53439
+Kiribati,Asia,1970,4216,58,57510
+Kiribati,Asia,1975,7613,61,60987
+Kiribati,Asia,1980,2301,62.8,61148
+Kiribati,Asia,1985,2261,63.9,66496
+Kiribati,Asia,1990,2317,65,74855
+Kiribati,Asia,1995,2500,65.6,81234
+Kiribati,Asia,2000,2506,66.9,88613
+Kiribati,Asia,2005,2212,68,98035
+Kiribati,Asia,2010,2120,68.9,108704
+Kiribati,Asia,2015,2616,70.1,116815
+Kiribati,Asia,2020,2835,70.5,126099
+Kiribati,Asia,2025,3421,71.41,136488
+Kuwait,Asia,1950,7174,64.8,153958
+Kuwait,Asia,1955,20941,66.1,186114
+Kuwait,Asia,1960,38862,64.1,311060
+Kuwait,Asia,1965,72210,64.6,521174
+Kuwait,Asia,1970,100689,66.9,809114
+Kuwait,Asia,1975,63279,68.2,1104863
+Kuwait,Asia,1980,50510,70.6,1504782
+Kuwait,Asia,1985,33364,72.2,1894242
+Kuwait,Asia,1990,28477,71.8,1684819
+Kuwait,Asia,1995,56907,74.3,1681513
+Kuwait,Asia,2000,58580,75.3,1954709
+Kuwait,Asia,2005,78600,76.5,2236788
+Kuwait,Asia,2010,62956,78,2943372
+Kuwait,Asia,2015,57764,79.6,3834454
+Kuwait,Asia,2020,49373,78.6,4400144
+Kuwait,Asia,2025,46572,81.5,5026078
+Kyrgyz Republic,Asia,1950,4123,53.1,1751139
+Kyrgyz Republic,Asia,1955,4790,54.3,1944403
+Kyrgyz Republic,Asia,1960,5555,55.9,2215508
+Kyrgyz Republic,Asia,1965,6155,58.8,2615057
+Kyrgyz Republic,Asia,1970,6798,61.4,3025142
+Kyrgyz Republic,Asia,1975,7042,61.9,3381363
+Kyrgyz Republic,Asia,1980,6850,64,3729374
+Kyrgyz Republic,Asia,1985,6471,65.5,4102391
+Kyrgyz Republic,Asia,1990,6509,66.8,4459543
+Kyrgyz Republic,Asia,1995,3118,65.2,4713635
+Kyrgyz Republic,Asia,2000,3731,67,5025145
+Kyrgyz Republic,Asia,2005,4197,67.4,5246332
+Kyrgyz Republic,Asia,2010,4876,69.4,5491761
+Kyrgyz Republic,Asia,2015,5600,71.8,6001882
+Kyrgyz Republic,Asia,2020,5538,71.6,6664140
+Kyrgyz Republic,Asia,2025,7567,75.51,7295034
+Lao,Asia,1950,894,34.5,1684550
+Lao,Asia,1955,928,36.4,1893213
+Lao,Asia,1960,950,37.4,2121514
+Lao,Asia,1965,978,38.9,2376200
+Lao,Asia,1970,1006,41.2,2669702
+Lao,Asia,1975,1146,45,3005521
+Lao,Asia,1980,1167,47,3292573
+Lao,Asia,1985,1734,49.3,3739985
+Lao,Asia,1990,1998,50.8,4311955
+Lao,Asia,1995,2376,53.1,4929409
+Lao,Asia,2000,2916,56.9,5431212
+Lao,Asia,2005,3652,61.1,5869523
+Lao,Asia,2010,4946,63.9,6334194
+Lao,Asia,2015,6704,65.4,6801645
+Lao,Asia,2020,7996,66.2,7346533
+Lao,Asia,2025,8944,66.58,7873046
+Latvia,Europe,1950,6156,68.7,1918720
+Latvia,Europe,1955,7381,69.9,2000462
+Latvia,Europe,1960,9023,70.4,2131171
+Latvia,Europe,1965,11019,71.4,2252762
+Latvia,Europe,1970,13766,70.5,2357559
+Latvia,Europe,1975,15625,69.9,2455771
+Latvia,Europe,1980,16489,69.6,2511759
+Latvia,Europe,1985,16902,70.3,2579231
+Latvia,Europe,1990,18469,69.9,2660131
+Latvia,Europe,1995,10899,67.6,2485949
+Latvia,Europe,2000,14632,70.3,2368313
+Latvia,Europe,2005,23183,70.9,2239784
+Latvia,Europe,2010,24120,73.3,2097831
+Latvia,Europe,2015,30600,75.1,1977867
+Latvia,Europe,2020,34226,75.8,1901123
+Latvia,Europe,2025,40852,76.1,1853559
+Lebanon,Asia,1950,5296,57.4,1349350
+Lebanon,Asia,1955,9703,62.3,1554068
+Lebanon,Asia,1960,8141,66.6,1794406
+Lebanon,Asia,1965,9316,69.6,2088831
+Lebanon,Asia,1970,10163,72.1,2386114
+Lebanon,Asia,1975,8368,67,2693191
+Lebanon,Asia,1980,7076,74.5,2944763
+Lebanon,Asia,1985,10895,70.8,3217376
+Lebanon,Asia,1990,4963,74.7,3595175
+Lebanon,Asia,1995,10137,77.7,3960735
+Lebanon,Asia,2000,11315,79.3,4329340
+Lebanon,Asia,2005,13042,80.6,4671102
+Lebanon,Asia,2010,17391,80.4,5041288
+Lebanon,Asia,2015,14980,79,6472469
+Lebanon,Asia,2020,12507,72.9,5702398
+Lebanon,Asia,2025,10820,79.2,5849421
+Lesotho,Africa,1950,727,46.8,579551
+Lesotho,Africa,1955,769,47.9,642188
+Lesotho,Africa,1960,808,49.1,736500
+Lesotho,Africa,1965,974,50.7,854090
+Lesotho,Africa,1970,933,52.3,1019273
+Lesotho,Africa,1975,1024,53.7,1213643
+Lesotho,Africa,1980,1182,55.9,1406521
+Lesotho,Africa,1985,1391,57.5,1624379
+Lesotho,Africa,1990,1673,58.9,1809696
+Lesotho,Africa,1995,1858,57,1951437
+Lesotho,Africa,2000,2019,47.9,2003913
+Lesotho,Africa,2005,2302,42.7,1953076
+Lesotho,Africa,2010,2651,53.3,1996251
+Lesotho,Africa,2015,2987,51.7,2104611
+Lesotho,Africa,2020,2517,56.3,2235727
+Lesotho,Africa,2025,2716,58.71,2363325
+Liberia,Africa,1950,1859,42.3,918902
+Liberia,Africa,1955,2600,42.9,1016390
+Liberia,Africa,1960,3636,43.7,1139522
+Liberia,Africa,1965,4507,44.4,1291156
+Liberia,Africa,1970,5369,45.6,1466676
+Liberia,Africa,1975,5156,47,1670913
+Liberia,Africa,1980,4830,47.6,1929253
+Liberia,Africa,1985,3765,47.7,2240539
+Liberia,Africa,1990,1971,46.8,2223667
+Liberia,Africa,1995,528,47.8,2169162
+Liberia,Africa,2000,1773,51.7,2928117
+Liberia,Africa,2005,1309,56,3301015
+Liberia,Africa,2010,1539,57.9,4058890
+Liberia,Africa,2015,1714,57.7,4659431
+Liberia,Africa,2020,1497,58.2,5149463
+Liberia,Africa,2025,1752,61.8,5731206
+Libya,Africa,1950,2293,36.2,1131460
+Libya,Africa,1955,2477,39.6,1241377
+Libya,Africa,1960,3308,43.7,1492890
+Libya,Africa,1965,8471,48.6,1804015
+Libya,Africa,1970,12523,53.8,2082589
+Libya,Africa,1975,13847,58.6,2571556
+Libya,Africa,1980,18679,63.7,3424378
+Libya,Africa,1985,14816,67.9,3898745
+Libya,Africa,1990,13562,70.5,4445239
+Libya,Africa,1995,15402,72.4,4906843
+Libya,Africa,2000,16980,73,5305021
+Libya,Africa,2005,20744,73.3,5858798
+Libya,Africa,2010,21110,74,6497839
+Libya,Africa,2015,12192,72.9,6531819
+Libya,Africa,2020,9976,72.2,7045399
+Libya,Africa,2025,14636,74.05,7458555
+Lithuania,Europe,1950,8188,64.7,2432995
+Lithuania,Europe,1955,9393,66.9,2575311
+Lithuania,Europe,1960,11001,69.3,2769095
+Lithuania,Europe,1965,12969,71.4,2965262
+Lithuania,Europe,1970,15647,71,3135872
+Lithuania,Europe,1975,17327,71,3295733
+Lithuania,Europe,1980,18109,70.5,3428419
+Lithuania,Europe,1985,19045,71.1,3562389
+Lithuania,Europe,1990,19949,70.9,3695012
+Lithuania,Europe,1995,11924,69.2,3627038
+Lithuania,Europe,2000,15573,71.9,3500402
+Lithuania,Europe,2005,23794,71.1,3322263
+Lithuania,Europe,2010,26887,72.9,3097720
+Lithuania,Europe,2015,35251,74.7,2905764
+Lithuania,Europe,2020,43092,75.2,2795765
+Lithuania,Europe,2025,49761,76.9,2830144
+Luxembourg,Europe,1950,17953,66.3,296570
+Luxembourg,Europe,1955,18629,67.3,305312
+Luxembourg,Europe,1960,21338,68.8,313877
+Luxembourg,Europe,1965,24154,69.3,329702
+Luxembourg,Europe,1970,28100,69.9,339332
+Luxembourg,Europe,1975,30950,70.9,353680
+Luxembourg,Europe,1980,33966,72.5,363705
+Luxembourg,Europe,1985,45502,73.7,366661
+Luxembourg,Europe,1990,70451,75.2,381700
+Luxembourg,Europe,1995,82523,76.6,408227
+Luxembourg,Europe,2000,105745,78.1,436132
+Luxembourg,Europe,2005,119947,79.6,465363
+Luxembourg,Europe,2010,131432,80.9,507410
+Luxembourg,Europe,2015,130097,82.1,569536
+Luxembourg,Europe,2020,129866,82.5,630597
+Luxembourg,Europe,2025,131038,83.5,680453
+Madagascar,Africa,1950,1930,43.5,3956073
+Madagascar,Africa,1955,2084,44.3,4490113
+Madagascar,Africa,1960,2175,45.4,5111029
+Madagascar,Africa,1965,2054,46.7,5819116
+Madagascar,Africa,1970,2299,48.4,6672003
+Madagascar,Africa,1975,2045,50,7739336
+Madagascar,Africa,1980,1861,50.9,9006032
+Madagascar,Africa,1985,1699,51.1,10433142
+Madagascar,Africa,1990,1883,51.8,12055639
+Madagascar,Africa,1995,1627,53.7,14051275
+Madagascar,Africa,2000,1695,57.1,16516338
+Madagascar,Africa,2005,1652,59.7,19159707
+Madagascar,Africa,2010,1635,60.7,22183340
+Madagascar,Africa,2015,1628,61.4,25426702
+Madagascar,Africa,2020,1546,61.6,28953556
+Madagascar,Africa,2025,1720,62.89,32740678
+Malawi,Africa,1950,602,42.6,2950300
+Malawi,Africa,1955,625,42.8,3246543
+Malawi,Africa,1960,646,43.7,3628134
+Malawi,Africa,1965,652,44.5,4096157
+Malawi,Africa,1970,766,45,4633944
+Malawi,Africa,1975,955,43.9,5287367
+Malawi,Africa,1980,1037,44.6,6265529
+Malawi,Africa,1985,1126,45.3,7620508
+Malawi,Africa,1990,1076,45.6,9545852
+Malawi,Africa,1995,1156,44.8,10150117
+Malawi,Africa,2000,1247,44.9,11315942
+Malawi,Africa,2005,1216,49.2,12840031
+Malawi,Africa,2010,1504,57.3,14826463
+Malawi,Africa,2015,1598,60.7,17085587
+Malawi,Africa,2020,1656,61.2,19533888
+Malawi,Africa,2025,1689,62.28,22216120
+Malaysia,Asia,1950,3116,49.6,6098283
+Malaysia,Asia,1955,2828,54.8,6959963
+Malaysia,Asia,1960,2899,58.7,7956197
+Malaysia,Asia,1965,3336,61.5,9056408
+Malaysia,Asia,1970,3761,63.5,10178802
+Malaysia,Asia,1975,4986,65.9,11471914
+Malaysia,Asia,1980,6616,68.3,12983363
+Malaysia,Asia,1985,8643,70.2,15252258
+Malaysia,Asia,1990,11691,71.4,17833171
+Malaysia,Asia,1995,16369,72.1,20330599
+Malaysia,Asia,2000,18455,72.7,22967816
+Malaysia,Asia,2005,20777,74.2,25836071
+Malaysia,Asia,2010,23308,74.9,28655776
+Malaysia,Asia,2015,27700,75.2,31232798
+Malaysia,Asia,2020,29200,76.6,33889558
+Malaysia,Asia,2025,35990,76.7,35977838
+Maldives,Asia,1950,1973,42.7,74448
+Maldives,Asia,1955,2272,45.5,81602
+Maldives,Asia,1960,2613,48.3,91189
+Maldives,Asia,1965,2912,50.5,104102
+Maldives,Asia,1970,3238,52.2,123219
+Maldives,Asia,1975,2838,54.2,143158
+Maldives,Asia,1980,4016,56.9,164835
+Maldives,Asia,1985,6515,61.3,190169
+Maldives,Asia,1990,8824,65,224762
+Maldives,Asia,1995,10783,68,256649
+Maldives,Asia,2000,13644,71.1,282019
+Maldives,Asia,2005,13823,73.2,306429
+Maldives,Asia,2010,16730,74.7,360792
+Maldives,Asia,2015,18829,75.7,428154
+Maldives,Asia,2020,14243,76,502118
+Maldives,Asia,2025,24629,76.57,529676
+Mali,Africa,1950,953,40.5,4696911
+Mali,Africa,1955,1026,40.6,5041934
+Mali,Africa,1960,1093,40.5,5402550
+Mali,Africa,1965,1027,40.5,5815487
+Mali,Africa,1970,1066,40.8,6276472
+Mali,Africa,1975,1106,41.7,6837261
+Mali,Africa,1980,1260,43.6,7530515
+Mali,Africa,1985,1250,45.8,8374663
+Mali,Africa,1990,1609,48.2,9178830
+Mali,Africa,1995,1649,50.4,10185365
+Mali,Africa,2000,1854,53.1,11559290
+Mali,Africa,2005,2281,58.2,13538647
+Mali,Africa,2010,2594,60.8,15945198
+Mali,Africa,2015,2687,61.7,18593022
+Mali,Africa,2020,2796,61.3,21713836
+Mali,Africa,2025,3038,64.13,25198821
+Malta,Europe,1950,2015,64.6,294680
+Malta,Europe,1955,2397,67.2,318139
+Malta,Europe,1960,2896,68.6,330820
+Malta,Europe,1965,3007,69.8,327398
+Malta,Europe,1970,4546,70.7,326011
+Malta,Europe,1975,6565,71.9,333450
+Malta,Europe,1980,10430,72.5,342877
+Malta,Europe,1985,12945,74.4,352566
+Malta,Europe,1990,18051,76.3,367908
+Malta,Europe,1995,22211,77.7,384550
+Malta,Europe,2000,30473,78.3,399895
+Malta,Europe,2005,32483,79.5,413320
+Malta,Europe,2010,37493,80.9,422651
+Malta,Europe,2015,46128,82,444981
+Malta,Europe,2020,50393,82.2,518207
+Malta,Europe,2025,63314,83.3,545405
+Marshall Islands,Asia,1950,1807,46,12996
+Marshall Islands,Asia,1955,2028,48.2,13482
+Marshall Islands,Asia,1960,2275,50.5,14703
+Marshall Islands,Asia,1965,2555,52.7,17402
+Marshall Islands,Asia,1970,2869,54.8,22530
+Marshall Islands,Asia,1975,3256,56.9,26154
+Marshall Islands,Asia,1980,2807,58.8,30774
+Marshall Islands,Asia,1985,2863,60.3,37761
+Marshall Islands,Asia,1990,3900,61.6,44629
+Marshall Islands,Asia,1995,4711,62.2,48266
+Marshall Islands,Asia,2000,3800,62,50706
+Marshall Islands,Asia,2005,4075,62.8,51906
+Marshall Islands,Asia,2010,4269,63.1,52044
+Marshall Islands,Asia,2015,4670,63.5,48800
+Marshall Islands,Asia,2020,6417,63.7,42706
+Marshall Islands,Asia,2025,7991,64.39,36282
+Mauritania,Africa,1950,1031,51.8,657715
+Mauritania,Africa,1955,1256,52.5,730724
+Mauritania,Africa,1960,1576,53.2,824298
+Mauritania,Africa,1965,2656,54.2,945838
+Mauritania,Africa,1970,3426,55.3,1099806
+Mauritania,Africa,1975,3963,55.5,1277330
+Mauritania,Africa,1980,4126,57.6,1474043
+Mauritania,Africa,1985,3886,59.1,1702107
+Mauritania,Africa,1990,4140,60.6,1951878
+Mauritania,Africa,1995,4507,62.6,2312017
+Mauritania,Africa,2000,4557,63.7,2613441
+Mauritania,Africa,2005,5239,64.6,2939059
+Mauritania,Africa,2010,5606,66,3390965
+Mauritania,Africa,2015,5970,67.4,3965959
+Mauritania,Africa,2020,5963,66.1,4600131
+Mauritania,Africa,2025,6710,68.5,5315065
+Mauritius,Africa,1950,4678,52.4,525558
+Mauritius,Africa,1955,4660,54.3,599588
+Mauritius,Africa,1960,4443,58.7,680331
+Mauritius,Africa,1965,4989,61.9,752660
+Mauritius,Africa,1970,4192,63.4,827696
+Mauritius,Africa,1975,4987,64.6,888023
+Mauritius,Africa,1980,5399,66.9,954216
+Mauritius,Africa,1985,7058,68.9,1025063
+Mauritius,Africa,1990,10441,69.8,1089024
+Mauritius,Africa,1995,11800,70.9,1159821
+Mauritius,Africa,2000,14021,72,1216629
+Mauritius,Africa,2005,15488,72.8,1257215
+Mauritius,Africa,2010,18820,74,1282709
+Mauritius,Africa,2015,22335,74.8,1292275
+Mauritius,Africa,2020,21995,74.6,1283223
+Mauritius,Africa,2025,28927,74.19,1268280
+Mexico,Americas,1950,4640,50.1,27587939
+Mexico,Americas,1955,5355,54.8,31650600
+Mexico,Americas,1960,6196,58.4,36724615
+Mexico,Americas,1965,7463,60.6,43174477
+Mexico,Americas,1970,8762,62,50814953
+Mexico,Americas,1975,10223,64.6,58982400
+Mexico,Americas,1980,12441,67,67300334
+Mexico,Americas,1985,14304,69.3,75043414
+Mexico,Americas,1990,15841,71.1,82820170
+Mexico,Americas,1995,16145,72.5,90862455
+Mexico,Americas,2000,19908,74.5,98625552
+Mexico,Americas,2005,20124,75.3,105811504
+Mexico,Americas,2010,20058,75.4,113623895
+Mexico,Americas,2015,21409,76.2,121072306
+Mexico,Americas,2020,19728,71.4,126799054
+Mexico,Americas,2025,22375,76.6,131946900
+"Micronesia, Fed. Sts.",Asia,1950,1523,44.5,32106
+"Micronesia, Fed. Sts.",Asia,1955,1667,46.4,36974
+"Micronesia, Fed. Sts.",Asia,1960,1823,48.5,43061
+"Micronesia, Fed. Sts.",Asia,1965,1988,50.9,50684
+"Micronesia, Fed. Sts.",Asia,1970,2168,53.4,58922
+"Micronesia, Fed. Sts.",Asia,1975,3336,56.1,67428
+"Micronesia, Fed. Sts.",Asia,1980,2938,58.6,77407
+"Micronesia, Fed. Sts.",Asia,1985,3034,60.6,89707
+"Micronesia, Fed. Sts.",Asia,1990,3272,62.1,100888
+"Micronesia, Fed. Sts.",Asia,1995,3794,63.3,110230
+"Micronesia, Fed. Sts.",Asia,2000,3686,63.3,112044
+"Micronesia, Fed. Sts.",Asia,2005,3788,64.7,111412
+"Micronesia, Fed. Sts.",Asia,2010,3842,65.5,107540
+"Micronesia, Fed. Sts.",Asia,2015,3789,66.1,108716
+"Micronesia, Fed. Sts.",Asia,2020,3851,66.3,110916
+"Micronesia, Fed. Sts.",Asia,2025,3968,67.3,113683
+Moldova,Europe,1950,4895,54.8,2528360
+Moldova,Europe,1955,5799,57.6,2775557
+Moldova,Europe,1960,7015,59.7,3076166
+Moldova,Europe,1965,8694,62.1,3385972
+Moldova,Europe,1970,11141,63.6,3643517
+Moldova,Europe,1975,12783,63.8,3836946
+Moldova,Europe,1980,13523,65.5,4048713
+Moldova,Europe,1985,14193,66.2,4261131
+Moldova,Europe,1990,15057,68.2,4451148
+Moldova,Europe,1995,6026,66.3,4414211
+Moldova,Europe,2000,5439,68.9,4234967
+Moldova,Europe,2005,7928,69.2,3988669
+Moldova,Europe,2010,9650,70.5,3631992
+Moldova,Europe,2015,11691,72.4,3287164
+Moldova,Europe,2020,13559,73.1,3069131
+Moldova,Europe,2025,17489,76.32,2996106
+Monaco,Europe,1950,18326,69.1,19666
+Monaco,Europe,1955,25293,70.2,20575
+Monaco,Europe,1960,34904,71.5,21808
+Monaco,Europe,1965,48161,72.3,22941
+Monaco,Europe,1970,66449,72.6,24229
+Monaco,Europe,1975,86548,73.6,25500
+Monaco,Europe,1980,111555,74.8,27122
+Monaco,Europe,1985,130555,75.8,28731
+Monaco,Europe,1990,166038,76.2,30358
+Monaco,Europe,1995,190296,76.6,31609
+Monaco,Europe,2000,238547,76.9,32455
+Monaco,Europe,2005,278689,77.4,32210
+Monaco,Europe,2010,317915,78.3,33163
+Monaco,Europe,2015,345111,79.3,36757
+Monaco,Europe,2020,332202,79.6,38050
+Monaco,Europe,2025,475911,80.59,38341
+Mongolia,Asia,1950,1021,46.6,781688
+Mongolia,Asia,1955,1261,48.9,848684
+Mongolia,Asia,1960,1555,50.6,977595
+Mongolia,Asia,1965,1915,52.2,1131177
+Mongolia,Asia,1970,2361,54.7,1295272
+Mongolia,Asia,1975,2842,58.3,1488296
+Mongolia,Asia,1980,3531,58.8,1701335
+Mongolia,Asia,1985,4611,60.2,1921514
+Mongolia,Asia,1990,5206,61.4,2164573
+Mongolia,Asia,1995,4755,61.8,2335715
+Mongolia,Asia,2000,5499,63.9,2455182
+Mongolia,Asia,2005,7419,65.7,2563461
+Mongolia,Asia,2010,9507,66.9,2701732
+Mongolia,Asia,2015,13975,69.5,2976526
+Mongolia,Asia,2020,14801,72.6,3290785
+Mongolia,Asia,2025,18092,73.61,3517100
+Montenegro,Europe,1950,2895,62.6,402512
+Montenegro,Europe,1955,3393,65,440584
+Montenegro,Europe,1960,4202,67.5,471197
+Montenegro,Europe,1965,6981,69.6,502892
+Montenegro,Europe,1970,9504,71,529671
+Montenegro,Europe,1975,11495,71.8,557151
+Montenegro,Europe,1980,17762,72.2,584820
+Montenegro,Europe,1985,18485,72.3,603500
+Montenegro,Europe,1990,16673,73.1,620497
+Montenegro,Europe,1995,9006,73,631381
+Montenegro,Europe,2000,13283,73.3,634193
+Montenegro,Europe,2005,15973,73.9,634050
+Montenegro,Europe,2010,19481,75.1,632088
+Montenegro,Europe,2015,21139,76,628145
+Montenegro,Europe,2020,21039,75.2,607935
+Montenegro,Europe,2025,29492,77.4,632729
+Morocco,Africa,1950,2722,40,8935450
+Morocco,Africa,1955,2546,43.8,10158129
+Morocco,Africa,1960,2188,45.5,11624933
+Morocco,Africa,1965,2438,49.1,13239171
+Morocco,Africa,1970,2649,51.9,15129449
+Morocco,Africa,1975,2888,54.8,17150786
+Morocco,Africa,1980,3317,58.4,19459943
+Morocco,Africa,1985,3887,62,22113953
+Morocco,Africa,1990,4708,65,24375551
+Morocco,Africa,1995,4661,66.8,26399429
+Morocco,Africa,2000,5262,68.3,28423435
+Morocco,Africa,2005,6201,69.5,30358144
+Morocco,Africa,2010,7211,70.9,32467016
+Morocco,Africa,2015,8199,72,34607588
+Morocco,Africa,2020,8055,71.6,36584208
+Morocco,Africa,2025,9583,73.39,38430770
+Mozambique,Africa,1950,525,48.2,5910225
+Mozambique,Africa,1955,523,48.9,6274471
+Mozambique,Africa,1960,524,49.7,6713695
+Mozambique,Africa,1965,550,49.7,7406421
+Mozambique,Africa,1970,615,50.4,8250506
+Mozambique,Africa,1975,596,51.4,9540817
+Mozambique,Africa,1980,512,51.3,11336221
+Mozambique,Africa,1985,425,46.1,12548949
+Mozambique,Africa,1990,583,52.3,13094537
+Mozambique,Africa,1995,530,53.8,15960530
+Mozambique,Africa,2000,719,54,18129653
+Mozambique,Africa,2005,973,55.5,20304569
+Mozambique,Africa,2010,1224,60,22999235
+Mozambique,Africa,2015,1513,62.1,26547572
+Mozambique,Africa,2020,1466,62.8,30783688
+Mozambique,Africa,2025,1531,65.31,35631653
+Myanmar,Asia,1950,763,34.8,17737117
+Myanmar,Asia,1955,857,37.3,19550482
+Myanmar,Asia,1960,986,39.8,21730250
+Myanmar,Asia,1965,1052,41.9,24279431
+Myanmar,Asia,1970,1031,43.7,27193016
+Myanmar,Asia,1975,1004,46.1,30176565
+Myanmar,Asia,1980,1166,49.1,33227204
+Myanmar,Asia,1985,1232,52.5,36622827
+Myanmar,Asia,1990,966,54.8,39817251
+Myanmar,Asia,1995,1113,56.8,42605338
+Myanmar,Asia,2000,1480,58.8,45290841
+Myanmar,Asia,2005,2465,61,47438365
+Myanmar,Asia,2010,3894,63.4,49024382
+Myanmar,Asia,2015,5314,65.1,51089056
+Myanmar,Asia,2020,5927,65.8,53016522
+Myanmar,Asia,2025,5494,65.79,54850648
+Namibia,Africa,1950,5222,43.2,514591
+Namibia,Africa,1955,5517,44.9,547082
+Namibia,Africa,1960,6169,46.9,591465
+Namibia,Africa,1965,8202,49.3,660558
+Namibia,Africa,1970,8146,51.1,757868
+Namibia,Africa,1975,8434,53.7,881032
+Namibia,Africa,1980,8610,55.9,981434
+Namibia,Africa,1985,7495,58.2,1096890
+Namibia,Africa,1990,7107,60.1,1369303
+Namibia,Africa,1995,7511,59.3,1602170
+Namibia,Africa,2000,7875,55,1818647
+Namibia,Africa,2005,9234,55.7,1966582
+Namibia,Africa,2010,10615,62.2,2109811
+Namibia,Africa,2015,12167,63.8,2374300
+Namibia,Africa,2020,9652,64.2,2728762
+Namibia,Africa,2025,10740,66.7,3092816
+Nauru,Asia,1950,5329,48,3407
+Nauru,Asia,1955,9879,49.3,3885
+Nauru,Asia,1960,18303,50.8,4607
+Nauru,Asia,1965,34037,52.7,5832
+Nauru,Asia,1970,63277,54.4,6710
+Nauru,Asia,1975,65890,55.9,6987
+Nauru,Asia,1980,52990,57.1,7649
+Nauru,Asia,1985,41330,57.9,8551
+Nauru,Asia,1990,31402,58.1,9622
+Nauru,Asia,1995,14772,57.4,10165
+Nauru,Asia,2000,9046,56.8,10168
+Nauru,Asia,2005,7240,56.6,10049
+Nauru,Asia,2010,6967,57.3,10043
+Nauru,Asia,2015,11344,58.6,10954
+Nauru,Asia,2020,11441,58.4,11643
+Nauru,Asia,2025,12938,59.29,12025
+Nepal,Asia,1950,1013,45.3,8396603
+Nepal,Asia,1955,1099,46.7,9257977
+Nepal,Asia,1960,1172,47.6,10123658
+Nepal,Asia,1965,1185,49.2,11173411
+Nepal,Asia,1970,1196,50.4,12436190
+Nepal,Asia,1975,1150,50.7,13870695
+Nepal,Asia,1980,1125,51.8,15553105
+Nepal,Asia,1985,1457,54.9,17477692
+Nepal,Asia,1990,1793,58.1,19524573
+Nepal,Asia,1995,2025,61.6,22245439
+Nepal,Asia,2000,2326,65.2,24546509
+Nepal,Asia,2005,2571,68.1,26309458
+Nepal,Asia,2010,3085,70.6,27341952
+Nepal,Asia,2015,3745,71.5,27823629
+Nepal,Asia,2020,4413,72.2,28966574
+Nepal,Asia,2025,5330,74.02,29618118
+Netherlands,Europe,1950,12123,71.4,10113757
+Netherlands,Europe,1955,14475,72.4,10751230
+Netherlands,Europe,1960,16061,73.3,11486911
+Netherlands,Europe,1965,18656,73.4,12301125
+Netherlands,Europe,1970,22541,73.5,13052078
+Netherlands,Europe,1975,24733,74.4,13680035
+Netherlands,Europe,1980,26844,75.6,14162686
+Netherlands,Europe,1985,32094,76.2,14538959
+Netherlands,Europe,1990,41199,76.9,15030878
+Netherlands,Europe,1995,45424,77.5,15565032
+Netherlands,Europe,2000,55211,78.1,16058760
+Netherlands,Europe,2005,58119,79.4,16465710
+Netherlands,Europe,2010,61519,80.7,16771235
+Netherlands,Europe,2015,63081,81.4,17107433
+Netherlands,Europe,2020,64862,81.2,17636731
+Netherlands,Europe,2025,73384,82.2,18346819
+New Zealand,Asia,1950,16929,69.4,1911263
+New Zealand,Asia,1955,16972,70.6,2139672
+New Zealand,Asia,1960,18228,71.2,2379481
+New Zealand,Asia,1965,20467,71.4,2636494
+New Zealand,Asia,1970,20493,71.6,2822177
+New Zealand,Asia,1975,22346,72.4,3094032
+New Zealand,Asia,1980,21521,73.4,3146327
+New Zealand,Asia,1985,27217,74.2,3268028
+New Zealand,Asia,1990,30241,75.5,3396979
+New Zealand,Asia,1995,32397,76.7,3674428
+New Zealand,Asia,2000,35871,78.4,3857574
+New Zealand,Asia,2005,40818,79.9,4135007
+New Zealand,Asia,2010,41271,80.9,4347770
+New Zealand,Asia,2015,44964,81.6,4614029
+New Zealand,Asia,2020,46105,82.3,5069895
+New Zealand,Asia,2025,49598,81.9,5251899
+Nicaragua,Americas,1950,3527,49.1,1331439
+Nicaragua,Americas,1955,4680,52.1,1536246
+Nicaragua,Americas,1960,4544,53.5,1782370
+Nicaragua,Americas,1965,6457,55.8,2072681
+Nicaragua,Americas,1970,6771,56.3,2423065
+Nicaragua,Americas,1975,7770,60.5,2816943
+Nicaragua,Americas,1980,5424,63.1,3252403
+Nicaragua,Americas,1985,5018,62.6,3706479
+Nicaragua,Americas,1990,3848,71,4162559
+Nicaragua,Americas,1995,3863,72.7,4642931
+Nicaragua,Americas,2000,4710,74.8,5022633
+Nicaragua,Americas,2005,5291,74.9,5342105
+Nicaragua,Americas,2010,5701,75,5737450
+Nicaragua,Americas,2015,6939,75,6149417
+Nicaragua,Americas,2020,6523,71.9,6565267
+Nicaragua,Americas,2025,8023,77.11,7007502
+Niger,Africa,1950,1291,41.2,2597810
+Niger,Africa,1955,1409,41.2,3035289
+Niger,Africa,1960,1567,41.3,3505050
+Niger,Africa,1965,1885,41.5,4049695
+Niger,Africa,1970,1669,41.1,4650275
+Niger,Africa,1975,1279,40.8,5317019
+Niger,Africa,1980,1469,41.1,6135971
+Niger,Africa,1985,1256,41.3,7118457
+Niger,Africa,1990,1336,42.5,8286059
+Niger,Africa,1995,1198,44.5,9714529
+Niger,Africa,2000,1148,48.2,11509630
+Niger,Africa,2005,1216,52.3,13756192
+Niger,Africa,2010,1337,55.6,16548835
+Niger,Africa,2015,1472,56.9,19939498
+Niger,Africa,2020,1616,57.5,23717613
+Niger,Africa,2025,1870,59.68,27917831
+Nigeria,Africa,1950,1738,39.8,37283010
+Nigeria,Africa,1955,2072,41.5,40935635
+Nigeria,Africa,1960,2195,43,45053782
+Nigeria,Africa,1965,2470,44.6,50086764
+Nigeria,Africa,1970,2779,45.7,55893838
+Nigeria,Africa,1975,3513,48.4,63410815
+Nigeria,Africa,1980,3590,50.5,73764641
+Nigeria,Africa,1985,2836,51.3,84897973
+Nigeria,Africa,1990,3226,51.4,97120925
+Nigeria,Africa,1995,3049,52.2,110819428
+Nigeria,Africa,2000,3226,52.9,126382494
+Nigeria,Africa,2005,4380,56.1,145017253
+Nigeria,Africa,2010,5360,59.3,166642886
+Nigeria,Africa,2015,5985,61.2,190671878
+Nigeria,Africa,2020,5411,63,213996181
+Nigeria,Africa,2025,5848,64.86,237527782
+North Korea,Asia,1950,1285,27.2,11116736
+North Korea,Asia,1955,1323,59.5,10403325
+North Korea,Asia,1960,1403,61.5,11722953
+North Korea,Asia,1965,1523,63.5,13219369
+North Korea,Asia,1970,1623,65.2,15172775
+North Korea,Asia,1975,2247,67.2,16971055
+North Korea,Asia,1980,2471,69,18236786
+North Korea,Asia,1985,2673,70.5,19620388
+North Korea,Asia,1990,2597,71.5,21112137
+North Korea,Asia,1995,1876,65.3,22669304
+North Korea,Asia,2000,1672,69.1,23665910
+North Korea,Asia,2005,1783,72,24396433
+North Korea,Asia,2010,1687,72.7,24987258
+North Korea,Asia,2015,1698,73.2,25575350
+North Korea,Asia,2020,1445,73.6,26136312
+North Korea,Asia,2025,1543,74,26571036
+North Macedonia,Europe,1950,3098,50.1,1248683
+North Macedonia,Europe,1955,3735,53.6,1355676
+North Macedonia,Europe,1960,4861,58.4,1435059
+North Macedonia,Europe,1965,6711,62.1,1533466
+North Macedonia,Europe,1970,8937,65.4,1664208
+North Macedonia,Europe,1975,11053,68,1797972
+North Macedonia,Europe,1980,13618,69.3,1933038
+North Macedonia,Europe,1985,13662,70.1,2014331
+North Macedonia,Europe,1990,12714,71.1,2063689
+North Macedonia,Europe,1995,10254,71.8,1998534
+North Macedonia,Europe,2000,11810,72.7,2057253
+North Macedonia,Europe,2005,13252,73.9,2089807
+North Macedonia,Europe,2010,16730,74.9,2051505
+North Macedonia,Europe,2015,19214,75.7,1980366
+North Macedonia,Europe,2020,20970,74.6,1872015
+North Macedonia,Europe,2025,26049,77.3,1813791
+Norway,Europe,1950,11507,71.9,3265191
+Norway,Europe,1955,13333,73.4,3428526
+Norway,Europe,1960,15118,73.6,3581121
+Norway,Europe,1965,18170,73.9,3723172
+Norway,Europe,1970,20893,74,3875345
+Norway,Europe,1975,25513,74.9,4007365
+Norway,Europe,1980,31198,75.6,4085604
+Norway,Europe,1985,42495,76.1,4152400
+Norway,Europe,1990,51327,76.6,4241440
+Norway,Europe,1995,63662,77.8,4358993
+Norway,Europe,2000,76789,78.7,4490867
+Norway,Europe,2005,84553,80.2,4623124
+Norway,Europe,2010,83257,81,4889162
+Norway,Europe,2015,85550,82.2,5189771
+Norway,Europe,2020,86096,83.1,5379274
+Norway,Europe,2025,94896,83.3,5623071
+Oman,Asia,1950,1324,42.2,456988
+Oman,Asia,1955,1627,45.4,488801
+Oman,Asia,1960,1984,48.6,530485
+Oman,Asia,1965,2233,52,585236
+Oman,Asia,1970,8054,56.4,662680
+Oman,Asia,1975,9667,59.2,778864
+Oman,Asia,1980,11379,62.8,1001248
+Oman,Asia,1985,22052,66.5,1325480
+Oman,Asia,1990,26933,68.7,1763954
+Oman,Asia,1995,33915,71,2120528
+Oman,Asia,2000,40524,72.9,2282131
+Oman,Asia,2005,41482,73.8,2459802
+Oman,Asia,2010,48192,73.9,2757446
+Oman,Asia,2015,39814,74.7,4184895
+Oman,Asia,2020,37561,73.5,4522497
+Oman,Asia,2025,37311,77.48,5494691
+Pakistan,Asia,1950,1274,44.9,35849260
+Pakistan,Asia,1955,1219,46.9,40098069
+Pakistan,Asia,1960,1199,49,45709310
+Pakistan,Asia,1965,1398,51.6,52209010
+Pakistan,Asia,1970,1675,55,60166719
+Pakistan,Asia,1975,1676,57,69461175
+Pakistan,Asia,1980,1888,58.8,82291010
+Pakistan,Asia,1985,2582,61,98229285
+Pakistan,Asia,1990,3250,62.1,116155576
+Pakistan,Asia,1995,3559,62.8,134582253
+Pakistan,Asia,2000,3622,64.3,154879127
+Pakistan,Asia,2005,4115,64,175453212
+Pakistan,Asia,2010,4229,66.5,199239047
+Pakistan,Asia,2015,4645,67.8,217290883
+Pakistan,Asia,2020,5135,66.8,235001746
+Pakistan,Asia,2025,5717,70.31,255219554
+Palau,Asia,1950,11951,48.5,7474
+Palau,Asia,1955,15652,51.6,8415
+Palau,Asia,1960,20497,54.7,9328
+Palau,Asia,1965,26420,57.5,10547
+Palau,Asia,1970,34038,60,11368
+Palau,Asia,1975,63246,61.8,12655
+Palau,Asia,1980,21086,63.4,12271
+Palau,Asia,1985,15761,65.1,13688
+Palau,Asia,1990,18619,66.3,15259
+Palau,Asia,1995,16397,66.8,17195
+Palau,Asia,2000,15586,67.1,19178
+Palau,Asia,2005,17475,67.6,19819
+Palau,Asia,2010,16531,68.2,18396
+Palau,Asia,2015,20021,68.4,17770
+Palau,Asia,2020,18160,68.3,17792
+Palau,Asia,2025,18885,69.1,17663
+Palestine,Asia,1950,2495,51.3,944624
+Palestine,Asia,1955,2409,54,996382
+Palestine,Asia,1960,2376,56.9,1073081
+Palestine,Asia,1965,2695,59.9,1147310
+Palestine,Asia,1970,2828,59,1116280
+Palestine,Asia,1975,3605,65.4,1279321
+Palestine,Asia,1980,4338,67.8,1469059
+Palestine,Asia,1985,3592,69.5,1745256
+Palestine,Asia,1990,3936,70.8,2139067
+Palestine,Asia,1995,4658,71.7,2636551
+Palestine,Asia,2000,4830,72.7,3151793
+Palestine,Asia,2005,4965,73.4,3557401
+Palestine,Asia,2010,5432,74.4,4016916
+Palestine,Asia,2015,6073,75.9,4521565
+Palestine,Asia,2020,5424,76,5069692
+Palestine,Asia,2025,3909,73.88,5589623
+Panama,Americas,1950,3330,63.9,860850
+Panama,Americas,1955,3516,63.2,978962
+Panama,Americas,1960,4023,65.9,1126005
+Panama,Americas,1965,5098,67.9,1308835
+Panama,Americas,1970,6589,68,1513070
+Panama,Americas,1975,7187,71.7,1732389
+Panama,Americas,1980,8595,74.4,1957534
+Panama,Americas,1985,10694,75.3,2200915
+Panama,Americas,1990,10780,76.1,2455583
+Panama,Americas,1995,12912,76.4,2724557
+Panama,Americas,2000,14371,77.5,3010369
+Panama,Americas,2005,16744,77.8,3313026
+Panama,Americas,2010,22739,78.1,3628535
+Panama,Americas,2015,29933,78.6,3960035
+Panama,Americas,2020,26882,76.7,4293261
+Panama,Americas,2025,38412,79.6,4571189
+Papua New Guinea,Asia,1950,1214,44.9,1543429
+Papua New Guinea,Asia,1955,1280,46.7,1739219
+Papua New Guinea,Asia,1960,1350,48.9,1995110
+Papua New Guinea,Asia,1965,1816,51.5,2235820
+Papua New Guinea,Asia,1970,2348,54.5,2505628
+Papua New Guinea,Asia,1975,2652,57.2,2814820
+Papua New Guinea,Asia,1980,2598,59.2,3131512
+Papua New Guinea,Asia,1985,2922,60.8,3478936
+Papua New Guinea,Asia,1990,3105,62,3896481
+Papua New Guinea,Asia,1995,4002,62.8,4644278
+Papua New Guinea,Asia,2000,3350,63.4,5537064
+Papua New Guinea,Asia,2005,3161,63.8,6535905
+Papua New Guinea,Asia,2010,3579,64.4,7633523
+Papua New Guinea,Asia,2015,4155,65.4,8743246
+Papua New Guinea,Asia,2020,4078,66.5,9815746
+Papua New Guinea,Asia,2025,4522,66.6,10762817
+Paraguay,Americas,1950,3182,63.9,1504344
+Paraguay,Americas,1955,3077,66.3,1682286
+Paraguay,Americas,1960,3156,66.8,1883514
+Paraguay,Americas,1965,3450,67.6,2125177
+Paraguay,Americas,1970,3699,67.5,2388028
+Paraguay,Americas,1975,4566,68.7,2691648
+Paraguay,Americas,1980,6638,70.9,3053235
+Paraguay,Americas,1985,7538,73.2,3510671
+Paraguay,Americas,1990,9001,75,4035747
+Paraguay,Americas,1995,10008,74.5,4579806
+Paraguay,Americas,2000,9410,74.6,5100868
+Paraguay,Americas,2005,10099,74.2,5448097
+Paraguay,Americas,2010,12739,73.8,5737971
+Paraguay,Americas,2015,14428,73.8,6159103
+Paraguay,Americas,2020,14992,72.4,6603739
+Paraguay,Americas,2025,17154,73.3,7013078
+Peru,Americas,1950,4607,43.1,7677414
+Peru,Americas,1955,5242,47.8,8822013
+Peru,Americas,1960,5618,48.6,10174127
+Peru,Americas,1965,6521,57.1,11761085
+Peru,Americas,1970,6787,50,13501237
+Peru,Americas,1975,7456,65.3,15333957
+Peru,Americas,1980,7026,66.2,17360949
+Peru,Americas,1985,7084,67.6,19648204
+Peru,Americas,1990,6342,72.9,22014771
+Peru,Americas,1995,7414,72.9,24348919
+Peru,Americas,2000,7724,76.3,26598331
+Peru,Americas,2005,8986,78,28101180
+Peru,Americas,2010,12059,79,29086019
+Peru,Americas,2015,14543,81.1,30457600
+Peru,Americas,2020,13610,72.4,32838579
+Peru,Americas,2025,16371,77.5,34576665
+Philippines,Asia,1950,2137,55.9,18849528
+Philippines,Asia,1955,2626,57.4,22880573
+Philippines,Asia,1960,2764,62.2,27891897
+Philippines,Asia,1965,2963,63.2,32625316
+Philippines,Asia,1970,3098,63.8,37622204
+Philippines,Asia,1975,3451,64.4,42120826
+Philippines,Asia,1980,3908,66.2,48043740
+Philippines,Asia,1985,3694,66.3,55213006
+Philippines,Asia,1990,4553,68.8,62854666
+Philippines,Asia,1995,4556,70,70546246
+Philippines,Asia,2000,4828,70.5,79625397
+Philippines,Asia,2005,5448,70.6,88015962
+Philippines,Asia,2010,6273,70.8,96337125
+Philippines,Asia,2015,7692,70.9,105312992
+Philippines,Asia,2020,8455,71.7,112081264
+Philippines,Asia,2025,11117,72.41,116786962
+Poland,Europe,1950,4926,59.8,24780161
+Poland,Europe,1955,5472,64,27063640
+Poland,Europe,1960,6123,67.5,29575966
+Poland,Europe,1965,7013,69.7,31288336
+Poland,Europe,1970,7976,70.3,32542633
+Poland,Europe,1975,10040,71.3,33964399
+Poland,Europe,1980,10432,70.9,35576519
+Poland,Europe,1985,11141,71,37200853
+Poland,Europe,1990,12235,71.2,38055455
+Poland,Europe,1995,13853,72.3,38364667
+Poland,Europe,2000,18334,73.9,38258071
+Poland,Europe,2005,21514,75.3,38124379
+Poland,Europe,2010,27112,76.4,38095351
+Poland,Europe,2015,31700,77.6,38266314
+Poland,Europe,2020,37853,76.7,38171012
+Poland,Europe,2025,47892,79,38140910
+Portugal,Europe,1950,4238,59.3,8418877
+Portugal,Europe,1955,4978,62,8662888
+Portugal,Europe,1960,5852,64.1,8873218
+Portugal,Europe,1965,7723,65.7,8889625
+Portugal,Europe,1970,10452,67.4,8669523
+Portugal,Europe,1975,12109,69.1,9182302
+Portugal,Europe,1980,14467,71.6,9763624
+Portugal,Europe,1985,17386,73.2,9979469
+Portugal,Europe,1990,25935,74.2,9989524
+Portugal,Europe,1995,28617,75.5,10031751
+Portugal,Europe,2000,34491,76.8,10283204
+Portugal,Europe,2005,35623,78.8,10502994
+Portugal,Europe,2010,36703,80.1,10578660
+Portugal,Europe,2015,35803,81.4,10370267
+Portugal,Europe,2020,36852,81.4,10370519
+Portugal,Europe,2025,43664,82.3,10411834
+Qatar,Asia,1950,2496,48.3,24283
+Qatar,Asia,1955,8194,52.6,28536
+Qatar,Asia,1960,27934,56.9,36010
+Qatar,Asia,1965,69033,61,64065
+Qatar,Asia,1970,91298,64.5,116350
+Qatar,Asia,1975,98843,66.9,193087
+Qatar,Asia,1980,86283,68.4,275913
+Qatar,Asia,1985,53010,70.2,365940
+Qatar,Asia,1990,46346,71.7,440175
+Qatar,Asia,1995,56106,72.9,514325
+Qatar,Asia,2000,87744,73.6,644989
+Qatar,Asia,2005,107404,74.8,825408
+Qatar,Asia,2010,129045,77.4,1709229
+Qatar,Asia,2015,123071,80.8,2427331
+Qatar,Asia,2020,103062,80.5,2803375
+Qatar,Asia,2025,116057,81.7,3115889
+Romania,Europe,1950,2322,61.3,16397279
+Romania,Europe,1955,2978,63.1,17475268
+Romania,Europe,1960,3343,65.7,18313495
+Romania,Europe,1965,4406,67.9,18713054
+Romania,Europe,1970,5476,68.1,20011625
+Romania,Europe,1975,7871,69.8,21268070
+Romania,Europe,1980,9800,69.4,22154771
+Romania,Europe,1985,12762,69.7,22605820
+Romania,Europe,1990,13053,70.1,22939530
+Romania,Europe,1995,13026,69.3,22657723
+Romania,Europe,2000,13927,71.1,22046262
+Romania,Europe,2005,20120,72.4,21213388
+Romania,Europe,2010,24900,73.9,20432574
+Romania,Europe,2015,29179,75.2,19871019
+Romania,Europe,2020,35482,74.3,19392469
+Romania,Europe,2025,42605,76.6,18908650
+Russia,Europe,1950,6317,64.6,103392360
+Russia,Europe,1955,7368,65.9,111160992
+Russia,Europe,1960,8764,68.5,119934141
+Russia,Europe,1965,11621,69.6,126634214
+Russia,Europe,1970,15827,69,130367189
+Russia,Europe,1975,19947,68.5,134136098
+Russia,Europe,1980,22732,67.7,138572623
+Russia,Europe,1985,24223,68.6,143569389
+Russia,Europe,1990,25100,69.4,148979541
+Russia,Europe,1995,16601,65,148291403
+Russia,Europe,2000,19110,65.8,146717783
+Russia,Europe,2005,27181,65.9,144597884
+Russia,Europe,2010,33064,69.2,143934465
+Russia,Europe,2015,35037,71.4,145307616
+Russia,Europe,2020,36376,72,146371299
+Russia,Europe,2025,40871,73.5,143997393
+Rwanda,Africa,1950,1211,64.9,2157097
+Rwanda,Africa,1955,1274,64.8,2568298
+Rwanda,Africa,1960,1292,37.6,3022294
+Rwanda,Africa,1965,996,38.6,3423210
+Rwanda,Africa,1970,1171,40,3980669
+Rwanda,Africa,1975,976,41,4607728
+Rwanda,Africa,1980,1267,42.3,5353259
+Rwanda,Africa,1985,1425,44.4,6317228
+Rwanda,Africa,1990,1299,46.9,7375307
+Rwanda,Africa,1995,1017,47.8,5674118
+Rwanda,Africa,2000,1061,43.8,8213931
+Rwanda,Africa,2005,1377,42.9,9054528
+Rwanda,Africa,2010,1779,52.4,10317553
+Rwanda,Africa,2015,2239,60.7,11640022
+Rwanda,Africa,2020,2520,63.7,13065837
+Rwanda,Africa,2025,3512,65.08,14569341
+Samoa,Asia,1950,3862,59.6,88281
+Samoa,Asia,1955,4034,61.2,99038
+Samoa,Asia,1960,4214,62.7,112490
+Samoa,Asia,1965,4400,64.3,127978
+Samoa,Asia,1970,4595,65.8,140400
+Samoa,Asia,1975,3956,67.4,153344
+Samoa,Asia,1980,4621,68.9,164322
+Samoa,Asia,1985,4270,70.5,166849
+Samoa,Asia,1990,4226,71.3,169042
+Samoa,Asia,1995,4246,71.7,174571
+Samoa,Asia,2000,4787,71.7,181685
+Samoa,Asia,2005,5995,72,186978
+Samoa,Asia,2010,6427,72.7,193023
+Samoa,Asia,2015,6432,73,201782
+Samoa,Asia,2020,6745,72.5,211944
+Samoa,Asia,2025,7413,72.8,219306
+San Marino,Europe,1950,10577,69.7,12947
+San Marino,Europe,1955,13454,71.1,13793
+San Marino,Europe,1960,17114,72.1,15428
+San Marino,Europe,1965,23481,72.8,17305
+San Marino,Europe,1970,32045,73.5,18168
+San Marino,Europe,1975,38238,74.6,19046
+San Marino,Europe,1980,45827,75.5,21585
+San Marino,Europe,1985,48738,76.8,22485
+San Marino,Europe,1990,55770,78.4,23475
+San Marino,Europe,1995,66937,79.8,25158
+San Marino,Europe,2000,80165,80.9,26799
+San Marino,Europe,2005,83461,82.3,28572
+San Marino,Europe,2010,68669,84.2,30624
+San Marino,Europe,2015,59648,85.6,33901
+San Marino,Europe,2020,55998,84,34769
+San Marino,Europe,2025,78126,85.3,33572
+Sao Tome and Principe,Africa,1950,1686,47.4,60874
+Sao Tome and Principe,Africa,1955,1562,47.3,64606
+Sao Tome and Principe,Africa,1960,1762,49.6,68012
+Sao Tome and Principe,Africa,1965,2352,53.8,71680
+Sao Tome and Principe,Africa,1970,2888,57.8,77626
+Sao Tome and Principe,Africa,1975,3149,60.9,86708
+Sao Tome and Principe,Africa,1980,4033,62.8,98544
+Sao Tome and Principe,Africa,1985,3856,63.2,108658
+Sao Tome and Principe,Africa,1990,3594,63.6,122980
+Sao Tome and Principe,Africa,1995,3605,64.3,134895
+Sao Tome and Principe,Africa,2000,3711,64.4,144018
+Sao Tome and Principe,Africa,2005,4292,64.6,161639
+Sao Tome and Principe,Africa,2010,4882,66.5,181802
+Sao Tome and Principe,Africa,2015,5210,68.1,200291
+Sao Tome and Principe,Africa,2020,5743,67,217435
+Sao Tome and Principe,Africa,2025,5682,70.7,240254
+Saudi Arabia,Asia,1950,5641,35.3,1703271
+Saudi Arabia,Asia,1955,8054,39.1,2031955
+Saudi Arabia,Asia,1960,11172,43.8,2435403
+Saudi Arabia,Asia,1965,17906,49,2928771
+Saudi Arabia,Asia,1970,27209,53.8,3562470
+Saudi Arabia,Asia,1975,45635,58.3,4556287
+Saudi Arabia,Asia,1980,54630,62.2,6047997
+Saudi Arabia,Asia,1985,40938,66,8151779
+Saudi Arabia,Asia,1990,45938,68.4,10640691
+Saudi Arabia,Asia,1995,50058,71.2,13289245
+Saudi Arabia,Asia,2000,51650,73,16177722
+Saudi Arabia,Asia,2005,54039,72.4,20559890
+Saudi Arabia,Asia,2010,54912,71.6,25157128
+Saudi Arabia,Asia,2015,58499,73.2,29974938
+Saudi Arabia,Asia,2020,57421,72.4,30991207
+Saudi Arabia,Asia,2025,64966,74.97,34566328
+Senegal,Africa,1950,2604,46.9,2555369
+Senegal,Africa,1955,2787,47.8,2908505
+Senegal,Africa,1960,2903,48.3,3340907
+Senegal,Africa,1965,2886,47.8,3849788
+Senegal,Africa,1970,2668,48.1,4466328
+Senegal,Africa,1975,2535,49,5170810
+Senegal,Africa,1980,2282,51.2,5845638
+Senegal,Africa,1985,2619,54.4,6683287
+Senegal,Africa,1990,2848,57.5,7720523
+Senegal,Africa,1995,2764,58.9,8848101
+Senegal,Africa,2000,3026,61.7,9968260
+Senegal,Africa,2005,3266,63.7,11235472
+Senegal,Africa,2010,3404,67.1,12635413
+Senegal,Africa,2015,3594,69.1,14593331
+Senegal,Africa,2020,4018,68.4,16789219
+Senegal,Africa,2025,4871,70.61,18931966
+Serbia,Europe,1950,3182,53.4,6009201
+Serbia,Europe,1955,3802,59,6346327
+Serbia,Europe,1960,6000,62.5,6702962
+Serbia,Europe,1965,8211,64.4,7031133
+Serbia,Europe,1970,10563,65.9,7324425
+Serbia,Europe,1975,14231,67.4,7572438
+Serbia,Europe,1980,18548,68.3,7796280
+Serbia,Europe,1985,19363,68.6,7881548
+Serbia,Europe,1990,17998,70.1,7874594
+Serbia,Europe,1995,8887,70.5,7823284
+Serbia,Europe,2000,10614,71.4,7694605
+Serbia,Europe,2005,14858,72.8,7539133
+Serbia,Europe,2010,17840,74.1,7395864
+Serbia,Europe,2015,18247,75.2,7177253
+Serbia,Europe,2020,21478,74.7,6907812
+Serbia,Europe,2025,28758,76.3,6689039
+Seychelles,Africa,1950,3399,60.4,38284
+Seychelles,Africa,1955,3784,61.5,40102
+Seychelles,Africa,1960,4068,62,43230
+Seychelles,Africa,1965,4018,62.7,48270
+Seychelles,Africa,1970,4708,64.3,54252
+Seychelles,Africa,1975,5899,66.8,61218
+Seychelles,Africa,1980,8216,69.4,66260
+Seychelles,Africa,1985,9985,70.5,69823
+Seychelles,Africa,1990,14041,70.5,73983
+Seychelles,Africa,1995,15854,71,78126
+Seychelles,Africa,2000,20423,72,83318
+Seychelles,Africa,2005,19942,72.4,89266
+Seychelles,Africa,2010,21709,73.2,94971
+Seychelles,Africa,2015,27032,74.3,107230
+Seychelles,Africa,2020,30056,75.8,120291
+Seychelles,Africa,2025,30803,75.31,132779
+Sierra Leone,Africa,1950,1179,40.5,1999623
+Sierra Leone,Africa,1955,1351,41.2,2120889
+Sierra Leone,Africa,1960,1505,41.9,2268356
+Sierra Leone,Africa,1965,1744,42.8,2468666
+Sierra Leone,Africa,1970,2063,43.9,2712286
+Sierra Leone,Africa,1975,2041,45.2,2974657
+Sierra Leone,Africa,1980,2064,45.9,3272089
+Sierra Leone,Africa,1985,2248,46,3638438
+Sierra Leone,Africa,1990,2545,47,4196828
+Sierra Leone,Africa,1995,2012,46.4,4179179
+Sierra Leone,Africa,2000,1825,48.4,4423611
+Sierra Leone,Africa,2005,2243,51.3,5501712
+Sierra Leone,Africa,2010,2462,53.9,6222714
+Sierra Leone,Africa,2015,2631,55.3,7037655
+Sierra Leone,Africa,2020,2755,57.3,7912558
+Sierra Leone,Africa,2025,3256,59.28,8819794
+Singapore,Asia,1950,4794,56.9,1013313
+Singapore,Asia,1955,3964,62,1320230
+Singapore,Asia,1960,4672,65.1,1619322
+Singapore,Asia,1965,5385,67,1870822
+Singapore,Asia,1970,8973,68.6,2091558
+Singapore,Asia,1975,12896,70.1,2268523
+Singapore,Asia,1980,18149,71.4,2437493
+Singapore,Asia,1985,26223,73.4,2735030
+Singapore,Asia,1990,40541,75.6,3039591
+Singapore,Asia,1995,55022,77.1,3533624
+Singapore,Asia,2000,65418,79.2,4035245
+Singapore,Asia,2005,80017,80.9,4268364
+Singapore,Asia,2010,95456,82.8,5077014
+Singapore,Asia,2015,108954,84.3,5525340
+Singapore,Asia,2020,115893,85.7,5620150
+Singapore,Asia,2025,137906,85.71,5870750
+Slovak Republic,Europe,1950,7120,62.3,3465747
+Slovak Republic,Europe,1955,8015,67.2,3797353
+Slovak Republic,Europe,1960,10109,69.8,4124442
+Slovak Republic,Europe,1965,10993,70.6,4365047
+Slovak Republic,Europe,1970,12861,69.9,4525871
+Slovak Republic,Europe,1975,14687,70.3,4739166
+Slovak Republic,Europe,1980,15760,70.6,4976655
+Slovak Republic,Europe,1985,16383,70.8,5151166
+Slovak Republic,Europe,1990,17230,71,5266078
+Slovak Republic,Europe,1995,15816,72.5,5354282
+Slovak Republic,Europe,2000,18369,73.3,5379999
+Slovak Republic,Europe,2005,23279,74.3,5376695
+Slovak Republic,Europe,2010,29746,75.5,5391851
+Slovak Republic,Europe,2015,33508,76.9,5420278
+Slovak Republic,Europe,2020,36201,76.9,5455024
+Slovak Republic,Europe,2025,41978,78.6,5474881
+Slovenia,Europe,1950,5790,59.8,1446358
+Slovenia,Europe,1955,6749,63.5,1532630
+Slovenia,Europe,1960,9701,66.1,1605074
+Slovenia,Europe,1965,13027,67.6,1675318
+Slovenia,Europe,1970,17453,68.4,1739861
+Slovenia,Europe,1975,23535,70,1817598
+Slovenia,Europe,1980,29032,70.9,1903069
+Slovenia,Europe,1985,28460,71.5,1941472
+Slovenia,Europe,1990,25006,73.3,1998007
+Slovenia,Europe,1995,24522,74.3,1988095
+Slovenia,Europe,2000,29866,75.9,1986816
+Slovenia,Europe,2005,35404,77.5,1996914
+Slovenia,Europe,2010,38066,79.3,2044612
+Slovenia,Europe,2015,38537,80.6,2059947
+Slovenia,Europe,2020,42474,80.4,2102419
+Slovenia,Europe,2025,50559,81.9,2117072
+Solomon Islands,Asia,1950,1265,50.8,108634
+Solomon Islands,Asia,1955,1380,52,122190
+Solomon Islands,Asia,1960,1507,53.3,139688
+Solomon Islands,Asia,1965,1657,54.5,156686
+Solomon Islands,Asia,1970,1683,55.8,176579
+Solomon Islands,Asia,1975,1294,55.6,200744
+Solomon Islands,Asia,1980,1833,58.8,238135
+Solomon Islands,Asia,1985,2022,60.4,282455
+Solomon Islands,Asia,1990,2398,61.4,331435
+Solomon Islands,Asia,1995,3040,62.4,384733
+Solomon Islands,Asia,2000,2298,63.2,440469
+Solomon Islands,Asia,2005,2284,64,483080
+Solomon Islands,Asia,2010,2682,64.4,532968
+Solomon Islands,Asia,2015,2665,63.6,639415
+Solomon Islands,Asia,2020,2515,63.6,744498
+Solomon Islands,Asia,2025,2615,63.97,838645
+Somalia,Africa,1950,1260,52.2,2213131
+Somalia,Africa,1955,1385,52.3,2532253
+Somalia,Africa,1960,1448,52.3,2876331
+Somalia,Africa,1965,1203,52.5,3277874
+Somalia,Africa,1970,1226,53.2,3738448
+Somalia,Africa,1975,1265,52.4,4257535
+Somalia,Africa,1980,897,55.2,5936154
+Somalia,Africa,1985,958,52.1,6693289
+Somalia,Africa,1990,943,52.2,7082811
+Somalia,Africa,1995,677,53.6,7285007
+Somalia,Africa,2000,716,54.4,8838713
+Somalia,Africa,2005,830,55.5,10644228
+Somalia,Africa,2010,995,52.4,12261756
+Somalia,Africa,2015,1343,62,13806963
+Somalia,Africa,2020,1396,63,16651191
+Somalia,Africa,2025,1463,65.13,19654739
+South Africa,Africa,1950,5258,51.6,13038491
+South Africa,Africa,1955,5798,53.4,14533365
+South Africa,Africa,1960,6160,55,16440172
+South Africa,Africa,1965,7156,56.7,19089380
+South Africa,Africa,1970,8008,58,22279984
+South Africa,Africa,1975,8322,59.4,25690940
+South Africa,Africa,1980,8444,61.5,29518857
+South Africa,Africa,1985,9158,64.7,35042093
+South Africa,Africa,1990,9985,67.7,40746268
+South Africa,Africa,1995,9922,65.6,44541554
+South Africa,Africa,2000,11038,59,47159719
+South Africa,Africa,2005,12853,54.4,49490033
+South Africa,Africa,2010,14182,58.2,52344051
+South Africa,Africa,2015,14559,63.1,56723537
+South Africa,Africa,2020,13267,64.4,60562381
+South Africa,Africa,2025,13889,66.9,64747319
+South Korea,Asia,1950,1240,36.1,19757321
+South Korea,Asia,1955,1693,53.5,22125103
+South Korea,Asia,1960,1763,56.4,26115379
+South Korea,Asia,1965,2029,58.8,29284338
+South Korea,Asia,1970,2906,62.3,32542197
+South Korea,Asia,1975,4041,65.5,35875743
+South Korea,Asia,1980,5360,66.2,38141107
+South Korea,Asia,1985,8816,69.3,41148963
+South Korea,Asia,1990,15043,71.7,44081427
+South Korea,Asia,1995,20914,74.1,45368425
+South Korea,Asia,2000,25862,76.2,46766661
+South Korea,Asia,2005,31673,78.7,47851644
+South Korea,Asia,2010,37611,80.7,48769332
+South Korea,Asia,2015,42460,82.4,50983912
+South Korea,Asia,2020,46362,83.5,51858482
+South Korea,Asia,2025,54667,83.6,51667029
+South Sudan,Africa,1950,1648,46.3,2493283
+South Sudan,Africa,1955,1797,47.2,2705082
+South Sudan,Africa,1960,1864,48,2931559
+South Sudan,Africa,1965,1538,47.7,3189835
+South Sudan,Africa,1970,1555,48.2,3409614
+South Sudan,Africa,1975,1592,49.2,3821494
+South Sudan,Africa,1980,1120,49.2,4339030
+South Sudan,Africa,1985,1188,48.5,4834296
+South Sudan,Africa,1990,1160,50.1,4737633
+South Sudan,Africa,1995,767,51.3,5225836
+South Sudan,Africa,2000,701,52.8,6032267
+South Sudan,Africa,2005,692,54.8,7590143
+South Sudan,Africa,2010,666,56,9745953
+South Sudan,Africa,2015,399,56.3,11107561
+South Sudan,Africa,2020,626,55.8,10698467
+South Sudan,Africa,2025,716,56.69,12188788
+Spain,Europe,1950,4529,62,28077049
+Spain,Europe,1955,5829,66.9,29089776
+Spain,Europe,1960,6713,69.3,30404939
+Spain,Europe,1965,9910,70.8,32110668
+Spain,Europe,1970,12716,72,33812723
+Spain,Europe,1975,16209,73.4,35795769
+Spain,Europe,1980,17327,75.3,37537565
+Spain,Europe,1985,21081,76.2,38601321
+Spain,Europe,1990,29892,76.8,39084979
+Spain,Europe,1995,32419,78,40052738
+Spain,Europe,2000,39365,79.4,41019774
+Spain,Europe,2005,43400,80.4,43958885
+Spain,Europe,2010,42696,82,46840471
+Spain,Europe,2015,43054,82.6,46683686
+Spain,Europe,2020,41553,82.1,47679489
+Spain,Europe,2025,50242,83.5,47889958
+Sri Lanka,Asia,1950,2387,55.4,7811047
+Sri Lanka,Asia,1955,2405,59.7,8623331
+Sri Lanka,Asia,1960,2173,62.9,9661389
+Sri Lanka,Asia,1965,2180,64,10916965
+Sri Lanka,Asia,1970,2472,65.3,12287110
+Sri Lanka,Asia,1975,2448,64.5,13548984
+Sri Lanka,Asia,1980,2832,68.7,14847974
+Sri Lanka,Asia,1985,3863,68.9,15544154
+Sri Lanka,Asia,1990,4725,69.4,16352458
+Sri Lanka,Asia,1995,5677,70.6,17564068
+Sri Lanka,Asia,2000,6609,71.8,19293054
+Sri Lanka,Asia,2005,7534,74,20216524
+Sri Lanka,Asia,2010,9832,74.2,20879089
+Sri Lanka,Asia,2015,13330,76.6,21729971
+Sri Lanka,Asia,2020,13887,78.2,22561807
+Sri Lanka,Asia,2025,14380,77,23229470
+St. Kitts and Nevis,Americas,1950,4069,64.3,47232
+St. Kitts and Nevis,Americas,1955,4088,61.3,52134
+St. Kitts and Nevis,Americas,1960,4107,54.8,55810
+St. Kitts and Nevis,Americas,1965,4181,61.1,51139
+St. Kitts and Nevis,Americas,1970,4256,65.8,44606
+St. Kitts and Nevis,Americas,1975,5166,65.3,43606
+St. Kitts and Nevis,Americas,1980,7021,65.8,42850
+St. Kitts and Nevis,Americas,1985,9795,67.5,41874
+St. Kitts and Nevis,Americas,1990,15909,68.8,40432
+St. Kitts and Nevis,Americas,1995,17960,70.1,42326
+St. Kitts and Nevis,Americas,2000,20984,71.4,45248
+St. Kitts and Nevis,Americas,2005,23227,72.6,46437
+St. Kitts and Nevis,Americas,2010,24998,73.6,46846
+St. Kitts and Nevis,Americas,2015,28730,74.2,47087
+St. Kitts and Nevis,Americas,2020,26737,74.1,46870
+St. Kitts and Nevis,Americas,2025,32676,75.11,46922
+St. Lucia,Americas,1950,1725,54.3,92991
+St. Lucia,Americas,1955,2010,56.2,93803
+St. Lucia,Americas,1960,2487,58.1,92585
+St. Lucia,Americas,1965,2932,60.9,97493
+St. Lucia,Americas,1970,3400,63.7,103165
+St. Lucia,Americas,1975,3912,66.8,110725
+St. Lucia,Americas,1980,5024,68.5,119290
+St. Lucia,Americas,1985,7561,69.7,129159
+St. Lucia,Americas,1990,13288,70.6,137857
+St. Lucia,Americas,1995,15218,72,148208
+St. Lucia,Americas,2000,17094,73.9,158616
+St. Lucia,Americas,2005,18740,74.7,165450
+St. Lucia,Americas,2010,20849,75.6,170906
+St. Lucia,Americas,2015,21143,76.7,174905
+St. Lucia,Americas,2020,17142,76.7,178250
+St. Lucia,Americas,2025,25492,77.72,180149
+St. Vincent and the Grenadines,Americas,1950,2725,58.6,61663
+St. Vincent and the Grenadines,Americas,1955,3120,54,71612
+St. Vincent and the Grenadines,Americas,1960,3573,57.6,84388
+St. Vincent and the Grenadines,Americas,1965,3432,61.3,90927
+St. Vincent and the Grenadines,Americas,1970,3432,64.2,95964
+St. Vincent and the Grenadines,Americas,1975,3113,67.3,100387
+St. Vincent and the Grenadines,Americas,1980,3849,68.9,104213
+St. Vincent and the Grenadines,Americas,1985,5414,70.9,108506
+St. Vincent and the Grenadines,Americas,1990,7462,71.7,111812
+St. Vincent and the Grenadines,Americas,1995,8822,71,113047
+St. Vincent and the Grenadines,Americas,2000,10013,71.8,113545
+St. Vincent and the Grenadines,Americas,2005,12330,72.9,112450
+St. Vincent and the Grenadines,Americas,2010,13176,73.8,109959
+St. Vincent and the Grenadines,Americas,2015,14524,74.2,106960
+St. Vincent and the Grenadines,Americas,2020,15764,74.2,103526
+St. Vincent and the Grenadines,Americas,2025,20092,75.42,99924
+Sudan,Africa,1950,1705,40.2,6189910
+Sudan,Africa,1955,1860,44.4,7181692
+Sudan,Africa,1960,2073,47.1,8364489
+Sudan,Africa,1965,1967,48.2,9858030
+Sudan,Africa,1970,1753,49.1,11695771
+Sudan,Africa,1975,1868,50.5,14064798
+Sudan,Africa,1980,1854,52.6,17058905
+Sudan,Africa,1985,1879,50.4,19905872
+Sudan,Africa,1990,2182,55.9,22021481
+Sudan,Africa,1995,2612,58.2,24672143
+Sudan,Africa,2000,3418,60.1,27816745
+Sudan,Africa,2005,4104,63.1,31262444
+Sudan,Africa,2010,4220,65.6,35414399
+Sudan,Africa,2015,4159,67.6,40024431
+Sudan,Africa,2020,3401,67.6,46789231
+Sudan,Africa,2025,1866,69.32,51662147
+Suriname,Americas,1950,7183,61.5,195565
+Suriname,Americas,1955,7943,62,225195
+Suriname,Americas,1960,8772,62.6,263918
+Suriname,Americas,1965,9925,64.3,320000
+Suriname,Americas,1970,11203,66.7,379442
+Suriname,Americas,1975,14036,68.3,391170
+Suriname,Americas,1980,15785,69,375377
+Suriname,Americas,1985,17438,70.1,386972
+Suriname,Americas,1990,16146,70.7,412493
+Suriname,Americas,1995,15499,70.8,429606
+Suriname,Americas,2000,15731,70.9,476643
+Suriname,Americas,2005,18965,71.5,519313
+Suriname,Americas,2010,22772,72.4,549923
+Suriname,Americas,2015,23328,72.8,581627
+Suriname,Americas,2020,19091,72.2,612317
+Suriname,Americas,2025,20257,73.4,639850
+Sweden,Europe,1950,13513,71.1,7016565
+Sweden,Europe,1955,14765,72.6,7262329
+Sweden,Europe,1960,16477,73.3,7484596
+Sweden,Europe,1965,19917,74,7733007
+Sweden,Europe,1970,22728,74.6,8042780
+Sweden,Europe,1975,24633,75,8192641
+Sweden,Europe,1980,25201,75.8,8310469
+Sweden,Europe,1985,32471,76.8,8350244
+Sweden,Europe,1990,39408,77.7,8558567
+Sweden,Europe,1995,39885,78.9,8826302
+Sweden,Europe,2000,47555,79.8,8872101
+Sweden,Europe,2005,53150,80.6,9029771
+Sweden,Europe,2010,55528,81.6,9378232
+Sweden,Europe,2015,58976,82.3,9799481
+Sweden,Europe,2020,59572,82.4,10353686
+Sweden,Europe,2025,65597,83.6,10656633
+Switzerland,Europe,1950,15689,68.9,4692641
+Switzerland,Europe,1955,19153,70.2,5002112
+Switzerland,Europe,1960,22438,71.7,5327780
+Switzerland,Europe,1965,26967,72.3,5856419
+Switzerland,Europe,1970,31864,73.2,6180922
+Switzerland,Europe,1975,32787,74.9,6338600
+Switzerland,Europe,1980,36296,75.8,6319846
+Switzerland,Europe,1985,45298,77,6470957
+Switzerland,Europe,1990,58150,77.7,6713173
+Switzerland,Europe,1995,58306,78.8,7040477
+Switzerland,Europe,2000,65912,80.1,7184007
+Switzerland,Europe,2005,69407,81.4,7431823
+Switzerland,Europe,2010,74290,82.4,7825753
+Switzerland,Europe,2015,76566,83.2,8283934
+Switzerland,Europe,2020,77325,83.1,8640582
+Switzerland,Europe,2025,84311,84.6,8967407
+Syria,Asia,1950,4339,55.2,3612081
+Syria,Asia,1955,5038,57.6,4050589
+Syria,Asia,1960,4611,59.5,4673500
+Syria,Asia,1965,5060,61.2,5435267
+Syria,Asia,1970,4533,62.7,6380609
+Syria,Asia,1975,6549,64.5,7554364
+Syria,Asia,1980,7023,66.2,8957663
+Syria,Asia,1985,7319,68,10625672
+Syria,Asia,1990,7187,69.1,12579208
+Syria,Asia,1995,8400,70,14616801
+Syria,Asia,2000,8116,71.3,16637888
+Syria,Asia,2005,8868,73,18814091
+Syria,Asia,2010,9547,74.5,22482421
+Syria,Asia,2015,5302,67,19424618
+Syria,Asia,2020,4633,74.4,21049429
+Syria,Asia,2025,4086,76.34,25620427
+Taiwan,Asia,1950,1593,57.3,7596530
+Taiwan,Asia,1955,1869,60.1,9104134
+Taiwan,Asia,1960,1956,63.3,11046258
+Taiwan,Asia,1965,2406,66.5,13124802
+Taiwan,Asia,1970,3069,68.6,14815745
+Taiwan,Asia,1975,3951,70.3,16365267
+Taiwan,Asia,1980,5487,71.8,18086520
+Taiwan,Asia,1985,7790,73.3,19571687
+Taiwan,Asia,1990,11972,74.2,20594906
+Taiwan,Asia,1995,16989,75.1,21534495
+Taiwan,Asia,2000,22163,76.7,22332870
+Taiwan,Asia,2005,28273,77.8,22824931
+Taiwan,Asia,2010,36619,79.3,23224049
+Taiwan,Asia,2015,45236,80,23529254
+Taiwan,Asia,2020,57996,81.1,23663459
+Taiwan,Asia,2025,84082,,23112793
+Tajikistan,Asia,1950,3773,50.3,1528308
+Tajikistan,Asia,1955,4357,51.7,1810238
+Tajikistan,Asia,1960,5137,54.2,2112131
+Tajikistan,Asia,1965,5807,57.4,2492998
+Tajikistan,Asia,1970,6714,60.5,2936779
+Tajikistan,Asia,1975,6779,63.2,3430425
+Tajikistan,Asia,1980,6002,65.3,3995256
+Tajikistan,Asia,1985,5434,66.2,4619003
+Tajikistan,Asia,1990,4718,66.5,5398768
+Tajikistan,Asia,1995,1580,64.4,5948584
+Tajikistan,Asia,2000,1471,68.1,6284735
+Tajikistan,Asia,2005,2036,69.6,6924720
+Tajikistan,Asia,2010,2449,71.7,7652141
+Tajikistan,Asia,2015,3041,72.7,8643840
+Tajikistan,Asia,2020,3725,71.9,9749310
+Tajikistan,Asia,2025,5122,72.1,10786734
+Tanzania,Africa,1950,881,45.2,7625155
+Tanzania,Africa,1955,943,46.4,8644862
+Tanzania,Africa,1960,931,47.5,9901419
+Tanzania,Africa,1965,1017,48.8,11470728
+Tanzania,Africa,1970,1141,50.7,13492677
+Tanzania,Africa,1975,1196,52.7,16138361
+Tanzania,Africa,1980,1176,54.8,19189769
+Tanzania,Africa,1985,1276,56,22501693
+Tanzania,Africa,1990,1587,55,26110207
+Tanzania,Africa,1995,1579,53,30383497
+Tanzania,Africa,2000,1793,54.3,34260139
+Tanzania,Africa,2005,2240,57.9,39182076
+Tanzania,Africa,2010,2655,62.4,44758488
+Tanzania,Africa,2015,3111,66,52020962
+Tanzania,Africa,2020,3450,67.2,60972798
+Tanzania,Africa,2025,3924,69.81,70545865
+Thailand,Asia,1950,1629,54.5,20428402
+Thailand,Asia,1955,1652,57.9,23343181
+Thailand,Asia,1960,1832,59.4,26851747
+Thailand,Asia,1965,2104,60.7,31149337
+Thailand,Asia,1970,2891,62.6,35954408
+Thailand,Asia,1975,3206,64.3,40940005
+Thailand,Asia,1980,4035,66.4,45650022
+Thailand,Asia,1985,5450,70.8,50270753
+Thailand,Asia,1990,9019,71.9,54738329
+Thailand,Asia,1995,12262,70.6,59098232
+Thailand,Asia,2000,11791,71,63007815
+Thailand,Asia,2005,14542,72.5,66017420
+Thailand,Asia,2010,16730,75.1,68579447
+Thailand,Asia,2015,18812,76.6,70540795
+Thailand,Asia,2020,19957,77.8,71641484
+Thailand,Asia,2025,22696,77.91,71619863
+Timor-Leste,Asia,1950,878,37.6,414762
+Timor-Leste,Asia,1955,857,39.4,437150
+Timor-Leste,Asia,1960,838,41.2,468118
+Timor-Leste,Asia,1965,1001,43.4,507034
+Timor-Leste,Asia,1970,1155,46.1,553069
+Timor-Leste,Asia,1975,1362,43.7,598158
+Timor-Leste,Asia,1980,1680,48.8,649871
+Timor-Leste,Asia,1985,2044,54.1,696665
+Timor-Leste,Asia,1990,2459,57.4,760345
+Timor-Leste,Asia,1995,3238,59.9,868146
+Timor-Leste,Asia,2000,3863,63.6,745088
+Timor-Leste,Asia,2005,3502,66.6,948311
+Timor-Leste,Asia,2010,4049,68.5,1084679
+Timor-Leste,Asia,2015,4470,68.9,1205131
+Timor-Leste,Asia,2020,6598,69.3,1326053
+Timor-Leste,Asia,2025,4353,70.31,1418517
+Togo,Africa,1950,1110,40.4,1399600
+Togo,Africa,1955,1173,41.7,1529946
+Togo,Africa,1960,1291,42.6,1673110
+Togo,Africa,1965,1713,44,1853771
+Togo,Africa,1970,1943,46.6,2244773
+Togo,Africa,1975,1831,49.1,2574622
+Togo,Africa,1980,1843,52,2920894
+Togo,Africa,1985,1727,54.1,3441091
+Togo,Africa,1990,2026,55.8,3998761
+Togo,Africa,1995,1879,56.1,4410832
+Togo,Africa,2000,2006,55.8,5140037
+Togo,Africa,2005,1909,57.5,5844631
+Togo,Africa,2010,1989,59.5,6732590
+Togo,Africa,2015,2318,61.9,7663195
+Togo,Africa,2020,2490,63.4,8669720
+Togo,Africa,2025,3008,64.91,9721608
+Tonga,Asia,1950,1634,57.7,49660
+Tonga,Asia,1955,1624,59.5,57257
+Tonga,Asia,1960,1614,61.3,66170
+Tonga,Asia,1965,1603,62.8,75924
+Tonga,Asia,1970,1594,64,84401
+Tonga,Asia,1975,1666,65.1,93017
+Tonga,Asia,1980,1908,66.5,97769
+Tonga,Asia,1985,3890,69.1,97984
+Tonga,Asia,1990,4569,70.6,99700
+Tonga,Asia,1995,5549,71.1,100225
+Tonga,Asia,2000,5856,71.2,102677
+Tonga,Asia,2005,5881,71.6,105671
+Tonga,Asia,2010,5489,71.7,107400
+Tonga,Asia,2015,6195,71.9,106095
+Tonga,Asia,2020,6995,71.6,105704
+Tonga,Asia,2025,7839,72,103742
+Trinidad and Tobago,Americas,1950,6819,58.7,648774
+Trinidad and Tobago,Americas,1955,7548,61.3,741234
+Trinidad and Tobago,Americas,1960,10308,63.6,844943
+Trinidad and Tobago,Americas,1965,11103,64.6,928425
+Trinidad and Tobago,Americas,1970,12371,65.1,991471
+Trinidad and Tobago,Americas,1975,12696,66.3,1053469
+Trinidad and Tobago,Americas,1980,16249,67.7,1121744
+Trinidad and Tobago,Americas,1985,14887,68.4,1187366
+Trinidad and Tobago,Americas,1990,13558,69,1252208
+Trinidad and Tobago,Americas,1995,14879,69.1,1295169
+Trinidad and Tobago,Americas,2000,20420,69.6,1319774
+Trinidad and Tobago,Americas,2005,29968,71.3,1352034
+Trinidad and Tobago,Americas,2010,35190,73.1,1386654
+Trinidad and Tobago,Americas,2015,38952,73.8,1429188
+Trinidad and Tobago,Americas,2020,30723,72.8,1481024
+Trinidad and Tobago,Americas,2025,33145,73.4,1511155
+Tunisia,Africa,1950,2188,44.2,3608985
+Tunisia,Africa,1955,2193,46.4,4005129
+Tunisia,Africa,1960,2431,49.1,4267288
+Tunisia,Africa,1965,2791,52.2,4561385
+Tunisia,Africa,1970,3219,55.9,5131396
+Tunisia,Africa,1975,4168,60.1,5839262
+Tunisia,Africa,1980,4866,63.7,6606195
+Tunisia,Africa,1985,6023,67.1,7409903
+Tunisia,Africa,1990,6843,69,8324509
+Tunisia,Africa,1995,7545,70.3,9161258
+Tunisia,Africa,2000,9264,71.5,9764935
+Tunisia,Africa,2005,10628,72.7,10255472
+Tunisia,Africa,2010,12458,73.8,10765980
+Tunisia,Africa,2015,12803,74.9,11402264
+Tunisia,Africa,2020,11956,72.7,11974057
+Tunisia,Africa,2025,13136,76,12348573
+Turkey,Europe,1950,2737,49,21021140
+Turkey,Europe,1955,3596,51.6,24310511
+Turkey,Europe,1960,3937,53.6,28329898
+Turkey,Europe,1965,4429,56.7,32345220
+Turkey,Europe,1970,5478,59.8,36638465
+Turkey,Europe,1975,6699,61.9,41053126
+Turkey,Europe,1980,6760,63.1,45408815
+Turkey,Europe,1985,8830,66.6,50687115
+Turkey,Europe,1990,11860,68.1,56015628
+Turkey,Europe,1995,12995,69.3,61024503
+Turkey,Europe,2000,14898,72.2,65425961
+Turkey,Europe,2005,17775,74.6,69329557
+Turkey,Europe,2010,19565,77.3,73346769
+Turkey,Europe,2015,25746,76.4,80014226
+Turkey,Europe,2020,28379,76.2,86091692
+Turkey,Europe,2025,36993,76.69,87685426
+Turkmenistan,Asia,1950,4879,52.2,1269180
+Turkmenistan,Asia,1955,5624,54,1418164
+Turkmenistan,Asia,1960,6621,56.7,1643457
+Turkmenistan,Asia,1965,7847,59.8,1915916
+Turkmenistan,Asia,1970,9517,61.8,2195616
+Turkmenistan,Asia,1975,10020,62.6,2494570
+Turkmenistan,Asia,1980,9155,63.6,2832203
+Turkmenistan,Asia,1985,8388,64.7,3247534
+Turkmenistan,Asia,1990,7872,66,3760562
+Turkmenistan,Asia,1995,4524,64.6,4191203
+Turkmenistan,Asia,2000,5176,66.5,4582677
+Turkmenistan,Asia,2005,6242,67.1,5052257
+Turkmenistan,Asia,2010,8842,69.4,5564356
+Turkmenistan,Asia,2015,13058,69.5,6215770
+Turkmenistan,Asia,2020,15791,69.1,6949912
+Turkmenistan,Asia,2025,18624,71.3,7618847
+Tuvalu,Asia,1950,1878,46.1,4765
+Tuvalu,Asia,1955,1964,47.8,5335
+Tuvalu,Asia,1960,2052,49.5,5598
+Tuvalu,Asia,1965,2148,51.3,5715
+Tuvalu,Asia,1970,2245,53.1,5663
+Tuvalu,Asia,1975,3399,54.6,6117
+Tuvalu,Asia,1980,3331,55.8,7366
+Tuvalu,Asia,1985,2426,57.5,8046
+Tuvalu,Asia,1990,3037,59.7,8798
+Tuvalu,Asia,1995,3338,60.9,9280
+Tuvalu,Asia,2000,3771,58.4,9544
+Tuvalu,Asia,2005,3513,62.4,9940
+Tuvalu,Asia,2010,3506,62.9,10614
+Tuvalu,Asia,2015,4089,63.2,10963
+Tuvalu,Asia,2020,5154,63.1,10399
+Tuvalu,Asia,2025,6633,63.58,9492
+UAE,Asia,1950,1839,45.1,74512
+UAE,Asia,1955,2019,49,101258
+UAE,Asia,1960,3067,52.4,131334
+UAE,Asia,1965,15352,56.1,167103
+UAE,Asia,1970,77424,59.5,286536
+UAE,Asia,1975,74397,62.9,542856
+UAE,Asia,1980,86120,65.1,1015700
+UAE,Asia,1985,73827,68.5,1377911
+UAE,Asia,1990,74727,70.4,1898220
+UAE,Asia,1995,83836,71.9,2434662
+UAE,Asia,2000,88047,72.7,3493575
+UAE,Asia,2005,89814,74.6,4664790
+UAE,Asia,2010,68800,76.5,6938363
+UAE,Asia,2015,70235,78.5,8674633
+UAE,Asia,2020,65785,79.5,9448524
+UAE,Asia,2025,72660,80.39,11346000
+Uganda,Africa,1950,1354,45.7,5750913
+Uganda,Africa,1955,1291,46.2,6613770
+Uganda,Africa,1960,1302,46.9,7640973
+Uganda,Africa,1965,1384,47.7,8849203
+Uganda,Africa,1970,1487,48.8,10321603
+Uganda,Africa,1975,1282,50.1,11725240
+Uganda,Africa,1980,890,49.4,13275741
+Uganda,Africa,1985,965,48.7,15023681
+Uganda,Africa,1990,1125,46.9,17569897
+Uganda,Africa,1995,1313,46.4,20665667
+Uganda,Africa,2000,1502,48.5,24000150
+Uganda,Africa,2005,1777,55.2,27963289
+Uganda,Africa,2010,2245,59.3,32390802
+Uganda,Africa,2015,2520,62.7,37531446
+Uganda,Africa,2020,2678,64.6,44457152
+Uganda,Africa,2025,3048,65.98,51384894
+UK,Europe,1950,13846,68.6,50121017
+UK,Europe,1955,15235,70.1,51176747
+UK,Europe,1960,16107,71,52538548
+UK,Europe,1965,17554,71.4,54359020
+UK,Europe,1970,18740,71.9,55663801
+UK,Europe,1975,19880,72.6,56220143
+UK,Europe,1980,21238,73.6,56282103
+UK,Europe,1985,26888,74.6,56606414
+UK,Europe,1990,34497,75.7,57367862
+UK,Europe,1995,36792,76.7,58154635
+UK,Europe,2000,43164,77.9,59057338
+UK,Europe,2005,47788,79.2,60596108
+UK,Europe,2010,47014,80.4,63006483
+UK,Europe,2015,49983,81.1,65382110
+UK,Europe,2020,47145,80.4,67351861
+UK,Europe,2025,53993,81.3,69551332
+Ukraine,Europe,1950,4574,66.5,37310887
+Ukraine,Europe,1955,5882,68,39859711
+Ukraine,Europe,1960,7529,70.6,42824093
+Ukraine,Europe,1965,9547,71.7,45386892
+Ukraine,Europe,1970,11646,70.9,47261306
+Ukraine,Europe,1975,14284,70.5,48865229
+Ukraine,Europe,1980,15712,69.8,49955152
+Ukraine,Europe,1985,18150,70.3,51108770
+Ukraine,Europe,1990,19355,70.6,52054092
+Ukraine,Europe,1995,9882,67.1,51665539
+Ukraine,Europe,2000,9779,68.1,49556660
+Ukraine,Europe,2005,15259,67.7,47585556
+Ukraine,Europe,2010,16812,70.4,46456003
+Ukraine,Europe,2015,15404,72.8,45784896
+Ukraine,Europe,2020,17093,72.3,44680014
+Ukraine,Europe,2025,15014,73.98,38980376
+Uruguay,Americas,1950,8916,66.3,2234412
+Uruguay,Americas,1955,10222,67.8,2367034
+Uruguay,Americas,1960,9325,68.2,2529957
+Uruguay,Americas,1965,8852,68.4,2681169
+Uruguay,Americas,1970,9288,68.2,2790807
+Uruguay,Americas,1975,9698,69.5,2872320
+Uruguay,Americas,1980,11548,70.7,2951953
+Uruguay,Americas,1985,11098,72.3,3017037
+Uruguay,Americas,1990,13975,73.1,3104403
+Uruguay,Americas,1995,16502,73.6,3189440
+Uruguay,Americas,2000,18557,74.7,3266206
+Uruguay,Americas,2005,18679,75.6,3285771
+Uruguay,Americas,2010,24880,76.4,3318580
+Uruguay,Americas,2015,28942,77,3368017
+Uruguay,Americas,2020,27788,77.9,3398968
+Uruguay,Americas,2025,33758,77.8,3384688
+USA,Americas,1950,18798,68.5,154202680
+USA,Americas,1955,20635,69.8,166200024
+USA,Americas,1960,20646,69.9,180274555
+USA,Americas,1965,23560,70.3,195653774
+USA,Americas,1970,25441,70.8,207796339
+USA,Americas,1975,26614,72.6,219129301
+USA,Americas,1980,29271,73.8,229858655
+USA,Americas,1985,37216,74.7,241690443
+USA,Americas,1990,45755,75.5,253373387
+USA,Americas,1995,48326,75.9,268205795
+USA,Americas,2000,55890,76.8,281484131
+USA,Americas,2005,60060,77.6,295716664
+USA,Americas,2010,59789,78.7,311062790
+USA,Americas,2015,64359,78.8,326126497
+USA,Americas,2020,67342,77.1,339436159
+USA,Americas,2025,78389,78.8,347275807
+Uzbekistan,Asia,1950,3497,56.8,6239904
+Uzbekistan,Asia,1955,4269,58.5,7054034
+Uzbekistan,Asia,1960,5291,61.2,8209109
+Uzbekistan,Asia,1965,6127,64.2,9921681
+Uzbekistan,Asia,1970,7206,66,11762638
+Uzbekistan,Asia,1975,7217,66.4,13598521
+Uzbekistan,Asia,1980,6424,66.9,15619936
+Uzbekistan,Asia,1985,5860,67.3,17875339
+Uzbekistan,Asia,1990,5246,68.3,20464956
+Uzbekistan,Asia,1995,3535,67,22917589
+Uzbekistan,Asia,2000,3717,68.3,24787054
+Uzbekistan,Asia,2005,4321,69,26356975
+Uzbekistan,Asia,2010,5761,70.1,28385506
+Uzbekistan,Asia,2015,7530,71.1,30749346
+Uzbekistan,Asia,2020,8727,71.2,33586372
+Uzbekistan,Asia,2025,11127,72.8,37053428
+Vanuatu,Asia,1950,1663,53,51541
+Vanuatu,Asia,1955,1740,54.4,56633
+Vanuatu,Asia,1960,1820,56,64431
+Vanuatu,Asia,1965,1905,57.7,74358
+Vanuatu,Asia,1970,1992,59.4,86266
+Vanuatu,Asia,1975,2450,61.2,100269
+Vanuatu,Asia,1980,2272,63.2,115660
+Vanuatu,Asia,1985,2983,65.3,130356
+Vanuatu,Asia,1990,3186,66.5,148063
+Vanuatu,Asia,1995,3281,66.7,167137
+Vanuatu,Asia,2000,3400,67.8,186281
+Vanuatu,Asia,2005,3116,69,210760
+Vanuatu,Asia,2010,3360,69.4,238248
+Vanuatu,Asia,2015,3358,69.4,266101
+Vanuatu,Asia,2020,3260,69.8,298858
+Vanuatu,Asia,2025,3189,70.59,335169
+Venezuela,Americas,1950,9804,59,5488850
+Venezuela,Americas,1955,11320,60.8,6755813
+Venezuela,Americas,1960,11699,64.3,8160090
+Venezuela,Americas,1965,12859,65.6,9697790
+Venezuela,Americas,1970,12958,65.9,11387790
+Venezuela,Americas,1975,13038,67,13215892
+Venezuela,Americas,1980,12230,69.1,15258218
+Venezuela,Americas,1985,11155,70.9,17461434
+Venezuela,Americas,1990,11518,71.7,19827010
+Venezuela,Americas,1995,12915,72.2,22193821
+Venezuela,Americas,2000,12454,73.6,24526708
+Venezuela,Americas,2005,14035,74.3,26785804
+Venezuela,Americas,2010,16695,74.6,28813101
+Venezuela,Americas,2015,16971,73.8,30573972
+Venezuela,Americas,2020,5729,71.8,28444077
+Venezuela,Americas,2025,8899,72.1,28516896
+Vietnam,Asia,1950,1312,50.9,25100738
+Vietnam,Asia,1955,1447,54.8,28166446
+Vietnam,Asia,1960,1493,57,32531933
+Vietnam,Asia,1965,1586,55.8,37129656
+Vietnam,Asia,1970,1287,55,41475230
+Vietnam,Asia,1975,1213,61.4,46482903
+Vietnam,Asia,1980,1331,65.4,52490101
+Vietnam,Asia,1985,1920,67.8,59060622
+Vietnam,Asia,1990,2383,69.2,65504552
+Vietnam,Asia,1995,3230,70.9,72049940
+Vietnam,Asia,2000,4250,72.7,77154011
+Vietnam,Asia,2005,5705,73.5,81088313
+Vietnam,Asia,2010,7275,74.2,87455152
+Vietnam,Asia,2015,9248,75.1,92823254
+Vietnam,Asia,2020,11851,75.9,98079191
+Vietnam,Asia,2025,15429,76.41,101598527
+Yemen,Asia,1950,1637,41.6,4616780
+Yemen,Asia,1955,1555,43.5,5009672
+Yemen,Asia,1960,1462,44.9,5532301
+Yemen,Asia,1965,1388,44.3,6195593
+Yemen,Asia,1970,1575,46.7,7065279
+Yemen,Asia,1975,2098,51.5,8133598
+Yemen,Asia,1980,2474,54.5,9543358
+Yemen,Asia,1985,2314,57.5,11453825
+Yemen,Asia,1990,2333,59.7,13887862
+Yemen,Asia,1995,2636,62.2,16740058
+Yemen,Asia,2000,2926,65,19624141
+Yemen,Asia,2005,3262,67.3,22790085
+Yemen,Asia,2010,3603,69.2,26754387
+Yemen,Asia,2015,2197,69.6,31159379
+Yemen,Asia,2020,1661,67.9,36134863
+Yemen,Asia,2025,1722,72.01,41773878
+Zambia,Africa,1950,1428,43.4,2321302
+Zambia,Africa,1955,1601,42.8,2703543
+Zambia,Africa,1960,2014,42.6,3153729
+Zambia,Africa,1965,2353,43.6,3692086
+Zambia,Africa,1970,2369,46.5,4321718
+Zambia,Africa,1975,2300,49.7,4990086
+Zambia,Africa,1980,1965,51.9,5802833
+Zambia,Africa,1985,2014,52,6780953
+Zambia,Africa,1990,2197,48.8,7786169
+Zambia,Africa,1995,1990,43.9,8785763
+Zambia,Africa,2000,2173,43.1,10017631
+Zambia,Africa,2005,2569,48.5,11718819
+Zambia,Africa,2010,3267,55.4,13965594
+Zambia,Africa,2015,3577,58.6,16399089
+Zambia,Africa,2020,3392,59.2,19059395
+Zambia,Africa,2025,3944,61.87,21913874
+Zimbabwe,Africa,1950,1589,52.1,2790905
+Zimbabwe,Africa,1955,1890,53.2,3263215
+Zimbabwe,Africa,1960,2256,54.6,3809389
+Zimbabwe,Africa,1965,2434,55.9,4458462
+Zimbabwe,Africa,1970,3186,57.3,5215918
+Zimbabwe,Africa,1975,3515,59.3,6098658
+Zimbabwe,Africa,1980,3248,61.8,7041303
+Zimbabwe,Africa,1985,3409,65.3,8686813
+Zimbabwe,Africa,1990,3652,64.8,10137281
+Zimbabwe,Africa,1995,3661,54.7,10974599
+Zimbabwe,Africa,2000,3888,46.7,11892055
+Zimbabwe,Africa,2005,2590,47.7,12483432
+Zimbabwe,Africa,2010,2563,56.7,13356548
+Zimbabwe,Africa,2015,3367,62.1,14399013
+Zimbabwe,Africa,2020,2987,63.5,15526888
+Zimbabwe,Africa,2025,3676,66.83,16950795

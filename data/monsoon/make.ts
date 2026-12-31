@@ -11,6 +11,7 @@
  */
 import { join } from "node:path";
 import { readCsv, type Value, writeCsv } from "../../pipeline/csv.ts";
+import { firstDay, MONTHS, seasonOf } from "../../pipeline/imd.ts";
 import { type Pin, pinned } from "../../pipeline/source.ts";
 import { RESOURCE, SNAPSHOT } from "./source.ts";
 
@@ -20,22 +21,7 @@ const SOURCE: Pin = {
   url: `https://api.data.gov.in/resource/${RESOURCE}`,
 };
 
-const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
-
-/** IMD's four seasons, by the months they start on, counted from 0. */
-const SEASONS: [number, string][] = [
-  [0, "winter"],
-  [2, "pre-monsoon"],
-  [5, "monsoon"],
-  [9, "post-monsoon"],
-];
-
 const HEADER = ["month", "season", "rain"];
-
-/** The season a month falls in, by the month counted from 0. */
-function seasonOf(month: number): string {
-  return SEASONS.findLast(([start]) => start <= month)?.[1] ?? "winter";
-}
 
 /** A millimetre value of the source, failing on one it can't read. */
 function rain(text: string | undefined, what: string): number {
@@ -60,7 +46,7 @@ export function build(out: string): void {
     if (Math.abs(total - rain(row[at("annual")], `${year}'s total`)) > 0.5) {
       throw new Error(`${year}'s months add up to ${total}, not its annual total`);
     }
-    return months.map((mm, i) => [`${year}-${String(i + 1).padStart(2, "0")}-01`, seasonOf(i), mm]);
+    return months.map((mm, i) => [firstDay(year, i), seasonOf(i), mm]);
   });
   table.sort((a, b) => String(a[0]).localeCompare(String(b[0])));
   writeCsv(join(out, "monsoon.csv"), HEADER, table);

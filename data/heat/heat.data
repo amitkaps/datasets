@@ -1,0 +1,27 @@
+DATA heat
+  SOURCE data
+  LABEL "Heat"
+  ABOUT "India's average temperature each month from 1901 to 2021, with how far each month is from its usual. The 2010s were about 0.8 °C warmer than the 1900s."
+  CREDIT "India Meteorological Department, Ministry of Earth Sciences, via data.gov.in, Monthly, Seasonal and Annual Mean and Minimum Temperature Series, 1901-2021" at https://api.data.gov.in/resource/08d46edd-f960-43b9-912b-271e22836976
+  LICENSE GODL-India
+  FIELD month is temporal instant GRAIN month
+    ABOUT "The month, written as its first day."
+  FIELD season is categorical ordinal in winter, pre-monsoon, monsoon, post-monsoon
+    ABOUT "IMD's season: winter is January and February, pre-monsoon March to May, monsoon June to September and post-monsoon October to December."
+  FIELD mean is quantitative reading
+    LABEL "Mean temperature"
+    ABOUT "The month's mean temperature over India."
+    UNIT °C
+    SUMS none
+  FIELD low is quantitative reading
+    LABEL "Lowest temperature"
+    ABOUT "The daily lowest temperature, averaged over the month and over India."
+    UNIT °C
+    SUMS none
+    BELOW mean
+  FIELD change is quantitative amount SIGNED
+    LABEL "Change from usual"
+    ABOUT "How much warmer the month was than the same month's average over 1961 to 1990, or cooler, below 0. The season is out of it, so the warming shows."
+    UNIT °C
+    SUMS none
+  KEY month

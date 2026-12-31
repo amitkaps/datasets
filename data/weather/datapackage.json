@@ -1,0 +1,141 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "weather",
+  "title": "Weather",
+  "description": "The highest and lowest temperature, rain, wind and sky each day in Bangalore, Delhi and Mumbai, from 2020 to 2023. Delhi swings between hot and cold, Mumbai takes most of its rain in four months, and Bangalore stays mild.",
+  "licenses": [
+    {
+      "name": "other-open"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Made from NOAA's Global Surface Summary of the Day, with its units changed",
+      "path": "https://registry.opendata.aws/noaa-gsod/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "weather",
+      "path": "weather.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "city",
+            "type": "string",
+            "description": "The city. The stations are Bangalore's city observatory, Safdarjung in Delhi and Mumbai's airport.",
+            "constraints": {
+              "enum": [
+                "Bangalore",
+                "Delhi",
+                "Mumbai"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "The day, by Greenwich time, so rain can fall on the day beside its Indian date. A day with no record has empty cells.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "day"
+              ]
+            }
+          },
+          {
+            "name": "high",
+            "type": "number",
+            "title": "Highest temperature",
+            "description": "The day's highest temperature.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "reading",
+              "UNIT": [
+                "°C"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "low",
+            "type": "number",
+            "title": "Lowest temperature",
+            "description": "The day's lowest temperature.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "reading",
+              "UNIT": [
+                "°C"
+              ],
+              "SUMS": [
+                "none"
+              ],
+              "BELOW": [
+                "high"
+              ]
+            }
+          },
+          {
+            "name": "rain",
+            "type": "number",
+            "description": "The day's rain. A 0 can also mean that the station reported no rain figure and saw none. It's empty where the source says it doesn't know.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "mm"
+              ]
+            }
+          },
+          {
+            "name": "wind",
+            "type": "number",
+            "title": "Wind speed",
+            "description": "The day's mean wind speed.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "km/h"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "sky",
+            "type": "string",
+            "description": "The day's weather, which is thunder, rain, fog or dry, the first of them that was seen.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          }
+        ],
+        "primaryKey": [
+          "city",
+          "by",
+          "date"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}
