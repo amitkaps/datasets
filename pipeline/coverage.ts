@@ -134,6 +134,15 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
       "empty cells in the last years",
     ],
   },
+  prices: {
+    shape: "panel",
+    tasks: ["trend", "groups", "extremes"],
+    hazards: [
+      "an index whose level doesn't compare goods",
+      "lines to rebase at a common start",
+      "sharp spikes",
+    ],
+  },
   power: {
     shape: "panel",
     tasks: ["composition", "trend", "groups", "hierarchy"],

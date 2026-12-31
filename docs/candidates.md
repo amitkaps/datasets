@@ -266,9 +266,26 @@ The monthly price of five US technology companies from 2000 to 2010, from vega-d
 - Vega-datasets states no source and no licence for it. Visframe's descriptor traces it to Yahoo Finance, whose data isn't free to share again.
 - [onion](#onion) and [trade](#trade) already fill a panel over time.
 - No Indian share index can stand in. The Nifty and the Sensex belong to their exchanges, which license them, and the Reserve Bank's monthly Sensex table names BSE as its source. Data.gov.in has neither.
-- The nearest open Indian series is the rupee against the US dollar, each month from January 2019 to June 2022, on data.gov.in. It's one line of 42 points, so it isn't proposed yet.
+- Shares of single Indian companies, like TCS and Wipro, can't either. [NSE's policy](https://www.nseindia.com/static/market-data/nse-data-policy) says it owns the data and bars subscribers from redistributing it. Its data for research needs a declaration of confidentiality. BSE's terms for its daily files weren't found.
+- [`prices`](#prices) takes its place, as lines indexed to a common start.
+- The rupee against the US dollar, each month from January 2019 to June 2022, is on data.gov.in too. It's one line of 42 points, so it isn't proposed.
 
 **Verdict:** not hosted, since its licence doesn't allow it. Agreed.
+
+{#prices}
+
+### prices
+
+The wholesale price of seven goods in India each month, in place of visframe's `stocks`. It fills a panel of lines that share an axis only once each is indexed to a common start.
+
+- The source is the Office of the Economic Adviser's Wholesale Price Index on data.gov.in, under the Government Open Data Licence. It has 869 goods and groups, from April 2012 to October 2023, with no month missing.
+- Seven are kept that people buy and whose prices move apart. They're onion, tomato, milk, petrol, LPG, cotton and gold.
+- Each financial year's months average to the figure the source states for that year, for every good, and the build checks it.
+- It ends in October 2023. A newer series has its base in 2022-23 and starts in April 2023, and joining the two would be an estimate, so it's left out.
+- `index` is stated as an amount that doesn't sum, not as visframe's `index`. That word has no true zero there, so visframe would refuse to rebase it, and a price at 200 is twice one at 100.
+- [`onion`](#onion) holds prices in rupees for 13 markets. This holds one figure for the country, as an index.
+
+**Verdict:** host as `prices`, with `good`, `month` and `index`. Agreed.
 
 {#weather}
 

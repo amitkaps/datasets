@@ -14,7 +14,7 @@ import { join } from "node:path";
 
 const API = "https://api.data.gov.in/resource";
 
-/** Records a page asks for. */
+/** Records a page asks for, unless a resource's records are too wide for the API to send so many. */
 const PAGE = 1000;
 
 /** The pause between two asks, in milliseconds. */
@@ -66,16 +66,17 @@ async function page(
   filters: Readonly<globalThis.Record<string, string>>,
   offset: number,
   cache: string,
+  size: number,
 ): Promise<Page> {
   const path = join(cache, `${offset}.json`);
   if (existsSync(path)) return pageOf(JSON.parse(readFileSync(path, "utf8")));
   const url = new URL(`${API}/${resource}`);
   url.searchParams.set("format", "json");
-  url.searchParams.set("limit", String(PAGE));
+  url.searchParams.set("limit", String(size));
   url.searchParams.set("offset", String(offset));
   for (const [name, value] of Object.entries(filters))
     url.searchParams.set(`filters[${name}]`, value);
-  console.log(`asking for ${PAGE} records from ${offset}`);
+  console.log(`asking for ${size} records from ${offset}`);
   url.searchParams.set("api-key", key());
   const response = await fetch(url);
   const text = await response.text();
@@ -91,11 +92,12 @@ export async function fetchAll(
   resource: string,
   filters: Readonly<globalThis.Record<string, string>>,
   cache: string,
+  size = PAGE,
 ): Promise<Fetched> {
-  const first = await page(resource, filters, 0, cache);
+  const first = await page(resource, filters, 0, cache, size);
   const records = [...first.records];
   while (records.length < first.total) {
-    const next = await page(resource, filters, records.length, cache);
+    const next = await page(resource, filters, records.length, cache, size);
     if (next.records.length === 0) break;
     records.push(...next.records);
   }

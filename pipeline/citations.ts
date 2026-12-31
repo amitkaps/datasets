@@ -44,6 +44,8 @@ export const CITATIONS: Readonly<Record<string, string>> = {
   pockets: "The Pudding, Women's Pockets are Inferior, by Jan Diehm and Amber Thomas.",
   power:
     "Ministry of Power, State/UT-wise Details of Generation Data from Various Sources from 2020-21 to 2025-26, via data.gov.in.",
+  prices:
+    "Office of the Economic Adviser, Ministry of Commerce and Industry, Wholesale Price Index, base year 2011-12, via data.gov.in.",
   roads:
     "Ministry of Road Transport and Highways, Year-wise Details of Road Accidents, Persons Killed and Injured from 1970 to 2024, via data.gov.in.",
   shades: "The Pudding, Beauty Brawl, by Jason Li and others.",
