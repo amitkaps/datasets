@@ -49,7 +49,21 @@ Every committed CSV is the output of a script in this repository, run on a pinne
 
 - [**Built on a laptop, checked in CI.**]{#built-checked} Building needs the network, keys and downloads by hand, so it runs on a laptop and never in CI. `verify` runs [the checks](../tests/data.test.ts) on every pull request. They rebuild each CSV only from what the repository holds, and compare the bytes.
 
-A generator that fills a cell is a script with no source. It takes its sizes and a seed, and writes the same CSV and descriptor as a real dataset. A generator that tests a chart makes [a pair](#pairs) instead, and commits no CSV.
+A made dataset that fills a cell is a script with no source. It calls [the generator](#generator) with its sizes and a seed, and writes the same CSV and descriptor as a real dataset. A table that tests a chart commits no CSV.
+
+{#generator}
+
+## The generator
+
+One generator makes every table that isn't from a source, whether it tests a chart, a size limit or speed. A table is a list of fields, a number of rows and a seed. So a new kind of table is a few lines, and never a generator of its own.
+
+- [**Fields.**]{#generator-fields} [A field](../src/fields.ts) is a number, a category or a date, or it links rows as a tree or a network. It states what a reader would say of it, like its shape, its ends and its levels.
+- [**Parts.**]{#generator-parts} A number may add [parts](../src/parts.ts) to its shape, like a rise over a date or a step for each group. That's how one field depends on another, and a part reads any field the same way.
+- [**A stream for each field.**]{#field-stream} Each field draws from a stream named by the field, so changing one leaves every other as it was. Two tables can then differ in one field alone, which is what [a pair](#pairs) needs.
+- [**The shape at any size.**]{#shape-any-size} Values are drawn by equal steps and then shuffled. So 30 rows show the shape asked for, where plain random draws would need hundreds.
+- [**The same on every machine.**]{#same-machine} The draws use no logarithm or sine, which engines may round differently.
+- [**Recipes.**]{#recipes} [A recipe](../src/recipes.ts) is a table with a name and one number, like `spread(1001)` or `wide(50)`. They hold every kind of table that visframe's own generators make, though not the same rows.
+- [**Plain rows.**]{#plain-rows} It gives rows as objects, which every tool reads. Visframe turns rows into its typed columns itself, so nothing here knows of them. A table of 20 columns and 50,000 rows takes under half a second.
 
 {#pairs}
 
@@ -57,14 +71,14 @@ A generator that fills a cell is a script with no source. It takes its sizes and
 
 A real dataset shows whether a chart works on it, and not why it fails. A pair does, since its two datasets differ in one known way. Each pair says what a good chart does about the difference, so it tests any charting tool, not only visframe.
 
-- [**A base and a twist.**]{#base-twist} A base is a plain shape, like one peak or a year of days. A twist makes one change to it. Every twist of a base starts from the same rows, so a difference in the picture comes from the twist alone.
+- [**A base and a twist.**]{#base-twist} A base is a plain table, like one peak or a year of days. A twist makes one of its fields another way, or edits its rows. Every twist of a base starts from the same rows, so a difference in the picture comes from the twist alone.
 - [**Shows or same.**]{#shows-same} A twist like a second peak must show in a good chart. A twist like shuffled rows must not, since the facts are the same. The second kind catches a tool that reads meaning into the order of a file.
-- [**Checked in the rows.**]{#pair-check} Each twist has a check that reads the rows. What it plants is found after the twist and not before, at every size and seed [the tests](../tests/index.test.ts) try. So a chart that shows nothing is the chart's fault.
+- [**Checked in the rows.**]{#pair-check} Each twist has a check that reads the rows. What it plants is found after the twist and not before, at every size and seed [the tests](../tests/pairs.test.ts) try. So a chart that shows nothing is the chart's fault.
 - [**Judged by eye.**]{#pair-eye} Whether a chart shows the change is judged by a person for now. Comparing pictures says that two differ, and not that a reader would notice.
-- [**Made when asked.**]{#pair-made} A size and a seed give the same rows on every machine, so the package ships the generators and no files. The rows use no logarithm or sine, which engines may round differently.
+- [**A family for each shape.**]{#pair-families} The families cover one number, two numbers, categories, groups, lines, states, trees, networks and many columns. A gap in them is a chart that nothing here can fail.
 - [**One change at a time.**]{#one-twist} Twists aren't combined, since a chart that fails on two at once doesn't say which one it missed.
 
-The idea comes from [Surfacing Visualization Mirages](https://arxiv.org/abs/2001.02316), which changes a chart's data and checks how the chart responds. [Twists](../src/twists.ts) lists every twist, with its change and what to look for.
+The idea comes from [Surfacing Visualization Mirages](https://arxiv.org/abs/2001.02316), which changes a chart's data and checks how the chart responds. [The families](../src/pairs/README.md) list every twist, with its change and what to look for.
 
 {#layout}
 
