@@ -2,7 +2,7 @@
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "mughals",
   "title": "Mughals",
-  "description": "The family tree of the 17 Mughal emperors, from Babur in 1526 to Bahadur Shah Zafar in 1857. It holds their recorded children, and the princes who link one emperor to the next.",
+  "description": "The family tree of the 20 Mughal emperors, from Babur in 1526 to Bahadur Shah Zafar in 1857, and how the throne passed down it. It holds their recorded children, and the princes who link one emperor to the next.",
   "licenses": [
     {
       "name": "CC0-1.0"
@@ -10,7 +10,7 @@
   ],
   "sources": [
     {
-      "title": "Wikidata, with the reigns as histories commonly give them",
+      "title": "Wikidata",
       "path": "https://www.wikidata.org/wiki/Q33296"
     }
   ],
@@ -83,27 +83,27 @@
           },
           {
             "name": "reign_start",
-            "type": "year",
+            "type": "date",
             "title": "Reign start",
-            "description": "The year their reign began, for an emperor. Rivals who held the throne for less than a year aren't counted, like Azam Shah.",
+            "description": "The day their reign began, for an emperor. Six of them reigned for less than a year, and a few of those had rivals who also claimed the throne.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
               "GRAIN": [
-                "year"
+                "day"
               ]
             }
           },
           {
             "name": "reign_end",
-            "type": "year",
+            "type": "date",
             "title": "Reign end",
-            "description": "The year their reign ended. Humayun's holds the 15 years from 1540 when he had lost the throne to the Suri dynasty.",
+            "description": "The day their reign ended. Two lost the throne and won it back, Humayun from 1540 to 1555 and Shah Alam II for 11 weeks in 1788, and their reigns run through the gap.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
               "GRAIN": [
-                "year"
+                "day"
               ]
             }
           }

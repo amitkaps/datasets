@@ -1,34 +1,34 @@
 person,parent,gender,born,died,reign_start,reign_end
-Babur,,male,1483,1530,1526,1530
+Babur,,male,1483,1530,1526-04-21,1530-12-26
 Fakhr-un-Nissa,Babur,female,1501,1501,,
-Humayun,Babur,male,1508,1556,1530,1556
+Humayun,Babur,male,1508,1556,1530-12-26,1556-01-27
 Al-aman Mirza,Humayun,male,1528,1540,,
 Bakshi Banu Begum,Humayun,female,1540,1596,,
-Akbar,Humayun,male,1542,1605,1556,1605
+Akbar,Humayun,male,1542,1605,1556-02-11,1605-10-25
 Prince Hussain,Akbar,male,1564,1564,,
-Jahangir,Akbar,male,1569,1627,1605,1627
+Jahangir,Akbar,male,1569,1627,1605-11-03,1627-10-28
 Sultan-un-Nissa Begum,Jahangir,female,1586,1646,,
 Khusrau Mirza,Jahangir,male,1587,1622,,
 Parviz,Jahangir,male,1589,1626,,
 Bahar Banu Begum,Jahangir,female,1590,1653,,
-Shah Jahan,Jahangir,male,1592,1666,1628,1658
+Shah Jahan,Jahangir,male,1592,1666,1628-01-19,1658-07-31
 Parhez Banu Begum,Shah Jahan,female,1611,1675,,
 Hur-ul-Nisa Begum,Shah Jahan,female,1613,1616,,
 Jahanara Begum,Shah Jahan,female,1614,1681,,
 Dara Shikoh,Shah Jahan,male,1615,1659,,
 Shah Shuja,Shah Jahan,male,1616,1661,,
 Roshanara Begum,Shah Jahan,female,1617,1671,,
-Aurangzeb,Shah Jahan,male,1618,1707,1658,1707
+Aurangzeb,Shah Jahan,male,1618,1707,1658-07-31,1707-03-03
 Zeb-un-Nissa,Aurangzeb,female,1638,1702,,
 Muhammad Sultan,Aurangzeb,male,1639,1676,,
-Bahadur Shah I,Aurangzeb,male,1643,1712,1707,1712
-Jahandar Shah,Bahadur Shah I,male,1661,1713,1712,1713
+Bahadur Shah I,Aurangzeb,male,1643,1712,1707-06-19,1712-02-27
+Jahandar Shah,Bahadur Shah I,male,1661,1713,1712-03-29,1713-02-11
 Azz-ud-din Mirza,Jahandar Shah,male,1691,1744,,
-Alamgir II,Jahandar Shah,male,1699,1759,1754,1759
-Shah Alam II,Alamgir II,male,1728,1806,1760,1806
+Alamgir II,Jahandar Shah,male,1699,1759,1754-06-03,1759-11-29
+Shah Alam II,Alamgir II,male,1728,1806,1760-10-10,1806-11-19
 Mirza Jawan Bakht (born 1749),Shah Alam II,male,1749,1788,,
-Akbar Shah II,Shah Alam II,male,1760,1837,1806,1837
-Bahadur Shah Zafar,Akbar Shah II,male,1775,1862,1837,1857
+Akbar Shah II,Shah Alam II,male,1760,1837,1806-11-19,1837-09-28
+Bahadur Shah Zafar,Akbar Shah II,male,1775,1862,1837-09-28,1857-09-21
 Mirza Dara Bakht,Bahadur Shah Zafar,male,1790,1849,,
 Mirza Fath-ul-Mulk Bahadur,Bahadur Shah Zafar,male,1816,1856,,
 Mirza Mughal,Bahadur Shah Zafar,male,1828,1857,,
@@ -44,24 +44,27 @@ Mirza Salim,Akbar Shah II,male,1799,1836,,
 Mirza Nazim Shah,Akbar Shah II,male,1820,1902,,
 Sulaiman Shikoh,Shah Alam II,male,1765,1838,,
 Azim-ush-Shan,Bahadur Shah I,male,1664,1712,,
-Farrukhsiyar,Azim-ush-Shan,male,1683,1719,1713,1719
+Farrukhsiyar,Azim-ush-Shan,male,1683,1719,1713-01-11,1719-02-28
 Badshah Begum,Farrukhsiyar,female,1703,1789,,
 Azz-ud-din,Bahadur Shah I,male,1664,,,
 Rafi-ush-Shan,Bahadur Shah I,male,1671,1712,,
-Shah Jahan II,Rafi-ush-Shan,male,1696,1719,1719,1719
-Rafi ud-Darajat,Rafi-ush-Shan,male,1699,1719,1719,1719
+Shah Jahan II,Rafi-ush-Shan,male,1696,1719,1719-06-06,1719-09-17
+Rafi ud-Darajat,Rafi-ush-Shan,male,1699,1719,1719-02-28,1719-06-06
 Jahan Shah,Bahadur Shah I,male,1673,1712,,
-Muhammad Shah,Jahan Shah,male,1702,1748,1719,1748
-Ahmad Shah Bahadur,Muhammad Shah,male,1725,1775,1748,1754
-Jahan Shah IV,Ahmad Shah Bahadur,male,1749,1790,,
+Muhammad Shah,Jahan Shah,male,1702,1748,1719-09-27,1748-04-26
+Ahmad Shah Bahadur,Muhammad Shah,male,1725,1775,1748-04-26,1754-06-02
+Jahan Shah IV,Ahmad Shah Bahadur,male,1749,1790,1788-07-31,1788-10-16
 Hazrat Begum,Muhammad Shah,female,1741,1774,,
 Zinat-un-Nissa,Aurangzeb,female,1643,1721,,
 Badr-un-Nissa Begum,Aurangzeb,female,1647,1670,,
 Zubdat-un-Nissa,Aurangzeb,female,1651,1707,,
-Azam Shah,Aurangzeb,male,1653,1707,,
+Azam Shah,Aurangzeb,male,1653,1707,1707-03-14,1707-06-08
+Bidar Bakht,Azam Shah,male,1670,1707,,
 Sultan Muhammad Akbar,Aurangzeb,male,1657,1706,,
 Mehr-un-Nissa,Aurangzeb,female,1661,1706,,
 Kam Bakhsh,Aurangzeb,male,1667,1709,,
+Muhi us-Sunnat,Kam Bakhsh,male,,1747,,
+Shah Jahan III,Muhi us-Sunnat,male,1711,1772,1759-12-10,1760-10-10
 Murad Bakhsh,Shah Jahan,male,1624,1661,,
 Gauhar Ara Begum,Shah Jahan,female,1631,1706,,
 Shahryar,Jahangir,male,1605,1628,,

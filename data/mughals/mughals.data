@@ -1,8 +1,8 @@
 DATA mughals
   SOURCE data
   LABEL "Mughals"
-  ABOUT "The family tree of the 17 Mughal emperors, from Babur in 1526 to Bahadur Shah Zafar in 1857. It holds their recorded children, and the princes who link one emperor to the next."
-  CREDIT "Wikidata, with the reigns as histories commonly give them" at https://www.wikidata.org/wiki/Q33296
+  ABOUT "The family tree of the 20 Mughal emperors, from Babur in 1526 to Bahadur Shah Zafar in 1857, and how the throne passed down it. It holds their recorded children, and the princes who link one emperor to the next."
+  CREDIT "Wikidata" at https://www.wikidata.org/wiki/Q33296
   LICENSE CC0-1.0
   FIELD person is categorical nominal
     ABOUT "The person's name. Two princes were called Mirza Jawan Bakht, so each has his birth year beside his name."
@@ -14,10 +14,10 @@ DATA mughals
     ABOUT "The year they were born. It's empty where Wikidata has none."
   FIELD died is temporal instant GRAIN year
     ABOUT "The year they died. It's empty where Wikidata has none."
-  FIELD reign_start is temporal instant GRAIN year
+  FIELD reign_start is temporal instant GRAIN day
     LABEL "Reign start"
-    ABOUT "The year their reign began, for an emperor. Rivals who held the throne for less than a year aren't counted, like Azam Shah."
-  FIELD reign_end is temporal instant GRAIN year
+    ABOUT "The day their reign began, for an emperor. Six of them reigned for less than a year, and a few of those had rivals who also claimed the throne."
+  FIELD reign_end is temporal instant GRAIN day
     LABEL "Reign end"
-    ABOUT "The year their reign ended. Humayun's holds the 15 years from 1540 when he had lost the throne to the Suri dynasty."
+    ABOUT "The day their reign ended. Two lost the throne and won it back, Humayun from 1540 to 1555 and Shah Alam II for 11 weeks in 1788, and their reigns run through the gap."
   KEY person

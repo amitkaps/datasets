@@ -539,9 +539,11 @@ India's languages and the mother tongues within each, as a tree with a size, in 
 
 The family tree of the Mughal emperors, for a tree with no size, where the order of birth matters.
 
-- The source is Wikidata, under CC0. It holds 124 people from Babur down. The tree keeps the 17 emperors, their children and the princes between them, 82 people in all.
+- The source is Wikidata, under CC0. It holds 124 people from Babur down. The tree keeps the 20 emperors, their children and the princes between them, 85 people in all.
 - Wikidata gives two years for seven people, and it writes some names oddly. The script states each choice, and leaves out four children who are a legend, stated twice or doubtful.
-- The reigns are the ones histories commonly give, stated by hand, since Wikidata has few of them.
+- The reigns are Wikidata's too, to the day. It took most of them from Wikipedia, so they're one account and not a second check. The years usually given for 17 emperors agree with it once its days are in the calendar of the time.
+- Wikidata also counts three who held the throne for less than a year, Azam Shah, Shah Jahan III and Jahan Shah IV. They're kept, since others reigned as briefly.
+- It's for showing how the throne passed down the family. The reigns' days also allow a timeline, where 1719 has four emperors.
 
 **Verdict:** host as `mughals`, with `person`, `parent`, `gender`, `born`, `died`, `reign_start` and `reign_end`. Agreed.
 

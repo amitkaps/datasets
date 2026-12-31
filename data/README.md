@@ -21,7 +21,7 @@ The datasets, a folder and a page for each. A page says what the rows are, where
 | [Migration](migration/README.md) | 1,190 | network | flow, extremes, composition |
 | [Money](money/README.md) | 519 | panel | composition, trend, extremes |
 | [Monsoon](monsoon/README.md) | 1,380 | time series | trend, composition, extremes |
-| [Mughals](mughals/README.md) | 82 | tree | hierarchy, trend, overview |
+| [Mughals](mughals/README.md) | 85 | tree | hierarchy, trend, overview |
 | [Onion](onion/README.md) | 3,083 | panel | trend, extremes, groups |
 | [Oscars](oscars/README.md) | 98 | cross-section | groups, distribution, trend |
 | [Penguins](penguins/README.md) | 344 | cross-section | correlation, distribution, groups |
