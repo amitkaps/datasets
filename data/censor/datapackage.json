@@ -2,7 +2,7 @@
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "censor",
   "title": "Censor",
-  "description": "What India's film censor board asked films to remove or change before it certified them from 2018 to 2024, as 5,000 cuts drawn from about 49,000. Swearing and violence are the most common reasons.",
+  "description": "What India's film censor board asked films to remove or change, from 2018 to 2024, as a sample of 5,000 cuts from about 49,000. Swearing and violence are the most common reasons.",
   "licenses": [
     {
       "name": "ODbL-1.0"
@@ -10,7 +10,7 @@
   ],
   "sources": [
     {
-      "title": "CBFC Watch, by Diagram Chasing, from the Central Board of Film Certification's records, Open Database Licence",
+      "title": "CBFC Watch, by Diagram Chasing",
       "path": "https://github.com/diagram-chasing/censor-board-cuts"
     }
   ],
@@ -27,7 +27,6 @@
           {
             "name": "film",
             "type": "string",
-            "description": "The film's title in capitals, as on its certificate.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -36,7 +35,7 @@
           {
             "name": "language",
             "type": "string",
-            "description": "The film's language, with the less common ones together as Other.",
+            "description": "The less common languages are together as Other.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -57,14 +56,13 @@
           {
             "name": "rating",
             "type": "string",
-            "description": "The certificate it got. U is for everyone, UA for children with a parent's guidance, and A for adults only.",
-            "constraints": {
-              "enum": [
-                "U",
-                "UA",
-                "A"
-              ]
-            },
+            "description": "U is for everyone, UA for children with a parent's guidance, and A for adults only.",
+            "categories": [
+              "U",
+              "UA",
+              "A"
+            ],
+            "categoriesOrdered": true,
             "semantics": {
               "family": "categorical",
               "meaning": "ordinal"
@@ -72,28 +70,17 @@
           },
           {
             "name": "cut",
-            "type": "string",
-            "description": "The cut's number in the film's list. The dataset is a sample, so a film's other cuts may be missing.",
+            "type": "integer",
+            "description": "The cut's number in the film's list. The film's other cuts may not be in the sample.",
             "semantics": {
               "family": "categorical",
-              "meaning": "ordinal"
+              "meaning": "rank"
             }
           },
           {
             "name": "action",
             "type": "string",
             "description": "What was done. Muted covers any change to the sound, and added is mostly a warning, like one against smoking.",
-            "constraints": {
-              "enum": [
-                "removed",
-                "muted",
-                "altered",
-                "replaced",
-                "reworded",
-                "added",
-                "covered"
-              ]
-            },
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -103,15 +90,6 @@
             "name": "medium",
             "type": "string",
             "description": "What it was done to. A notice is a disclaimer, a warning or the credits.",
-            "constraints": {
-              "enum": [
-                "scene",
-                "words",
-                "notice",
-                "music",
-                "other"
-              ]
-            },
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -120,7 +98,7 @@
           {
             "name": "reasons",
             "type": "list",
-            "description": "What the cut was about, joined by a bar where there's more than one. A language model sorted them from the board's own words, so some are wrong.",
+            "description": "What the cut was about. A language model sorted them from the board's own words, so some are wrong.",
             "delimiter": "|",
             "itemType": "string",
             "semantics": {
@@ -131,7 +109,7 @@
           {
             "name": "seconds",
             "type": "number",
-            "description": "How much of the film was removed, replaced or added. It's empty where the board gave no time, as for most muted words.",
+            "description": "How much of the film was cut or changed. Empty where the board gave no time, as for most muted words.",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
@@ -144,15 +122,10 @@
         "primaryKey": [
           "film",
           "language",
-          "date",
-          "cut"
+          "cut",
+          "date"
         ]
       }
     }
-  ],
-  "semantics": {
-    "SOURCE": [
-      "data"
-    ]
-  }
+  ]
 }

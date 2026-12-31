@@ -1,20 +1,18 @@
-DATA mahabharata
-  SOURCE data
-  LABEL "Mahabharata"
-  ABOUT "The Mahabharata's main characters, linked by how many sections of the epic name them both. It's counted from Kisari Mohan Ganguli's English translation, and covers all 18 books."
-  CREDIT "Counted from Kisari Mohan Ganguli's translation, 1883 to 1896, on Project Gutenberg" at https://www.gutenberg.org/ebooks/15474
+DATA
+  SOURCE mahabharata.csv
+  LABEL Mahabharata
+  ABOUT "The Mahabharata's main characters, linked by how many sections of the epic name them both, over all 18 books."
+  CREDIT "Kisari Mohan Ganguli's translation" at https://www.gutenberg.org/ebooks/15474
   LICENSE CC0-1.0
-  FIELD source is categorical nominal
-    ABOUT "One of the two characters, the first by alphabet. A link has no direction."
-  FIELD source_side is categorical nominal in Pandava, Kaurava, neither
+  FIELD source is categorical nominal ABOUT "The first of the two by alphabet, since a link has no direction."
+  FIELD source_side is categorical nominal
     LABEL "Source side"
-    ABOUT "The side that character is on in the war. Neither means they kept out of it, died before it or advised both."
+    ABOUT "Their side in the war. Neither means they kept out of it, died before it or advised both."
+    in Pandava, Kaurava, neither
   FIELD target is categorical nominal
-    ABOUT "The other character."
-  FIELD target_side is categorical nominal in Pandava, Kaurava, neither
+  FIELD target_side is categorical nominal
     LABEL "Target side"
-    ABOUT "The side the other character is on."
-  FIELD sections is quantitative count
-    ABOUT "How many sections name them both, of 2,106. Pairs that share fewer than 10 are left out. A character is counted under every name, so Partha is Arjuna."
-    DATATYPE integer
-  KEY source target
+    in Pandava, Kaurava, neither
+  FIELD sections is quantitative count ABOUT "Of 2,106. Pairs that share fewer than 10 are left out. A character is counted under every name, so Partha is Arjuna."
+  KEY source, target
+  LINK from source to target

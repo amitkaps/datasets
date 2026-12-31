@@ -2,7 +2,7 @@
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "penguins",
   "title": "Penguins",
-  "description": "The size of 344 penguins of three species, measured on three islands near Palmer Station, Antarctica, from 2007 to 2009. Bill depth falls with bill length over them all, and rises within each species.",
+  "description": "The size of 344 penguins of three species, measured on three islands of Antarctica from 2007 to 2009. Bill depth falls with bill length over them all, and rises within each species.",
   "licenses": [
     {
       "name": "CC0-1.0"
@@ -10,7 +10,7 @@
   ],
   "sources": [
     {
-      "title": "Dr. Kristen Gorman and Palmer Station Antarctica LTER, via the palmerpenguins package",
+      "title": "Dr. Kristen Gorman and Palmer Station Antarctica LTER",
       "path": "https://github.com/allisonhorst/palmerpenguins/tree/v0.1.0"
     }
   ],
@@ -27,14 +27,6 @@
           {
             "name": "species",
             "type": "string",
-            "description": "The penguin's species.",
-            "constraints": {
-              "enum": [
-                "Adelie",
-                "Chinstrap",
-                "Gentoo"
-              ]
-            },
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -43,14 +35,7 @@
           {
             "name": "island",
             "type": "string",
-            "description": "The island in the Palmer Archipelago it was measured on. Only Adelies were measured on all three.",
-            "constraints": {
-              "enum": [
-                "Biscoe",
-                "Dream",
-                "Torgersen"
-              ]
-            },
+            "description": "Only Adelies were measured on all three.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -59,7 +44,7 @@
           {
             "name": "bill_length",
             "type": "number",
-            "description": "How long its bill is.",
+            "title": "Bill length",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
@@ -74,7 +59,8 @@
           {
             "name": "bill_depth",
             "type": "number",
-            "description": "How deep its bill is, from top to bottom.",
+            "title": "Bill depth",
+            "description": "From top to bottom.",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
@@ -88,8 +74,8 @@
           },
           {
             "name": "flipper",
-            "type": "integer",
-            "description": "How long its flipper is.",
+            "type": "number",
+            "title": "Flipper length",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
@@ -103,8 +89,7 @@
           },
           {
             "name": "mass",
-            "type": "integer",
-            "description": "How heavy it is.",
+            "type": "number",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
@@ -119,7 +104,7 @@
           {
             "name": "sex",
             "type": "string",
-            "description": "Its sex, female or male, empty for the 11 where it wasn't recorded.",
+            "description": "Empty for the 11 where it wasn't recorded.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -128,7 +113,6 @@
           {
             "name": "year",
             "type": "year",
-            "description": "The year it was measured.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
@@ -140,10 +124,5 @@
         ]
       }
     }
-  ],
-  "semantics": {
-    "SOURCE": [
-      "data"
-    ]
-  }
+  ]
 }

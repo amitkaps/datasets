@@ -1,28 +1,28 @@
-DATA censor
-  SOURCE data
-  LABEL "Censor"
-  ABOUT "What India's film censor board asked films to remove or change before it certified them from 2018 to 2024, as 5,000 cuts drawn from about 49,000. Swearing and violence are the most common reasons."
-  CREDIT "CBFC Watch, by Diagram Chasing, from the Central Board of Film Certification's records, Open Database Licence" at https://github.com/diagram-chasing/censor-board-cuts
+DATA
+  SOURCE censor.csv
+  LABEL Censor
+  ABOUT "What India's film censor board asked films to remove or change, from 2018 to 2024, as a sample of 5,000 cuts from about 49,000. Swearing and violence are the most common reasons."
+  CREDIT "CBFC Watch, by Diagram Chasing" at https://github.com/diagram-chasing/censor-board-cuts
   LICENSE ODbL-1.0
   FIELD film is categorical nominal
-    ABOUT "The film's title in capitals, as on its certificate."
-  FIELD language is categorical nominal
-    ABOUT "The film's language, with the less common ones together as Other."
-  FIELD date is temporal instant GRAIN day
+  FIELD language is categorical nominal ABOUT "The less common languages are together as Other."
+  FIELD date is temporal instant
     ABOUT "The day the film was certified."
-  FIELD rating is categorical ordinal in "U", "UA", "A"
-    ABOUT "The certificate it got. U is for everyone, UA for children with a parent's guidance, and A for adults only."
-  FIELD cut is categorical ordinal
-    ABOUT "The cut's number in the film's list. The dataset is a sample, so a film's other cuts may be missing."
-    DATATYPE integer
-  FIELD action is categorical nominal in removed, muted, altered, replaced, reworded, added, covered
+    GRAIN day
+  FIELD rating is categorical ordinal
+    ABOUT "U is for everyone, UA for children with a parent's guidance, and A for adults only."
+    ORDER U, UA, A
+  FIELD cut is categorical rank ABOUT "The cut's number in the film's list. The film's other cuts may not be in the sample."
+  FIELD action is categorical nominal
     ABOUT "What was done. Muted covers any change to the sound, and added is mostly a warning, like one against smoking."
-  FIELD medium is categorical nominal in scene, words, notice, music, other
+    in removed, muted, altered, replaced, reworded, added, covered
+  FIELD medium is categorical nominal
     ABOUT "What it was done to. A notice is a disclaimer, a warning or the credits."
+    in scene, words, notice, music, other
   FIELD reasons is categorical nominal
-    ABOUT "What the cut was about, joined by a bar where there's more than one. A language model sorted them from the board's own words, so some are wrong."
+    ABOUT "What the cut was about. A language model sorted them from the board's own words, so some are wrong."
     DATATYPE list ITEMS string
   FIELD seconds is quantitative amount
-    ABOUT "How much of the film was removed, replaced or added. It's empty where the board gave no time, as for most muted words."
+    ABOUT "How much of the film was cut or changed. Empty where the board gave no time, as for most muted words."
     UNIT s
-  KEY film language date cut
+  KEY film, language, cut by date

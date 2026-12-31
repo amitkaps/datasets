@@ -1,11 +1,12 @@
 /** @prose
- * # Checking a CSV
+ * # Checking a dataset
  *
- * That [the check](../pipeline/check.ts) finds each way a CSV can break the rules, so a dataset
+ * That [the checks](../pipeline/check.ts) find each way a CSV or a descriptor can break the rules, so a dataset
  * that passes it passes for a reason.
  */
 import { expect, test } from "vite-plus/test";
-import { csvProblems } from "../pipeline/check.ts";
+import { csvProblems, statementProblems, valueProblems } from "../pipeline/check.ts";
+import { parseDescriptor } from "../pipeline/descriptor.ts";
 
 const bytes = (text: string): Uint8Array => new TextEncoder().encode(text);
 const fields = ["a", "b"];
@@ -40,4 +41,56 @@ test("finds a row that isn't as wide as the header", () => {
 
 test("finds a quote out of place", () => {
   expect(csvProblems(bytes('a,b\n1,2"\n'), fields)).toEqual(["a quote out of place, at 7"]);
+});
+
+const HEAD = `DATA
+  SOURCE x.csv
+  LABEL X
+  ABOUT "What it is."
+  CREDIT Us
+  LICENSE CC0-1.0
+`;
+
+test("finds what a descriptor lacks, and what it says twice", () => {
+  const problems = (lines: string) => statementProblems(parseDescriptor(`${HEAD}${lines}`));
+  expect(problems("  FIELD n is quantitative count\n")).toEqual([]);
+  expect(problems("  FIELD n is quantitative amount DATATYPE integer\n")).toEqual([
+    "n states DATATYPE integer, so make it a count or a rank, or drop it",
+  ]);
+  expect(problems("  FIELD s is categorical ordinal in S, M\n")).toEqual([
+    "s is ordinal with no ORDER",
+  ]);
+  expect(statementProblems(parseDescriptor("DATA\n  SOURCE x.csv\n"))).toEqual([
+    "no LABEL",
+    "no ABOUT",
+    "no CREDIT",
+    "no LICENSE",
+  ]);
+});
+
+test("finds a value that doesn't belong in its field", () => {
+  const descriptor = parseDescriptor(`${HEAD}  FIELD form is categorical nominal in coin, note
+  FIELD share is quantitative fraction UNIT %
+  FIELD people is quantitative count
+  FIELD rank is quantitative number in 1 to 100
+`);
+  const problems = (row: string) =>
+    valueProblems(descriptor, `form,share,people,rank\ncoin,40,3,1\n${row}\n`);
+  expect(problems("note,,2,100")).toEqual([]);
+  expect(problems("Coin,140,2.5,0")).toEqual([
+    "form: Coin isn't one of its categories",
+    "share: 140 is outside 0 to 100",
+    "people: 2.5 isn't whole",
+    "rank: 0 is outside 1 to 100",
+  ]);
+});
+
+test("finds two rows that share a key", () => {
+  const descriptor = parseDescriptor(
+    `${HEAD}  FIELD a is categorical nominal\n  FIELD y is temporal instant GRAIN year\n  KEY a by y\n`,
+  );
+  expect(valueProblems(descriptor, "a,y\nx,2020\nx,2021\n")).toEqual([]);
+  expect(valueProblems(descriptor, "a,y\nx,2020\nx,2020\n")).toEqual([
+    "two rows share the key x, 2020",
+  ]);
 });

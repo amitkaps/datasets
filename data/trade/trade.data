@@ -1,23 +1,16 @@
-DATA trade
-  SOURCE data
-  LABEL "Trade"
-  ABOUT "India's trade in goods with the United States, Russia, China and the European Union, each financial year from 2004-05 to 2021-22. India sells more to the United States than it buys, and buys far more from China."
-  CREDIT "Ministry of Commerce and Industry, in reply to the Rajya Sabha, via data.gov.in" at https://api.data.gov.in/resource/316ea4dc-aef6-4e87-a2de-b1150ab18d1d
+DATA
+  SOURCE trade.csv
+  LABEL Trade
+  ABOUT "India's trade in goods with the United States, Russia, China and the European Union, from 2004-05 to 2021-22. India sells more to the United States than it buys, and buys far more from China."
+  CREDIT "Ministry of Commerce and Industry, India" at https://api.data.gov.in/resource/316ea4dc-aef6-4e87-a2de-b1150ab18d1d
   LICENSE GODL-India
-  FIELD year is temporal instant GRAIN year
-    ABOUT "The financial year, named by the year it ends in on 31 March, so 2022 is 2021-22."
-  FIELD partner is categorical nominal in "United States", Russia, China, "European Union"
-    ABOUT "The country or union India traded with. The European Union counts the UK until it left in 2020."
-  FIELD exports is quantitative amount
-    ABOUT "Goods India sold to the partner, in millions of US dollars."
-    DATATYPE integer
-    UNIT "USD million"
-  FIELD imports is quantitative amount
-    ABOUT "Goods India bought from the partner, in millions of US dollars."
-    DATATYPE integer
-    UNIT "USD million"
-  FIELD balance is quantitative amount SIGNED
-    ABOUT "Exports less imports, a surplus above 0 and a deficit below, as the source rounds it."
-    DATATYPE integer
+  FIELD year is temporal instant
+    ABOUT "The financial year, by the year it ends in on 31 March, so 2022 is 2021-22."
+    GRAIN year
+  FIELD partner is categorical nominal ABOUT "The European Union counts the UK until it left in 2020."
+  FIELD exports is quantitative amount UNIT "USD million"
+  FIELD imports is quantitative amount UNIT "USD million"
+  FIELD balance is quantitative difference
+    ABOUT "Exports less imports, as the source rounds it."
     UNIT "USD million"
   KEY partner by year

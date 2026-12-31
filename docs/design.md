@@ -104,10 +104,14 @@ A family of related tables, like the onion prices and production, is a folder fo
 
 ## The descriptor
 
-The `.data` file states what the CSV can't. It gives the label, what the rows are, the credit and the licence, then each field's type, unit and meaning. It also says whether a measure sums, which field weights a rate and which key rolls up to which. It's visframe's `DATA` language, read here only for its structure, and checked against the CSV's header.
+The `.data` file states what the CSV can't. It gives the label, what the rows are, the credit and the licence, then each field's type, unit and meaning. It also says whether a measure sums, which field weights a rate and which key rolls up to which. It's visframe's `DATA` language, read here only for its structure, and checked against the CSV's header and values.
 
 - [**A Data Package too.**]{#data-package} `pnpm data` makes each dataset's `datapackage.json` from its descriptor, in [Data Package](https://datapackage.org/) 2.0. Tools that don't know visframe's language read the dataset through it. A statement the standard has a property for maps to it, and the rest go under `semantics`, so nothing is lost. The `.data` file stays the one written by hand.
-- [**The current language.**]{#current-language} Descriptors are written in the `DATA` language visframe reads today, as its samples are. Visframe plans a new form, and when it lands, a script converts every descriptor at once.
+- [**The current language.**]{#current-language} Descriptors are written in the `DATA` language visframe reads today, laid out as visframe prints them. Visframe plans a new form, and when it lands, a script converts every descriptor at once.
+- [**It states little.**]{#states-little} A descriptor says only what the CSV and the field's name can't. A meaning implies most facts, so a `count` states no datatype. A field gets an `ABOUT` when its name leaves a question open, and a unit goes in `UNIT` alone.
+- [**A short credit.**]{#short-credit} `CREDIT` is the publisher's name and a link, like "Reserve Bank of India", since a chart prints it on one line. The table, the edition and the chain it came through are [the full citation](../pipeline/citations.ts), which the page prints. Where a licence asks for wording of its own, the credit keeps it.
+- [**`in` is what belongs.**]{#in-belongs} `in` lists a field's values only when the set is fixed, like coin and note, so a value outside it is an error. A set that only happens to be in the file, like a cricket team, isn't listed. An ordinal gives its `ORDER` instead.
+- [**A range is rarer.**]{#range-rarer} Visframe also takes `in 0 to 100` as the axis's ends, so a range is stated only where the data nearly fills it. [The checks](../pipeline/check.ts) hold every fraction, count and amount to the bounds its meaning implies, with no `in`.
 
 - [**Our own licence.**]{#own-licence} A dataset this repository writes itself, like `sample` or a generator's, is under CC0-1.0, so anyone can use it without credit. A dataset from a source keeps its source's licence. The code is under MIT.
 

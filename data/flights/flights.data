@@ -1,33 +1,23 @@
-DATA flights
-  SOURCE data
-  LABEL "Flights"
-  ABOUT "The passengers and freight each airline carried between Indian cities and cities abroad, in the financial year 2015-16. Dubai is the busiest city abroad, and Mumbai to Dubai the busiest route."
-  CREDIT "Ministry of Civil Aviation, via data.gov.in, Airline-wise City-Pair wise Scheduled International Passengers and Freight, 2015-16" at https://api.data.gov.in/resource/cc70f2ff-a08a-4fb5-a87f-71d009eb045a
+DATA
+  SOURCE flights.csv
+  LABEL Flights
+  ABOUT "The passengers and freight each airline carried between Indian cities and cities abroad, in the financial year 2015-16. Mumbai to Dubai is the busiest route."
+  CREDIT "Ministry of Civil Aviation, India" at https://api.data.gov.in/resource/cc70f2ff-a08a-4fb5-a87f-71d009eb045a
   LICENSE GODL-India
-  FIELD airline is categorical nominal
-    ABOUT "The airline. A few carry only freight."
+  FIELD airline is categorical nominal ABOUT "A few carry only freight."
   FIELD city is categorical nominal
     LABEL "City abroad"
-    ABOUT "The city abroad. A city's airports are counted together, but Newark is apart from New York."
+    ABOUT "A city's airports are counted together, but Newark is apart from New York."
   FIELD country is geographic region of country
-    ABOUT "The country or territory the city is in."
-  FIELD india is categorical nominal
-    LABEL "Indian city"
-    ABOUT "The Indian city."
-  FIELD arriving is quantitative count
-    ABOUT "How many passengers flew from the city abroad to the Indian city."
-    DATATYPE integer
-  FIELD leaving is quantitative count
-    ABOUT "How many passengers flew from the Indian city to the city abroad."
-    DATATYPE integer
+  FIELD india is categorical nominal LABEL "Indian city"
+  FIELD arriving is quantitative count ABOUT "Passengers to India."
+  FIELD leaving is quantitative count ABOUT "Passengers from India."
   FIELD freight_in is quantitative amount
     LABEL "Freight in"
-    ABOUT "Freight flown from the city abroad to the Indian city."
     UNIT tonne
   FIELD freight_out is quantitative amount
     LABEL "Freight out"
-    ABOUT "Freight flown from the Indian city to the city abroad."
     UNIT tonne
-  KEY airline city india
-  LINK from india to city
+  KEY airline, city, india
   ROLLUP city to country
+  LINK from india to city

@@ -2,7 +2,7 @@
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "mughals",
   "title": "Mughals",
-  "description": "The family tree of the 20 Mughal emperors, from Babur in 1526 to Bahadur Shah Zafar in 1857, and how the throne passed down it. It holds their recorded children, and the princes who link one emperor to the next.",
+  "description": "The family tree of the 20 Mughal emperors, from Babur in 1526 to Bahadur Shah Zafar in 1857, with their recorded children and the princes who link one emperor to the next.",
   "licenses": [
     {
       "name": "CC0-1.0"
@@ -27,7 +27,7 @@
           {
             "name": "person",
             "type": "string",
-            "description": "The person's name. Two princes were called Mirza Jawan Bakht, so each has his birth year beside his name.",
+            "description": "Two princes were called Mirza Jawan Bakht, so each has his birth year beside his name.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -36,7 +36,7 @@
           {
             "name": "parent",
             "type": "string",
-            "description": "Their father, who has a row of his own. It's empty for Babur, where the tree starts.",
+            "description": "Their father. Empty for Babur, where the tree starts.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -45,13 +45,7 @@
           {
             "name": "gender",
             "type": "string",
-            "description": "Male or female, as Wikidata states it. Fewer daughters than sons are recorded.",
-            "constraints": {
-              "enum": [
-                "male",
-                "female"
-              ]
-            },
+            "description": "Fewer daughters than sons are recorded.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -60,7 +54,6 @@
           {
             "name": "born",
             "type": "year",
-            "description": "The year they were born. It's empty where Wikidata has none.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
@@ -72,7 +65,6 @@
           {
             "name": "died",
             "type": "year",
-            "description": "The year they died. It's empty where Wikidata has none.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
@@ -85,7 +77,7 @@
             "name": "reign_start",
             "type": "date",
             "title": "Reign start",
-            "description": "The day their reign began, for an emperor. Six of them reigned for less than a year, and a few of those had rivals who also claimed the throne.",
+            "description": "For an emperor. Six reigned for less than a year, and a few of those had rivals who also claimed the throne.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
@@ -98,7 +90,7 @@
             "name": "reign_end",
             "type": "date",
             "title": "Reign end",
-            "description": "The day their reign ended. Two lost the throne and won it back, Humayun from 1540 to 1555 and Shah Alam II for 11 weeks in 1788, and their reigns run through the gap.",
+            "description": "Humayun lost the throne from 1540 to 1555, and Shah Alam II for 11 weeks in 1788. Their reigns run through the gap.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
@@ -115,8 +107,11 @@
     }
   ],
   "semantics": {
-    "SOURCE": [
-      "data"
+    "LINK": [
+      "from",
+      "parent",
+      "to",
+      "person"
     ]
   }
 }

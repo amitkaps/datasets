@@ -1,6 +1,6 @@
 # Flights
 
-The passengers and freight each airline carried between Indian cities and cities abroad, in the financial year 2015-16. Dubai is the busiest city abroad, and Mumbai to Dubai the busiest route.
+The passengers and freight each airline carried between Indian cities and cities abroad, in the financial year 2015-16. Mumbai to Dubai is the busiest route.
 
 |  |  |
 | --- | --- |
@@ -8,7 +8,8 @@ The passengers and freight each airline carried between Indian cities and cities
 | Shape | network |
 | Good for | flow, extremes, composition, hierarchy |
 | Watch for | skew, many categories at each end, airlines with no passengers |
-| Source | [Ministry of Civil Aviation, via data.gov.in, Airline-wise City-Pair wise Scheduled International Passengers and Freight, 2015-16](https://api.data.gov.in/resource/cc70f2ff-a08a-4fb5-a87f-71d009eb045a) |
+| Source | [Ministry of Civil Aviation, India](https://api.data.gov.in/resource/cc70f2ff-a08a-4fb5-a87f-71d009eb045a) |
+| Cited in full | Ministry of Civil Aviation, Airline-wise City-Pair wise Scheduled International Passengers and Freight, 2015-16, via data.gov.in. |
 | Licence | GODL-India |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/flights/flights.csv), or read [its descriptor](flights.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#flights).
@@ -17,14 +18,14 @@ The passengers and freight each airline carried between Indian cities and cities
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `airline` | categorical nominal |  | The airline. A few carry only freight. |
-| `city` | categorical nominal |  | The city abroad. A city's airports are counted together, but Newark is apart from New York. |
-| `country` | geographic region |  | The country or territory the city is in. |
-| `india` | categorical nominal |  | The Indian city. |
-| `arriving` | quantitative count |  | How many passengers flew from the city abroad to the Indian city. |
-| `leaving` | quantitative count |  | How many passengers flew from the Indian city to the city abroad. |
-| `freight_in` | quantitative amount | tonne | Freight flown from the city abroad to the Indian city. |
-| `freight_out` | quantitative amount | tonne | Freight flown from the Indian city to the city abroad. |
+| `airline` | categorical nominal |  | A few carry only freight. |
+| `city` | categorical nominal |  | A city's airports are counted together, but Newark is apart from New York. |
+| `country` | geographic region |  |  |
+| `india` | categorical nominal |  |  |
+| `arriving` | quantitative count |  | Passengers to India. |
+| `leaving` | quantitative count |  | Passengers from India. |
+| `freight_in` | quantitative amount | tonne |  |
+| `freight_out` | quantitative amount | tonne |  |
 
 ## First rows
 

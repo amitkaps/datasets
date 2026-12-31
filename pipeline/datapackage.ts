@@ -8,9 +8,10 @@
  *
  * A statement the standard has a property for maps to it, like `LABEL` to `title` and `KEY` to
  * `primaryKey`. Every other statement, like `UNIT`, `SUMS` or `ROLLUP`, goes under `semantics` as
- * it's written, with each field's family and meaning, so nothing in the descriptor is lost.
+ * it's written, with each field's family and meaning, so nothing in the descriptor is lost. A count
+ * and a rank are integers by their meaning, as they are in visframe, so neither states a type.
  */
-import type { Descriptor, Field, Statements } from "./descriptor.ts";
+import { boundsOf, type Descriptor, type Field, type Statements } from "./descriptor.ts";
 
 /** A JSON value, as the package is written. */
 type Json = string | number | boolean | null | Json[] | { [key: string]: Json };
@@ -20,9 +21,10 @@ const LIST_JOIN = "|";
 
 function typeOf(field: Field): string {
   const datatype = field.statements.DATATYPE?.[0];
+  if (field.meaning === "count" || field.meaning === "rank") return "integer";
   switch (field.family) {
     case "quantitative":
-      return datatype === "integer" ? "integer" : "number";
+      return "number";
     case "categorical":
     case "textual":
       return datatype === "list" ? "list" : "string";
@@ -74,7 +76,10 @@ function fieldOf(field: Field): Record<string, Json> {
   const semantics: Record<string, Json> = { family: field.family, meaning: field.meaning };
   const [first, ...values] = field.qualifier;
   if (field.family === "categorical" && first === "in") out.constraints = { enum: values };
-  else if (field.qualifier.length > 0) semantics.qualifier = field.qualifier;
+  else if (first === "in") {
+    const [minimum = 0, maximum = 0] = boundsOf(field) ?? [];
+    out.constraints = { minimum, maximum };
+  } else if (field.qualifier.length > 0) semantics.qualifier = field.qualifier;
   out.semantics = {
     ...semantics,
     ...rest(statements, ["LABEL", "ABOUT", "PLACEHOLDER", "DATATYPE", "ITEMS", "ORDER"]),
@@ -92,7 +97,7 @@ function sourceOf(statements: Statements): Json[] {
 export function dataPackage(descriptor: Descriptor): Record<string, Json> {
   const { name, statements, fields } = descriptor;
   const schema: Record<string, Json> = { fields: fields.map(fieldOf) };
-  if (statements.KEY) schema.primaryKey = statements.KEY;
+  if (statements.KEY) schema.primaryKey = statements.KEY.filter((word) => word !== "by");
   const out: Record<string, Json> = {
     $schema: "https://datapackage.org/profiles/2.0/datapackage.json",
     name,

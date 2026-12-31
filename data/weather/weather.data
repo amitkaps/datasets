@@ -1,32 +1,29 @@
-DATA weather
-  SOURCE data
-  LABEL "Weather"
-  ABOUT "The highest and lowest temperature, rain, wind and sky each day in Bangalore, Delhi and Mumbai, from 2020 to 2023. Delhi swings between hot and cold, Mumbai takes most of its rain in four months, and Bangalore stays mild."
+DATA
+  SOURCE weather.csv
+  LABEL Weather
+  ABOUT "The temperature, rain, wind and sky each day in three Indian cities, from 2020 to 2023. Delhi swings between hot and cold, Mumbai gets most rain in four months, and Bangalore stays mild."
   CREDIT "Made from NOAA's Global Surface Summary of the Day, with its units changed" at https://registry.opendata.aws/noaa-gsod/
   LICENSE other-open
-  FIELD city is categorical nominal in Bangalore, Delhi, Mumbai
-    ABOUT "The city. The stations are Bangalore's city observatory, Safdarjung in Delhi and Mumbai's airport."
-  FIELD date is temporal instant GRAIN day
-    ABOUT "The day, by Greenwich time, so rain can fall on the day beside its Indian date. A day with no record has empty cells."
+  FIELD city is categorical nominal ABOUT "The stations are Bangalore's city observatory, Safdarjung in Delhi and Mumbai's airport."
+  FIELD date is temporal instant
+    ABOUT "By Greenwich time, so rain can fall on the day beside its Indian date. A day with no record has empty cells."
+    GRAIN day
   FIELD high is quantitative reading
     LABEL "Highest temperature"
-    ABOUT "The day's highest temperature."
     UNIT °C
-    SUMS none
   FIELD low is quantitative reading
     LABEL "Lowest temperature"
-    ABOUT "The day's lowest temperature."
     UNIT °C
-    SUMS none
     BELOW high
   FIELD rain is quantitative amount
-    ABOUT "The day's rain. A 0 can also mean that the station reported no rain figure and saw none. It's empty where the source says it doesn't know."
+    ABOUT "A 0 can also mean that the station reported no figure and saw none. Empty where the source says it doesn't know."
     UNIT mm
   FIELD wind is quantitative amount
     LABEL "Wind speed"
-    ABOUT "The day's mean wind speed."
+    ABOUT "The day's mean."
     UNIT km/h
     SUMS none
   FIELD sky is categorical nominal
-    ABOUT "The day's weather, which is thunder, rain, fog or dry, the first of them that was seen."
+    ABOUT "The first of thunder, rain and fog that was seen, or dry."
+    in thunder, rain, fog, dry
   KEY city by date

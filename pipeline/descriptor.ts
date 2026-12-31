@@ -6,8 +6,10 @@
  * language that a Data Package needs, and keeps every other statement as it's written. The full
  * meaning of each statement is visframe's to parse.
  *
- * A line splits into words at spaces and commas, where a quoted word keeps both and is never a keyword. A word in
- * capitals, unquoted, opens a statement, and the words after it are its arguments. A `FIELD` line
+ * A line splits into words at spaces and commas, where a quoted word keeps both and is never a keyword.
+ * A keyword opens a statement, and the words after it are its arguments. The keywords are a closed
+ * list, since a unit like `USD` or a grade like `IF` is written in capitals too. The dataset's name
+ * is its `SOURCE` file's, as the `DATA` line names nothing in visframe. A `FIELD` line
  * names its field, then `is`, its family and its meaning, then any qualifier, like `of state`, before
  * its first statement. A deeper line under a field adds statements to it.
  */
@@ -53,7 +55,39 @@ function words(line: string, where: string): Word[] {
   return found;
 }
 
-const isKeyword = (word: Word): boolean => !word.quoted && /^[A-Z][A-Z_]+$/.test(word.text);
+/** The words that open a statement of a field, as visframe's grammar lists them. */
+const KEYWORDS: ReadonlySet<string> = new Set([
+  "LABEL",
+  "ABOUT",
+  "DATATYPE",
+  "ITEMS",
+  "ZONE",
+  "ORDER",
+  "SEPARATOR",
+  "UNIT",
+  "GRAIN",
+  "WEIGHT",
+  "TARGET",
+  "SUMS",
+  "MID",
+  "CYCLIC",
+  "ABSENCE",
+  "PLACEHOLDER",
+  "REFERENCES",
+  "PRECISION",
+  "NAMES",
+  "COLOR",
+  "PART",
+  "SIGNED",
+  "NUMERATOR",
+  "COMPARES",
+  "INDEX",
+  "TAKES",
+  "BELOW",
+  "SAME",
+]);
+
+const isKeyword = (word: Word): boolean => !word.quoted && KEYWORDS.has(word.text);
 
 /** The words before the first keyword, and the statements from it on. */
 function statementsOf(list: Word[]): { lead: string[]; statements: Statements } {
@@ -91,16 +125,36 @@ export function parseDescriptor(text: string, path = "descriptor"): Descriptor {
     const depth = line.length - line.trimStart().length;
     const field = depth > 2 ? fields.at(-1) : undefined;
     if (head.text === "DATA" && depth === 0) {
-      if (name !== undefined || rest.length !== 1) {
-        throw new Error(`${where}: a descriptor names one dataset, once`);
+      if (rest.length > 0) throw new Error(`${where}: the DATA line names nothing`);
+    } else if (head.text === "SOURCE") {
+      const file = rest[0]?.text ?? "";
+      if (name !== undefined || !file.endsWith(".csv")) {
+        throw new Error(`${where}: a descriptor's SOURCE names one CSV, once`);
       }
-      name = rest[0]?.text;
+      name = file.slice(0, -".csv".length);
     } else if (head.text === "FIELD") fields.push(fieldOf(rest, where));
     else if (field) Object.assign(field.statements, statementsOf(list).statements);
     else statements[head.text] = rest.map((word) => word.text);
   }
-  if (name === undefined) throw new Error(`${path}: no DATA line names the dataset`);
+  if (name === undefined) throw new Error(`${path}: no SOURCE line names the CSV`);
   return { name, statements, fields };
+}
+
+/** The categories a field may hold, from its `ORDER` or its `in`, or none where it states none. */
+export function categoriesOf(field: Field): readonly string[] {
+  const [first, ...listed] = field.qualifier;
+  if (field.statements.ORDER) return field.statements.ORDER;
+  return first === "in" && field.family === "categorical" ? listed : [];
+}
+
+/** The least and greatest a number may be, from its `in`, like `in 0 to 100`, or its meaning. */
+export function boundsOf(field: Field): readonly [number, number] | undefined {
+  const [first, least, to, most] = field.qualifier;
+  if (first === "in" && to === "to") return [Number(least), Number(most)];
+  if (field.meaning === "fraction") return [0, field.statements.UNIT?.[0] === "%" ? 100 : 1];
+  const signed = field.statements.SIGNED !== undefined;
+  if (["count", "amount", "rate"].includes(field.meaning) && !signed) return [0, Infinity];
+  return undefined;
 }
 
 /** Reads the descriptor at a path. */

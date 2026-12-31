@@ -1,6 +1,6 @@
 # Mughals
 
-The family tree of the 20 Mughal emperors, from Babur in 1526 to Bahadur Shah Zafar in 1857, and how the throne passed down it. It holds their recorded children, and the princes who link one emperor to the next.
+The family tree of the 20 Mughal emperors, from Babur in 1526 to Bahadur Shah Zafar in 1857, with their recorded children and the princes who link one emperor to the next.
 
 |  |  |
 | --- | --- |
@@ -17,13 +17,13 @@ The family tree of the 20 Mughal emperors, from Babur in 1526 to Bahadur Shah Za
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `person` | categorical nominal |  | The person's name. Two princes were called Mirza Jawan Bakht, so each has his birth year beside his name. |
-| `parent` | categorical nominal |  | Their father, who has a row of his own. It's empty for Babur, where the tree starts. |
-| `gender` | categorical nominal |  | Male or female, as Wikidata states it. Fewer daughters than sons are recorded. |
-| `born` | temporal instant |  | The year they were born. It's empty where Wikidata has none. |
-| `died` | temporal instant |  | The year they died. It's empty where Wikidata has none. |
-| `reign_start` | temporal instant |  | The day their reign began, for an emperor. Six of them reigned for less than a year, and a few of those had rivals who also claimed the throne. |
-| `reign_end` | temporal instant |  | The day their reign ended. Two lost the throne and won it back, Humayun from 1540 to 1555 and Shah Alam II for 11 weeks in 1788, and their reigns run through the gap. |
+| `person` | categorical nominal |  | Two princes were called Mirza Jawan Bakht, so each has his birth year beside his name. |
+| `parent` | categorical nominal |  | Their father. Empty for Babur, where the tree starts. |
+| `gender` | categorical nominal |  | Fewer daughters than sons are recorded. |
+| `born` | temporal instant |  |  |
+| `died` | temporal instant |  |  |
+| `reign_start` | temporal instant |  | For an emperor. Six reigned for less than a year, and a few of those had rivals who also claimed the throne. |
+| `reign_end` | temporal instant |  | Humayun lost the throne from 1540 to 1555, and Shah Alam II for 11 weeks in 1788. Their reigns run through the gap. |
 
 ## First rows
 

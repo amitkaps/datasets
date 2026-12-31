@@ -10,7 +10,7 @@
   ],
   "sources": [
     {
-      "title": "India Meteorological Department, Ministry of Earth Sciences, via data.gov.in, Monthly, Seasonal and Annual Mean and Minimum Temperature Series, 1901-2021",
+      "title": "India Meteorological Department",
       "path": "https://api.data.gov.in/resource/08d46edd-f960-43b9-912b-271e22836976"
     }
   ],
@@ -27,7 +27,6 @@
           {
             "name": "month",
             "type": "date",
-            "description": "The month, written as its first day.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
@@ -39,15 +38,14 @@
           {
             "name": "season",
             "type": "string",
-            "description": "IMD's season: winter is January and February, pre-monsoon March to May, monsoon June to September and post-monsoon October to December.",
-            "constraints": {
-              "enum": [
-                "winter",
-                "pre-monsoon",
-                "monsoon",
-                "post-monsoon"
-              ]
-            },
+            "description": "Winter is January and February, pre-monsoon March to May, monsoon June to September and post-monsoon October to December.",
+            "categories": [
+              "winter",
+              "pre-monsoon",
+              "monsoon",
+              "post-monsoon"
+            ],
+            "categoriesOrdered": true,
             "semantics": {
               "family": "categorical",
               "meaning": "ordinal"
@@ -57,15 +55,11 @@
             "name": "mean",
             "type": "number",
             "title": "Mean temperature",
-            "description": "The month's mean temperature over India.",
             "semantics": {
               "family": "quantitative",
               "meaning": "reading",
               "UNIT": [
                 "°C"
-              ],
-              "SUMS": [
-                "none"
               ]
             }
           },
@@ -73,15 +67,12 @@
             "name": "low",
             "type": "number",
             "title": "Lowest temperature",
-            "description": "The daily lowest temperature, averaged over the month and over India.",
+            "description": "Each day's lowest, averaged over the month.",
             "semantics": {
               "family": "quantitative",
               "meaning": "reading",
               "UNIT": [
                 "°C"
-              ],
-              "SUMS": [
-                "none"
               ],
               "BELOW": [
                 "mean"
@@ -92,11 +83,10 @@
             "name": "change",
             "type": "number",
             "title": "Change from usual",
-            "description": "How much warmer the month was than the same month's average over 1961 to 1990, or cooler, below 0. The season is out of it, so the warming shows.",
+            "description": "Against the same month's average over 1961 to 1990. The season is out of it, so the warming shows.",
             "semantics": {
               "family": "quantitative",
-              "meaning": "amount",
-              "SIGNED": [],
+              "meaning": "difference",
               "UNIT": [
                 "°C"
               ],
@@ -111,10 +101,5 @@
         ]
       }
     }
-  ],
-  "semantics": {
-    "SOURCE": [
-      "data"
-    ]
-  }
+  ]
 }

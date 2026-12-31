@@ -2,7 +2,7 @@
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "mahabharata",
   "title": "Mahabharata",
-  "description": "The Mahabharata's main characters, linked by how many sections of the epic name them both. It's counted from Kisari Mohan Ganguli's English translation, and covers all 18 books.",
+  "description": "The Mahabharata's main characters, linked by how many sections of the epic name them both, over all 18 books.",
   "licenses": [
     {
       "name": "CC0-1.0"
@@ -10,7 +10,7 @@
   ],
   "sources": [
     {
-      "title": "Counted from Kisari Mohan Ganguli's translation, 1883 to 1896, on Project Gutenberg",
+      "title": "Kisari Mohan Ganguli's translation",
       "path": "https://www.gutenberg.org/ebooks/15474"
     }
   ],
@@ -27,7 +27,7 @@
           {
             "name": "source",
             "type": "string",
-            "description": "One of the two characters, the first by alphabet. A link has no direction.",
+            "description": "The first of the two by alphabet, since a link has no direction.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -37,14 +37,7 @@
             "name": "source_side",
             "type": "string",
             "title": "Source side",
-            "description": "The side that character is on in the war. Neither means they kept out of it, died before it or advised both.",
-            "constraints": {
-              "enum": [
-                "Pandava",
-                "Kaurava",
-                "neither"
-              ]
-            },
+            "description": "Their side in the war. Neither means they kept out of it, died before it or advised both.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -53,7 +46,6 @@
           {
             "name": "target",
             "type": "string",
-            "description": "The other character.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -63,14 +55,6 @@
             "name": "target_side",
             "type": "string",
             "title": "Target side",
-            "description": "The side the other character is on.",
-            "constraints": {
-              "enum": [
-                "Pandava",
-                "Kaurava",
-                "neither"
-              ]
-            },
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -79,7 +63,7 @@
           {
             "name": "sections",
             "type": "integer",
-            "description": "How many sections name them both, of 2,106. Pairs that share fewer than 10 are left out. A character is counted under every name, so Partha is Arjuna.",
+            "description": "Of 2,106. Pairs that share fewer than 10 are left out. A character is counted under every name, so Partha is Arjuna.",
             "semantics": {
               "family": "quantitative",
               "meaning": "count"
@@ -94,8 +78,11 @@
     }
   ],
   "semantics": {
-    "SOURCE": [
-      "data"
+    "LINK": [
+      "from",
+      "source",
+      "to",
+      "target"
     ]
   }
 }

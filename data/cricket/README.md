@@ -1,6 +1,6 @@
 # Cricket
 
-Every player's batting and bowling in each season of the Indian Premier League, from 2008 to 2026. Join a player's seasons to see how a career rises and falls.
+Every player's batting and bowling in each season of the Indian Premier League, from 2008 to 2026. Join a player's seasons to see a career rise and fall.
 
 |  |  |
 | --- | --- |
@@ -8,7 +8,8 @@ Every player's batting and bowling in each season of the Indian Premier League, 
 | Shape | panel |
 | Good for | trend, correlation, extremes, groups, distribution |
 | Watch for | many short lines, skew, a 0 that means didn't bowl, teams that change names |
-| Source | [Cricsheet, ball-by-ball data of the Indian Premier League, Open Data Commons Attribution Licence](https://cricsheet.org) |
+| Source | [Cricsheet](https://cricsheet.org) |
+| Cited in full | Cricsheet, ball-by-ball data of the Indian Premier League, under the Open Data Commons Attribution Licence. |
 | Licence | ODC-By-1.0 |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/cricket/cricket.csv), or read [its descriptor](cricket.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#cricket).
@@ -17,19 +18,19 @@ Every player's batting and bowling in each season of the Indian Premier League, 
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `player` | categorical nominal |  | The player's name as on a scorecard, mostly initials and a surname, like V Kohli. |
-| `year` | temporal instant |  | The year of the season. |
-| `season` | categorical ordinal |  | Which season of the player's own it is, where 1 is the first they played in. So careers that began in different years can start together. |
-| `team` | categorical nominal |  | The team, by its name that year. Delhi, Punjab and Bangalore have each changed theirs. |
-| `matches` | quantitative count |  | How many matches the player was in. |
-| `runs` | quantitative amount |  | The runs they scored with the bat. |
-| `balls` | quantitative count |  | How many balls they faced. Runs for each 100 balls is the strike rate. |
-| `fours` | quantitative count |  | How many times they scored four off a ball. A few were run and not hit to the rope. |
-| `sixes` | quantitative count |  | How many times they scored six off a ball. |
-| `outs` | quantitative count |  | How many times they were out. Runs for each out is the batting average. |
-| `wickets` | quantitative count |  | How many batters they got out as the bowler, so not by a run out. |
-| `bowled` | quantitative count |  | How many balls they bowled, without wides and no-balls. It's 0 for a player who didn't bowl. |
-| `conceded` | quantitative amount |  | The runs scored off their bowling, with wides and no-balls. Conceded for each six bowled is the economy rate. |
+| `player` | categorical nominal |  | As on a scorecard, mostly initials and a surname, like V Kohli. |
+| `year` | temporal instant |  |  |
+| `season` | categorical rank |  | Which season of the player's own it is, where 1 is their first. So careers that began in different years can start together. |
+| `team` | categorical nominal |  | By its name that year. Delhi, Punjab and Bangalore have each changed theirs. |
+| `matches` | quantitative count |  |  |
+| `runs` | quantitative count |  | Scored with the bat. |
+| `balls` | quantitative count |  | Balls faced. Runs for each 100 is the strike rate. |
+| `fours` | quantitative count |  |  |
+| `sixes` | quantitative count |  |  |
+| `outs` | quantitative count |  | Times out. Runs for each is the batting average. |
+| `wickets` | quantitative count |  | Batters out to their bowling, so not by a run out. |
+| `bowled` | quantitative count |  | Balls bowled, without wides and no-balls. |
+| `conceded` | quantitative count |  | Runs scored off their bowling, with wides and no-balls. Runs for each six balls bowled is the economy rate. |
 
 ## First rows
 

@@ -1,48 +1,42 @@
-DATA phones
-  SOURCE data
-  LABEL "Phones"
-  ABOUT "Every iPhone, Pixel and Galaxy S and Z released from January 2024 and sold in India, each at its base variant, with its launch price and specifications as its maker published them."
-  CREDIT "Apple, Google and Samsung, as sources/evidence.csv quotes their pages" at https://github.com/amitkaps/datasets/blob/main/data/phones/sources/evidence.csv
+DATA
+  SOURCE phones.csv
+  LABEL Phones
+  ABOUT "Every iPhone, Pixel and Galaxy S and Z released from January 2024 and sold in India, each at its base variant, with its launch price and specifications."
+  CREDIT "Apple, Google and Samsung" at https://github.com/amitkaps/datasets/blob/main/data/phones/sources/evidence.csv
   LICENSE CC0-1.0
-  FIELD maker is categorical nominal in Apple, Google, Samsung
-    ABOUT "The phone's maker."
-  FIELD model is categorical nominal
-    ABOUT "The model, by the name the updates dataset gives it, so the two join on maker and model."
-  FIELD form is categorical nominal in bar, fold, flip
-    ABOUT "Whether the phone is a single slab, folds open like a book, or folds shut like a compact."
-  FIELD launched is temporal instant GRAIN month
-    ABOUT "The month its maker announced it in India with its price, written as the month's first day. Sales may start the month after."
+  FIELD maker is categorical nominal
+  FIELD model is categorical nominal ABOUT "As in the updates dataset, so the two join on maker and model."
+  FIELD form is categorical nominal
+    ABOUT "A single slab, a fold that opens like a book, or a flip that shuts like a compact."
+    in bar, fold, flip
+  FIELD launched is temporal instant
+    ABOUT "The month it was announced in India with its price. Sales may start the month after."
+    GRAIN month
   FIELD price is quantitative rate
-    ABOUT "The launch price in India of the base variant, in rupees, before offers."
-    DATATYPE integer
+    ABOUT "The launch price in India, before offers."
     UNIT INR
   FIELD ram is quantitative amount
-    ABOUT "The base variant's memory, in GB. Empty for iPhones, since Apple doesn't publish it."
-    DATATYPE integer
+    LABEL Memory
+    ABOUT "Empty for iPhones, since Apple doesn't publish it."
     UNIT GB
     SUMS none
   FIELD storage is quantitative amount
-    ABOUT "The base variant's storage, in GB."
-    DATATYPE integer
     UNIT GB
     SUMS none
   FIELD battery is quantitative amount
-    ABOUT "The battery's typical capacity, in mAh. Empty for iPhones, since Apple doesn't publish it."
-    DATATYPE integer
+    ABOUT "Its typical capacity. Empty for iPhones, since Apple doesn't publish it."
     UNIT mAh
     SUMS none
   FIELD screen is quantitative amount
-    ABOUT "The main screen's diagonal, in inches, as the maker states it. A fold's is its inner screen."
+    ABOUT "The diagonal. A fold's is its inner screen."
     UNIT inch
     SUMS none
   FIELD weight is quantitative amount
-    ABOUT "The weight in grams, of the lightest colour where it differs."
-    DATATYPE integer
+    ABOUT "The lightest colour's, where they differ."
     UNIT g
     SUMS none
   FIELD camera is quantitative amount
-    ABOUT "The main rear camera's resolution, in megapixels."
-    DATATYPE integer
+    ABOUT "The main rear camera."
     UNIT MP
     SUMS none
-  KEY maker model
+  KEY maker, model

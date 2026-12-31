@@ -1,6 +1,6 @@
 # Updates
 
-How long each phone of six makers gets Android upgrades and security updates, from its release, as endoflife.date records it.
+How long each phone of six makers gets Android upgrades and security updates, from its release.
 
 |  |  |
 | --- | --- |
@@ -8,7 +8,7 @@ How long each phone of six makers gets Android upgrades and security updates, fr
 | Shape | cross-section |
 | Good for | distribution, groups, trend |
 | Watch for | empty end dates, ends still to come |
-| Source | [endoflife.date contributors, MIT licence](https://github.com/endoflife-date/endoflife.date/tree/2770fbdd2ef5ec84ae3bbbc462223675a8b66f21/products) |
+| Source | [endoflife.date](https://github.com/endoflife-date/endoflife.date/tree/2770fbdd2ef5ec84ae3bbbc462223675a8b66f21/products) |
 | Licence | MIT |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/updates/updates.csv), or read [its descriptor](updates.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#updates).
@@ -17,11 +17,11 @@ How long each phone of six makers gets Android upgrades and security updates, fr
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `maker` | categorical nominal |  | The phone's maker. |
-| `model` | categorical nominal |  | The model, by the name endoflife.date gives it. |
-| `released` | temporal instant |  | The day it was first released, anywhere. |
-| `upgrades_end` | temporal instant |  | The day its Android upgrades end. Empty where the maker states no day, as Apple and Motorola don't. |
-| `security_end` | temporal instant |  | The day its security updates end. Empty where the source says they ended or continue without a day. |
+| `maker` | categorical nominal |  |  |
+| `model` | categorical nominal |  |  |
+| `released` | temporal instant |  | The first release, anywhere. |
+| `upgrades_end` | temporal instant |  | Empty where the maker states no day, as Apple and Motorola don't. |
+| `security_end` | temporal instant |  | Empty where the source says they ended or continue without a day. |
 | `supported` | categorical nominal |  | Whether security updates still came on 13 December 2026, the day of the pinned commit. |
 
 ## First rows

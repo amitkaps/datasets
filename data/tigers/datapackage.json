@@ -2,7 +2,7 @@
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "tigers",
   "title": "Tigers",
-  "description": "The wild tigers in each Indian state, counted every four years from 2006 to 2022. India's tigers went from 1,411 to 3,682. Madhya Pradesh has the most, and Odisha has fewer than half of those it had.",
+  "description": "The wild tigers in each Indian state, counted every four years from 2006 to 2022. India's went from 1,411 to 3,682, and Odisha has fewer than half of those it had.",
   "licenses": [
     {
       "name": "GODL-India"
@@ -10,7 +10,7 @@
   ],
   "sources": [
     {
-      "title": "Ministry of Environment, Forest and Climate Change, via data.gov.in, State-wise Details of Tiger Estimation Pertaining to Tiger Landscapes from 2006 to 2022",
+      "title": "Ministry of Environment, Forest and Climate Change, India",
       "path": "https://api.data.gov.in/resource/eb145e81-f49d-4f9e-a40a-0be55588e7af"
     }
   ],
@@ -27,7 +27,7 @@
           {
             "name": "state",
             "type": "string",
-            "description": "The state. West Bengal has two rows a year, for its northern hills and for the Sundarbans.",
+            "description": "West Bengal has two rows a year, for its northern hills and for the Sundarbans.",
             "semantics": {
               "family": "geographic",
               "meaning": "region",
@@ -40,7 +40,7 @@
           {
             "name": "code",
             "type": "string",
-            "description": "The state's two-letter code, as on its number plates, like MP for Madhya Pradesh.",
+            "description": "The state's two-letter code, as on its number plates.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -49,16 +49,7 @@
           {
             "name": "landscape",
             "type": "string",
-            "description": "The stretch of forest the tigers were counted in. Shivalik is the plain at the foot of the Himalayas, and Central holds the Eastern Ghats.",
-            "constraints": {
-              "enum": [
-                "Shivalik",
-                "Central",
-                "Western Ghats",
-                "North-East",
-                "Sundarbans"
-              ]
-            },
+            "description": "The stretch of forest. Shivalik is the plain at the foot of the Himalayas, and Central holds the Eastern Ghats.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -67,7 +58,6 @@
           {
             "name": "year",
             "type": "year",
-            "description": "The year the count is named for.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
@@ -79,7 +69,7 @@
           {
             "name": "tigers",
             "type": "integer",
-            "description": "How many tigers the survey estimated. A state that wasn't assessed in a year has no row, and a 0 means none were found. A year's states make up to 4 more or fewer than India's stated total, as in the source.",
+            "description": "An estimate. A state that wasn't assessed in a year has no row, and a 0 means none were found. A year's states add up to within 4 of India's stated total.",
             "semantics": {
               "family": "quantitative",
               "meaning": "count"
@@ -89,15 +79,9 @@
         "primaryKey": [
           "state",
           "landscape",
-          "by",
           "year"
         ]
       }
     }
-  ],
-  "semantics": {
-    "SOURCE": [
-      "data"
-    ]
-  }
+  ]
 }

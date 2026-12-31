@@ -7,6 +7,7 @@
  */
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { CITATIONS } from "./citations.ts";
 import { coverageOf } from "./coverage.ts";
 import { readCsv } from "./csv.ts";
 import { DATA, paths, slugs } from "./datasets.ts";
@@ -47,6 +48,7 @@ const fieldRow = (field: Field): string[] => [
 export function pageText(descriptor: Descriptor, csv: string): string {
   const { name, fields } = descriptor;
   const { shape, tasks, hazards } = coverageOf(name);
+  const cited = CITATIONS[name];
   const [header = [], ...rows] = readCsv(csv);
   const facts = [
     ["Size", `${rows.length.toLocaleString("en-IN")} rows, ${fields.length} fields`],
@@ -54,6 +56,7 @@ export function pageText(descriptor: Descriptor, csv: string): string {
     ["Good for", tasks.join(", ")],
     ["Watch for", hazards.join(", ")],
     ["Source", creditOf(descriptor)],
+    ...(cited === undefined ? [] : [["Cited in full", escaped(cited)]]),
     ["Licence", statement(descriptor, "LICENSE")],
   ];
   const shown = rows.slice(0, SHOWN).map((row) => row.map(escaped));

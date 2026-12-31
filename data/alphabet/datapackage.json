@@ -2,7 +2,7 @@
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "alphabet",
   "title": "Alphabet",
-  "description": "How often each letter of the alphabet appears in English, counted in the three million letters of six novels. One letter in eight is an E, and Z is the rarest.",
+  "description": "How often each letter appears in English, counted in the three million letters of six novels. One in eight is an E, and Z is the rarest.",
   "licenses": [
     {
       "name": "CC0-1.0"
@@ -10,7 +10,7 @@
   ],
   "sources": [
     {
-      "title": "Counted from six novels in the public domain, on Project Gutenberg",
+      "title": "Project Gutenberg",
       "path": "https://www.gutenberg.org"
     }
   ],
@@ -27,7 +27,7 @@
           {
             "name": "letter",
             "type": "string",
-            "description": "The letter. A small one and its capital count together.",
+            "description": "A small letter and its capital count together.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -36,7 +36,7 @@
           {
             "name": "share",
             "type": "number",
-            "description": "How much of all the letters it makes up.",
+            "description": "Its share of all the letters.",
             "semantics": {
               "family": "quantitative",
               "meaning": "amount",
@@ -51,10 +51,5 @@
         ]
       }
     }
-  ],
-  "semantics": {
-    "SOURCE": [
-      "data"
-    ]
-  }
+  ]
 }

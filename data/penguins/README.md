@@ -1,6 +1,6 @@
 # Penguins
 
-The size of 344 penguins of three species, measured on three islands near Palmer Station, Antarctica, from 2007 to 2009. Bill depth falls with bill length over them all, and rises within each species.
+The size of 344 penguins of three species, measured on three islands of Antarctica from 2007 to 2009. Bill depth falls with bill length over them all, and rises within each species.
 
 |  |  |
 | --- | --- |
@@ -8,7 +8,8 @@ The size of 344 penguins of three species, measured on three islands near Palmer
 | Shape | cross-section |
 | Good for | correlation, distribution, groups |
 | Watch for | a trend that reverses within groups, empty cells |
-| Source | [Dr. Kristen Gorman and Palmer Station Antarctica LTER, via the palmerpenguins package](https://github.com/allisonhorst/palmerpenguins/tree/v0.1.0) |
+| Source | [Dr. Kristen Gorman and Palmer Station Antarctica LTER](https://github.com/allisonhorst/palmerpenguins/tree/v0.1.0) |
+| Cited in full | Dr. Kristen Gorman and Palmer Station Antarctica LTER, via the palmerpenguins package, version 0.1.0. |
 | Licence | CC0-1.0 |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/penguins/penguins.csv), or read [its descriptor](penguins.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#penguins).
@@ -17,14 +18,14 @@ The size of 344 penguins of three species, measured on three islands near Palmer
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `species` | categorical nominal |  | The penguin's species. |
-| `island` | categorical nominal |  | The island in the Palmer Archipelago it was measured on. Only Adelies were measured on all three. |
-| `bill_length` | quantitative amount | mm | How long its bill is. |
-| `bill_depth` | quantitative amount | mm | How deep its bill is, from top to bottom. |
-| `flipper` | quantitative amount | mm | How long its flipper is. |
-| `mass` | quantitative amount | g | How heavy it is. |
-| `sex` | categorical nominal |  | Its sex, female or male, empty for the 11 where it wasn't recorded. |
-| `year` | temporal instant |  | The year it was measured. |
+| `species` | categorical nominal |  |  |
+| `island` | categorical nominal |  | Only Adelies were measured on all three. |
+| `bill_length` | quantitative amount | mm |  |
+| `bill_depth` | quantitative amount | mm | From top to bottom. |
+| `flipper` | quantitative amount | mm |  |
+| `mass` | quantitative amount | g |  |
+| `sex` | categorical nominal |  | Empty for the 11 where it wasn't recorded. |
+| `year` | temporal instant |  |  |
 
 ## First rows
 

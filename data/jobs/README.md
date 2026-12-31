@@ -1,6 +1,6 @@
 # Jobs
 
-The share of India's workers in each industry from 1983 to 2025, beside its share of the economy. Farming went from 69% of workers to 43%, and still employs the most people. It makes less than a fifth of the economy.
+The share of India's workers in each industry from 1983 to 2025, beside its share of the economy. Farming still employs the most people, and makes less than a fifth of the economy.
 
 |  |  |
 | --- | --- |
@@ -8,7 +8,8 @@ The share of India's workers in each industry from 1983 to 2025, beside its shar
 | Shape | panel |
 | Good for | composition, trend, correlation, hierarchy |
 | Watch for | uneven gaps between years, shares that don't sum over years, empty cells |
-| Source | [Data For India, The move away from agriculture, by Abhishek Waghmare, from the National Statistics Office's surveys, CC BY 4.0](https://www.dataforindia.com/agriculture-shift/) |
+| Source | [Data For India](https://www.dataforindia.com/agriculture-shift/) |
+| Cited in full | Data For India, The move away from agriculture, by Abhishek Waghmare, from the National Statistics Office's surveys, CC BY 4.0. |
 | Licence | CC-BY-4.0 |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/jobs/jobs.csv), or read [its descriptor](jobs.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#jobs).
@@ -17,11 +18,11 @@ The share of India's workers in each industry from 1983 to 2025, beside its shar
 
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
-| `year` | temporal instant |  | The year of the survey. The surveys came about every five years until 2018, and every year since. |
-| `sector` | categorical ordinal |  | The sector the industry belongs to. |
-| `industry` | categorical nominal |  | The industry. Finance and other services also holds real estate, professional services, government, health and education. |
-| `workers` | quantitative fraction | % | The share of the country's workers in the industry. A year's shares add up to 100. |
-| `economy` | quantitative fraction | % | The industry's share of gross value added, the value of what the country makes. It's empty in the years the source gives it only for whole sectors, from 2019 on for most industries. |
+| `year` | temporal instant |  | The surveys came about every five years until 2018, and every year since. |
+| `sector` | categorical ordinal |  |  |
+| `industry` | categorical nominal |  | Finance and other services also holds real estate, professional services, government, health and education. |
+| `workers` | quantitative fraction | % | Of the country's workers. A year's shares add up to 100. |
+| `economy` | quantitative fraction | % | Of gross value added. Empty where the source gives it only for whole sectors, as for most industries from 2019. |
 
 ## First rows
 

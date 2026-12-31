@@ -1,18 +1,14 @@
-DATA tigers
-  SOURCE data
-  LABEL "Tigers"
-  ABOUT "The wild tigers in each Indian state, counted every four years from 2006 to 2022. India's tigers went from 1,411 to 3,682. Madhya Pradesh has the most, and Odisha has fewer than half of those it had."
-  CREDIT "Ministry of Environment, Forest and Climate Change, via data.gov.in, State-wise Details of Tiger Estimation Pertaining to Tiger Landscapes from 2006 to 2022" at https://api.data.gov.in/resource/eb145e81-f49d-4f9e-a40a-0be55588e7af
+DATA
+  SOURCE tigers.csv
+  LABEL Tigers
+  ABOUT "The wild tigers in each Indian state, counted every four years from 2006 to 2022. India's went from 1,411 to 3,682, and Odisha has fewer than half of those it had."
+  CREDIT "Ministry of Environment, Forest and Climate Change, India" at https://api.data.gov.in/resource/eb145e81-f49d-4f9e-a40a-0be55588e7af
   LICENSE GODL-India
-  FIELD state is geographic region of state
-    ABOUT "The state. West Bengal has two rows a year, for its northern hills and for the Sundarbans."
-  FIELD code is categorical nominal
-    ABOUT "The state's two-letter code, as on its number plates, like MP for Madhya Pradesh."
-  FIELD landscape is categorical nominal in Shivalik, Central, "Western Ghats", "North-East", Sundarbans
-    ABOUT "The stretch of forest the tigers were counted in. Shivalik is the plain at the foot of the Himalayas, and Central holds the Eastern Ghats."
+  FIELD state is geographic region of state ABOUT "West Bengal has two rows a year, for its northern hills and for the Sundarbans."
+  FIELD code is categorical nominal ABOUT "The state's two-letter code, as on its number plates."
+  FIELD landscape is categorical nominal
+    ABOUT "The stretch of forest. Shivalik is the plain at the foot of the Himalayas, and Central holds the Eastern Ghats."
+    in Shivalik, Central, "Western Ghats", North-East, Sundarbans
   FIELD year is temporal instant GRAIN year
-    ABOUT "The year the count is named for."
-  FIELD tigers is quantitative count
-    ABOUT "How many tigers the survey estimated. A state that wasn't assessed in a year has no row, and a 0 means none were found. A year's states make up to 4 more or fewer than India's stated total, as in the source."
-    DATATYPE integer
-  KEY state landscape by year
+  FIELD tigers is quantitative count ABOUT "An estimate. A state that wasn't assessed in a year has no row, and a 0 means none were found. A year's states add up to within 4 of India's stated total."
+  KEY state, landscape by year

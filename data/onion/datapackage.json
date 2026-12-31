@@ -2,7 +2,7 @@
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
   "name": "onion",
   "title": "Onion",
-  "description": "Onion's wholesale price in 13 large Indian markets each month, from 2001 to October 2025, with each market's state and district. Lasalgaon and Pimpalgaon, in Nashik, set the country's price.",
+  "description": "Onion's wholesale price in 13 large Indian markets each month, from 2001 to October 2025. Lasalgaon and Pimpalgaon, in Nashik, set the country's price.",
   "licenses": [
     {
       "name": "GODL-India"
@@ -10,7 +10,7 @@
   ],
   "sources": [
     {
-      "title": "Agmarknet, Directorate of Marketing and Inspection, via data.gov.in, Variety-wise Daily Market Prices Data of Commodity",
+      "title": "Agmarknet",
       "path": "https://data.gov.in/catalog/variety-wise-daily-market-prices-data-commodity"
     }
   ],
@@ -27,7 +27,7 @@
           {
             "name": "month",
             "type": "date",
-            "description": "The month, written as its first day. A month a market didn't report has no row.",
+            "description": "A month a market didn't report has no row.",
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
@@ -39,7 +39,6 @@
           {
             "name": "state",
             "type": "string",
-            "description": "The state the market lies in.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -48,7 +47,6 @@
           {
             "name": "district",
             "type": "string",
-            "description": "The district the market lies in.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -57,7 +55,6 @@
           {
             "name": "market",
             "type": "string",
-            "description": "The wholesale market, by the name Agmarknet gives it.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"
@@ -66,7 +63,7 @@
           {
             "name": "low",
             "type": "number",
-            "description": "The median of the month's daily lowest prices, over every variety and grade, in rupees a quintal. A daily low of 0 is one not reported, and is left out.",
+            "description": "The median of the month's daily lowest prices.",
             "semantics": {
               "family": "quantitative",
               "meaning": "rate",
@@ -78,7 +75,7 @@
           {
             "name": "modal",
             "type": "number",
-            "description": "The median of the month's daily modal prices, the price most lots sold at, over every variety and grade, in rupees a quintal.",
+            "description": "The median of the month's daily modal prices, the price most lots sold at.",
             "semantics": {
               "family": "quantitative",
               "meaning": "rate",
@@ -90,7 +87,7 @@
           {
             "name": "high",
             "type": "number",
-            "description": "The median of the month's daily highest prices, over every variety and grade, in rupees a quintal. A daily high of 0 is one not reported, and is left out.",
+            "description": "The median of the month's daily highest prices.",
             "semantics": {
               "family": "quantitative",
               "meaning": "rate",
@@ -102,24 +99,18 @@
           {
             "name": "days",
             "type": "integer",
-            "description": "How many days of the month the market reported a price.",
+            "description": "How many days the market reported a price.",
             "semantics": {
               "family": "quantitative",
-              "meaning": "amount"
+              "meaning": "count"
             }
           }
         ],
         "primaryKey": [
           "market",
-          "by",
           "month"
         ]
       }
     }
-  ],
-  "semantics": {
-    "SOURCE": [
-      "data"
-    ]
-  }
+  ]
 }

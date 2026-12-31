@@ -8,7 +8,8 @@ The 1,535 best high school basketball players in the US from 1998 to 2013, and t
 | Shape | cross-section |
 | Good for | groups, distribution, extremes |
 | Watch for | levels whose order isn't alphabetical, skew, names that repeat |
-| Source | [The Pudding, How many high school stars make it in the NBA, from Basketball Reference](https://pudding.cool/2019/03/hype/) |
+| Source | [The Pudding](https://pudding.cool/2019/03/hype/) |
+| Cited in full | The Pudding, How many high school stars make it in the NBA, from Basketball Reference. |
 | Licence | MIT |
 
 [Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/stars/stars.csv), or read [its descriptor](stars.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#stars).
@@ -18,10 +19,10 @@ The 1,535 best high school basketball players in the US from 1998 to 2013, and t
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
 | `year` | temporal instant |  | The year they left high school. |
-| `place` | quantitative number |  | Their place among that year's players, by rank. Players who share a rank get places of their own, so each has a spot on an axis. |
-| `name` | id name |  | The player's name. Eight names belong to two players each. |
-| `rank` | quantitative number |  | Their rank at high school, from 1 to 100, on an index that joins the lists of several scouts. |
-| `level` | categorical ordinal |  | The highest level they reached. Under 2 years is their time in the NBA. The four after it rate their best five seasons, where a superstar is among the top 30 players. |
+| `place` | quantitative number |  | Their place in that year's players, by rank. Those who share a rank get places of their own, so each has a spot on an axis. |
+| `name` | id name |  | Eight names belong to two players each. |
+| `rank` | quantitative number |  | At high school, on an index that joins the lists of several scouts. |
+| `level` | categorical ordinal |  | Under 2 years is their time in the NBA. The four after it rate their best five seasons, where a superstar is among the top 30 players. |
 
 ## First rows
 
