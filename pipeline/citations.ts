@@ -18,6 +18,7 @@ export const CITATIONS: Readonly<Record<string, string>> = {
     "Cricsheet, ball-by-ball data of the Indian Premier League, under the Open Data Commons Attribution Licence.",
   diamonds: "The diamonds table of ggplot2 4.0.0. The 5,000 rows are drawn from its 53,940.",
   diwali: "The holidays package, version 0.111, by Vacanza Team, which cites timeanddate.com.",
+  film: "The Pudding, Film or Digital, by Damar Aji Pramudita, with facts from IMDb and The Numbers.",
   flights:
     "Ministry of Civil Aviation, Airline-wise City-Pair wise Scheduled International Passengers and Freight, 2015-16, via data.gov.in.",
   gapminder: "Free data from Gapminder.org, Fast Track, CC BY 4.0, with income rounded.",

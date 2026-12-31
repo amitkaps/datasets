@@ -405,7 +405,7 @@ The share of India's workers and of its economy in each industry, from 1983 to 2
 
 Visframe uses 15 files of [The Pudding](https://github.com/the-pudding/data), two in its examples and 13 to test its profiler. All are under the MIT licence. That covers The Pudding's own work, and not always what it was gathered from. So the rule is to keep what The Pudding measured itself, and to tell the rest with Indian data.
 
-**Verdict:** mix and match. Keep `pockets` and `shades`, and add `tigers`, `hours`, `censor` and `cricket`. Agreed.
+**Verdict:** mix and match. Keep `pockets` and `shades`, and add `tigers`, `hours`, `censor`, `film` and `cricket`. Agreed.
 
 {#pockets}
 
@@ -461,14 +461,26 @@ How women and men spend the 24 hours of a day, in place of The Pudding's women i
 
 ### censor
 
-What India's censor board asked films to remove or change, in place of visframe's `films`. That's film against digital, whose facts came from IMDb and The Numbers.
+What India's censor board asked films to remove or change. It's the Indian set about films, beside [`film`](#film).
 
 - The source is [CBFC Watch](https://github.com/diagram-chasing/censor-board-cuts), a table of 102,983 cuts read from the board's site. It's under the Open Database Licence, so this one dataset carries that licence too.
-- It tells another story than `films`, since no table of what Indian films were shot on was found.
 - 5,000 are drawn from the 49,000 certified from 2018 to 2024 that have a reason. A language model sorted the reasons, so some are wrong.
 - The board's words for each cut are left out, since many are the swearing itself. So are the names of the officers and applicants.
 
 **Verdict:** host as `censor`, with `film`, `language`, `date`, `rating`, `cut`, `action`, `medium`, `reasons` and `seconds`. Agreed.
+
+{#film}
+
+### film
+
+What the biggest films in US cinemas were shot on, as digital took over from film. Visframe's example and story follow each film's dot from one pack to its year and its director.
+
+- The source is The Pudding's own table for [its essay](https://pudding.cool/2018/08/filmordigital/), under its MIT licence. The Pudding worked out the medium itself, from the cameras and negatives on IMDb. The list of top films came from The Numbers.
+- The page says where the facts came from. The budgets, genres and cameras are left out, since they're those sites' facts and no chart here needs them.
+- 1,139 of the 1,195 films are kept, and the rest have an unclear medium. No table of what Indian films were shot on was found.
+- `hits` and `path` are worked out here, for the story of the directors who switched.
+
+**Verdict:** host as `film`, with `title`, `year`, `medium`, `director`, `hits` and `path`. Agreed.
 
 {#cricket}
 

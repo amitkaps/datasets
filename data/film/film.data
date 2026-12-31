@@ -1,0 +1,21 @@
+DATA
+  SOURCE film.csv
+  LABEL Film
+  ABOUT "What 1,139 of the biggest films in US cinemas from 2006 to 2017 were shot on. Film alone fell from 77% of them to 7%, as digital took over."
+  CREDIT "The Pudding" at https://pudding.cool/2018/08/filmordigital/
+  LICENSE MIT
+  FIELD title is id name
+  FIELD year is temporal instant
+    ABOUT "The year it was made."
+    GRAIN year
+  FIELD medium is categorical ordinal
+    ABOUT "The Pudding worked it out from the cameras and negatives listed on IMDb."
+    ORDER Film, Both, Digital
+  FIELD director is categorical nominal ABOUT "Those who direct together count as one."
+  FIELD hits is quantitative count
+    ABOUT "How many of these films the director made."
+    SUMS none
+  FIELD path is categorical nominal
+    ABOUT "The director's way through these films. Switched means that every film after their first digital one was digital."
+    in "always digital", "never digital", switched, "back and forth"
+  KEY title

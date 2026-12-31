@@ -10,6 +10,7 @@ The datasets, a folder and a page for each. A page says what the rows are, where
 | [Cricket](cricket/README.md) | 3,354 | panel | trend, correlation, extremes, groups, distribution |
 | [Diamonds](diamonds/README.md) | 5,000 | cross-section | correlation, distribution, groups |
 | [Diwali](diwali/README.md) | 35 | time series | distribution |
+| [Film](film/README.md) | 1,139 | cross-section | trend, composition, groups, distribution |
 | [Flights](flights/README.md) | 552 | network | flow, extremes, composition, hierarchy |
 | [Gapminder](gapminder/README.md) | 3,120 | panel | correlation, trend, groups, distribution |
 | [Heat](heat/README.md) | 1,452 | time series | trend, extremes, distribution |
