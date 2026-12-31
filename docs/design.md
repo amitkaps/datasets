@@ -63,7 +63,7 @@ One generator makes every table that isn't from a source, whether it tests a cha
 - [**The shape at any size.**]{#shape-any-size} Values are drawn by equal steps and then shuffled. So 30 rows show the shape asked for, where plain random draws would need hundreds.
 - [**The same on every machine.**]{#same-machine} The draws use no logarithm or sine, which engines may round differently.
 - [**Recipes.**]{#recipes} [A recipe](../src/recipes.ts) is a table with a name and one number, like `spread(1001)` or `wide(50)`. They hold every kind of table that visframe's own generators make, though not the same rows.
-- [**Plain rows.**]{#plain-rows} It gives rows as objects, which every tool reads. Visframe turns rows into its typed columns itself, so nothing here knows of them. A table of 20 columns and 50,000 rows takes under half a second.
+- [**Plain rows.**]{#plain-rows} It gives rows as objects, which every tool reads. Visframe turns rows into its typed columns itself, so nothing here knows of them. A table of 20 columns and 50,000 rows takes about a second.
 
 {#pairs}
 

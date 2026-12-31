@@ -41,7 +41,7 @@ export {
   type RiseOptions,
   split,
 } from "./parts.ts";
-export { recipes, STATES, type WideOptions } from "./recipes.ts";
+export { type Recipe, recipes, type Recipes, STATES, type WideOptions } from "./recipes.ts";
 export {
   type Column,
   type Draw,

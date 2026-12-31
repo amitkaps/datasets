@@ -62,8 +62,43 @@ export function wideFields(numbers: number, categories: number, levels = 8): Rec
 
 const made = <F extends Fields>(fields: F, rows: number): RowOf<F>[] => table(fields, { rows });
 
+/** A table by the one number that sets its size. */
+export type Recipe<Row> = (n: number) => Row[];
+
+/** Every named table, with the row each makes. */
+export interface Recipes {
+  readonly spread: Recipe<{ readonly value: number }>;
+  readonly points: Recipe<{ readonly a: number; readonly b: number }>;
+  readonly levels: Recipe<{ readonly a: number; readonly b: number; readonly c: string }>;
+  readonly tagged: Recipe<{ readonly a: number; readonly b: number; readonly c: string }>;
+  readonly gaps: Recipe<{ readonly value: number | null; readonly other: number }>;
+  readonly days: Recipe<{ readonly date: string; readonly value: number }>;
+  readonly skewed: Recipe<{ readonly value: number }>;
+  readonly halves: Recipe<{ readonly value: number; readonly group: string }>;
+  readonly grouped: Recipe<{
+    readonly date: string;
+    readonly value: number;
+    readonly group: string;
+  }>;
+  readonly flows: Recipe<{ readonly first: string; readonly second: string }>;
+  readonly edges: Recipe<{ readonly origin: string; readonly destination: string }>;
+  readonly tree: Recipe<{
+    readonly child: string;
+    readonly parent: string;
+    readonly value: number;
+  }>;
+  readonly branches: Recipe<{
+    readonly node: string;
+    readonly parent: string | null;
+    readonly value: number;
+  }>;
+  readonly states: Recipe<{ readonly state: string; readonly value: number }>;
+  readonly nodes: Recipe<{ readonly node: string }>;
+  readonly wide: (columns: number, options?: WideOptions) => Readonly<Record<string, Value>>[];
+}
+
 /** Each named table, by the one number that sets its size. */
-export const recipes = {
+export const recipes: Recipes = {
   /** `n` values at equal steps. */
   spread: (n: number) => made({ value: number({ shape: "even" }) }, n),
   /** Two unrelated numbers over `n` rows. */

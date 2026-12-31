@@ -36,14 +36,15 @@ export function shares(count: number, random: Random): number[] {
   return Array.from({ length: count }, (_, i) => (i + random()) / count);
 }
 
-/** The items in a random order, as a new list. */
+/**
+ * The items in a random order, as a new list. The datasets drawn as samples read it too, so another
+ * way to shuffle would change their committed rows.
+ */
 export function shuffled<T>(items: readonly T[], random: Random): T[] {
-  const out = [...items];
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.floor(random() * (i + 1));
-    [out[i], out[j]] = [out[j] as T, out[i] as T];
-  }
-  return out;
+  return items
+    .map((item) => ({ item, at: random() }))
+    .toSorted((a, b) => a.at - b.at)
+    .map(({ item }) => item);
 }
 
 /** The stream for one name under a seed, so what one name draws never moves another's draws. */

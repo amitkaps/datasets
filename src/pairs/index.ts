@@ -13,8 +13,22 @@ import { oneNumber, twoNumbers } from "./numbers.ts";
 import { fourLines, oneLine } from "./time.ts";
 import type { Family, Rows, Twist } from "./twist.ts";
 
+/** The name of a family. */
+export type FamilyName =
+  | "one number"
+  | "two numbers"
+  | "one category"
+  | "number by group"
+  | "two categories"
+  | "one line"
+  | "four lines"
+  | "by state"
+  | "tree"
+  | "network"
+  | "many columns";
+
 /** The families of pairs, by name. */
-export const families = {
+export const families: Readonly<Record<FamilyName, Family>> = {
   "one number": oneNumber,
   "two numbers": twoNumbers,
   "one category": oneCategory,
@@ -26,10 +40,7 @@ export const families = {
   tree,
   network,
   "many columns": manyColumns,
-} satisfies Record<string, Family>;
-
-/** The name of a family. */
-export type FamilyName = keyof typeof families;
+};
 
 /** The fewest rows a pair takes, below which a shape can't be told from chance. */
 export const FEWEST = 30;
