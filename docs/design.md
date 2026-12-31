@@ -49,7 +49,22 @@ Every committed CSV is the output of a script in this repository, run on a pinne
 
 - [**Built on a laptop, checked in CI.**]{#built-checked} Building needs the network, keys and downloads by hand, so it runs on a laptop and never in CI. `verify` runs [the checks](../tests/data.test.ts) on every pull request. They rebuild each CSV only from what the repository holds, and compare the bytes.
 
-A generator is a script with no source. It takes its sizes and a seed, and writes the same CSV and descriptor as a real dataset.
+A generator that fills a cell is a script with no source. It takes its sizes and a seed, and writes the same CSV and descriptor as a real dataset. A generator that tests a chart makes [a pair](#pairs) instead, and commits no CSV.
+
+{#pairs}
+
+## Test pairs
+
+A real dataset shows whether a chart works on it, and not why it fails. A pair does, since its two datasets differ in one known way. Each pair says what a good chart does about the difference, so it tests any charting tool, not only visframe.
+
+- [**A base and a twist.**]{#base-twist} A base is a plain shape, like one peak or a year of days. A twist makes one change to it. Every twist of a base starts from the same rows, so a difference in the picture comes from the twist alone.
+- [**Shows or same.**]{#shows-same} A twist like a second peak must show in a good chart. A twist like shuffled rows must not, since the facts are the same. The second kind catches a tool that reads meaning into the order of a file.
+- [**Checked in the rows.**]{#pair-check} Each twist has a check that reads the rows. What it plants is found after the twist and not before, at every size and seed [the tests](../tests/index.test.ts) try. So a chart that shows nothing is the chart's fault.
+- [**Judged by eye.**]{#pair-eye} Whether a chart shows the change is judged by a person for now. Comparing pictures says that two differ, and not that a reader would notice.
+- [**Made when asked.**]{#pair-made} A size and a seed give the same rows on every machine, so the package ships the generators and no files. The rows use no logarithm or sine, which engines may round differently.
+- [**One change at a time.**]{#one-twist} Twists aren't combined, since a chart that fails on two at once doesn't say which one it missed.
+
+The idea comes from [Surfacing Visualization Mirages](https://arxiv.org/abs/2001.02316), which changes a chart's data and checks how the chart responds. [Twists](../src/twists.ts) lists every twist, with its change and what to look for.
 
 {#layout}
 
@@ -111,5 +126,5 @@ The verdict is one of four. **Host** commits the CSV. **Pin** keeps only the sou
 
 - **Not a mirror.** A dataset from another collection is here only when it fills a cell, and it's rebuilt from its first source where it can be.
 - **Not machine-learning data.** Loans, churn, images and ratings teach models, not charts. One comes in only when it fills a cell no other does.
-- **Not visframe's fixtures.** The engine's witnesses and its corpus's inline rows test visframe's code, so they stay there. A generator moves here only when it covers a task.
+- **Not visframe's fixtures.** The engine's witnesses and its corpus's inline rows test visframe's code, so they stay there. So do the fuzzers that write designs from its grammar. A generator belongs here when it covers a task or [tests any chart](#pairs).
 - **Not every source as it is.** A file too large for a browser is sampled from a seed, and the sample is what's committed.
