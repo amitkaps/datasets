@@ -231,11 +231,49 @@ India's exports to and imports from the United States, Russia, China and the Eur
 
 **Verdict:** host as `trade`, with `year`, `partner`, `exports`, `imports` and `balance`. Agreed.
 
+{#penguins}
+
+### penguins
+
+Three species of penguin, measured on three islands near Palmer Station, Antarctica. It's the set most people learn a scatter plot on, and the reason to have it is the trend that reverses. Bill depth falls with bill length over all the penguins, and rises within each species.
+
+- The first source is the palmerpenguins package, under CC0. Visframe's copy came through vega-datasets, and all its rows match but one, whose sex it writes as `.` where the source has none.
+- The source also gives the year each penguin was measured, which visframe's copy lacks, so it's kept.
+- Visframe names the bill a beak. The source says bill, so it's `bill_length` and `bill_depth` here.
+- It has no Indian counterpart yet. A bird or animal survey with sizes for each animal would be one.
+
+**Verdict:** host all 344, with `species`, `island`, `bill_length`, `bill_depth`, `flipper`, `mass`, `sex` and `year`. Agreed.
+
+{#diamonds}
+
+### diamonds
+
+The price, grades and size of round diamonds, from ggplot2. It fills the medium scale, and it's the set for points on top of each other. Price is skewed, weights bunch just above round numbers, and the best cut costs the least on average until weight is held.
+
+- The first source is ggplot2's own table of 53,940, under MIT. All 5,000 of visframe's rows are in it.
+- 5,000 are drawn from a seed, so a browser can draw every row. The whole table is committed gzipped at 565 KB, since CI rebuilds only from what the repository holds.
+- Some sizes are 0, which no stone has, so those cells are empty.
+- ggplot2 doesn't say where or when the prices were collected.
+
+**Verdict:** host 5,000, with the source's own field names, since people know them. Agreed.
+
+{#stocks}
+
+### stocks
+
+The monthly price of five US technology companies from 2000 to 2010, from vega-datasets. It fills a small panel of lines, with one company starting later than the rest.
+
+- Vega-datasets states no source and no licence for it. Visframe's descriptor traces it to Yahoo Finance, whose data isn't free to share again.
+- [onion](#onion) and [trade](#trade) already fill a panel over time.
+- An Indian counterpart would be share prices or an index, from a source that lets them be shared. None is reviewed yet.
+
+**Verdict:** not hosted, since its licence doesn't allow it. Proposed.
+
 {#later}
 
 ## Later batches
 
-- **Visframe's other samples.** The 15 in `static/sample-data` not yet here, each with its descriptor, reviewed as [the first two](#visframe) were.
+- **Visframe's other samples.** The 12 in `static/sample-data` not yet reviewed, each with its descriptor, reviewed as [the first ones](#visframe) were.
 - **Visframe's labelled and benchmark files.** These are mostly pinned, since several can't be shared again. The hand labels stay in visframe, since the profiler is scored against them.
 - **New Indian sources.** These are monsoon rainfall by subdivision, electricity by source, migration between states and the tree of states, districts and sub-districts. Cyclone tracks, crop production and election results follow, each with its licence checked.
 - **Generators.** One for each cell no real dataset fills, and for the hazards.

@@ -1,0 +1,193 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "diamonds",
+  "title": "Diamonds",
+  "description": "The price, cut, colour, clarity and size of 5,000 round diamonds, drawn from ggplot2's 53,940. The best cut, Ideal, costs the least on average, since those stones tend to be smaller.",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ggplot2, MIT licence",
+      "path": "https://github.com/tidyverse/ggplot2/blob/v4.0.0/data-raw/diamonds.csv"
+    }
+  ],
+  "resources": [
+    {
+      "name": "diamonds",
+      "path": "diamonds.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "carat",
+            "type": "number",
+            "description": "The diamond's weight, in carats of 0.2 grams. Weights bunch just above round numbers like 1.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "carat"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "cut",
+            "type": "string",
+            "description": "The quality of its cut, from Fair to Ideal.",
+            "categories": [
+              "Fair",
+              "Good",
+              "Very Good",
+              "Premium",
+              "Ideal"
+            ],
+            "categoriesOrdered": true,
+            "semantics": {
+              "family": "categorical",
+              "meaning": "ordinal"
+            }
+          },
+          {
+            "name": "color",
+            "type": "string",
+            "description": "Its colour grade, from J, the most tinted, to D, the clearest.",
+            "categories": [
+              "J",
+              "I",
+              "H",
+              "G",
+              "F",
+              "E",
+              "D"
+            ],
+            "categoriesOrdered": true,
+            "semantics": {
+              "family": "categorical",
+              "meaning": "ordinal"
+            }
+          },
+          {
+            "name": "clarity",
+            "type": "string",
+            "description": "How free of flaws it is, from I1, the most flawed, to IF, flawless inside.",
+            "categories": [
+              "I1",
+              "SI2",
+              "SI1",
+              "VS2",
+              "VS1",
+              "VVS2",
+              "VVS1",
+              "IF"
+            ],
+            "categoriesOrdered": true,
+            "semantics": {
+              "family": "categorical",
+              "meaning": "ordinal"
+            }
+          },
+          {
+            "name": "depth",
+            "type": "number",
+            "description": "Its height as a share of its mean width.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "fraction",
+              "UNIT": [
+                "%"
+              ]
+            }
+          },
+          {
+            "name": "table",
+            "type": "number",
+            "description": "The width of its flat top as a share of its widest point.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "fraction",
+              "UNIT": [
+                "%"
+              ]
+            }
+          },
+          {
+            "name": "price",
+            "type": "integer",
+            "description": "Its price in US dollars.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [],
+              "USD": [],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "x",
+            "type": "number",
+            "title": "Length",
+            "description": "Its length, empty where it wasn't recorded.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "mm"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "y",
+            "type": "number",
+            "title": "Width",
+            "description": "Its width, empty where it wasn't recorded.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "mm"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "z",
+            "type": "number",
+            "title": "Height",
+            "description": "Its height, empty where it wasn't recorded.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "mm"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}
