@@ -1,0 +1,99 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "film",
+  "title": "Film",
+  "description": "What 1,139 of the biggest films in US cinemas from 2006 to 2017 were shot on. Film alone fell from 77% of them to 7%, as digital took over.",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Pudding",
+      "path": "https://pudding.cool/2018/08/filmordigital/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "film",
+      "path": "film.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "title",
+            "type": "string",
+            "semantics": {
+              "family": "id",
+              "meaning": "name"
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "The year it was made.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "year"
+              ]
+            }
+          },
+          {
+            "name": "medium",
+            "type": "string",
+            "description": "The Pudding worked it out from the cameras and negatives listed on IMDb.",
+            "categories": [
+              "Film",
+              "Both",
+              "Digital"
+            ],
+            "categoriesOrdered": true,
+            "semantics": {
+              "family": "categorical",
+              "meaning": "ordinal"
+            }
+          },
+          {
+            "name": "director",
+            "type": "string",
+            "description": "Those who direct together count as one.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "hits",
+            "type": "integer",
+            "description": "How many of these films the director made.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "count",
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "path",
+            "type": "string",
+            "description": "The director's way through these films. Switched means that every film after their first digital one was digital.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          }
+        ],
+        "primaryKey": [
+          "title"
+        ]
+      }
+    }
+  ]
+}
