@@ -1,6 +1,6 @@
-DATA cuts
+DATA censor
   SOURCE data
-  LABEL "Cuts"
+  LABEL "Censor"
   ABOUT "What India's film censor board asked films to remove or change before it certified them from 2018 to 2024, as 5,000 cuts drawn from about 49,000. Swearing and violence are the most common reasons."
   CREDIT "CBFC Watch, by Diagram Chasing, from the Central Board of Film Certification's records, Open Database Licence" at https://github.com/diagram-chasing/censor-board-cuts
   LICENSE ODbL-1.0

@@ -164,7 +164,7 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
     tasks: ["composition", "groups"],
     hazards: ["parts that sum to 24", "averages that need a weight"],
   },
-  cuts: {
+  censor: {
     shape: "cross-section",
     tasks: ["groups", "composition", "distribution", "trend"],
     hazards: ["a list in one column", "empty cells", "skew", "labels a model gave"],

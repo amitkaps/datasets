@@ -388,7 +388,7 @@ The share of India's workers and of its economy in each industry, from 1983 to 2
 
 Visframe uses 15 files of [The Pudding](https://github.com/the-pudding/data), two in its examples and 13 to test its profiler. All are under the MIT licence. That covers The Pudding's own work, and not always what it was gathered from. So the rule is to keep what The Pudding measured itself, and to tell the rest with Indian data.
 
-**Verdict:** mix and match. Keep `pockets` and `shades`, and add `tigers`, `day`, `cuts` and `cricket`. Agreed.
+**Verdict:** mix and match. Keep `pockets` and `shades`, and add `tigers`, `day`, `censor` and `cricket`. Agreed.
 
 {#pockets}
 
@@ -440,9 +440,9 @@ How women and men spend the 24 hours of a day, in place of The Pudding's women i
 
 **Verdict:** host as `day`, with `gender`, `work`, `activity` and `hours`, 28 rows. Agreed.
 
-{#cuts}
+{#censor}
 
-### cuts
+### censor
 
 What India's censor board asked films to remove or change, in place of visframe's `films`. That's film against digital, whose facts came from IMDb and The Numbers.
 
@@ -451,7 +451,7 @@ What India's censor board asked films to remove or change, in place of visframe'
 - 5,000 are drawn from the 49,000 certified from 2018 to 2024 that have a reason. A language model sorted the reasons, so some are wrong.
 - The board's words for each cut are left out, since many are the swearing itself. So are the names of the officers and applicants.
 
-**Verdict:** host as `cuts`, with `film`, `language`, `date`, `rating`, `cut`, `action`, `medium`, `reasons` and `seconds`. Agreed.
+**Verdict:** host as `censor`, with `film`, `language`, `date`, `rating`, `cut`, `action`, `medium`, `reasons` and `seconds`. Agreed.
 
 {#cricket}
 

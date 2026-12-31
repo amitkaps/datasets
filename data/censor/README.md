@@ -1,4 +1,4 @@
-# Cuts
+# Censor
 
 What India's film censor board asked films to remove or change before it certified them from 2018 to 2024, as 5,000 cuts drawn from about 49,000. Swearing and violence are the most common reasons.
 
@@ -11,7 +11,7 @@ What India's film censor board asked films to remove or change before it certifi
 | Source | [CBFC Watch, by Diagram Chasing, from the Central Board of Film Certification's records, Open Database Licence](https://github.com/diagram-chasing/censor-board-cuts) |
 | Licence | ODbL-1.0 |
 
-[Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/cuts/cuts.csv), or read [its descriptor](cuts.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#cuts).
+[Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/censor/censor.csv), or read [its descriptor](censor.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#censor).
 
 ## Fields
 

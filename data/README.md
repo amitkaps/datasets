@@ -4,9 +4,9 @@ The datasets, a folder and a page for each. A page says what the rows are, where
 
 | Dataset | Rows | Shape | Good for |
 | --- | --- | --- | --- |
+| [Censor](censor/README.md) | 5,000 | cross-section | groups, composition, distribution, trend |
 | [Census](census/README.md) | 70 | cross-section | groups, composition, extremes, hierarchy |
 | [Cricket](cricket/README.md) | 3,354 | panel | trend, correlation, extremes, groups, distribution |
-| [Cuts](cuts/README.md) | 5,000 | cross-section | groups, composition, distribution, trend |
 | [Day](day/README.md) | 28 | cross-section | composition, groups |
 | [Diamonds](diamonds/README.md) | 5,000 | cross-section | correlation, distribution, groups |
 | [Diwali](diwali/README.md) | 35 | time series | distribution |
