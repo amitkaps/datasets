@@ -87,15 +87,22 @@ function rowsIn<Field extends string>(
   );
 }
 
-/** Writes `cricket.csv` into the folder `out`, by year, then team, then player. */
-export function build(out: string): void {
+/** The players' seasons, by player and year and by the match they played in, with each player's name. */
+interface Players {
+  seasons: Season[];
+  played: ReadonlyMap<string, Season>;
+  names: ReadonlyMap<string, string>;
+}
+
+/** Reads who played in each match, by date, so a player keeps the latest spelling of their name. */
+function playersIn(): Players {
   const names = new Map<string, string>();
   const seasons = new Map<string, Season>();
   const played = new Map<string, Season>();
-  const lists = rowsIn(PLAYERS_SOURCE, PLAYER_FIELDS);
-  for (const { match_id, date, team, player, id } of lists.toSorted((a, b) =>
+  const lists = rowsIn(PLAYERS_SOURCE, PLAYER_FIELDS).toSorted((a, b) =>
     a.date < b.date ? -1 : Number(a.date > b.date),
-  )) {
+  );
+  for (const { match_id, date, team, player, id } of lists) {
     const year = Number(date.slice(0, 4));
     const key = `${id}|${year}`;
     const season = seasons.get(key) ?? { id, year, team, counts: empty() };
@@ -106,35 +113,60 @@ export function build(out: string): void {
     names.set(id, player);
   }
   if (new Set(names.values()).size !== names.size) throw new Error("two players share a name");
+  return { seasons: [...seasons.values()], played, names };
+}
 
-  const countsOf = (match: string, player: string): Counts => {
-    const season = played.get(`${match}|${player}`);
-    if (season === undefined) throw new Error(`${player} isn't listed in match ${match}`);
-    return season.counts;
-  };
+type Ball = Record<(typeof BALL_FIELDS)[number], string>;
+
+/** The runs in a cell, where an empty one is none. */
+function runsIn(text: string): number {
+  const runs = Number(text);
+  if (!Number.isInteger(runs) || runs < 0) throw new Error(`${text} isn't a number of runs`);
+  return runs;
+}
+
+/** Adds a ball's runs to its batter and its bowler. */
+function addRuns(ball: Ball, batter: Counts, bowler: Counts): void {
+  const [runs, wides, noballs] = [ball.runs_off_bat, ball.wides, ball.noballs].map(runsIn) as [
+    number,
+    number,
+    number,
+  ];
+  batter.runs += runs;
+  if (wides === 0) batter.balls += 1;
+  if (runs === 4) batter.fours += 1;
+  if (runs === 6) batter.sixes += 1;
+  if (wides === 0 && noballs === 0) bowler.bowled += 1;
+  bowler.conceded += runs + wides + noballs;
+}
+
+/** Adds a ball's wicket to the player who's out, and to the bowler when it's theirs. */
+function addWicket(ball: Ball, dismissed: (player: string) => Counts, bowler: Counts): void {
+  if (ball.other_player_dismissed !== "") throw new Error("two players are out on one ball");
+  const way = ball.wicket_type;
+  if (way === "" || way === HURT) return;
+  if (!BOWLERS.has(way) && !OTHERS.has(way)) throw new Error(`${way} isn't a way of getting out`);
+  dismissed(ball.player_dismissed).outs += 1;
+  if (BOWLERS.has(way)) bowler.wickets += 1;
+}
+
+/** Writes `cricket.csv` into the folder `out`, by year, then team, then player. */
+export function build(out: string): void {
+  const { seasons, played, names } = playersIn();
   for (const ball of rowsIn(BALLS_SOURCE, BALL_FIELDS)) {
     if (!INNINGS.has(ball.innings)) continue;
-    if (ball.other_player_dismissed !== "") throw new Error("two players are out on one ball");
-    const [runs, wides, noballs] = [ball.runs_off_bat, ball.wides, ball.noballs].map(Number);
-    if (runs === undefined || wides === undefined || noballs === undefined) continue;
-    if (!(runs >= 0 && wides >= 0 && noballs >= 0)) throw new Error("a ball has no runs");
-    const batter = countsOf(ball.match_id, ball.striker);
-    batter.runs += runs;
-    batter.balls += wides > 0 ? 0 : 1;
-    batter.fours += runs === 4 ? 1 : 0;
-    batter.sixes += runs === 6 ? 1 : 0;
-    const bowler = countsOf(ball.match_id, ball.bowler);
-    bowler.bowled += wides > 0 || noballs > 0 ? 0 : 1;
-    bowler.conceded += runs + wides + noballs;
-    const way = ball.wicket_type;
-    if (way === "" || way === HURT) continue;
-    if (!BOWLERS.has(way) && !OTHERS.has(way)) throw new Error(`${way} isn't a way of getting out`);
-    countsOf(ball.match_id, ball.player_dismissed).outs += 1;
-    if (BOWLERS.has(way)) bowler.wickets += 1;
+    const countsOf = (player: string): Counts => {
+      const season = played.get(`${ball.match_id}|${player}`);
+      if (season === undefined) throw new Error(`${player} isn't listed in ${ball.match_id}`);
+      return season.counts;
+    };
+    const bowler = countsOf(ball.bowler);
+    addRuns(ball, countsOf(ball.striker), bowler);
+    addWicket(ball, countsOf, bowler);
   }
 
   const nth = new Map<string, number>();
-  const table = [...seasons.values()]
+  const table = seasons
     .toSorted((a, b) => a.year - b.year)
     .map(({ id, year, team, counts }): Value[] => {
       const season = (nth.get(id) ?? 0) + 1;
