@@ -144,6 +144,31 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
     tasks: ["composition", "trend", "correlation", "hierarchy"],
     hazards: ["uneven gaps between years", "shares that don't sum over years", "empty cells"],
   },
+  pockets: {
+    shape: "cross-section",
+    tasks: ["groups", "correlation", "distribution"],
+    hazards: ["two groups that hardly overlap", "sizes that don't sum"],
+  },
+  shades: {
+    shape: "cross-section",
+    tasks: ["groups", "distribution", "extremes"],
+    hazards: ["a colour as data", "groups from 2 to 42 rows", "a hue that wraps around"],
+  },
+  tigers: {
+    shape: "panel",
+    tasks: ["trend", "groups", "extremes", "spatial"],
+    hazards: ["a missing row that differs from a 0", "one state in two landscapes", "skew"],
+  },
+  day: {
+    shape: "cross-section",
+    tasks: ["composition", "groups"],
+    hazards: ["parts that sum to 24", "averages that need a weight"],
+  },
+  cuts: {
+    shape: "cross-section",
+    tasks: ["groups", "composition", "distribution", "trend"],
+    hazards: ["a list in one column", "empty cells", "skew", "labels a model gave"],
+  },
   sample: {
     shape: "cross-section",
     tasks: ["groups", "composition"],

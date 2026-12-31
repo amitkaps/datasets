@@ -1,0 +1,104 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "day",
+  "title": "Day",
+  "description": "How women and men in India aged 15 to 59 spent the 24 hours of a day in 2024, by whether they're in the labour force. Women in it did 4.8 hours of unpaid work at home, and men in it 1.1.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Data For India, How Indians spend their day, from the National Statistics Office's Time Use Survey, CC BY 4.0",
+      "path": "https://www.dataforindia.com/time-use/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "day",
+      "path": "day.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "gender",
+            "type": "string",
+            "description": "Women or men, the two the source gives.",
+            "constraints": {
+              "enum": [
+                "women",
+                "men"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "work",
+            "type": "string",
+            "title": "Labour force",
+            "description": "Whether they're inside or outside the labour force. Those who work for less than six months a year count as outside.",
+            "constraints": {
+              "enum": [
+                "inside",
+                "outside"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "activity",
+            "type": "string",
+            "description": "What the time went on. Unpaid work is housework and caring for the family, and self-care is eating, washing and dressing.",
+            "constraints": {
+              "enum": [
+                "Paid work",
+                "Unpaid work",
+                "Study",
+                "Socialising",
+                "Leisure",
+                "Self-care",
+                "Sleep"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "hours",
+            "type": "number",
+            "description": "The average hours a day. The seven activities of one group add up to 24.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "h"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "gender",
+          "work",
+          "activity"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}
