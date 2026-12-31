@@ -60,14 +60,16 @@ function pageOf(body: unknown): Page {
   return { total, fields, records: records as Record[] };
 }
 
+/** What to ask the API for, where to keep each page and how many records a page holds. */
+interface Ask {
+  resource: string;
+  filters: Readonly<globalThis.Record<string, string>>;
+  cache: string;
+  size: number;
+}
+
 /** One page, from the cache when it's there, or else from the API, then kept in the cache. */
-async function page(
-  resource: string,
-  filters: Readonly<globalThis.Record<string, string>>,
-  offset: number,
-  cache: string,
-  size: number,
-): Promise<Page> {
+async function page({ resource, filters, cache, size }: Ask, offset: number): Promise<Page> {
   const path = join(cache, `${offset}.json`);
   if (existsSync(path)) return pageOf(JSON.parse(readFileSync(path, "utf8")));
   const url = new URL(`${API}/${resource}`);
@@ -94,10 +96,11 @@ export async function fetchAll(
   cache: string,
   size = PAGE,
 ): Promise<Fetched> {
-  const first = await page(resource, filters, 0, cache, size);
+  const ask: Ask = { resource, filters, cache, size };
+  const first = await page(ask, 0);
   const records = [...first.records];
   while (records.length < first.total) {
-    const next = await page(resource, filters, records.length, cache, size);
+    const next = await page(ask, records.length);
     if (next.records.length === 0) break;
     records.push(...next.records);
   }
