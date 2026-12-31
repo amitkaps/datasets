@@ -4,18 +4,19 @@ What's next, in order, and what works now.
 
 ## Next, in order
 
-- [ ] Draw the [coverage](design.md#coverage) matrix on the site, with a page for each dataset.
+- [ ] Draw the [coverage](design.md#coverage) matrix on the site, from [each dataset's stated coverage](../pipeline/coverage.ts).
 - [ ] Review [the later batches](candidates.md#later), by shape.
 
 ## Where it is
 
 - **Started.** It follows [craftz's rules](https://craftz.amitkaps.com/docs/rules.md), as a package with a static site.
 - **Made from source.** Each dataset's script writes its CSV, and [the checks](../tests/data.test.ts) rebuild each one and its Data Package and compare the bytes, as [built and checked](design.md#built-checked) says.
-- **Six datasets.** [`sample`](candidates.md#sample), [`money`](candidates.md#money), [`phone-support`](candidates.md#phone-support), [`phones`](candidates.md#phones), [`diwali`](candidates.md#diwali) and [`onion-monthly`](candidates.md#onion) are made and checked. Money reads its pinned XLSX, and phone-support its files from one commit of endoflife.date. Phones is compiled, with a quote for each figure, and checked against phone-support's list of models. Diwali reads a table that Python extracted, run with uv. Onion-monthly reads a gzipped snapshot of data.gov.in's daily prices for 13 markets.
+- **A page each.** Each dataset has [its page](design.md#pages) on the site, and [the index](../data/README.md) lists them.
+- **Ten datasets.** [`sample`](candidates.md#sample), [`money`](candidates.md#money), [`phone-support`](candidates.md#phone-support), [`phones`](candidates.md#phones), [`diwali`](candidates.md#diwali) and [`onion-monthly`](candidates.md#onion) are made and checked. Money reads its pinned XLSX, and phone-support its files from one commit of endoflife.date. Phones is compiled, with a quote for each figure, and checked against phone-support's list of models. Diwali reads a table that Python extracted, run with uv. Onion-monthly reads a gzipped snapshot of data.gov.in's daily prices for 13 markets. [`rainfall-india`](candidates.md#monsoon), [`migration`](candidates.md#migration) and [`city-languages`](candidates.md#city-languages) read snapshots of data.gov.in's tables, and [`best-picture`](candidates.md#best-picture) one of Wikidata's.
 
 ## Later
 
-- The first version goes on npm by hand only once there are enough datasets to use. Until then the package stays unpublished, and the release workflow stops before it stages anything.
+- The first version goes on npm by hand only once there are enough datasets to use, each with its page. Until then the package stays unpublished, and the release workflow stops before it stages anything.
 - Visframe takes up the package in place of its own copies, as its own change.
 
 ## Open questions

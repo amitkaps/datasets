@@ -63,6 +63,7 @@ data/<slug>/
   <slug>.csv       the output, committed
   <slug>.data      its descriptor, written by hand
   datapackage.json its Data Package, made from the descriptor
+  README.md        its page, made from the descriptor, the CSV and the coverage
   sources/         its snapshots, when it has any
 ```
 
@@ -78,6 +79,15 @@ The `.data` file states what the CSV can't. It gives the label, what the rows ar
 - [**The current language.**]{#current-language} Descriptors are written in the `DATA` language visframe reads today, as its samples are. Visframe plans a new form, and when it lands, a script converts every descriptor at once.
 
 - [**Our own licence.**]{#own-licence} A dataset this repository writes itself, like `sample` or a generator's, is under CC0-1.0, so anyone can use it without credit. A dataset from a source keeps its source's licence. The code is under MIT.
+
+{#pages}
+
+## The pages
+
+Each dataset has a page on the site, at `/data/<slug>`, and [the index](../data/README.md) lists them. A page says what the rows are, their source and licence, what the dataset is good for and what to watch for. Then it shows the fields and the first rows.
+
+- [**Made, not written.**]{#page-made} `pnpm data` makes a page from the descriptor, the CSV and [the coverage](../pipeline/coverage.ts). A test compares it byte for byte, so a page can't say what the data doesn't.
+- [**Pages before the package.**]{#pages-first} Every dataset in use has its page before the first version goes on npm, so a reader can judge the data before installing it.
 
 {#review}
 

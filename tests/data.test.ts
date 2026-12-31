@@ -2,8 +2,8 @@
  * # Every dataset
  *
  * Checks each dataset under `data/`, as [built and checked](../docs/design.md#built-checked) says.
- * Its CSV is rebuilt into a temporary folder, and both it and its Data Package must match the
- * committed bytes.
+ * Its CSV is rebuilt into a temporary folder, and it, its Data Package and its page must match
+ * the committed bytes.
  *
  * Its files are there, and its descriptor names it and makes every required statement. Its CSV is
  * written to the rules, with the descriptor's fields as its header. A category holds only the
@@ -15,15 +15,26 @@ import { basename, join } from "node:path";
 import { afterAll, describe, expect, test } from "vite-plus/test";
 import { csvProblems } from "../pipeline/check.ts";
 import { readCsv } from "../pipeline/csv.ts";
+import { COVERAGE } from "../pipeline/coverage.ts";
 import { dataPackageText } from "../pipeline/datapackage.ts";
 import { buildOf, paths, slugs } from "../pipeline/datasets.ts";
 import { readDescriptor, REQUIRED } from "../pipeline/descriptor.ts";
+import { indexOf, pageOf } from "../pipeline/page.ts";
 
 const out = mkdtempSync(join(tmpdir(), "datasets-"));
 afterAll(() => rmSync(out, { recursive: true, force: true }));
 
 test("there is a dataset", () => {
   expect(slugs().length).toBeGreaterThan(0);
+});
+
+test("has a stated coverage for each dataset, and no other", () => {
+  expect(Object.keys(COVERAGE).toSorted()).toEqual(slugs().toSorted());
+});
+
+test("has the index its datasets make", () => {
+  const { path, text } = indexOf();
+  expect(readFileSync(path, "utf8")).toBe(text);
 });
 
 describe.each(slugs())("%s", (slug) => {
@@ -71,5 +82,9 @@ describe.each(slugs())("%s", (slug) => {
 
   test("has the Data Package its descriptor makes", () => {
     expect(readFileSync(files.pkg, "utf8")).toBe(dataPackageText(readDescriptor(files.data)));
+  });
+  test("has the page its descriptor and CSV make", () => {
+    const { path, text } = pageOf(slug);
+    expect(readFileSync(path, "utf8")).toBe(text);
   });
 });
