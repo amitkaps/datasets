@@ -1,0 +1,101 @@
+/** @prose
+ * # Coverage
+ *
+ * What each dataset covers, on [the axes](../docs/design.md#coverage) the collection grows by. That's
+ * its shape, the tasks it serves and the hazards it holds. [The page](./page.ts) of each dataset
+ * prints its line, and [the index](../data/README.md) lists them all.
+ *
+ * It's stated here and not in the descriptor, since visframe's `DATA` language has no word for it.
+ * The shapes and tasks are fixed sets, so a word outside them fails to compile. A hazard is a phrase.
+ */
+
+/** What a dataset's rows are together. */
+export type Shape =
+  | "cross-section"
+  | "time series"
+  | "panel"
+  | "repeated cross-section"
+  | "network"
+  | "tree"
+  | "geography";
+
+/** What a reader asks of the chart. */
+export type Task =
+  | "overview"
+  | "distribution"
+  | "correlation"
+  | "groups"
+  | "extremes"
+  | "trend"
+  | "composition"
+  | "hierarchy"
+  | "flow"
+  | "spatial";
+
+/** A dataset's place on the axes. Its scale is its rows, which the page counts. */
+export interface Coverage {
+  shape: Shape;
+  tasks: readonly [Task, ...Task[]];
+  hazards: readonly string[];
+}
+
+/** Each dataset's coverage, by its slug. */
+export const COVERAGE: Readonly<Record<string, Coverage>> = {
+  "best-picture": {
+    shape: "cross-section",
+    tasks: ["groups", "distribution", "trend"],
+    hazards: ["a list in one column", "groups that overlap"],
+  },
+  "city-languages": {
+    shape: "cross-section",
+    tasks: ["groups", "distribution", "extremes"],
+    hazards: ["a list in one column", "groups that overlap", "a city's name in two states"],
+  },
+  diwali: {
+    shape: "time series",
+    tasks: ["distribution"],
+    hazards: ["dates still to come"],
+  },
+  migration: {
+    shape: "network",
+    tasks: ["flow", "extremes", "composition"],
+    hazards: ["35 categories at each end", "state names of 2001", "skew"],
+  },
+  money: {
+    shape: "panel",
+    tasks: ["composition", "trend", "extremes"],
+    hazards: ["values in crore", "financial years", "a missing row that differs from a 0"],
+  },
+  "onion-monthly": {
+    shape: "panel",
+    tasks: ["trend", "extremes", "groups"],
+    hazards: ["months with no row", "a rate that doesn't sum"],
+  },
+  "phone-support": {
+    shape: "cross-section",
+    tasks: ["distribution", "groups", "trend"],
+    hazards: ["empty end dates", "ends still to come"],
+  },
+  phones: {
+    shape: "cross-section",
+    tasks: ["correlation", "groups", "extremes"],
+    hazards: ["empty cells for one maker", "numbers in a few fixed steps", "prices in lakh"],
+  },
+  "rainfall-india": {
+    shape: "time series",
+    tasks: ["trend", "composition", "extremes"],
+    hazards: ["a long series with a strong season"],
+  },
+  sample: {
+    shape: "cross-section",
+    tasks: ["groups", "composition"],
+    hazards: ["a field with one value"],
+  },
+};
+
+/** A dataset's coverage, failing when none is stated. */
+export function coverageOf(slug: string): Coverage {
+  const coverage = COVERAGE[slug];
+  if (coverage === undefined) throw new Error(`pipeline/coverage.ts states nothing for ${slug}`);
+  return coverage;
+}
