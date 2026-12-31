@@ -1,0 +1,30 @@
+DATA census
+  SOURCE data
+  LABEL "Census"
+  ABOUT "The people of India's 35 states and union territories in Census 2011, each split into rural and urban, with how many are female and how many can read and write."
+  CREDIT "Office of the Registrar General and Census Commissioner, India, Primary Census Abstract 2011, via data.gov.in" at https://api.data.gov.in/resource/0764657f-00ec-4c6b-9ece-2d7b8a7401fa
+  LICENSE GODL-India
+  FIELD state is geographic region of state
+    ABOUT "The state or union territory, as of 2011, so Andhra Pradesh includes Telangana. Manipur leaves out three subdivisions of Senapati district, which the source doesn't count."
+  FIELD zone is categorical nominal in North, Central, East, West, South, "North-East"
+    ABOUT "The zone the state belongs to, by India's Zonal Councils and the North Eastern Council."
+  FIELD residence is categorical nominal in rural, urban
+    ABOUT "Whether the people live in villages or in towns."
+  FIELD people is quantitative count
+    ABOUT "How many people the census counted."
+    DATATYPE integer
+  FIELD female is quantitative amount PART of people
+    ABOUT "How many of them are female."
+    DATATYPE integer
+  FIELD over_6 is quantitative amount PART of people
+    ABOUT "How many of them are aged seven or more, the people a literacy rate is taken over."
+    DATATYPE integer
+  FIELD literate is quantitative amount PART of over_6
+    ABOUT "How many of those aged seven or more can read and write with understanding in any language."
+    DATATYPE integer
+  FIELD literacy is quantitative fraction
+    ABOUT "The share of those aged seven or more who are literate. A state's rate weights its two rows by over_6."
+    UNIT %
+    WEIGHT over_6
+  KEY state residence
+  ROLLUP state to zone

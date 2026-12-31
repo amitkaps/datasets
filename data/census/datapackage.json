@@ -1,0 +1,155 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "census",
+  "title": "Census",
+  "description": "The people of India's 35 states and union territories in Census 2011, each split into rural and urban, with how many are female and how many can read and write.",
+  "licenses": [
+    {
+      "name": "GODL-India"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Office of the Registrar General and Census Commissioner, India, Primary Census Abstract 2011, via data.gov.in",
+      "path": "https://api.data.gov.in/resource/0764657f-00ec-4c6b-9ece-2d7b8a7401fa"
+    }
+  ],
+  "resources": [
+    {
+      "name": "census",
+      "path": "census.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string",
+            "description": "The state or union territory, as of 2011, so Andhra Pradesh includes Telangana. Manipur leaves out three subdivisions of Senapati district, which the source doesn't count.",
+            "semantics": {
+              "family": "geographic",
+              "meaning": "region",
+              "qualifier": [
+                "of",
+                "state"
+              ]
+            }
+          },
+          {
+            "name": "zone",
+            "type": "string",
+            "description": "The zone the state belongs to, by India's Zonal Councils and the North Eastern Council.",
+            "constraints": {
+              "enum": [
+                "North",
+                "Central",
+                "East",
+                "West",
+                "South",
+                "North-East"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "residence",
+            "type": "string",
+            "description": "Whether the people live in villages or in towns.",
+            "constraints": {
+              "enum": [
+                "rural",
+                "urban"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "How many people the census counted.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "count"
+            }
+          },
+          {
+            "name": "female",
+            "type": "integer",
+            "description": "How many of them are female.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "PART": [
+                "of",
+                "people"
+              ]
+            }
+          },
+          {
+            "name": "over_6",
+            "type": "integer",
+            "description": "How many of them are aged seven or more, the people a literacy rate is taken over.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "PART": [
+                "of",
+                "people"
+              ]
+            }
+          },
+          {
+            "name": "literate",
+            "type": "integer",
+            "description": "How many of those aged seven or more can read and write with understanding in any language.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "PART": [
+                "of",
+                "over_6"
+              ]
+            }
+          },
+          {
+            "name": "literacy",
+            "type": "number",
+            "description": "The share of those aged seven or more who are literate. A state's rate weights its two rows by over_6.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "fraction",
+              "UNIT": [
+                "%"
+              ],
+              "WEIGHT": [
+                "over_6"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "state",
+          "residence"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ],
+    "ROLLUP": [
+      "state",
+      "to",
+      "zone"
+    ]
+  }
+}
