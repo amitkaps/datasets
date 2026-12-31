@@ -50,7 +50,7 @@
             "type": "string",
             "description": "Eight names belong to two players each.",
             "semantics": {
-              "family": "id",
+              "family": "identifier",
               "meaning": "name"
             }
           },

@@ -29,7 +29,7 @@ function typeOf(field: Field): string {
     case "textual":
       return datatype === "list" ? "list" : "string";
     case "geographic":
-    case "id":
+    case "identifier":
       return "string";
     case "temporal":
       if (field.meaning === "instant") return instantType(field);
