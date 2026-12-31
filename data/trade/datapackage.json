@@ -1,0 +1,107 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "trade",
+  "title": "Trade",
+  "description": "India's trade in goods with the United States, Russia, China and the European Union, each financial year from 2004-05 to 2021-22. India sells more to the United States than it buys, and buys far more from China.",
+  "licenses": [
+    {
+      "name": "GODL-India"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ministry of Commerce and Industry, in reply to the Rajya Sabha, via data.gov.in",
+      "path": "https://api.data.gov.in/resource/316ea4dc-aef6-4e87-a2de-b1150ab18d1d"
+    }
+  ],
+  "resources": [
+    {
+      "name": "trade",
+      "path": "trade.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "The financial year, named by the year it ends in on 31 March, so 2022 is 2021-22.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "year"
+              ]
+            }
+          },
+          {
+            "name": "partner",
+            "type": "string",
+            "description": "The country or union India traded with. The European Union counts the UK until it left in 2020.",
+            "constraints": {
+              "enum": [
+                "United States",
+                "Russia",
+                "China",
+                "European Union"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "exports",
+            "type": "integer",
+            "description": "Goods India sold to the partner, in millions of US dollars.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "USD million"
+              ]
+            }
+          },
+          {
+            "name": "imports",
+            "type": "integer",
+            "description": "Goods India bought from the partner, in millions of US dollars.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "USD million"
+              ]
+            }
+          },
+          {
+            "name": "balance",
+            "type": "integer",
+            "description": "Exports less imports, a surplus above 0 and a deficit below, as the source rounds it.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "SIGNED": [],
+              "UNIT": [
+                "USD million"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "partner",
+          "by",
+          "year"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}

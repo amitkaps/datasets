@@ -4,6 +4,7 @@ The datasets, a folder and a page for each. A page says what the rows are, where
 
 | Dataset | Rows | Shape | Good for |
 | --- | --- | --- | --- |
+| [Census](census/README.md) | 70 | cross-section | groups, composition, extremes, hierarchy |
 | [Diwali](diwali/README.md) | 35 | time series | distribution |
 | [Languages](languages/README.md) | 506 | cross-section | groups, distribution, extremes |
 | [Migration](migration/README.md) | 1,190 | network | flow, extremes, composition |
@@ -13,6 +14,7 @@ The datasets, a folder and a page for each. A page says what the rows are, where
 | [Oscars](oscars/README.md) | 98 | cross-section | groups, distribution, trend |
 | [Phones](phones/README.md) | 49 | cross-section | correlation, groups, extremes |
 | [Sample](sample/README.md) | 5 | cross-section | groups, composition |
+| [Trade](trade/README.md) | 72 | panel | trend, composition, groups |
 | [Updates](updates/README.md) | 731 | cross-section | distribution, groups, trend |
 
 Each folder holds the script that makes the CSV, the CSV, its descriptor and its Data Package, with any snapshots of its sources, as [the layout](../docs/design.md#layout) says. `pnpm data` makes this page and each dataset's, so neither is edited by hand.

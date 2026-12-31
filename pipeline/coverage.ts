@@ -51,6 +51,15 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
     tasks: ["groups", "distribution", "extremes"],
     hazards: ["a list in one column", "groups that overlap", "a city's name in two states"],
   },
+  census: {
+    shape: "cross-section",
+    tasks: ["groups", "composition", "extremes", "hierarchy"],
+    hazards: [
+      "a rate that needs a weight",
+      "counts from thousands to crores",
+      "state names of 2011",
+    ],
+  },
   diwali: {
     shape: "time series",
     tasks: ["distribution"],
@@ -90,6 +99,11 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
     shape: "cross-section",
     tasks: ["groups", "composition"],
     hazards: ["a field with one value"],
+  },
+  trade: {
+    shape: "panel",
+    tasks: ["trend", "composition", "groups"],
+    hazards: ["values on both sides of 0", "financial years"],
   },
 };
 

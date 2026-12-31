@@ -198,11 +198,44 @@ The mother tongues of every Indian city and town of at least 100,000 people in C
 
 Each of these is reviewed with its shape's batch.
 
+{#visframe}
+
+## Visframe's samples
+
+The samples in visframe's `static/sample-data`, reviewed one at a time against the cells above, as its copies move here.
+
+{#census}
+
+### census
+
+The states and union territories of Census 2011, each split into rural and urban people. Visframe's `india-census-2011` is a cross-section with a rate that needs a weight, and a state that rolls up to a zone. Splitting each state adds a composition.
+
+- Visframe's copy says its figures are approximate and names no table. Against the census it's wrong in a few places, like a density of 56 for Jammu & Kashmir where the census says 124. So it's rebuilt, not copied.
+- The source is the Primary Census Abstract on data.gov.in, under the Government Open Data Licence. Each state's rural and urban counts add up to its total, and the states' to India's, and the build checks both.
+- It leaves out three subdivisions of Manipur's Senapati district, so Manipur has 2.57 million people here where the census's final total has 2.86 million.
+- It has no land area, so there's no density. That waits for a second source that states area.
+- Visframe's regions name no source, so the zones here follow India's Zonal Councils.
+
+**Verdict:** host as `census`, rebuilt, with `state`, `zone`, `residence`, `people`, `female`, `over_6`, `literate` and `literacy`. Agreed.
+
+{#trade}
+
+### trade
+
+India's exports to and imports from the United States, Russia, China and the European Union, from visframe's `india-trade`. It fills a measure on both sides of 0, a surplus against a deficit, which no other dataset here has.
+
+- The source is a Ministry of Commerce table on data.gov.in, under the Government Open Data Licence. All 72 of visframe's rows match it.
+- The UK is left out, since the European Union counts it until it left. So is 2022-23, which counts ten months.
+- A later table gives the European Union to 2024-25, but the other partners would need theirs before a year is added.
+- Visframe names a financial year by the year it starts in. Here it's the year it ends in, as [money](#money) has it, so the two join.
+
+**Verdict:** host as `trade`, with `year`, `partner`, `exports`, `imports` and `balance`. Agreed.
+
 {#later}
 
 ## Later batches
 
-- **Visframe's samples.** The 15 in `static/sample-data`, each with its descriptor, reviewed against the cells above.
+- **Visframe's other samples.** The 15 in `static/sample-data` not yet here, each with its descriptor, reviewed as [the first two](#visframe) were.
 - **Visframe's labelled and benchmark files.** These are mostly pinned, since several can't be shared again. The hand labels stay in visframe, since the profiler is scored against them.
 - **New Indian sources.** These are monsoon rainfall by subdivision, electricity by source, migration between states and the tree of states, districts and sub-districts. Cyclone tracks, crop production and election results follow, each with its licence checked.
 - **Generators.** One for each cell no real dataset fills, and for the hazards.
