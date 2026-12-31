@@ -1,4 +1,4 @@
-# Day
+# Hours
 
 How women and men in India aged 15 to 59 spent the 24 hours of a day in 2024, by whether they're in the labour force. Women in it did 4.8 hours of unpaid work at home, and men in it 1.1.
 
@@ -11,7 +11,7 @@ How women and men in India aged 15 to 59 spent the 24 hours of a day in 2024, by
 | Source | [Data For India, How Indians spend their day, from the National Statistics Office's Time Use Survey, CC BY 4.0](https://www.dataforindia.com/time-use/) |
 | Licence | CC-BY-4.0 |
 
-[Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/day/day.csv), or read [its descriptor](day.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#day).
+[Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/hours/hours.csv), or read [its descriptor](hours.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#hours).
 
 ## Fields
 

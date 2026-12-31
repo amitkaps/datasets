@@ -1,0 +1,67 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "tongues",
+  "title": "Tongues",
+  "description": "India's languages and the mother tongues the census counts within each, with their speakers in 2011. Hindi holds 56 that are named, so 528 million people count as its speakers and 322 million of them named Hindi itself.",
+  "licenses": [
+    {
+      "name": "GODL-India"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Office of the Registrar General and Census Commissioner, India, Census 2011 Table C-16",
+      "path": "https://censusindia.gov.in/nada/index.php/catalog/10191"
+    }
+  ],
+  "resources": [
+    {
+      "name": "tongues",
+      "path": "tongues.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "language",
+            "type": "string",
+            "description": "The language, as the census groups mother tongues. Languages with fewer than 10,000 speakers are together as Other languages.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "tongue",
+            "type": "string",
+            "description": "The mother tongue people named. A language's own name is mostly one of them, like Hindi within Hindi. Those with fewer than 10,000 speakers are together as Other.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "How many people have it as their mother tongue. All the rows add up to India's 1.21 billion.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount"
+            }
+          }
+        ],
+        "primaryKey": [
+          "language",
+          "tongue"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}

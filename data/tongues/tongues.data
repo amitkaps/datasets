@@ -1,0 +1,14 @@
+DATA tongues
+  SOURCE data
+  LABEL "Tongues"
+  ABOUT "India's languages and the mother tongues the census counts within each, with their speakers in 2011. Hindi holds 56 that are named, so 528 million people count as its speakers and 322 million of them named Hindi itself."
+  CREDIT "Office of the Registrar General and Census Commissioner, India, Census 2011 Table C-16" at https://censusindia.gov.in/nada/index.php/catalog/10191
+  LICENSE GODL-India
+  FIELD language is categorical nominal
+    ABOUT "The language, as the census groups mother tongues. Languages with fewer than 10,000 speakers are together as Other languages."
+  FIELD tongue is categorical nominal
+    ABOUT "The mother tongue people named. A language's own name is mostly one of them, like Hindi within Hindi. Those with fewer than 10,000 speakers are together as Other."
+  FIELD people is quantitative amount
+    ABOUT "How many people have it as their mother tongue. All the rows add up to India's 1.21 billion."
+    DATATYPE integer
+  KEY language tongue

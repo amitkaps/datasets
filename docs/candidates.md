@@ -388,7 +388,7 @@ The share of India's workers and of its economy in each industry, from 1983 to 2
 
 Visframe uses 15 files of [The Pudding](https://github.com/the-pudding/data), two in its examples and 13 to test its profiler. All are under the MIT licence. That covers The Pudding's own work, and not always what it was gathered from. So the rule is to keep what The Pudding measured itself, and to tell the rest with Indian data.
 
-**Verdict:** mix and match. Keep `pockets` and `shades`, and add `tigers`, `day`, `censor` and `cricket`. Agreed.
+**Verdict:** mix and match. Keep `pockets` and `shades`, and add `tigers`, `hours`, `censor` and `cricket`. Agreed.
 
 {#pockets}
 
@@ -427,9 +427,9 @@ India's tigers in each state every four years from 2006 to 2022, in place of The
 
 **Verdict:** host as `tigers`, with `state`, `code`, `landscape`, `year` and `tigers`. Agreed.
 
-{#day}
+{#hours}
 
-### day
+### hours
 
 How women and men spend the 24 hours of a day, in place of The Pudding's women in headlines.
 
@@ -438,7 +438,7 @@ How women and men spend the 24 hours of a day, in place of The Pudding's women i
 - Each group's seven activities add up to 24, so it's a composition that every reader knows the whole of.
 - The article's other charts split activities in other ways, so they can't join this one. The survey's own files could give states and ages, and would be a review of their own.
 
-**Verdict:** host as `day`, with `gender`, `work`, `activity` and `hours`, 28 rows. Agreed.
+**Verdict:** host as `hours`, with `gender`, `work`, `activity` and `hours`, 28 rows. Agreed.
 
 {#censor}
 
@@ -481,7 +481,7 @@ The files visframe tests its profiler with stay pinned there. A dataset hosted h
 
 ## Networks and trees
 
-What's proposed in place of visframe's last five samples. `alphabet` is kept. `miserables` and `flare` make way for an Indian network and an Indian tree.
+What takes the place of visframe's last five samples. `alphabet` is kept. `miserables` and `flare` make way for an Indian network and an Indian tree.
 
 {#alphabet}
 
@@ -489,9 +489,10 @@ What's proposed in place of visframe's last five samples. `alphabet` is kept. `m
 
 How often each letter appears in English text, 26 rows. It's kept, since everyone knows what to expect of it.
 
-- Visframe's shares come from a book on codes, through a web page that states no licence. So they'd be counted again from books in the public domain, and may differ a little.
+- Visframe's shares come from a book on codes, through a web page that states no licence. So they're counted again from six novels in the public domain, which hold three million letters.
+- Each new share is within half a point of the old one, and E, T, A and O still lead in that order.
 
-**Verdict:** host as `alphabet`, with `letter` and `share`, once counted again. Keeping it is agreed.
+**Verdict:** host as `alphabet`, with `letter` and `share`. Agreed.
 
 {#metro}
 
@@ -503,19 +504,22 @@ Bangalore's Namma Metro, for a map in the style of Harry Beck's of the London Un
 - A row is a line's stop, with the station, its place in the line's order and its coordinates. Three stations are on two lines each. So Beck's straightened map and the true map come from the same rows.
 - [A second source](https://github.com/Vonter/bmrcl-ridership-hourly) has the passengers between each pair of 83 stations for 18 days of August 2025. The operator gave it under the Right to Information Act, and it's under the same licence. It could follow as a flow of its own, and it's older than the Pink Line.
 
-**Verdict:** host as `metro`, with `line`, `stop`, `station`, `code`, `latitude` and `longitude`. Proposed.
+**Verdict:** host as `metro`, with `line`, `stop`, `station`, `code`, `latitude` and `longitude`. Agreed.
 
 {#mahabharata}
 
 ### mahabharata
 
-The Mahabharata's characters, linked when they appear in a section together, in place of `miserables`, which does the same for Les Misérables.
+The Mahabharata's characters, linked when a section names them both, in place of `miserables`, which does the same for Les Misérables.
 
-- No open table of this was found. It'd be counted from Kisari Mohan Ganguli's English translation, which is in the public domain.
-- The names need a list written by hand, since Arjuna is also Partha and Dhananjaya. About 60 main characters, each with a side, Pandava, Kaurava or neither, keep the chart readable.
+- No open table of this was found. It's counted from Kisari Mohan Ganguli's English translation, which is in the public domain.
+- The names are a list written by hand, since Arjuna is also Partha and Dhananjaya. A phrase like `son of Drona` counts as the son and not as Drona.
+- Draupadi is often called Krishna in the first four books. There Krishna counts only by his other names.
+- Characters who share a name with another are left out, like Uttara, Chitrasena, Lakshmana and the three called Rama. So are gods, and Sanjaya and Vaisampayana, who tell the story.
+- Nearly every pair shares a section or two, so a link needs ten. It's still a dense network, with 789 links, and a chart may ask for more.
 - A family tree is the other way to draw them. Wikidata's links join 94 of its characters, and [one atlas](https://github.com/siddhartha047/epic-character-atlas) has read only the first part of the book. Both have gaps, so the family would follow once it's checked by hand.
 
-**Verdict:** host as `mahabharata`, with `source`, `target` and `sections`. Proposed.
+**Verdict:** host as `mahabharata`, with `source`, `source_side`, `target`, `target_side` and `sections`. Agreed.
 
 {#tongues}
 
@@ -523,19 +527,35 @@ The Mahabharata's characters, linked when they appear in a section together, in 
 
 India's languages and the mother tongues within each, as a tree with a size, in place of `flare`.
 
-- The source is the census table that [`languages`](#languages) reads, under the Government Open Data Licence. The census groups the mother tongues into 122 languages. The snapshot kept only the languages, so it'd be fetched again with the mother tongues, which the source has.
+- The source is Census 2011's Table C-16 for the whole country, from the census's own site. The copy on data.gov.in that [`languages`](#languages) reads counts towns only, where Bhojpuri has a tenth of its speakers.
+- The census groups the mother tongues into 121 languages, and leaves the rest unnamed. It names a mother tongue when 10,000 people or more speak it.
 - It says something people argue about, that Bhojpuri, Rajasthani and Chhattisgarhi are counted within Hindi.
-- That table counts towns only. The same table with villages is on the census's own site, and would be better if it can be had.
 
-**Verdict:** host as `tongues`, with `language`, `tongue` and `people`. Proposed.
+**Verdict:** host as `tongues`, with `language`, `tongue` and `people`. Agreed.
 
 {#mughals}
 
 ### mughals
 
-The family tree of the Mughal emperors, for a tree with no size, where the order of birth matters. Wikidata has 128 links from parent to child below Humayun, under CC0. The birth years have to be checked first.
+The family tree of the Mughal emperors, for a tree with no size, where the order of birth matters.
 
-**Verdict:** host as `mughals`, with `person`, `parent`, `born`, `died` and `reigned`. Proposed.
+- The source is Wikidata, under CC0. It holds 124 people from Babur down. The tree keeps the 17 emperors, their children and the princes between them, 82 people in all.
+- Wikidata gives two years for seven people, and it writes some names oddly. The script states each choice, and leaves out four children who are a legend, stated twice or doubtful.
+- The reigns are the ones histories commonly give, stated by hand, since Wikidata has few of them.
+
+**Verdict:** host as `mughals`, with `person`, `parent`, `gender`, `born`, `died`, `reign_start` and `reign_end`. Agreed.
+
+{#stars}
+
+### stars
+
+How far America's best high school basketball players went, for the story where each player falls to the level they stopped at.
+
+- The source is The Pudding's own table for [its essay](https://pudding.cool/2019/03/hype/), under its MIT licence. The Pudding worked out the levels itself, from Basketball Reference's facts. So its names, ranks and levels are kept, and the statistics aren't.
+- It covers every ranked player from 1998 to 2013, 1,535 of them. Visframe's story reads the 100 of 2002, which are the rows of that year.
+- [`cricket`](#cricket) stays, since it tells how careers rise and fall by season, and this tells where they end.
+
+**Verdict:** host as `stars`, with `year`, `place`, `name`, `rank` and `level`. Agreed.
 
 {#networks-out}
 
