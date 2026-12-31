@@ -1,0 +1,24 @@
+DATA roads
+  SOURCE data
+  LABEL "Roads"
+  ABOUT "India's road accidents each year from 1970 to 2024, with the people killed and injured. Accidents and deaths rose together until 2010. Since then accidents have levelled off, and deaths have kept rising."
+  CREDIT "Ministry of Road Transport and Highways, via data.gov.in, Year-wise Details of Road Accidents, Persons Killed and Injured from 1970 to 2024" at https://api.data.gov.in/resource/1414414c-bab9-4fbd-afdb-294ec5ad9b80
+  LICENSE GODL-India
+  FIELD year is temporal instant GRAIN year
+    ABOUT "The year. It's every ten years to 1990, then every year from 1995, so join the points in this order."
+  FIELD accidents is quantitative count
+    ABOUT "How many road accidents the police recorded."
+    DATATYPE integer
+  FIELD killed is quantitative count
+    ABOUT "How many people died in them."
+    DATATYPE integer
+  FIELD injured is quantitative count
+    ABOUT "How many people were injured in them."
+    DATATYPE integer
+  FIELD people is quantitative count
+    ABOUT "How many people lived in India, to the nearest thousand. It dips after 2011, since that year is the census's count and the others are projections."
+    DATATYPE integer
+  FIELD vehicles is quantitative count
+    ABOUT "How many motor vehicles were registered, to the nearest thousand. It's empty for 2023 and 2024, which the source doesn't have yet."
+    DATATYPE integer
+  KEY year

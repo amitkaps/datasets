@@ -1,0 +1,113 @@
+year,sector,industry,workers,economy
+1983,Agriculture,Agriculture,68.71,33.37
+1983,Industry,Mining,0.59,3.2
+1983,Industry,Manufacturing,10.66,17.87
+1983,Industry,Utilities,0.43,2.18
+1983,Industry,Construction,2.26,5.3
+1983,Services,Trade & hotels,6.46,7.75
+1983,Services,Transport & communication,2.61,4.6
+1983,Services,Finance & other services,8.29,25.75
+1988,Agriculture,Agriculture,65.78,29.53
+1988,Industry,Mining,0.71,2.83
+1988,Industry,Manufacturing,10.89,17.81
+1988,Industry,Utilities,0.43,2.58
+1988,Industry,Construction,3.76,6.11
+1988,Services,Trade & hotels,7.12,8.04
+1988,Services,Transport & communication,2.71,5.48
+1988,Services,Finance & other services,8.59,27.62
+1994,Agriculture,Agriculture,64.89,29.17
+1994,Industry,Mining,0.71,2.77
+1994,Industry,Manufacturing,10.46,17.27
+1994,Industry,Utilities,0.5,3.21
+1994,Industry,Construction,3.11,5.81
+1994,Services,Trade & hotels,7.42,8.28
+1994,Services,Transport & communication,2.97,6.15
+1994,Services,Finance & other services,9.95,27.34
+2000,Agriculture,Agriculture,61.82,25.13
+2000,Industry,Mining,0.56,2.53
+2000,Industry,Manufacturing,10.33,16.6
+2000,Industry,Utilities,0.4,3.16
+2000,Industry,Construction,4.32,6.7
+2000,Services,Trade & hotels,9.79,9.16
+2000,Services,Transport & communication,4,6.77
+2000,Services,Finance & other services,8.8,29.95
+2005,Agriculture,Agriculture,58.5,19.54
+2005,Industry,Mining,0.57,3.23
+2005,Industry,Manufacturing,11.51,17.36
+2005,Industry,Utilities,0.37,2.67
+2005,Industry,Construction,5.57,8.8
+2005,Services,Trade & hotels,10.24,10.41
+2005,Services,Transport & communication,4.43,7.71
+2005,Services,Finance & other services,8.81,30.27
+2012,Agriculture,Agriculture,48.9,18.53
+2012,Industry,Mining,0.54,3.22
+2012,Industry,Manufacturing,12.6,17.39
+2012,Industry,Utilities,0.52,2.3
+2012,Industry,Construction,10.6,9.59
+2012,Services,Trade & hotels,10.96,10.9
+2012,Services,Transport & communication,4.83,6.53
+2012,Services,Finance & other services,11.05,31.54
+2018,Agriculture,Agriculture,43.14,18.25
+2018,Industry,Mining,0.4,2.17
+2018,Industry,Manufacturing,12.23,16.55
+2018,Industry,Utilities,0.6,2.75
+2018,Industry,Construction,12,7.74
+2018,Services,Trade & hotels,12.13,12.13
+2018,Services,Transport & communication,5.8,6.43
+2018,Services,Finance & other services,13.69,33.98
+2019,Agriculture,Agriculture,43.49,17.64
+2019,Industry,Mining,0.36,
+2019,Industry,Manufacturing,11.72,
+2019,Industry,Utilities,0.54,
+2019,Industry,Construction,11.86,
+2019,Services,Trade & hotels,13.26,
+2019,Services,Transport & communication,5.94,
+2019,Services,Finance & other services,12.83,
+2020,Agriculture,Agriculture,46.4,18.33
+2020,Industry,Mining,0.29,
+2020,Industry,Manufacturing,10.93,
+2020,Industry,Utilities,0.61,
+2020,Industry,Construction,11.86,
+2020,Services,Trade & hotels,12.74,
+2020,Services,Transport & communication,5.25,
+2020,Services,Finance & other services,11.92,
+2021,Agriculture,Agriculture,46.2,20.35
+2021,Industry,Mining,0.3,
+2021,Industry,Manufacturing,11.11,
+2021,Industry,Utilities,0.57,
+2021,Industry,Construction,12.35,
+2021,Services,Trade & hotels,11.89,
+2021,Services,Transport & communication,5.61,
+2021,Services,Finance & other services,11.98,
+2022,Agriculture,Agriculture,45.49,18.95
+2022,Industry,Mining,0.33,
+2022,Industry,Manufacturing,11.2,
+2022,Industry,Utilities,0.56,
+2022,Industry,Construction,13.37,
+2022,Services,Trade & hotels,12,
+2022,Services,Transport & communication,5.57,
+2022,Services,Finance & other services,11.48,
+2023,Agriculture,Agriculture,46.11,18.05
+2023,Industry,Mining,0.27,
+2023,Industry,Manufacturing,11.67,
+2023,Industry,Utilities,0.57,
+2023,Industry,Construction,11.83,
+2023,Services,Trade & hotels,12.27,
+2023,Services,Transport & communication,5.51,
+2023,Services,Finance & other services,11.77,
+2024,Agriculture,Agriculture,44.82,17.79
+2024,Industry,Mining,0.25,
+2024,Industry,Manufacturing,11.59,
+2024,Industry,Utilities,0.57,
+2024,Industry,Construction,12.26,
+2024,Services,Trade & hotels,12.53,11.41
+2024,Services,Transport & communication,5.78,6.2
+2024,Services,Finance & other services,12.21,36.79
+2025,Agriculture,Agriculture,43.03,17.94
+2025,Industry,Mining,0.28,1.8
+2025,Industry,Manufacturing,12.14,13.89
+2025,Industry,Utilities,0.66,2.69
+2025,Industry,Construction,12.04,8.75
+2025,Services,Trade & hotels,12.94,
+2025,Services,Transport & communication,5.81,
+2025,Services,Finance & other services,13.11,

@@ -1,0 +1,20 @@
+DATA jobs
+  SOURCE data
+  LABEL "Jobs"
+  ABOUT "The share of India's workers in each industry from 1983 to 2025, beside its share of the economy. Farming went from 69% of workers to 43%, and still employs the most people. It makes less than a fifth of the economy."
+  CREDIT "Data For India, The move away from agriculture, by Abhishek Waghmare, from the National Statistics Office's surveys, CC BY 4.0" at https://www.dataforindia.com/agriculture-shift/
+  LICENSE CC-BY-4.0
+  FIELD year is temporal instant GRAIN year
+    ABOUT "The year of the survey. The surveys came about every five years until 2018, and every year since."
+  FIELD sector is categorical ordinal in Agriculture, Industry, Services
+    ABOUT "The sector the industry belongs to."
+  FIELD industry is categorical nominal
+    ABOUT "The industry. Finance and other services also holds real estate, professional services, government, health and education."
+  FIELD workers is quantitative fraction
+    ABOUT "The share of the country's workers in the industry. A year's shares add up to 100."
+    UNIT %
+  FIELD economy is quantitative fraction
+    ABOUT "The industry's share of gross value added, the value of what the country makes. It's empty in the years the source gives it only for whole sectors, from 2019 on for most industries."
+    UNIT %
+  KEY industry by year
+  ROLLUP industry to sector

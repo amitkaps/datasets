@@ -1,0 +1,96 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "roads",
+  "title": "Roads",
+  "description": "India's road accidents each year from 1970 to 2024, with the people killed and injured. Accidents and deaths rose together until 2010. Since then accidents have levelled off, and deaths have kept rising.",
+  "licenses": [
+    {
+      "name": "GODL-India"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ministry of Road Transport and Highways, via data.gov.in, Year-wise Details of Road Accidents, Persons Killed and Injured from 1970 to 2024",
+      "path": "https://api.data.gov.in/resource/1414414c-bab9-4fbd-afdb-294ec5ad9b80"
+    }
+  ],
+  "resources": [
+    {
+      "name": "roads",
+      "path": "roads.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "The year. It's every ten years to 1990, then every year from 1995, so join the points in this order.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "year"
+              ]
+            }
+          },
+          {
+            "name": "accidents",
+            "type": "integer",
+            "description": "How many road accidents the police recorded.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "count"
+            }
+          },
+          {
+            "name": "killed",
+            "type": "integer",
+            "description": "How many people died in them.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "count"
+            }
+          },
+          {
+            "name": "injured",
+            "type": "integer",
+            "description": "How many people were injured in them.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "count"
+            }
+          },
+          {
+            "name": "people",
+            "type": "integer",
+            "description": "How many people lived in India, to the nearest thousand. It dips after 2011, since that year is the census's count and the others are projections.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "count"
+            }
+          },
+          {
+            "name": "vehicles",
+            "type": "integer",
+            "description": "How many motor vehicles were registered, to the nearest thousand. It's empty for 2023 and 2024, which the source doesn't have yet.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "count"
+            }
+          }
+        ],
+        "primaryKey": [
+          "year"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "power",
+  "title": "Power",
+  "description": "The electricity made in each Indian state from each source, in the financial years 2020-21 to 2024-25. Solar more than doubled. Coal grew by more units still, and makes about seven of every ten.",
+  "licenses": [
+    {
+      "name": "GODL-India"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ministry of Power, via data.gov.in, State/UT-wise Details of Generation Data from Various Sources from 2020-21 to 2025-26",
+      "path": "https://api.data.gov.in/resource/680a78ee-343a-4ddb-b033-af105f5ff75d"
+    }
+  ],
+  "resources": [
+    {
+      "name": "power",
+      "path": "power.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string",
+            "description": "The state or union territory the power was made in, which may not be where it's used. Dadra and Nagar Haveli and Daman and Diu are apart, as in the source, though they merged in 2020.",
+            "semantics": {
+              "family": "geographic",
+              "meaning": "region",
+              "qualifier": [
+                "of",
+                "state"
+              ]
+            }
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "The state's two-letter code, as on its number plates, like UP for Uttar Pradesh. It fits where the name is too long to draw.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "The financial year, named by the year it ends in, so 2025 is April 2024 to March 2025.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "GRAIN": [
+                "year"
+              ]
+            }
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "What the power was made from. Bagasse is the dry pulp left from sugarcane.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "The kind of source. Large hydro counts as renewable, as in the source.",
+            "constraints": {
+              "enum": [
+                "fossil",
+                "nuclear",
+                "renewable"
+              ]
+            },
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "units",
+            "type": "number",
+            "description": "How much was made, in millions of units. A unit is a kilowatt-hour, as on an electricity bill.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "GWh"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "state",
+          "source",
+          "by",
+          "year"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "SOURCE": [
+      "data"
+    ],
+    "ROLLUP": [
+      "source",
+      "to",
+      "kind"
+    ]
+  }
+}

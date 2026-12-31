@@ -1,0 +1,871 @@
+state,code,year,source,kind,units
+Andaman & Nicobar Islands,AN,2021,Diesel,fossil,118.48
+Andaman & Nicobar Islands,AN,2021,Small hydro,renewable,14.69
+Andaman & Nicobar Islands,AN,2021,Solar,renewable,24.82
+Andaman & Nicobar Islands,AN,2022,Diesel,fossil,117.24
+Andaman & Nicobar Islands,AN,2022,Small hydro,renewable,13.26
+Andaman & Nicobar Islands,AN,2022,Solar,renewable,21.51
+Andaman & Nicobar Islands,AN,2023,Diesel,fossil,214.57
+Andaman & Nicobar Islands,AN,2023,Small hydro,renewable,13.94
+Andaman & Nicobar Islands,AN,2023,Solar,renewable,23.94
+Andaman & Nicobar Islands,AN,2024,Diesel,fossil,335.79
+Andaman & Nicobar Islands,AN,2024,Small hydro,renewable,12
+Andaman & Nicobar Islands,AN,2024,Solar,renewable,27.5
+Andaman & Nicobar Islands,AN,2025,Diesel,fossil,374.18
+Andaman & Nicobar Islands,AN,2025,Small hydro,renewable,14.4
+Andaman & Nicobar Islands,AN,2025,Solar,renewable,24.59
+Andhra Pradesh,AP,2021,Coal,fossil,46145.71
+Andhra Pradesh,AP,2021,Gas,fossil,3323.24
+Andhra Pradesh,AP,2021,Large hydro,renewable,3280.12
+Andhra Pradesh,AP,2021,Small hydro,renewable,351.23
+Andhra Pradesh,AP,2021,Wind,renewable,6557.75
+Andhra Pradesh,AP,2021,Solar,renewable,6956.1
+Andhra Pradesh,AP,2021,Biomass,renewable,135.21
+Andhra Pradesh,AP,2021,Bagasse,renewable,67.66
+Andhra Pradesh,AP,2021,Other renewable,renewable,65.88
+Andhra Pradesh,AP,2022,Coal,fossil,53326.74
+Andhra Pradesh,AP,2022,Gas,fossil,2094.34
+Andhra Pradesh,AP,2022,Large hydro,renewable,3113.83
+Andhra Pradesh,AP,2022,Small hydro,renewable,384.08
+Andhra Pradesh,AP,2022,Wind,renewable,7134.58
+Andhra Pradesh,AP,2022,Solar,renewable,7832.51
+Andhra Pradesh,AP,2022,Biomass,renewable,104.85
+Andhra Pradesh,AP,2022,Bagasse,renewable,72.7
+Andhra Pradesh,AP,2022,Other renewable,renewable,133.88
+Andhra Pradesh,AP,2023,Coal,fossil,60931.93
+Andhra Pradesh,AP,2023,Gas,fossil,610
+Andhra Pradesh,AP,2023,Large hydro,renewable,3747.58
+Andhra Pradesh,AP,2023,Small hydro,renewable,410.9
+Andhra Pradesh,AP,2023,Wind,renewable,7426.46
+Andhra Pradesh,AP,2023,Solar,renewable,8140.72
+Andhra Pradesh,AP,2023,Biomass,renewable,54.86
+Andhra Pradesh,AP,2023,Bagasse,renewable,99.93
+Andhra Pradesh,AP,2023,Other renewable,renewable,279.04
+Andhra Pradesh,AP,2024,Coal,fossil,71241.24
+Andhra Pradesh,AP,2024,Gas,fossil,2.41
+Andhra Pradesh,AP,2024,Large hydro,renewable,1373.19
+Andhra Pradesh,AP,2024,Small hydro,renewable,127.1
+Andhra Pradesh,AP,2024,Wind,renewable,8644
+Andhra Pradesh,AP,2024,Solar,renewable,8300.03
+Andhra Pradesh,AP,2024,Biomass,renewable,18.75
+Andhra Pradesh,AP,2024,Bagasse,renewable,66.63
+Andhra Pradesh,AP,2024,Other renewable,renewable,307.97
+Andhra Pradesh,AP,2025,Coal,fossil,72832.94
+Andhra Pradesh,AP,2025,Gas,fossil,34.04
+Andhra Pradesh,AP,2025,Large hydro,renewable,3303.08
+Andhra Pradesh,AP,2025,Small hydro,renewable,294.36
+Andhra Pradesh,AP,2025,Wind,renewable,7235.04
+Andhra Pradesh,AP,2025,Solar,renewable,7993.48
+Andhra Pradesh,AP,2025,Biomass,renewable,19.61
+Andhra Pradesh,AP,2025,Bagasse,renewable,52.34
+Andhra Pradesh,AP,2025,Other renewable,renewable,307.4
+Arunachal Pradesh,AR,2021,Large hydro,renewable,3451.34
+Arunachal Pradesh,AR,2021,Small hydro,renewable,0.55
+Arunachal Pradesh,AR,2021,Solar,renewable,1.54
+Arunachal Pradesh,AR,2022,Large hydro,renewable,4161.28
+Arunachal Pradesh,AR,2022,Small hydro,renewable,0.41
+Arunachal Pradesh,AR,2022,Solar,renewable,1.72
+Arunachal Pradesh,AR,2023,Large hydro,renewable,4820.94
+Arunachal Pradesh,AR,2023,Small hydro,renewable,2.55
+Arunachal Pradesh,AR,2023,Solar,renewable,22.27
+Arunachal Pradesh,AR,2023,Other renewable,renewable,0.03
+Arunachal Pradesh,AR,2024,Large hydro,renewable,4278.18
+Arunachal Pradesh,AR,2024,Small hydro,renewable,0.66
+Arunachal Pradesh,AR,2024,Solar,renewable,1.89
+Arunachal Pradesh,AR,2025,Large hydro,renewable,4205.16
+Arunachal Pradesh,AR,2025,Small hydro,renewable,0.58
+Arunachal Pradesh,AR,2025,Solar,renewable,1.3
+Assam,AS,2021,Coal,fossil,2976.74
+Assam,AS,2021,Gas,fossil,2721.4
+Assam,AS,2021,Large hydro,renewable,270.87
+Assam,AS,2021,Small hydro,renewable,38.15
+Assam,AS,2021,Solar,renewable,13.37
+Assam,AS,2022,Coal,fossil,4201.45
+Assam,AS,2022,Gas,fossil,3399.1
+Assam,AS,2022,Large hydro,renewable,676.24
+Assam,AS,2022,Small hydro,renewable,40.46
+Assam,AS,2022,Solar,renewable,81.64
+Assam,AS,2023,Coal,fossil,5026.24
+Assam,AS,2023,Gas,fossil,3366.84
+Assam,AS,2023,Large hydro,renewable,481.6
+Assam,AS,2023,Small hydro,renewable,62.66
+Assam,AS,2023,Solar,renewable,216.35
+Assam,AS,2024,Coal,fossil,5058.11
+Assam,AS,2024,Gas,fossil,3375.27
+Assam,AS,2024,Large hydro,renewable,614.7
+Assam,AS,2024,Small hydro,renewable,64.2
+Assam,AS,2024,Solar,renewable,316.31
+Assam,AS,2024,Other renewable,renewable,0.75
+Assam,AS,2025,Coal,fossil,4787.2
+Assam,AS,2025,Gas,fossil,3407.99
+Assam,AS,2025,Large hydro,renewable,998.75
+Assam,AS,2025,Small hydro,renewable,208.55
+Assam,AS,2025,Solar,renewable,305.52
+Assam,AS,2025,Other renewable,renewable,0.3
+Bihar,BR,2021,Coal,fossil,33866.14
+Bihar,BR,2021,Small hydro,renewable,43.2
+Bihar,BR,2021,Solar,renewable,160.63
+Bihar,BR,2021,Biomass,renewable,21.3
+Bihar,BR,2021,Bagasse,renewable,1.48
+Bihar,BR,2022,Coal,fossil,43940.4
+Bihar,BR,2022,Small hydro,renewable,8.77
+Bihar,BR,2022,Solar,renewable,163.08
+Bihar,BR,2022,Biomass,renewable,2.14
+Bihar,BR,2022,Bagasse,renewable,65.84
+Bihar,BR,2023,Coal,fossil,55200.21
+Bihar,BR,2023,Small hydro,renewable,12.63
+Bihar,BR,2023,Solar,renewable,169.53
+Bihar,BR,2023,Bagasse,renewable,106.68
+Bihar,BR,2024,Coal,fossil,58361.8
+Bihar,BR,2024,Small hydro,renewable,5.92
+Bihar,BR,2024,Solar,renewable,195.19
+Bihar,BR,2024,Bagasse,renewable,140.98
+Bihar,BR,2025,Coal,fossil,60757.75
+Bihar,BR,2025,Small hydro,renewable,14.54
+Bihar,BR,2025,Solar,renewable,325.86
+Bihar,BR,2025,Bagasse,renewable,104.7
+Chandigarh,CH,2021,Solar,renewable,10.16
+Chandigarh,CH,2022,Solar,renewable,14.19
+Chandigarh,CH,2023,Solar,renewable,12.61
+Chandigarh,CH,2024,Solar,renewable,11.7
+Chandigarh,CH,2025,Solar,renewable,8.79
+Chhattisgarh,CG,2021,Coal,fossil,134614.5
+Chhattisgarh,CG,2021,Large hydro,renewable,419.19
+Chhattisgarh,CG,2021,Small hydro,renewable,145.52
+Chhattisgarh,CG,2021,Solar,renewable,370.8
+Chhattisgarh,CG,2021,Biomass,renewable,1089.32
+Chhattisgarh,CG,2021,Bagasse,renewable,28.25
+Chhattisgarh,CG,2022,Coal,fossil,140870.87
+Chhattisgarh,CG,2022,Large hydro,renewable,404.13
+Chhattisgarh,CG,2022,Small hydro,renewable,185.67
+Chhattisgarh,CG,2022,Solar,renewable,436.56
+Chhattisgarh,CG,2022,Biomass,renewable,1307.27
+Chhattisgarh,CG,2022,Bagasse,renewable,8.7
+Chhattisgarh,CG,2023,Coal,fossil,142599.2
+Chhattisgarh,CG,2023,Large hydro,renewable,237.37
+Chhattisgarh,CG,2023,Small hydro,renewable,155.92
+Chhattisgarh,CG,2023,Solar,renewable,635.42
+Chhattisgarh,CG,2023,Biomass,renewable,1194.6
+Chhattisgarh,CG,2023,Bagasse,renewable,17.1
+Chhattisgarh,CG,2024,Coal,fossil,162388.63
+Chhattisgarh,CG,2024,Large hydro,renewable,321.76
+Chhattisgarh,CG,2024,Small hydro,renewable,145.54
+Chhattisgarh,CG,2024,Solar,renewable,943.75
+Chhattisgarh,CG,2024,Biomass,renewable,1368.61
+Chhattisgarh,CG,2024,Bagasse,renewable,19.54
+Chhattisgarh,CG,2025,Coal,fossil,166431.38
+Chhattisgarh,CG,2025,Large hydro,renewable,419.42
+Chhattisgarh,CG,2025,Small hydro,renewable,139.34
+Chhattisgarh,CG,2025,Solar,renewable,1523.27
+Chhattisgarh,CG,2025,Biomass,renewable,1543.26
+Chhattisgarh,CG,2025,Bagasse,renewable,20.05
+Dadra & Nagar Haveli,DN,2021,Solar,renewable,11.96
+Dadra & Nagar Haveli,DN,2022,Solar,renewable,49.16
+Dadra & Nagar Haveli,DN,2023,Solar,renewable,27.4
+Dadra & Nagar Haveli,DN,2023,Biomass,renewable,3.22
+Dadra & Nagar Haveli,DN,2024,Solar,renewable,15.74
+Dadra & Nagar Haveli,DN,2024,Biomass,renewable,13.12
+Dadra & Nagar Haveli,DN,2025,Solar,renewable,15.87
+Dadra & Nagar Haveli,DN,2025,Biomass,renewable,12.76
+Daman & Diu,DD,2021,Solar,renewable,29.52
+Daman & Diu,DD,2021,Biomass,renewable,10.53
+Daman & Diu,DD,2022,Solar,renewable,35.35
+Daman & Diu,DD,2022,Biomass,renewable,12.32
+Delhi,DL,2021,Gas,fossil,5304.01
+Delhi,DL,2021,Solar,renewable,189.99
+Delhi,DL,2021,Other renewable,renewable,236.71
+Delhi,DL,2022,Gas,fossil,4948.57
+Delhi,DL,2022,Solar,renewable,225.84
+Delhi,DL,2022,Other renewable,renewable,232.89
+Delhi,DL,2023,Gas,fossil,3784.3
+Delhi,DL,2023,Solar,renewable,236.11
+Delhi,DL,2023,Other renewable,renewable,294.09
+Delhi,DL,2024,Gas,fossil,3755.14
+Delhi,DL,2024,Solar,renewable,206.53
+Delhi,DL,2024,Other renewable,renewable,522.28
+Delhi,DL,2025,Gas,fossil,3878.01
+Delhi,DL,2025,Solar,renewable,206.53
+Delhi,DL,2025,Other renewable,renewable,542.41
+Goa,GA,2021,Solar,renewable,1.46
+Goa,GA,2022,Solar,renewable,15.93
+Goa,GA,2022,Other renewable,renewable,0.89
+Goa,GA,2023,Solar,renewable,14.87
+Goa,GA,2023,Other renewable,renewable,5.09
+Goa,GA,2024,Solar,renewable,59.99
+Goa,GA,2024,Other renewable,renewable,7.96
+Goa,GA,2025,Solar,renewable,57.11
+Goa,GA,2025,Other renewable,renewable,8.14
+Gujarat,GJ,2021,Coal,fossil,71637.55
+Gujarat,GJ,2021,Lignite,fossil,5421.24
+Gujarat,GJ,2021,Gas,fossil,18877.21
+Gujarat,GJ,2021,Nuclear,nuclear,3712.96
+Gujarat,GJ,2021,Large hydro,renewable,4233.36
+Gujarat,GJ,2021,Small hydro,renewable,211.94
+Gujarat,GJ,2021,Wind,renewable,13058.52
+Gujarat,GJ,2021,Solar,renewable,4633.81
+Gujarat,GJ,2021,Biomass,renewable,43.15
+Gujarat,GJ,2021,Bagasse,renewable,19.37
+Gujarat,GJ,2021,Other renewable,renewable,10.61
+Gujarat,GJ,2022,Coal,fossil,43884.4
+Gujarat,GJ,2022,Lignite,fossil,5684.02
+Gujarat,GJ,2022,Gas,fossil,7353.85
+Gujarat,GJ,2022,Nuclear,nuclear,3503.47
+Gujarat,GJ,2022,Large hydro,renewable,2621.51
+Gujarat,GJ,2022,Small hydro,renewable,192.1
+Gujarat,GJ,2022,Wind,renewable,17854.77
+Gujarat,GJ,2022,Solar,renewable,6774.5
+Gujarat,GJ,2022,Bagasse,renewable,18.16
+Gujarat,GJ,2023,Coal,fossil,47596.58
+Gujarat,GJ,2023,Lignite,fossil,5726.35
+Gujarat,GJ,2023,Gas,fossil,2158.69
+Gujarat,GJ,2023,Nuclear,nuclear,3639.91
+Gujarat,GJ,2023,Large hydro,renewable,6133.14
+Gujarat,GJ,2023,Small hydro,renewable,213.1
+Gujarat,GJ,2023,Wind,renewable,19206.22
+Gujarat,GJ,2023,Solar,renewable,10335.32
+Gujarat,GJ,2023,Bagasse,renewable,5.76
+Gujarat,GJ,2023,Other renewable,renewable,2.24
+Gujarat,GJ,2024,Coal,fossil,70781
+Gujarat,GJ,2024,Lignite,fossil,5816.43
+Gujarat,GJ,2024,Gas,fossil,8185.06
+Gujarat,GJ,2024,Nuclear,nuclear,7576.86
+Gujarat,GJ,2024,Large hydro,renewable,4556.33
+Gujarat,GJ,2024,Small hydro,renewable,217.68
+Gujarat,GJ,2024,Wind,renewable,24794.5
+Gujarat,GJ,2024,Solar,renewable,13468.91
+Gujarat,GJ,2024,Bagasse,renewable,2.13
+Gujarat,GJ,2025,Coal,fossil,79769.84
+Gujarat,GJ,2025,Lignite,fossil,5245.75
+Gujarat,GJ,2025,Gas,fossil,8411.7
+Gujarat,GJ,2025,Nuclear,nuclear,12301.55
+Gujarat,GJ,2025,Large hydro,renewable,6028.52
+Gujarat,GJ,2025,Small hydro,renewable,205.98
+Gujarat,GJ,2025,Wind,renewable,25440.9
+Gujarat,GJ,2025,Solar,renewable,20219.48
+Gujarat,GJ,2025,Biomass,renewable,107.62
+Haryana,HR,2021,Coal,fossil,13994.58
+Haryana,HR,2021,Gas,fossil,901.8
+Haryana,HR,2021,Small hydro,renewable,276.58
+Haryana,HR,2021,Solar,renewable,162.95
+Haryana,HR,2021,Biomass,renewable,178.88
+Haryana,HR,2021,Bagasse,renewable,142.34
+Haryana,HR,2022,Coal,fossil,22847.43
+Haryana,HR,2022,Gas,fossil,120.3
+Haryana,HR,2022,Small hydro,renewable,270.13
+Haryana,HR,2022,Solar,renewable,572.85
+Haryana,HR,2022,Biomass,renewable,171.6
+Haryana,HR,2022,Bagasse,renewable,96.75
+Haryana,HR,2022,Other renewable,renewable,24.09
+Haryana,HR,2023,Coal,fossil,32136.68
+Haryana,HR,2023,Gas,fossil,2.59
+Haryana,HR,2023,Small hydro,renewable,241.9
+Haryana,HR,2023,Solar,renewable,555.2
+Haryana,HR,2023,Biomass,renewable,356.07
+Haryana,HR,2023,Bagasse,renewable,203.01
+Haryana,HR,2023,Other renewable,renewable,63.55
+Haryana,HR,2024,Coal,fossil,28060.15
+Haryana,HR,2024,Gas,fossil,137.28
+Haryana,HR,2024,Small hydro,renewable,222.05
+Haryana,HR,2024,Solar,renewable,992.91
+Haryana,HR,2024,Biomass,renewable,294.12
+Haryana,HR,2024,Bagasse,renewable,83.6
+Haryana,HR,2024,Other renewable,renewable,58.82
+Haryana,HR,2025,Coal,fossil,30228.56
+Haryana,HR,2025,Gas,fossil,215.37
+Haryana,HR,2025,Small hydro,renewable,314.64
+Haryana,HR,2025,Solar,renewable,1470.02
+Haryana,HR,2025,Biomass,renewable,359.23
+Haryana,HR,2025,Bagasse,renewable,44.6
+Haryana,HR,2025,Other renewable,renewable,49.13
+Himachal Pradesh,HP,2021,Large hydro,renewable,37473.47
+Himachal Pradesh,HP,2021,Small hydro,renewable,2123.78
+Himachal Pradesh,HP,2021,Solar,renewable,36.52
+Himachal Pradesh,HP,2022,Large hydro,renewable,36459.64
+Himachal Pradesh,HP,2022,Small hydro,renewable,1999.47
+Himachal Pradesh,HP,2022,Solar,renewable,44.29
+Himachal Pradesh,HP,2023,Large hydro,renewable,38666.98
+Himachal Pradesh,HP,2023,Small hydro,renewable,2854.07
+Himachal Pradesh,HP,2023,Solar,renewable,58.76
+Himachal Pradesh,HP,2024,Large hydro,renewable,36365.85
+Himachal Pradesh,HP,2024,Small hydro,renewable,2526.98
+Himachal Pradesh,HP,2024,Solar,renewable,59.54
+Himachal Pradesh,HP,2025,Large hydro,renewable,39386.29
+Himachal Pradesh,HP,2025,Small hydro,renewable,3040.9
+Himachal Pradesh,HP,2025,Solar,renewable,107.24
+Jammu & Kashmir,JK,2021,Large hydro,renewable,17002.68
+Jammu & Kashmir,JK,2021,Small hydro,renewable,429.88
+Jammu & Kashmir,JK,2021,Solar,renewable,9.42
+Jammu & Kashmir,JK,2022,Large hydro,renewable,17074.02
+Jammu & Kashmir,JK,2022,Small hydro,renewable,414.1
+Jammu & Kashmir,JK,2022,Solar,renewable,1.71
+Jammu & Kashmir,JK,2023,Large hydro,renewable,16777.42
+Jammu & Kashmir,JK,2023,Small hydro,renewable,393.2
+Jammu & Kashmir,JK,2024,Large hydro,renewable,15874.24
+Jammu & Kashmir,JK,2024,Small hydro,renewable,408.69
+Jammu & Kashmir,JK,2025,Large hydro,renewable,15200.65
+Jammu & Kashmir,JK,2025,Small hydro,renewable,395.17
+Jharkhand,JH,2021,Coal,fossil,27219.97
+Jharkhand,JH,2021,Large hydro,renewable,223.09
+Jharkhand,JH,2021,Small hydro,renewable,9.31
+Jharkhand,JH,2021,Solar,renewable,17.16
+Jharkhand,JH,2022,Coal,fossil,28338.72
+Jharkhand,JH,2022,Large hydro,renewable,547.96
+Jharkhand,JH,2022,Small hydro,renewable,10.49
+Jharkhand,JH,2022,Solar,renewable,18.21
+Jharkhand,JH,2023,Coal,fossil,30472.78
+Jharkhand,JH,2023,Large hydro,renewable,305.47
+Jharkhand,JH,2023,Small hydro,renewable,2.4
+Jharkhand,JH,2023,Solar,renewable,19.7
+Jharkhand,JH,2024,Coal,fossil,35764.81
+Jharkhand,JH,2024,Large hydro,renewable,196.8
+Jharkhand,JH,2024,Small hydro,renewable,5.52
+Jharkhand,JH,2024,Solar,renewable,17.64
+Jharkhand,JH,2025,Coal,fossil,38812.21
+Jharkhand,JH,2025,Large hydro,renewable,269.12
+Jharkhand,JH,2025,Small hydro,renewable,6.25
+Jharkhand,JH,2025,Solar,renewable,17.64
+Karnataka,KA,2021,Coal,fossil,19861.24
+Karnataka,KA,2021,Nuclear,nuclear,7093.92
+Karnataka,KA,2021,Large hydro,renewable,12587.35
+Karnataka,KA,2021,Small hydro,renewable,2199.68
+Karnataka,KA,2021,Wind,renewable,9610.91
+Karnataka,KA,2021,Solar,renewable,13238.86
+Karnataka,KA,2021,Biomass,renewable,211.79
+Karnataka,KA,2021,Bagasse,renewable,2589.09
+Karnataka,KA,2022,Coal,fossil,30505.26
+Karnataka,KA,2022,Nuclear,nuclear,7492.05
+Karnataka,KA,2022,Large hydro,renewable,13936.46
+Karnataka,KA,2022,Small hydro,renewable,2460.91
+Karnataka,KA,2022,Wind,renewable,9491.62
+Karnataka,KA,2022,Solar,renewable,13169.43
+Karnataka,KA,2022,Biomass,renewable,174.08
+Karnataka,KA,2022,Bagasse,renewable,3338.24
+Karnataka,KA,2023,Coal,fossil,35014.3
+Karnataka,KA,2023,Nuclear,nuclear,7443.24
+Karnataka,KA,2023,Large hydro,renewable,13157.34
+Karnataka,KA,2023,Small hydro,renewable,2308.59
+Karnataka,KA,2023,Wind,renewable,9967.89
+Karnataka,KA,2023,Solar,renewable,14153.79
+Karnataka,KA,2023,Biomass,renewable,106.9
+Karnataka,KA,2023,Bagasse,renewable,3037.31
+Karnataka,KA,2024,Coal,fossil,44466.58
+Karnataka,KA,2024,Nuclear,nuclear,7502.65
+Karnataka,KA,2024,Large hydro,renewable,8973.17
+Karnataka,KA,2024,Small hydro,renewable,1370.76
+Karnataka,KA,2024,Wind,renewable,10950.2
+Karnataka,KA,2024,Solar,renewable,15404.09
+Karnataka,KA,2024,Biomass,renewable,47.45
+Karnataka,KA,2024,Bagasse,renewable,2754.06
+Karnataka,KA,2025,Coal,fossil,44367.93
+Karnataka,KA,2025,Gas,fossil,314.38
+Karnataka,KA,2025,Nuclear,nuclear,7358.02
+Karnataka,KA,2025,Large hydro,renewable,14056
+Karnataka,KA,2025,Small hydro,renewable,2259.49
+Karnataka,KA,2025,Wind,renewable,13620.33
+Karnataka,KA,2025,Solar,renewable,15699.63
+Karnataka,KA,2025,Biomass,renewable,32.15
+Karnataka,KA,2025,Bagasse,renewable,2474.25
+Kerala,KL,2021,Diesel,fossil,7.83
+Kerala,KL,2021,Naphtha,fossil,101.41
+Kerala,KL,2021,Large hydro,renewable,6628.39
+Kerala,KL,2021,Small hydro,renewable,640.58
+Kerala,KL,2021,Wind,renewable,130.42
+Kerala,KL,2021,Solar,renewable,275.44
+Kerala,KL,2021,Bagasse,renewable,45.68
+Kerala,KL,2021,Other renewable,renewable,0.01
+Kerala,KL,2022,Large hydro,renewable,9317.44
+Kerala,KL,2022,Small hydro,renewable,932.37
+Kerala,KL,2022,Wind,renewable,136.41
+Kerala,KL,2022,Solar,renewable,496.93
+Kerala,KL,2022,Bagasse,renewable,48.92
+Kerala,KL,2023,Diesel,fossil,0.12
+Kerala,KL,2023,Large hydro,renewable,7989
+Kerala,KL,2023,Small hydro,renewable,824.34
+Kerala,KL,2023,Wind,renewable,179.32
+Kerala,KL,2023,Solar,renewable,879.75
+Kerala,KL,2023,Bagasse,renewable,62.85
+Kerala,KL,2024,Large hydro,renewable,5155.72
+Kerala,KL,2024,Small hydro,renewable,716.31
+Kerala,KL,2024,Wind,renewable,214.53
+Kerala,KL,2024,Solar,renewable,1195.28
+Kerala,KL,2024,Bagasse,renewable,78.08
+Kerala,KL,2024,Other renewable,renewable,0.04
+Kerala,KL,2025,Diesel,fossil,1.53
+Kerala,KL,2025,Large hydro,renewable,6733.99
+Kerala,KL,2025,Small hydro,renewable,814.29
+Kerala,KL,2025,Wind,renewable,119.85
+Kerala,KL,2025,Solar,renewable,1711.83
+Kerala,KL,2025,Bagasse,renewable,20.53
+Kerala,KL,2025,Other renewable,renewable,56.64
+Ladakh,LA,2021,Large hydro,renewable,376.21
+Ladakh,LA,2022,Large hydro,renewable,405.98
+Ladakh,LA,2023,Large hydro,renewable,402.78
+Ladakh,LA,2024,Large hydro,renewable,388.48
+Ladakh,LA,2025,Large hydro,renewable,413.06
+Lakshadweep,LD,2021,Solar,renewable,0.45
+Lakshadweep,LD,2022,Solar,renewable,0.3
+Lakshadweep,LD,2023,Diesel,fossil,15.02
+Lakshadweep,LD,2023,Solar,renewable,0.1
+Lakshadweep,LD,2024,Diesel,fossil,64.79
+Lakshadweep,LD,2024,Solar,renewable,0.09
+Lakshadweep,LD,2025,Diesel,fossil,66.94
+Lakshadweep,LD,2025,Solar,renewable,0.09
+Madhya Pradesh,MP,2021,Coal,fossil,123089.78
+Madhya Pradesh,MP,2021,Large hydro,renewable,6477.33
+Madhya Pradesh,MP,2021,Small hydro,renewable,281.76
+Madhya Pradesh,MP,2021,Wind,renewable,3913.45
+Madhya Pradesh,MP,2021,Solar,renewable,4202.03
+Madhya Pradesh,MP,2021,Biomass,renewable,0.48
+Madhya Pradesh,MP,2021,Bagasse,renewable,82.57
+Madhya Pradesh,MP,2021,Other renewable,renewable,37.57
+Madhya Pradesh,MP,2022,Coal,fossil,129634.45
+Madhya Pradesh,MP,2022,Large hydro,renewable,4686.72
+Madhya Pradesh,MP,2022,Small hydro,renewable,221.43
+Madhya Pradesh,MP,2022,Wind,renewable,4346.66
+Madhya Pradesh,MP,2022,Solar,renewable,4006.7
+Madhya Pradesh,MP,2022,Biomass,renewable,25.35
+Madhya Pradesh,MP,2022,Bagasse,renewable,82.2
+Madhya Pradesh,MP,2022,Other renewable,renewable,34.4
+Madhya Pradesh,MP,2023,Coal,fossil,135838.47
+Madhya Pradesh,MP,2023,Large hydro,renewable,7309.07
+Madhya Pradesh,MP,2023,Small hydro,renewable,357.97
+Madhya Pradesh,MP,2023,Wind,renewable,4486.72
+Madhya Pradesh,MP,2023,Solar,renewable,3839.3
+Madhya Pradesh,MP,2023,Biomass,renewable,38.76
+Madhya Pradesh,MP,2023,Bagasse,renewable,113.05
+Madhya Pradesh,MP,2023,Other renewable,renewable,36.93
+Madhya Pradesh,MP,2024,Coal,fossil,148680.03
+Madhya Pradesh,MP,2024,Large hydro,renewable,6444.78
+Madhya Pradesh,MP,2024,Small hydro,renewable,469.6
+Madhya Pradesh,MP,2024,Wind,renewable,4949.78
+Madhya Pradesh,MP,2024,Solar,renewable,4025.19
+Madhya Pradesh,MP,2024,Biomass,renewable,84.62
+Madhya Pradesh,MP,2024,Bagasse,renewable,97.01
+Madhya Pradesh,MP,2024,Other renewable,renewable,28.83
+Madhya Pradesh,MP,2025,Coal,fossil,146116.76
+Madhya Pradesh,MP,2025,Large hydro,renewable,7606.73
+Madhya Pradesh,MP,2025,Small hydro,renewable,482.19
+Madhya Pradesh,MP,2025,Wind,renewable,4712.84
+Madhya Pradesh,MP,2025,Solar,renewable,7123.73
+Madhya Pradesh,MP,2025,Biomass,renewable,61.95
+Madhya Pradesh,MP,2025,Bagasse,renewable,121.55
+Madhya Pradesh,MP,2025,Other renewable,renewable,65.06
+Maharashtra,MH,2021,Coal,fossil,98173.83
+Maharashtra,MH,2021,Gas,fossil,5963.43
+Maharashtra,MH,2021,Nuclear,nuclear,7886.62
+Maharashtra,MH,2021,Large hydro,renewable,5548.46
+Maharashtra,MH,2021,Small hydro,renewable,802.71
+Maharashtra,MH,2021,Wind,renewable,6384.74
+Maharashtra,MH,2021,Solar,renewable,3089.46
+Maharashtra,MH,2021,Biomass,renewable,328.23
+Maharashtra,MH,2021,Bagasse,renewable,3627.43
+Maharashtra,MH,2021,Other renewable,renewable,0.1
+Maharashtra,MH,2022,Coal,fossil,116485.92
+Maharashtra,MH,2022,Gas,fossil,6124.19
+Maharashtra,MH,2022,Nuclear,nuclear,8602.18
+Maharashtra,MH,2022,Large hydro,renewable,6007.38
+Maharashtra,MH,2022,Small hydro,renewable,787.16
+Maharashtra,MH,2022,Wind,renewable,7085.98
+Maharashtra,MH,2022,Solar,renewable,3187.18
+Maharashtra,MH,2022,Biomass,renewable,316.79
+Maharashtra,MH,2022,Bagasse,renewable,4468.31
+Maharashtra,MH,2022,Other renewable,renewable,0.22
+Maharashtra,MH,2023,Coal,fossil,124477.47
+Maharashtra,MH,2023,Gas,fossil,2429.56
+Maharashtra,MH,2023,Nuclear,nuclear,8985.48
+Maharashtra,MH,2023,Large hydro,renewable,5894.29
+Maharashtra,MH,2023,Small hydro,renewable,766.73
+Maharashtra,MH,2023,Wind,renewable,7243.06
+Maharashtra,MH,2023,Solar,renewable,4387.85
+Maharashtra,MH,2023,Biomass,renewable,236.48
+Maharashtra,MH,2023,Bagasse,renewable,4572.03
+Maharashtra,MH,2023,Other renewable,renewable,0.44
+Maharashtra,MH,2024,Coal,fossil,132924.8
+Maharashtra,MH,2024,Gas,fossil,3970.83
+Maharashtra,MH,2024,Nuclear,nuclear,8112.38
+Maharashtra,MH,2024,Large hydro,renewable,5264.49
+Maharashtra,MH,2024,Small hydro,renewable,888.48
+Maharashtra,MH,2024,Wind,renewable,8228.97
+Maharashtra,MH,2024,Solar,renewable,5814.13
+Maharashtra,MH,2024,Biomass,renewable,304.61
+Maharashtra,MH,2024,Bagasse,renewable,3495.82
+Maharashtra,MH,2024,Other renewable,renewable,33.4
+Maharashtra,MH,2025,Coal,fossil,131157.23
+Maharashtra,MH,2025,Gas,fossil,5390.97
+Maharashtra,MH,2025,Nuclear,nuclear,8467.44
+Maharashtra,MH,2025,Large hydro,renewable,5635.24
+Maharashtra,MH,2025,Small hydro,renewable,855.48
+Maharashtra,MH,2025,Wind,renewable,7659.71
+Maharashtra,MH,2025,Solar,renewable,7725.2
+Maharashtra,MH,2025,Biomass,renewable,259.41
+Maharashtra,MH,2025,Bagasse,renewable,3001.04
+Maharashtra,MH,2025,Other renewable,renewable,90.35
+Manipur,MN,2021,Large hydro,renewable,621.62
+Manipur,MN,2021,Solar,renewable,7.71
+Manipur,MN,2022,Large hydro,renewable,455.48
+Manipur,MN,2022,Solar,renewable,6.72
+Manipur,MN,2023,Large hydro,renewable,477.98
+Manipur,MN,2023,Solar,renewable,8.17
+Manipur,MN,2023,Other renewable,renewable,0.63
+Manipur,MN,2024,Large hydro,renewable,298.18
+Manipur,MN,2024,Solar,renewable,7.73
+Manipur,MN,2024,Other renewable,renewable,1.23
+Manipur,MN,2025,Large hydro,renewable,706.37
+Manipur,MN,2025,Solar,renewable,8.68
+Meghalaya,ML,2021,Large hydro,renewable,1151.99
+Meghalaya,ML,2021,Small hydro,renewable,56.79
+Meghalaya,ML,2022,Large hydro,renewable,841.82
+Meghalaya,ML,2022,Small hydro,renewable,44.21
+Meghalaya,ML,2022,Solar,renewable,0.47
+Meghalaya,ML,2023,Large hydro,renewable,980.25
+Meghalaya,ML,2023,Small hydro,renewable,72.16
+Meghalaya,ML,2024,Large hydro,renewable,808.58
+Meghalaya,ML,2024,Small hydro,renewable,66.55
+Meghalaya,ML,2025,Large hydro,renewable,905.58
+Meghalaya,ML,2025,Small hydro,renewable,116.65
+Mizoram,MZ,2021,Large hydro,renewable,158.85
+Mizoram,MZ,2021,Small hydro,renewable,31.07
+Mizoram,MZ,2021,Solar,renewable,2.45
+Mizoram,MZ,2022,Large hydro,renewable,137.44
+Mizoram,MZ,2022,Small hydro,renewable,26.41
+Mizoram,MZ,2022,Solar,renewable,1.68
+Mizoram,MZ,2023,Large hydro,renewable,204.13
+Mizoram,MZ,2023,Small hydro,renewable,59.06
+Mizoram,MZ,2023,Solar,renewable,3.21
+Mizoram,MZ,2024,Large hydro,renewable,118.63
+Mizoram,MZ,2024,Small hydro,renewable,95.93
+Mizoram,MZ,2024,Solar,renewable,3.19
+Mizoram,MZ,2025,Large hydro,renewable,240.3
+Mizoram,MZ,2025,Small hydro,renewable,52.11
+Mizoram,MZ,2025,Solar,renewable,25.38
+Nagaland,NL,2021,Large hydro,renewable,203.86
+Nagaland,NL,2021,Small hydro,renewable,69.77
+Nagaland,NL,2022,Large hydro,renewable,100.55
+Nagaland,NL,2022,Small hydro,renewable,63.47
+Nagaland,NL,2023,Large hydro,renewable,177.37
+Nagaland,NL,2023,Small hydro,renewable,111.95
+Nagaland,NL,2024,Large hydro,renewable,165.47
+Nagaland,NL,2024,Small hydro,renewable,81.14
+Nagaland,NL,2025,Large hydro,renewable,215.02
+Nagaland,NL,2025,Small hydro,renewable,98.62
+Odisha,OD,2021,Coal,fossil,55206.47
+Odisha,OD,2021,Large hydro,renewable,6859.97
+Odisha,OD,2021,Small hydro,renewable,358.8
+Odisha,OD,2021,Solar,renewable,476.26
+Odisha,OD,2021,Biomass,renewable,42.71
+Odisha,OD,2022,Coal,fossil,60161.29
+Odisha,OD,2022,Large hydro,renewable,5230.63
+Odisha,OD,2022,Small hydro,renewable,377.32
+Odisha,OD,2022,Solar,renewable,603.71
+Odisha,OD,2022,Biomass,renewable,100.08
+Odisha,OD,2023,Coal,fossil,64874.24
+Odisha,OD,2023,Large hydro,renewable,5462.81
+Odisha,OD,2023,Small hydro,renewable,424.92
+Odisha,OD,2023,Solar,renewable,706.24
+Odisha,OD,2023,Biomass,renewable,60.95
+Odisha,OD,2024,Coal,fossil,66019.81
+Odisha,OD,2024,Large hydro,renewable,6162.2
+Odisha,OD,2024,Small hydro,renewable,407.97
+Odisha,OD,2024,Solar,renewable,757.69
+Odisha,OD,2024,Biomass,renewable,96.07
+Odisha,OD,2025,Coal,fossil,68638.78
+Odisha,OD,2025,Large hydro,renewable,6285.36
+Odisha,OD,2025,Small hydro,renewable,457.2
+Odisha,OD,2025,Solar,renewable,786.75
+Odisha,OD,2025,Biomass,renewable,53.8
+Puducherry,PY,2021,Gas,fossil,232.15
+Puducherry,PY,2021,Solar,renewable,6.39
+Puducherry,PY,2022,Gas,fossil,251.13
+Puducherry,PY,2022,Solar,renewable,12.24
+Puducherry,PY,2023,Gas,fossil,233.07
+Puducherry,PY,2023,Solar,renewable,12.24
+Puducherry,PY,2024,Gas,fossil,224.1
+Puducherry,PY,2024,Solar,renewable,12.24
+Puducherry,PY,2025,Gas,fossil,204.95
+Puducherry,PY,2025,Solar,renewable,12.24
+Punjab,PB,2021,Coal,fossil,17994.79
+Punjab,PB,2021,Large hydro,renewable,4747.03
+Punjab,PB,2021,Small hydro,renewable,690.33
+Punjab,PB,2021,Solar,renewable,1356.48
+Punjab,PB,2021,Biomass,renewable,585.99
+Punjab,PB,2021,Bagasse,renewable,231.5
+Punjab,PB,2021,Other renewable,renewable,0.17
+Punjab,PB,2022,Coal,fossil,24175.82
+Punjab,PB,2022,Large hydro,renewable,3709.73
+Punjab,PB,2022,Small hydro,renewable,983.37
+Punjab,PB,2022,Solar,renewable,1473.41
+Punjab,PB,2022,Biomass,renewable,576.83
+Punjab,PB,2022,Bagasse,renewable,208.3
+Punjab,PB,2022,Other renewable,renewable,0.24
+Punjab,PB,2023,Coal,fossil,31506.16
+Punjab,PB,2023,Large hydro,renewable,4399.65
+Punjab,PB,2023,Small hydro,renewable,682.48
+Punjab,PB,2023,Solar,renewable,2778.66
+Punjab,PB,2023,Biomass,renewable,497.68
+Punjab,PB,2023,Bagasse,renewable,210.76
+Punjab,PB,2024,Coal,fossil,32462.85
+Punjab,PB,2024,Large hydro,renewable,4676.42
+Punjab,PB,2024,Small hydro,renewable,636.97
+Punjab,PB,2024,Solar,renewable,2673.99
+Punjab,PB,2024,Biomass,renewable,613.44
+Punjab,PB,2024,Bagasse,renewable,197.99
+Punjab,PB,2025,Coal,fossil,33575.21
+Punjab,PB,2025,Large hydro,renewable,4126.11
+Punjab,PB,2025,Small hydro,renewable,734.01
+Punjab,PB,2025,Solar,renewable,1372.73
+Punjab,PB,2025,Biomass,renewable,692.06
+Punjab,PB,2025,Bagasse,renewable,348.11
+Rajasthan,RJ,2021,Coal,fossil,36738.05
+Rajasthan,RJ,2021,Lignite,fossil,8478.53
+Rajasthan,RJ,2021,Gas,fossil,1018.69
+Rajasthan,RJ,2021,Nuclear,nuclear,7386.05
+Rajasthan,RJ,2021,Large hydro,renewable,469.63
+Rajasthan,RJ,2021,Small hydro,renewable,10.64
+Rajasthan,RJ,2021,Wind,renewable,5708.27
+Rajasthan,RJ,2021,Solar,renewable,10384.24
+Rajasthan,RJ,2021,Biomass,renewable,413.24
+Rajasthan,RJ,2022,Coal,fossil,40846.37
+Rajasthan,RJ,2022,Lignite,fossil,8762.03
+Rajasthan,RJ,2022,Gas,fossil,1499.01
+Rajasthan,RJ,2022,Nuclear,nuclear,8308.85
+Rajasthan,RJ,2022,Large hydro,renewable,481.84
+Rajasthan,RJ,2022,Small hydro,renewable,7.85
+Rajasthan,RJ,2022,Wind,renewable,6493.19
+Rajasthan,RJ,2022,Solar,renewable,17219.88
+Rajasthan,RJ,2022,Biomass,renewable,378.4
+Rajasthan,RJ,2023,Coal,fossil,46966.68
+Rajasthan,RJ,2023,Lignite,fossil,9001.71
+Rajasthan,RJ,2023,Gas,fossil,1450.33
+Rajasthan,RJ,2023,Nuclear,nuclear,6587.27
+Rajasthan,RJ,2023,Large hydro,renewable,967.43
+Rajasthan,RJ,2023,Small hydro,renewable,7.17
+Rajasthan,RJ,2023,Wind,renewable,6111.41
+Rajasthan,RJ,2023,Solar,renewable,34474.43
+Rajasthan,RJ,2023,Biomass,renewable,397.05
+Rajasthan,RJ,2024,Coal,fossil,51701.62
+Rajasthan,RJ,2024,Lignite,fossil,8776.46
+Rajasthan,RJ,2024,Gas,fossil,1144.62
+Rajasthan,RJ,2024,Nuclear,nuclear,7059.67
+Rajasthan,RJ,2024,Large hydro,renewable,1013.97
+Rajasthan,RJ,2024,Small hydro,renewable,7.45
+Rajasthan,RJ,2024,Wind,renewable,8390.67
+Rajasthan,RJ,2024,Solar,renewable,38363.28
+Rajasthan,RJ,2024,Biomass,renewable,387.55
+Rajasthan,RJ,2025,Coal,fossil,56545.08
+Rajasthan,RJ,2025,Lignite,fossil,8520.18
+Rajasthan,RJ,2025,Gas,fossil,921.9
+Rajasthan,RJ,2025,Nuclear,nuclear,7430.95
+Rajasthan,RJ,2025,Large hydro,renewable,905.8
+Rajasthan,RJ,2025,Small hydro,renewable,4.15
+Rajasthan,RJ,2025,Wind,renewable,6941.26
+Rajasthan,RJ,2025,Solar,renewable,49101.62
+Rajasthan,RJ,2025,Biomass,renewable,400.85
+Sikkim,SK,2021,Large hydro,renewable,10879.5
+Sikkim,SK,2021,Small hydro,renewable,55.96
+Sikkim,SK,2022,Large hydro,renewable,11493.9
+Sikkim,SK,2022,Small hydro,renewable,12.35
+Sikkim,SK,2023,Large hydro,renewable,11696.79
+Sikkim,SK,2023,Small hydro,renewable,12.35
+Sikkim,SK,2024,Large hydro,renewable,8609.85
+Sikkim,SK,2024,Small hydro,renewable,12.35
+Sikkim,SK,2025,Large hydro,renewable,2012.67
+Sikkim,SK,2025,Small hydro,renewable,12.35
+Tamil Nadu,TN,2021,Coal,fossil,32329.41
+Tamil Nadu,TN,2021,Lignite,fossil,16605.91
+Tamil Nadu,TN,2021,Gas,fossil,2264.73
+Tamil Nadu,TN,2021,Nuclear,nuclear,13664.72
+Tamil Nadu,TN,2021,Large hydro,renewable,5212.71
+Tamil Nadu,TN,2021,Small hydro,renewable,244.77
+Tamil Nadu,TN,2021,Wind,renewable,14564.99
+Tamil Nadu,TN,2021,Solar,renewable,6115.48
+Tamil Nadu,TN,2021,Biomass,renewable,152.23
+Tamil Nadu,TN,2021,Bagasse,renewable,581.57
+Tamil Nadu,TN,2022,Coal,fossil,36802.55
+Tamil Nadu,TN,2022,Lignite,fossil,22647.99
+Tamil Nadu,TN,2022,Gas,fossil,1732.22
+Tamil Nadu,TN,2022,Nuclear,nuclear,15625.26
+Tamil Nadu,TN,2022,Large hydro,renewable,5212.07
+Tamil Nadu,TN,2022,Small hydro,renewable,293.17
+Tamil Nadu,TN,2022,Wind,renewable,15821.18
+Tamil Nadu,TN,2022,Solar,renewable,7172.88
+Tamil Nadu,TN,2022,Biomass,renewable,116.66
+Tamil Nadu,TN,2022,Bagasse,renewable,657.4
+Tamil Nadu,TN,2023,Coal,fossil,43761
+Tamil Nadu,TN,2023,Lignite,fossil,21460.28
+Tamil Nadu,TN,2023,Gas,fossil,1861.12
+Tamil Nadu,TN,2023,Naphtha,fossil,0.83
+Tamil Nadu,TN,2023,Nuclear,nuclear,16012.57
+Tamil Nadu,TN,2023,Large hydro,renewable,5965.77
+Tamil Nadu,TN,2023,Small hydro,renewable,296.71
+Tamil Nadu,TN,2023,Wind,renewable,16913.85
+Tamil Nadu,TN,2023,Solar,renewable,9419.39
+Tamil Nadu,TN,2023,Biomass,renewable,126.93
+Tamil Nadu,TN,2023,Bagasse,renewable,869.56
+Tamil Nadu,TN,2024,Coal,fossil,54058.3
+Tamil Nadu,TN,2024,Lignite,fossil,19356.9
+Tamil Nadu,TN,2024,Gas,fossil,1918.59
+Tamil Nadu,TN,2024,Naphtha,fossil,0.03
+Tamil Nadu,TN,2024,Nuclear,nuclear,14811.22
+Tamil Nadu,TN,2024,Large hydro,renewable,3563.28
+Tamil Nadu,TN,2024,Small hydro,renewable,206
+Tamil Nadu,TN,2024,Wind,renewable,16908.08
+Tamil Nadu,TN,2024,Solar,renewable,11737.48
+Tamil Nadu,TN,2024,Biomass,renewable,129.14
+Tamil Nadu,TN,2024,Bagasse,renewable,622.61
+Tamil Nadu,TN,2025,Coal,fossil,53376.75
+Tamil Nadu,TN,2025,Lignite,fossil,19228.84
+Tamil Nadu,TN,2025,Gas,fossil,1615.77
+Tamil Nadu,TN,2025,Nuclear,nuclear,17493.39
+Tamil Nadu,TN,2025,Large hydro,renewable,4602.72
+Tamil Nadu,TN,2025,Small hydro,renewable,256.6
+Tamil Nadu,TN,2025,Wind,renewable,17326.66
+Tamil Nadu,TN,2025,Solar,renewable,15739.3
+Tamil Nadu,TN,2025,Biomass,renewable,106.9
+Tamil Nadu,TN,2025,Bagasse,renewable,377.99
+Telangana,TG,2021,Coal,fossil,44760.76
+Telangana,TG,2021,Large hydro,renewable,3645.38
+Telangana,TG,2021,Small hydro,renewable,67.27
+Telangana,TG,2021,Wind,renewable,220.91
+Telangana,TG,2021,Solar,renewable,6351.04
+Telangana,TG,2021,Biomass,renewable,164.11
+Telangana,TG,2021,Bagasse,renewable,61
+Telangana,TG,2021,Other renewable,renewable,69.05
+Telangana,TG,2022,Coal,fossil,51550.06
+Telangana,TG,2022,Large hydro,renewable,5626.63
+Telangana,TG,2022,Small hydro,renewable,91
+Telangana,TG,2022,Wind,renewable,275.69
+Telangana,TG,2022,Solar,renewable,6536.94
+Telangana,TG,2022,Biomass,renewable,111.13
+Telangana,TG,2022,Bagasse,renewable,103.95
+Telangana,TG,2022,Other renewable,renewable,227.2
+Telangana,TG,2023,Coal,fossil,50738.2
+Telangana,TG,2023,Large hydro,renewable,6010.07
+Telangana,TG,2023,Small hydro,renewable,91.71
+Telangana,TG,2023,Wind,renewable,279.23
+Telangana,TG,2023,Solar,renewable,6745.46
+Telangana,TG,2023,Biomass,renewable,21.48
+Telangana,TG,2023,Bagasse,renewable,132.94
+Telangana,TG,2023,Other renewable,renewable,159.08
+Telangana,TG,2024,Coal,fossil,56913.73
+Telangana,TG,2024,Large hydro,renewable,1243.29
+Telangana,TG,2024,Small hydro,renewable,58.87
+Telangana,TG,2024,Wind,renewable,304.63
+Telangana,TG,2024,Solar,renewable,6884.68
+Telangana,TG,2024,Biomass,renewable,10.57
+Telangana,TG,2024,Bagasse,renewable,95.08
+Telangana,TG,2024,Other renewable,renewable,155.29
+Telangana,TG,2025,Coal,fossil,56969.2
+Telangana,TG,2025,Large hydro,renewable,5270.78
+Telangana,TG,2025,Small hydro,renewable,74.48
+Telangana,TG,2025,Wind,renewable,290.6
+Telangana,TG,2025,Solar,renewable,6941.75
+Telangana,TG,2025,Biomass,renewable,12.61
+Telangana,TG,2025,Bagasse,renewable,64.28
+Telangana,TG,2025,Other renewable,renewable,257.96
+Tripura,TR,2021,Gas,fossil,7043.21
+Tripura,TR,2021,Small hydro,renewable,9.58
+Tripura,TR,2021,Solar,renewable,6.04
+Tripura,TR,2022,Gas,fossil,6332.25
+Tripura,TR,2022,Small hydro,renewable,1.44
+Tripura,TR,2022,Solar,renewable,6.18
+Tripura,TR,2023,Gas,fossil,7079.48
+Tripura,TR,2023,Solar,renewable,6.58
+Tripura,TR,2024,Gas,fossil,6353.31
+Tripura,TR,2024,Solar,renewable,7.01
+Tripura,TR,2025,Gas,fossil,5099.65
+Tripura,TR,2025,Solar,renewable,5.97
+Uttar Pradesh,UP,2021,Coal,fossil,119592.96
+Uttar Pradesh,UP,2021,Gas,fossil,2470.75
+Uttar Pradesh,UP,2021,Nuclear,nuclear,3284.81
+Uttar Pradesh,UP,2021,Large hydro,renewable,1572.35
+Uttar Pradesh,UP,2021,Small hydro,renewable,164.91
+Uttar Pradesh,UP,2021,Solar,renewable,1856.19
+Uttar Pradesh,UP,2021,Biomass,renewable,135.82
+Uttar Pradesh,UP,2021,Bagasse,renewable,3590.87
+Uttar Pradesh,UP,2022,Coal,fossil,130698.93
+Uttar Pradesh,UP,2022,Gas,fossil,1148.49
+Uttar Pradesh,UP,2022,Nuclear,nuclear,3580.25
+Uttar Pradesh,UP,2022,Large hydro,renewable,1402.68
+Uttar Pradesh,UP,2022,Small hydro,renewable,162.54
+Uttar Pradesh,UP,2022,Solar,renewable,2900.41
+Uttar Pradesh,UP,2022,Biomass,renewable,85.2
+Uttar Pradesh,UP,2022,Bagasse,renewable,3160.39
+Uttar Pradesh,UP,2022,Other renewable,renewable,20.4
+Uttar Pradesh,UP,2023,Coal,fossil,151154.99
+Uttar Pradesh,UP,2023,Gas,fossil,908.23
+Uttar Pradesh,UP,2023,Nuclear,nuclear,3192.62
+Uttar Pradesh,UP,2023,Large hydro,renewable,974.04
+Uttar Pradesh,UP,2023,Small hydro,renewable,234.69
+Uttar Pradesh,UP,2023,Solar,renewable,3674.02
+Uttar Pradesh,UP,2023,Biomass,renewable,66.35
+Uttar Pradesh,UP,2023,Bagasse,renewable,3183.67
+Uttar Pradesh,UP,2023,Other renewable,renewable,58.45
+Uttar Pradesh,UP,2024,Coal,fossil,152505.2
+Uttar Pradesh,UP,2024,Gas,fossil,1619.52
+Uttar Pradesh,UP,2024,Nuclear,nuclear,2874.63
+Uttar Pradesh,UP,2024,Large hydro,renewable,850.64
+Uttar Pradesh,UP,2024,Small hydro,renewable,175.24
+Uttar Pradesh,UP,2024,Solar,renewable,3971.31
+Uttar Pradesh,UP,2024,Biomass,renewable,46.65
+Uttar Pradesh,UP,2024,Bagasse,renewable,2923.55
+Uttar Pradesh,UP,2024,Other renewable,renewable,84.85
+Uttar Pradesh,UP,2025,Coal,fossil,161337.3
+Uttar Pradesh,UP,2025,Gas,fossil,1247.56
+Uttar Pradesh,UP,2025,Nuclear,nuclear,3629.48
+Uttar Pradesh,UP,2025,Large hydro,renewable,1273.74
+Uttar Pradesh,UP,2025,Small hydro,renewable,179
+Uttar Pradesh,UP,2025,Solar,renewable,4966.06
+Uttar Pradesh,UP,2025,Biomass,renewable,76.48
+Uttar Pradesh,UP,2025,Bagasse,renewable,2457.35
+Uttar Pradesh,UP,2025,Other renewable,renewable,29.88
+Uttarakhand,UK,2021,Gas,fossil,721.97
+Uttarakhand,UK,2021,Large hydro,renewable,13592.49
+Uttarakhand,UK,2021,Small hydro,renewable,821.88
+Uttarakhand,UK,2021,Solar,renewable,329.64
+Uttarakhand,UK,2021,Bagasse,renewable,85.33
+Uttarakhand,UK,2022,Gas,fossil,1012.32
+Uttarakhand,UK,2022,Large hydro,renewable,14332.13
+Uttarakhand,UK,2022,Small hydro,renewable,326.7
+Uttarakhand,UK,2022,Solar,renewable,301.6
+Uttarakhand,UK,2022,Bagasse,renewable,244.02
+Uttarakhand,UK,2023,Large hydro,renewable,15435.77
+Uttarakhand,UK,2023,Small hydro,renewable,352.07
+Uttarakhand,UK,2023,Solar,renewable,331.8
+Uttarakhand,UK,2023,Bagasse,renewable,248.52
+Uttarakhand,UK,2024,Gas,fossil,609.78
+Uttarakhand,UK,2024,Large hydro,renewable,13919.23
+Uttarakhand,UK,2024,Small hydro,renewable,350.62
+Uttarakhand,UK,2024,Solar,renewable,331.8
+Uttarakhand,UK,2024,Bagasse,renewable,248.52
+Uttarakhand,UK,2025,Gas,fossil,837.76
+Uttarakhand,UK,2025,Large hydro,renewable,15183.82
+Uttarakhand,UK,2025,Small hydro,renewable,353.4
+Uttarakhand,UK,2025,Solar,renewable,331.8
+Uttarakhand,UK,2025,Bagasse,renewable,248.52
+West Bengal,WB,2021,Coal,fossil,72735.07
+West Bengal,WB,2021,Large hydro,renewable,3212.28
+West Bengal,WB,2021,Small hydro,renewable,107.06
+West Bengal,WB,2021,Solar,renewable,73.92
+West Bengal,WB,2021,Bagasse,renewable,148.73
+West Bengal,WB,2021,Other renewable,renewable,1200.99
+West Bengal,WB,2022,Coal,fossil,83216.77
+West Bengal,WB,2022,Large hydro,renewable,3189.84
+West Bengal,WB,2022,Small hydro,renewable,152.9
+West Bengal,WB,2022,Solar,renewable,98.24
+West Bengal,WB,2022,Other renewable,renewable,1593.96
+West Bengal,WB,2023,Coal,fossil,87612.45
+West Bengal,WB,2023,Large hydro,renewable,3423.73
+West Bengal,WB,2023,Small hydro,renewable,204.44
+West Bengal,WB,2023,Solar,renewable,125.04
+West Bengal,WB,2023,Other renewable,renewable,1629.64
+West Bengal,WB,2024,Coal,fossil,89513.96
+West Bengal,WB,2024,Large hydro,renewable,2816.49
+West Bengal,WB,2024,Small hydro,renewable,204.46
+West Bengal,WB,2024,Solar,renewable,168.32
+West Bengal,WB,2024,Biomass,renewable,2.49
+West Bengal,WB,2024,Other renewable,renewable,1545.13
+West Bengal,WB,2025,Coal,fossil,93168.17
+West Bengal,WB,2025,Large hydro,renewable,2649.7
+West Bengal,WB,2025,Small hydro,renewable,183.3
+West Bengal,WB,2025,Solar,renewable,320.75
+West Bengal,WB,2025,Other renewable,renewable,1462.46

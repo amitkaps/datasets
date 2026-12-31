@@ -125,6 +125,25 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
     tasks: ["correlation", "trend", "groups", "distribution"],
     hazards: ["a rate that needs a weight", "skew", "estimates beside records"],
   },
+  roads: {
+    shape: "time series",
+    tasks: ["correlation", "trend", "extremes"],
+    hazards: [
+      "a path that turns back",
+      "gaps of ten years, then none",
+      "empty cells in the last years",
+    ],
+  },
+  power: {
+    shape: "panel",
+    tasks: ["composition", "trend", "groups", "hierarchy"],
+    hazards: ["skew", "a source with no row where it made nothing", "financial years"],
+  },
+  jobs: {
+    shape: "panel",
+    tasks: ["composition", "trend", "correlation", "hierarchy"],
+    hazards: ["uneven gaps between years", "shares that don't sum over years", "empty cells"],
+  },
   sample: {
     shape: "cross-section",
     tasks: ["groups", "composition"],

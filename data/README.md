@@ -10,6 +10,7 @@ The datasets, a folder and a page for each. A page says what the rows are, where
 | [Flights](flights/README.md) | 552 | network | flow, extremes, composition, hierarchy |
 | [Gapminder](gapminder/README.md) | 3,120 | panel | correlation, trend, groups, distribution |
 | [Heat](heat/README.md) | 1,452 | time series | trend, extremes, distribution |
+| [Jobs](jobs/README.md) | 112 | panel | composition, trend, correlation, hierarchy |
 | [Languages](languages/README.md) | 506 | cross-section | groups, distribution, extremes |
 | [Migration](migration/README.md) | 1,190 | network | flow, extremes, composition |
 | [Money](money/README.md) | 519 | panel | composition, trend, extremes |
@@ -18,6 +19,8 @@ The datasets, a folder and a page for each. A page says what the rows are, where
 | [Oscars](oscars/README.md) | 98 | cross-section | groups, distribution, trend |
 | [Penguins](penguins/README.md) | 344 | cross-section | correlation, distribution, groups |
 | [Phones](phones/README.md) | 49 | cross-section | correlation, groups, extremes |
+| [Power](power/README.md) | 870 | panel | composition, trend, groups, hierarchy |
+| [Roads](roads/README.md) | 33 | time series | correlation, trend, extremes |
 | [Sample](sample/README.md) | 5 | cross-section | groups, composition |
 | [Trade](trade/README.md) | 72 | panel | trend, composition, groups |
 | [Updates](updates/README.md) | 731 | cross-section | distribution, groups, trend |
