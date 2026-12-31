@@ -22,7 +22,8 @@ for (const [id, title] of BOOKS) {
     .matchAll(/[a-z]/g)) {
     counts.set(letter, (counts.get(letter) ?? 0) + 1);
   }
-  for (const [letter, count] of [...counts].toSorted()) rows.push([title, letter, count]);
+  for (const [letter, count] of [...counts].toSorted(([a], [b]) => (a < b ? -1 : 1)))
+    rows.push([title, letter, count]);
 }
 mkdirSync(join(import.meta.dirname, "sources"), { recursive: true });
 writeCsv(SNAPSHOT, ["book", "letter", "count"], rows);
