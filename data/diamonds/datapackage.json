@@ -86,13 +86,13 @@
               "VS2",
               "VS1",
               "VVS2",
-              "VVS1"
+              "VVS1",
+              "IF"
             ],
             "categoriesOrdered": true,
             "semantics": {
               "family": "categorical",
-              "meaning": "ordinal",
-              "IF": []
+              "meaning": "ordinal"
             }
           },
           {

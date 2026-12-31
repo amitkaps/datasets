@@ -16,7 +16,7 @@ DATA diamonds
     ORDER J, I, H, G, F, E, D
   FIELD clarity is categorical ordinal
     ABOUT "How free of flaws it is, from I1, the most flawed, to IF, flawless inside."
-    ORDER I1, SI2, SI1, VS2, VS1, VVS2, VVS1, IF
+    ORDER I1, SI2, SI1, VS2, VS1, VVS2, VVS1, "IF"
   FIELD depth is quantitative fraction
     ABOUT "Its height as a share of its mean width."
     UNIT %
