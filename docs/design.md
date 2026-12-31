@@ -72,6 +72,8 @@ The idea comes from [Surfacing Visualization Mirages](https://arxiv.org/abs/2001
 
 Each dataset has a folder named by its slug.
 
+- [**One word.**]{#one-word} A dataset's slug and its label are the same plain noun, like `money` or `phones`, so people remember it and call it that. Its year, place and source go in what its descriptor says about it. A family's second table adds a word, like `onion-daily`.
+
 ```
 data/<slug>/
   make.ts          its sources, and how their bytes become the CSV

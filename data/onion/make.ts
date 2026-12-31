@@ -1,5 +1,5 @@
 /** @prose
- * # onion-monthly
+ * # onion
  *
  * Onion's wholesale price in 13 large Indian markets, each month, as [its review](../../docs/candidates.md#onion)
  * agreed. The source is data.gov.in's daily prices from Agmarknet, which [fetch.ts](fetch.ts) keeps
@@ -90,7 +90,7 @@ function median(values: number[]): number | null {
     : ((sorted[mid - 1] ?? 0) + (sorted[mid] ?? 0)) / 2;
 }
 
-/** Writes `onion-monthly.csv` into the folder `out`, from the pinned snapshot. */
+/** Writes `onion.csv` into the folder `out`, from the pinned snapshot. */
 export function build(out: string): void {
   const [header = [], ...rows] = readCsv(gunzipSync(pinned(SOURCE)).toString("utf8"));
   if (header.join(",") !== FIELDS.join(","))
@@ -122,5 +122,5 @@ export function build(out: string): void {
   });
   const order = (row: Value[]): number => MARKETS.indexOf(String(row[3]));
   table.sort((a, b) => order(a) - order(b) || String(a[0]).localeCompare(String(b[0])));
-  writeCsv(join(out, "onion-monthly.csv"), HEADER, table);
+  writeCsv(join(out, "onion.csv"), HEADER, table);
 }

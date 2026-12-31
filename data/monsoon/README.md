@@ -1,4 +1,4 @@
-# India's rainfall by month
+# Monsoon
 
 India's rainfall each month from 1901 to 2015, averaged over the country's area, with IMD's season for each month. The monsoon, June to September, brings about three quarters of the year's rain.
 
@@ -11,7 +11,7 @@ India's rainfall each month from 1901 to 2015, averaged over the country's area,
 | Source | [India Meteorological Department, Ministry of Earth Sciences, via data.gov.in, All India area weighted monthly, seasonal and annual rainfall from 1901-2015](https://api.data.gov.in/resource/722e2530-dcb1-4104-bd8f-5a0b22e68999) |
 | Licence | GODL-India |
 
-[Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/rainfall-india/rainfall-india.csv), or read [its descriptor](rainfall-india.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#monsoon).
+[Download the CSV](https://raw.githubusercontent.com/amitkaps/datasets/main/data/monsoon/monsoon.csv), or read [its descriptor](monsoon.data), [its Data Package](datapackage.json), [the script that makes it](make.ts) and [why it's here](../../docs/candidates.md#monsoon).
 
 ## Fields
 

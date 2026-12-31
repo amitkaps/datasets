@@ -1,8 +1,8 @@
 /** @prose
- * # best-picture
+ * # oscars
  *
  * Every film that won the Academy Award for Best Picture, with its ceremony's year, its length and
- * its genres, as [its review](../../docs/candidates.md#best-picture) agreed. The source is Wikidata,
+ * its genres, as [its review](../../docs/candidates.md#oscars) agreed. The source is Wikidata,
  * which [fetch.ts](fetch.ts) keeps as a snapshot under `sources/`, and this script pins it.
  *
  * The year is the ceremony's, since each film has one. A film's release has several dates, one a
@@ -102,7 +102,7 @@ function rowOf(facts: Fact[]): { day: string; row: Value[] } {
   return { day, row: [title, Number(day.slice(0, 4)), lengthOf(facts), genresOf(facts, title)] };
 }
 
-/** Writes `best-picture.csv` into the folder `out`, from the pinned snapshot. */
+/** Writes `oscars.csv` into the folder `out`, from the pinned snapshot. */
 export function build(out: string): void {
   const [header = [], ...rows] = readCsv(pinned(SOURCE).toString("utf8"));
   if (header.join() !== FACTS.join()) throw new Error(`the source's header is ${header.join()}`);
@@ -113,7 +113,7 @@ export function build(out: string): void {
     throw new Error(`${winners.length} winners of ${ceremonies} ceremonies, not ${CEREMONIES}`);
   }
   writeCsv(
-    join(out, "best-picture.csv"),
+    join(out, "oscars.csv"),
     HEADER,
     winners.map(({ row }) => row),
   );

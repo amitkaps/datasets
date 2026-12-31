@@ -1,7 +1,7 @@
 {
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
-  "name": "city-languages",
-  "title": "City mother tongues",
+  "name": "languages",
+  "title": "Languages",
   "description": "The mother tongues of the 506 Indian cities and towns of at least 100,000 people in Census 2011, with each language common there. A language is the census's group, so Bhojpuri and Rajasthani count as Hindi.",
   "licenses": [
     {
@@ -16,8 +16,8 @@
   ],
   "resources": [
     {
-      "name": "city-languages",
-      "path": "city-languages.csv",
+      "name": "languages",
+      "path": "languages.csv",
       "type": "table",
       "format": "csv",
       "mediatype": "text/csv",

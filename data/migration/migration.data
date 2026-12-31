@@ -1,6 +1,6 @@
 DATA migration
   SOURCE data
-  LABEL "Migration between states"
+  LABEL "Migration"
   ABOUT "How many people each Indian state or union territory counted in Census 2001 had last lived in another, by their reason for moving. Uttar Pradesh and Bihar sent the most, and Maharashtra and Delhi took in the most."
   CREDIT "Office of the Registrar General and Census Commissioner, India, Census 2001 Table D-3, via data.gov.in" at "https://api.data.gov.in/lists?filters[title]=Migrants%20By%20Place%20of%20Last%20Residence,%20Duration%20of%20Residence%20and%20Reason%20for%20Migration,%202001"
   LICENSE GODL-India

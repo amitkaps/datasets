@@ -43,7 +43,7 @@
           {
             "name": "model",
             "type": "string",
-            "description": "The model, by the name phone-support gives it, so the two join on maker and model.",
+            "description": "The model, by the name the updates dataset gives it, so the two join on maker and model.",
             "semantics": {
               "family": "categorical",
               "meaning": "nominal"

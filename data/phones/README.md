@@ -18,7 +18,7 @@ Every iPhone, Pixel and Galaxy S and Z released from January 2024 and sold in In
 | Field | Kind | Unit | What it holds |
 | --- | --- | --- | --- |
 | `maker` | categorical nominal |  | The phone's maker. |
-| `model` | categorical nominal |  | The model, by the name phone-support gives it, so the two join on maker and model. |
+| `model` | categorical nominal |  | The model, by the name the updates dataset gives it, so the two join on maker and model. |
 | `form` | categorical nominal |  | Whether the phone is a single slab, folds open like a book, or folds shut like a compact. |
 | `launched` | temporal instant |  | The month its maker announced it in India with its price, written as the month's first day. Sales may start the month after. |
 | `price` | quantitative rate |  | The launch price in India of the base variant, in rupees, before offers. |

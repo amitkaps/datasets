@@ -1,7 +1,7 @@
 {
   "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
-  "name": "onion-monthly",
-  "title": "Onion prices by month",
+  "name": "onion",
+  "title": "Onion",
   "description": "Onion's wholesale price in 13 large Indian markets each month, from 2001 to October 2025, with each market's state and district. Lasalgaon and Pimpalgaon, in Nashik, set the country's price.",
   "licenses": [
     {
@@ -16,8 +16,8 @@
   ],
   "resources": [
     {
-      "name": "onion-monthly",
-      "path": "onion-monthly.csv",
+      "name": "onion",
+      "path": "onion.csv",
       "type": "table",
       "format": "csv",
       "mediatype": "text/csv",

@@ -10,4 +10,4 @@ import { join } from "node:path";
 export const RESOURCE = "722e2530-dcb1-4104-bd8f-5a0b22e68999";
 
 /** The snapshot of every year's record, as the API gave it. */
-export const SNAPSHOT = join(import.meta.dirname, "sources", "rainfall-india.csv");
+export const SNAPSHOT = join(import.meta.dirname, "sources", "monsoon.csv");

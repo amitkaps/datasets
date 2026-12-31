@@ -1,5 +1,5 @@
 /** @prose
- * # best-picture's source
+ * # The Oscars' source
  *
  * What both [the fetch](fetch.ts) and [the build](make.ts) read, which is where the snapshot lies,
  * its header and where it came from.
