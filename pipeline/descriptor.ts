@@ -65,7 +65,7 @@ const KEYWORDS: ReadonlySet<string> = new Set([
   "ORDER",
   "SEPARATOR",
   "UNIT",
-  "GRAIN",
+  "EVERY",
   "WEIGHT",
   "TARGET",
   "SUMS",

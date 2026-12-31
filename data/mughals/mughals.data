@@ -9,15 +9,15 @@ DATA
   FIELD gender is categorical nominal
     ABOUT "Fewer daughters than sons are recorded."
     in male, female
-  FIELD born is temporal instant GRAIN year
-  FIELD died is temporal instant GRAIN year
+  FIELD born is temporal instant EVERY year
+  FIELD died is temporal instant EVERY year
   FIELD reign_start is temporal instant
     LABEL "Reign start"
     ABOUT "For an emperor. Six reigned for less than a year, and a few of those had rivals who also claimed the throne."
-    GRAIN day
+    EVERY day
   FIELD reign_end is temporal instant
     LABEL "Reign end"
     ABOUT "Humayun lost the throne from 1540 to 1555, and Shah Alam II for 11 weeks in 1788. Their reigns run through the gap."
-    GRAIN day
+    EVERY day
   KEY person
   LINK from parent to person

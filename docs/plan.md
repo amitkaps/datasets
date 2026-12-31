@@ -1,6 +1,6 @@
 # Plan
 
-What's next, in order, and what works now. The next release is 0.2.0, which adds `prices`.
+What's next, in order, and what works now. The next release is 0.3.0, which adds `film` and writes each descriptor in visframe's new words, `identifier` and `EVERY`.
 
 ## Next, in order
 

@@ -4,10 +4,10 @@ DATA
   ABOUT "What 1,139 of the biggest films in US cinemas from 2006 to 2017 were shot on. Film alone fell from 77% of them to 7%, as digital took over."
   CREDIT "The Pudding" at https://pudding.cool/2018/08/filmordigital/
   LICENSE MIT
-  FIELD title is id name
+  FIELD title is identifier name
   FIELD year is temporal instant
     ABOUT "The year it was made."
-    GRAIN year
+    EVERY year
   FIELD medium is categorical ordinal
     ABOUT "The Pudding worked it out from the cameras and negatives listed on IMDb."
     ORDER Film, Both, Digital

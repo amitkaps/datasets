@@ -6,7 +6,7 @@ DATA
   LICENSE GODL-India
   FIELD year is temporal instant
     ABOUT "The financial year, by the year it ends in on 31 March, so 2022 is 2021-22."
-    GRAIN year
+    EVERY year
   FIELD partner is categorical nominal ABOUT "The European Union counts the UK until it left in 2020."
   FIELD exports is quantitative amount UNIT "USD million"
   FIELD imports is quantitative amount UNIT "USD million"

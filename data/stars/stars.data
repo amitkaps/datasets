@@ -6,9 +6,9 @@ DATA
   LICENSE MIT
   FIELD year is temporal instant
     ABOUT "The year they left high school."
-    GRAIN year
+    EVERY year
   FIELD place is quantitative number ABOUT "Their place in that year's players, by rank. Those who share a rank get places of their own, so each has a spot on an axis."
-  FIELD name is id name ABOUT "Eight names belong to two players each."
+  FIELD name is identifier name ABOUT "Eight names belong to two players each."
   FIELD rank is quantitative number
     ABOUT "At high school, on an index that joins the lists of several scouts."
     in 1 to 100

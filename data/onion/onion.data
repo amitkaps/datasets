@@ -6,7 +6,7 @@ DATA
   LICENSE GODL-India
   FIELD month is temporal instant
     ABOUT "A month a market didn't report has no row."
-    GRAIN month
+    EVERY month
   FIELD state is categorical nominal
   FIELD district is categorical nominal
   FIELD market is categorical nominal

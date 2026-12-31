@@ -28,7 +28,7 @@
             "name": "title",
             "type": "string",
             "semantics": {
-              "family": "id",
+              "family": "identifier",
               "meaning": "name"
             }
           },
@@ -39,7 +39,7 @@
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
-              "GRAIN": [
+              "EVERY": [
                 "year"
               ]
             }

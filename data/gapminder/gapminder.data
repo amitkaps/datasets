@@ -10,7 +10,7 @@ DATA
     in Africa, Americas, Asia, Europe
   FIELD year is temporal instant
     ABOUT "Early years are often Gapminder's own estimates, and the latest can be a forecast."
-    GRAIN year
+    EVERY 5 years
   FIELD income is quantitative rate
     ABOUT "GDP per person in a year, at 2021 prices in international dollars, so countries and years compare. Rounded here."
     UNIT USD

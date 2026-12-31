@@ -57,7 +57,7 @@
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
-              "GRAIN": [
+              "EVERY": [
                 "year"
               ]
             }
@@ -68,7 +68,7 @@
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
-              "GRAIN": [
+              "EVERY": [
                 "year"
               ]
             }
@@ -81,7 +81,7 @@
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
-              "GRAIN": [
+              "EVERY": [
                 "day"
               ]
             }
@@ -94,7 +94,7 @@
             "semantics": {
               "family": "temporal",
               "meaning": "instant",
-              "GRAIN": [
+              "EVERY": [
                 "day"
               ]
             }

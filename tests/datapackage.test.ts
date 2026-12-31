@@ -36,13 +36,13 @@ test("maps LABEL, ABOUT and PLACEHOLDER, and keeps the rest under semantics", ()
   ]);
 });
 
-test("types an instant as a date, a year at GRAIN year, and a datetime with a clock", () => {
+test("types an instant as a date, a year where EVERY counts years, and a datetime with a clock", () => {
   const types = (
     fieldsOf(
-      "  FIELD a is temporal instant\n  FIELD b is temporal instant GRAIN year\n  FIELD c is temporal instant DATATYPE timestamp\n",
+      "  FIELD a is temporal instant\n  FIELD b is temporal instant EVERY year\n  FIELD c is temporal instant DATATYPE timestamp\n  FIELD d is temporal instant EVERY 4 years\n",
     ) as { type: string }[]
   ).map((field) => field.type);
-  expect(types).toEqual(["date", "year", "datetime"]);
+  expect(types).toEqual(["date", "year", "datetime", "year"]);
 });
 
 test("refuses a temporal meaning other than an instant", () => {
