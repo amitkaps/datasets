@@ -404,6 +404,9 @@
               "meaning": "difference",
               "UNIT": [
                 "%"
+              ],
+              "SUMS": [
+                "none"
               ]
             }
           },
