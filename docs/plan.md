@@ -1,6 +1,6 @@
 # Plan
 
-What's next, in order, and what works now. The next release is 0.4.0, which adds `quakes` and `countries`, two wide tables.
+What's next, in order, and what works now. The next release is 0.5.0, which adds `basket`, a tree of what India's consumer price index counts.
 
 ## Next, in order
 
