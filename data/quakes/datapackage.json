@@ -1,0 +1,203 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "quakes",
+  "title": "Quakes",
+  "description": "The world's 2,950 significant earthquakes from 1950 to 2025, those that killed, did about $1 million of damage, were very strong or raised a tsunami. Most tolls are empty.",
+  "licenses": [
+    {
+      "name": "other-open"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NOAA National Centers for Environmental Information",
+      "path": "https://doi.org/10.7289/V5TD9V7K"
+    }
+  ],
+  "resources": [
+    {
+      "name": "quakes",
+      "path": "quakes.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "semantics": {
+              "family": "identifier",
+              "meaning": "record"
+            }
+          },
+          {
+            "name": "date",
+            "type": "date",
+            "description": "By Greenwich time. Empty for two whose day isn't known.",
+            "semantics": {
+              "family": "temporal",
+              "meaning": "instant",
+              "EVERY": [
+                "day"
+              ]
+            }
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "As NOAA writes it, with a sea or an ocean for some.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "place",
+            "type": "string",
+            "description": "As NOAA writes it. Some name several places, or several countries.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "latitude",
+            "type": "string",
+            "semantics": {
+              "family": "geographic",
+              "meaning": "latitude"
+            }
+          },
+          {
+            "name": "longitude",
+            "type": "string",
+            "semantics": {
+              "family": "geographic",
+              "meaning": "longitude"
+            }
+          },
+          {
+            "name": "depth",
+            "type": "number",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "km"
+              ],
+              "SUMS": [
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "magnitude",
+            "type": "number",
+            "description": "On the scale NOAA prefers for that quake. A step of 1 is about 32 times the energy.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "reading"
+            }
+          },
+          {
+            "name": "intensity",
+            "type": "number",
+            "description": "How hard it shook at its worst, on the Mercalli scale.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "number"
+            }
+          },
+          {
+            "name": "tsunami",
+            "type": "string",
+            "description": "Whether NOAA links a tsunami to it.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "damage",
+            "type": "string",
+            "description": "NOAA's levels. Limited is under $1 million, Moderate up to 5, Severe up to 24, and Extreme 25 or more.",
+            "categories": [
+              "Limited",
+              "Moderate",
+              "Severe",
+              "Extreme"
+            ],
+            "categoriesOrdered": true,
+            "semantics": {
+              "family": "categorical",
+              "meaning": "ordinal"
+            }
+          },
+          {
+            "name": "cost",
+            "type": "number",
+            "description": "The damage in dollars of its time, where an estimate was made.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "USD million"
+              ]
+            }
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "With those from what it set off, like a tsunami. Empty means none recorded, not none.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "count"
+            }
+          },
+          {
+            "name": "injuries",
+            "type": "integer",
+            "description": "Empty means none recorded, not none.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "count"
+            }
+          },
+          {
+            "name": "destroyed",
+            "type": "integer",
+            "title": "Houses destroyed",
+            "description": "Empty means none recorded, not none.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "count"
+            }
+          },
+          {
+            "name": "damaged",
+            "type": "integer",
+            "title": "Houses damaged",
+            "description": "Empty means none recorded, not none.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "count"
+            }
+          }
+        ],
+        "primaryKey": [
+          "id"
+        ]
+      }
+    }
+  ]
+}

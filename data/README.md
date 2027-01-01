@@ -30,6 +30,7 @@ The datasets, a folder and a page for each. A page says what the rows are, where
 | [Pockets](pockets/README.md) | 80 | cross-section | groups, correlation, distribution |
 | [Power](power/README.md) | 870 | panel | composition, trend, groups, hierarchy |
 | [Prices](prices/README.md) | 973 | panel | trend, groups, extremes |
+| [Quakes](quakes/README.md) | 2,950 | cross-section | spatial, correlation, distribution, groups, extremes, trend |
 | [Roads](roads/README.md) | 33 | time series | correlation, trend, extremes |
 | [Sample](sample/README.md) | 5 | cross-section | groups, composition |
 | [Shades](shades/README.md) | 625 | cross-section | groups, distribution, extremes |

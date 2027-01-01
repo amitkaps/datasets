@@ -120,6 +120,17 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
     tasks: ["flow", "extremes", "composition", "hierarchy"],
     hazards: ["skew", "many categories at each end", "airlines with no passengers"],
   },
+  quakes: {
+    shape: "cross-section",
+    tasks: ["spatial", "correlation", "distribution", "groups", "extremes", "trend"],
+    hazards: [
+      "a wide table",
+      "many empty cells",
+      "empty that can mean none or not known",
+      "strong skew",
+      "places in untidy capitals",
+    ],
+  },
   gapminder: {
     shape: "panel",
     tasks: ["correlation", "trend", "groups", "distribution"],
