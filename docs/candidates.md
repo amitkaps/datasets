@@ -327,9 +327,24 @@ The budget, takings and ratings of about 3,200 films, from vega-datasets. It's a
 
 - Vega-datasets states no source and no licence for it. The ratings are named for Rotten Tomatoes and IMDb, and neither allows its ratings to be shared again.
 - [`oscars`](#oscars) already covers films, from Wikidata, which is open.
-- What it loses is a wide table with many empty cells, which is still a gap here.
+- What it loses is a wide table with many empty cells, which [`quakes`](#quakes) fills.
 
 **Verdict:** not hosted, since its licence doesn't allow it. Agreed.
+
+{#quakes}
+
+### quakes
+
+The world's significant earthquakes from 1950 to 2025, in place of [`movies`](#movies) as the wide, untidy table with many empty cells. It has 17 fields and 2,950 rows, close to the size of `movies`.
+
+- The source is NOAA's Significant Earthquake Database. NOAA's record says access is unrestricted and asks for a citation. [Its data policy](https://www.ncei.noaa.gov/sites/default/files/2023-12/NCEI%20PD-10-2-02%20-%20Open%20Data%20Policy%20Signed.pdf) puts federal data in the public domain in the United States, and aims for CC0 elsewhere. No page names a licence for this table, so the descriptor says `other-open`.
+- The gaps are real. About 79% of quakes have no cost, 56% no deaths recorded and 55% no intensity, while 2% have no magnitude.
+- An empty toll can mean that nobody died or that nobody wrote it down. NOAA never writes a toll of 0, so neither does this.
+- The years before 1950 are left out, since most of their tolls and depths are empty. So is 2026, which NOAA is still adding to.
+- The country and place stay in NOAA's capitals, with their uneven spacing. Tidying them would lose what the table is for.
+- The World Bank's country indicators have clearer terms, but fewer rows, no dates and little text. Films from Wikidata would be a fourth set about films.
+
+**Verdict:** host as `quakes`, with `id`, `date`, `region`, `country`, `place`, `latitude`, `longitude`, `depth`, `magnitude`, `intensity`, `tsunami`, `damage`, `cost`, `deaths`, `injuries`, `destroyed` and `damaged`. Agreed.
 
 {#flights}
 

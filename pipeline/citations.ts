@@ -49,6 +49,8 @@ export const CITATIONS: Readonly<Record<string, string>> = {
     "Office of the Economic Adviser, Ministry of Commerce and Industry, Wholesale Price Index, base year 2011-12, via data.gov.in.",
   roads:
     "Ministry of Road Transport and Highways, Year-wise Details of Road Accidents, Persons Killed and Injured from 1970 to 2024, via data.gov.in.",
+  quakes:
+    "National Geophysical Data Center / World Data Service, NCEI/WDS Global Significant Earthquake Database, NOAA National Centers for Environmental Information, read on 1 January 2027.",
   shades: "The Pudding, Beauty Brawl, by Jason Li and others.",
   stars: "The Pudding, How many high school stars make it in the NBA, from Basketball Reference.",
   tigers:

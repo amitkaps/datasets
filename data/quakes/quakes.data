@@ -1,0 +1,40 @@
+DATA
+  SOURCE quakes.csv
+  LABEL Quakes
+  ABOUT "The world's 2,950 significant earthquakes from 1950 to 2025, those that killed, did about $1 million of damage, were very strong or raised a tsunami. Most tolls are empty."
+  CREDIT "NOAA National Centers for Environmental Information" at https://doi.org/10.7289/V5TD9V7K
+  LICENSE other-open
+  FIELD id is identifier record
+  FIELD date is temporal instant
+    ABOUT "By Greenwich time. Empty for two whose day isn't known."
+    EVERY day
+  FIELD region is categorical nominal
+  FIELD country is categorical nominal ABOUT "As NOAA writes it, with a sea or an ocean for some."
+  FIELD place is categorical nominal ABOUT "As NOAA writes it. Some name several places, or several countries."
+  FIELD latitude is geographic latitude
+  FIELD longitude is geographic longitude
+  FIELD depth is quantitative amount
+    UNIT km
+    SUMS none
+  FIELD magnitude is quantitative reading ABOUT "On the scale NOAA prefers for that quake. A step of 1 is about 32 times the energy."
+  FIELD intensity is quantitative number
+    ABOUT "How hard it shook at its worst, on the Mercalli scale."
+    in 1 to 12
+  FIELD tsunami is categorical nominal
+    ABOUT "Whether NOAA links a tsunami to it."
+    in yes, no
+  FIELD damage is categorical ordinal
+    ABOUT "NOAA's levels. Limited is under $1 million, Moderate up to 5, Severe up to 24, and Extreme 25 or more."
+    ORDER Limited, Moderate, Severe, Extreme
+  FIELD cost is quantitative amount
+    ABOUT "The damage in dollars of its time, where an estimate was made."
+    UNIT "USD million"
+  FIELD deaths is quantitative count ABOUT "With those from what it set off, like a tsunami. Empty means none recorded, not none."
+  FIELD injuries is quantitative count ABOUT "Empty means none recorded, not none."
+  FIELD destroyed is quantitative count
+    LABEL "Houses destroyed"
+    ABOUT "Empty means none recorded, not none."
+  FIELD damaged is quantitative count
+    LABEL "Houses damaged"
+    ABOUT "Empty means none recorded, not none."
+  KEY id
