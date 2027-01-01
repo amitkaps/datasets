@@ -44,19 +44,18 @@
     "recheck": "node pipeline/recheck.ts",
     "fix": "vp check --fix",
     "prose": "prose",
-    "outline": "prose outline",
     "pr": "craftz pr",
     "gone": "craftz gone",
     "craftz": "craftz",
     "prepack": "pnpm run build"
   },
   "devDependencies": {
-    "@amitkaps/craftz": "0.44.0",
-    "@amitkaps/prose": "0.16.0",
+    "@amitkaps/craftz": "0.45.0",
+    "@amitkaps/prose": "0.17.0",
     "@types/node": "26.6.12",
     "htmlparser2": "^12.0.0",
     "publint": "0.3.25",
-    "read-excel-file": "^9.3.32",
+    "read-excel-file": "^9.3.35",
     "vite-plus": "1.12.0",
     "yaml": "^2.9.1"
   },
