@@ -131,6 +131,17 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
       "places in untidy capitals",
     ],
   },
+  countries: {
+    shape: "cross-section",
+    tasks: ["correlation", "distribution", "groups", "extremes", "hierarchy"],
+    hazards: [
+      "a very wide table",
+      "empty cells",
+      "a row that mixes years",
+      "rates that need a weight",
+      "percents above 100",
+    ],
+  },
   gapminder: {
     shape: "panel",
     tasks: ["correlation", "trend", "groups", "distribution"],

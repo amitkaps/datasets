@@ -7,6 +7,7 @@ The datasets, a folder and a page for each. A page says what the rows are, where
 | [Alphabet](alphabet/README.md) | 26 | cross-section | extremes, distribution |
 | [Censor](censor/README.md) | 5,000 | cross-section | groups, composition, distribution, trend |
 | [Census](census/README.md) | 70 | cross-section | groups, composition, extremes, hierarchy |
+| [Countries](countries/README.md) | 217 | cross-section | correlation, distribution, groups, extremes, hierarchy |
 | [Cricket](cricket/README.md) | 3,354 | panel | trend, correlation, extremes, groups, distribution |
 | [Diamonds](diamonds/README.md) | 5,000 | cross-section | correlation, distribution, groups |
 | [Diwali](diwali/README.md) | 35 | time series | distribution |
