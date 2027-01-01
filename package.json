@@ -1,6 +1,6 @@
 {
   "name": "@amitkaps/datasets",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Datasets for visualisation, each made from its source by a script, with Indian datasets beside the global ones.",
   "homepage": "https://datasets.amitkaps.com",
   "license": "MIT",
