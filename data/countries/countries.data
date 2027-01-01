@@ -111,6 +111,7 @@ DATA
     LABEL "Growth per person"
     ABOUT "Goal 8. Change in GDP per person over the year, after inflation. Half are from 2025 or later."
     UNIT %
+    SUMS none
   FIELD unemployment is quantitative fraction
     ABOUT "Goal 8. Of those working or looking for work, as modelled. Half are from 2025 or later."
     UNIT %
