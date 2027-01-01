@@ -78,6 +78,34 @@ import { recipes } from "@amitkaps/datasets";
 
 recipes.spread(1001); // 1,001 values at equal steps
 recipes.wide(50, { rows: 10000 }); // 25 numbers and 25 categories
+recipes.areas(100); // a width, a height and the area they make
+recipes.stages(5); // links through three stages, with amounts that add up
+recipes.leaves(31); // a tree with values only at its ends
+recipes.messy(100); // dates in three forms, amounts like ₹8,70,723.17, and words among numbers
+```
+
+Make your own the same way. Each form is named by how it writes one value, and a field left unwritten gives the clean values for the same seed.
+
+```ts
+import { category, linksOf, mixed, number, table, written } from "@amitkaps/datasets";
+
+const messy = table(
+  {
+    price: written(number({ to: 5000 }), ["$1,234,567.50", "1,234,567.5"]),
+    score: mixed(number(), category({ levels: ["N/A", "-"] }), 5),
+  },
+  { rows: 100 },
+);
+
+const orders = table(
+  {
+    region: category({ levels: 3, prefix: "region-" }),
+    shop: category({ levels: 4, prefix: "shop-" }),
+    amount: number({ step: 1 }),
+  },
+  { rows: 200 },
+);
+const links = linksOf(orders, ["region", "shop"], "amount"); // origin, destination and value
 ```
 
 [A test pair](design.md#pairs) is two tables that differ in one known way. Draw both with the same chart, and compare them with what `look` says.

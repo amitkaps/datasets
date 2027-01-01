@@ -15,11 +15,14 @@ export {
   link,
   type LinkOptions,
   missing,
+  mixed,
   number,
   type NumberOptions,
+  onLeaves,
   parent,
   type Shape,
 } from "./fields.ts";
+export { type Link, linksOf } from "./links.ts";
 export {
   type FamilyName,
   FEWEST,
@@ -37,6 +40,7 @@ export {
   levels,
   one,
   type Part,
+  product,
   rise,
   type RiseOptions,
   split,
@@ -52,3 +56,4 @@ export {
   table,
   type Value,
 } from "./table.ts";
+export { type DateForm, type NumberForm, written } from "./written.ts";

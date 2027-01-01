@@ -6,8 +6,22 @@
  * past it. A table with no recipe is written with [`table`](table.ts), since a recipe only saves
  * typing.
  */
-import { above, category, date, key, link, missing, number, parent } from "./fields.ts";
+import {
+  above,
+  category,
+  date,
+  key,
+  link,
+  missing,
+  mixed,
+  number,
+  onLeaves,
+  parent,
+} from "./fields.ts";
+import { type Link, linksOf } from "./links.ts";
+import { product } from "./parts.ts";
 import { type Field, type RowOf, type Fields, table, type Value } from "./table.ts";
+import { written } from "./written.ts";
 
 /** India's 28 states, by the names they have now. */
 export const STATES = [
@@ -92,6 +106,23 @@ export interface Recipes {
     readonly parent: string | null;
     readonly value: number;
   }>;
+  readonly leaves: Recipe<{
+    readonly node: string;
+    readonly parent: string | null;
+    readonly value: number | null;
+  }>;
+  readonly areas: Recipe<{
+    readonly width: number;
+    readonly height: number;
+    readonly area: number;
+  }>;
+  readonly stages: Recipe<Link>;
+  readonly messy: Recipe<{
+    readonly date: string;
+    readonly amount: string;
+    readonly score: number | string;
+    readonly size: number | string;
+  }>;
   readonly states: Recipe<{ readonly state: string; readonly value: number }>;
   readonly nodes: Recipe<{ readonly node: string }>;
   readonly wide: (columns: number, options?: WideOptions) => Readonly<Record<string, Value>>[];
@@ -148,6 +179,55 @@ export const recipes: Recipes = {
   /** `n` nodes, each naming its parent, two to a parent. */
   branches: (n: number) =>
     made({ node: key(), parent: parent("node"), value: number({ from: 1 }) }, n),
+  /** `n` nodes, each naming its parent, with a value only on those that are no one's parent. */
+  leaves: (n: number) =>
+    made(
+      {
+        node: key(),
+        parent: parent("node"),
+        value: onLeaves(number({ from: 1 }), "node", "parent"),
+      },
+      n,
+    ),
+  /** `n` widths and heights, unrelated, each with the area the two make. */
+  areas: (n: number) =>
+    made(
+      {
+        width: number({ from: 1, to: 10, step: 0.1 }),
+        height: number({ from: 1, to: 10, step: 0.1 }),
+        area: number({ from: 0, to: 0, plus: [product("width", "height")] }),
+      },
+      n,
+    ),
+  /** The links of 1,000 rows through three stages of `n` nodes, with amounts that add up. */
+  stages: (n: number) =>
+    linksOf(
+      made(
+        {
+          first: category({ levels: n, prefix: "a" }),
+          second: category({ levels: n, prefix: "b" }),
+          third: category({ levels: n, prefix: "c" }),
+          amount: number({ from: 1, step: 1 }),
+        },
+        1000,
+      ),
+      ["first", "second", "third"],
+      "amount",
+    ),
+  /**
+   * `n` rows as a real file holds them. Dates come in three forms and amounts with a sign and
+   * commas. A tenth of the scores say "N/A", and a tenth of the sizes are words.
+   */
+  messy: (n: number) =>
+    made(
+      {
+        date: written(date(), ["31/12/2024", "31 Dec 2024", "Dec 31, 2024"]),
+        amount: written(number({ from: 1000, to: 1_000_000 }), "₹12,34,567.50"),
+        score: mixed(number({ step: 1 }), category({ levels: ["N/A"] }), Math.ceil(n / 10)),
+        size: mixed(number(), category({ levels: ["small", "large"] }), Math.ceil(n / 10)),
+      },
+      n,
+    ),
   /** `n` rows over India's states in turn, each with a value. */
   states: (n: number) => made({ state: category({ levels: STATES, each: 1 }), value: number() }, n),
   /** `n` nodes, the keys that `edges(n)` links. */

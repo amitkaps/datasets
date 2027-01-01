@@ -2,7 +2,7 @@
  * # Fields
  *
  * The kinds of field a made table holds. A number, a category and a date stand alone. The rest
- * link rows, as a tree and a network do, or leave cells out.
+ * link rows, as a tree and a network do, or change some cells of another field.
  *
  * A number and a category are drawn by equal steps and then shuffled. So the shape or the shares
  * asked for are there at any size, and not only on average.
@@ -223,6 +223,37 @@ export function missing<T extends Value>(field: Field<T>, count: number): Field<
     const column: Column<T> = field(draw);
     const empty = pickedRows(draw.rows, count, draw.random);
     return { ...column, values: column.values.map((v, i) => (empty.has(i) ? null : v)) };
+  };
+}
+
+/**
+ * A field whose cells come from another in some rows picked at random. A word among numbers is one,
+ * like `mixed(number(), category({ levels: ["N/A"] }), 5)`. What other fields read is unchanged.
+ */
+export function mixed<T extends Value, U extends Value>(
+  field: Field<T>,
+  other: Field<U>,
+  count: number,
+): Field<T | U> {
+  return (draw) => {
+    const column = field(draw);
+    const others = other(draw).values;
+    const picked = pickedRows(draw.rows, count, draw.random);
+    return { ...column, values: column.values.map((v, i) => (picked.has(i) ? others[i]! : v)) };
+  };
+}
+
+/** A field with a value only on a tree's leaves, the rows whose key no row names as its parent. */
+export function onLeaves<T extends Value>(
+  field: Field<T>,
+  of: string,
+  parentField: string,
+): Field<T | null> {
+  return (draw) => {
+    const column = field(draw);
+    const parents = new Set(draw.read(parentField).values);
+    const keys = draw.read(of).values;
+    return { ...column, values: column.values.map((v, i) => (parents.has(keys[i]!) ? null : v)) };
   };
 }
 
