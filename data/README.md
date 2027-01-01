@@ -5,6 +5,7 @@ The datasets, a folder and a page for each. A page says what the rows are, where
 | Dataset | Rows | Shape | Good for |
 | --- | --- | --- | --- |
 | [Alphabet](alphabet/README.md) | 26 | cross-section | extremes, distribution |
+| [Basket](basket/README.md) | 668 | tree | hierarchy, composition, extremes |
 | [Censor](censor/README.md) | 5,000 | cross-section | groups, composition, distribution, trend |
 | [Census](census/README.md) | 70 | cross-section | groups, composition, extremes, hierarchy |
 | [Countries](countries/README.md) | 217 | cross-section | correlation, distribution, groups, extremes, hierarchy |

@@ -225,6 +225,18 @@ export const COVERAGE: Readonly<Record<string, Coverage>> = {
     tasks: ["hierarchy", "composition", "extremes"],
     hazards: ["skew", "a child with its parent's name", "parents with one child"],
   },
+  basket: {
+    shape: "tree",
+    tasks: ["hierarchy", "composition", "extremes"],
+    hazards: [
+      "a deep tree",
+      "parents with one child",
+      "codes that look like numbers",
+      "names that repeat",
+      "skew",
+      "sizes on the end rows alone",
+    ],
+  },
   mughals: {
     shape: "tree",
     tasks: ["hierarchy", "trend", "overview"],

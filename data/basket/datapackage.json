@@ -1,0 +1,98 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "basket",
+  "title": "Basket",
+  "description": "What India's consumer price index counts from 2024, and how much of a household's spending each item stands for. The 358 items sit in 12 divisions, and house rent weighs the most, at 10.9 of 100.",
+  "licenses": [
+    {
+      "name": "other-open"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ministry of Statistics and Programme Implementation, India",
+      "path": "https://www.mospi.gov.in/uploads/documents/documents/1769670019171-Annex_5.3.xlsx"
+    }
+  ],
+  "resources": [
+    {
+      "name": "basket",
+      "path": "basket.csv",
+      "type": "table",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Its place in the tree, by the UN's classification of spending, COICOP 2018. Rice is 01.1.1.1.1.01.",
+            "semantics": {
+              "family": "identifier",
+              "meaning": "code"
+            }
+          },
+          {
+            "name": "parent",
+            "type": "string",
+            "description": "The code it sits within. Empty for all items, where the tree starts.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "A name can repeat, as a class with one subclass often shares its name. PDS marks food from ration shops.",
+            "semantics": {
+              "family": "categorical",
+              "meaning": "nominal"
+            }
+          },
+          {
+            "name": "level",
+            "type": "string",
+            "categories": [
+              "all",
+              "division",
+              "group",
+              "class",
+              "subclass",
+              "item"
+            ],
+            "categoriesOrdered": true,
+            "semantics": {
+              "family": "categorical",
+              "meaning": "ordinal"
+            }
+          },
+          {
+            "name": "weight",
+            "type": "number",
+            "description": "Its share of all spending in the index, for the whole country. Only items have one, and they add up to 100.",
+            "semantics": {
+              "family": "quantitative",
+              "meaning": "amount",
+              "UNIT": [
+                "%"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ]
+      }
+    }
+  ],
+  "semantics": {
+    "LINK": [
+      "from",
+      "parent",
+      "to",
+      "code"
+    ]
+  }
+}

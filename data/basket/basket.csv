@@ -1,0 +1,669 @@
+code,parent,name,level,weight
+all,,All items,all,
+01,all,Food and beverages,division,
+01.1,01,Food,group,
+01.1.1,01.1,Cereals and cereal products,class,
+01.1.1.1,01.1.1,Cereals,subclass,
+01.1.1.1.1.01,01.1.1.1,Rice,item,2.01319
+01.1.1.1.1.02,01.1.1.1,Wheat,item,0.76755
+01.1.1.1.1.03,01.1.1.1,Jowar and its products,item,0.06223
+01.1.1.1.1.04,01.1.1.1,Ragi and its products,item,0.02989
+01.1.1.1.1.05,01.1.1.1,Bajra and its products,item,0.0455
+01.1.1.1.1.06,01.1.1.1,Maize and its products,item,0.03647
+01.1.1.1.1.07,01.1.1.1,Small millets and its products,item,0.00631
+01.1.1.1.1.08,01.1.1.1,Barley and its products,item,0.00531
+01.1.1.1.1.09,01.1.1.1,Other cereals and products,item,0.03032
+01.1.1.1.1.10,01.1.1.1,Other wheat products,item,0.00654
+01.1.1.1.1.11,01.1.1.1,Rice PDS,item,0.02018
+01.1.1.1.1.12,01.1.1.1,Wheat PDS,item,0.00036
+01.1.1.2,01.1.1,Flour of cereals,subclass,
+01.1.1.2.1.01,01.1.1.2,Wheat atta,item,0.76657
+01.1.1.2.1.02,01.1.1.2,Maida,item,0.04346
+01.1.1.2.1.03,01.1.1.2,Wheat atta PDS,item,0.00213
+01.1.1.3,01.1.1,Bread and bakery products,subclass,
+01.1.1.3.1.01,01.1.1.3,Biscuits,item,0.73823
+01.1.1.3.1.02,01.1.1.3,"Chips, nachos, puffs, wafers, etc.",item,0.32273
+01.1.1.3.1.03,01.1.1.3,"Cake, pastry",item,0.21168
+01.1.1.3.1.04,01.1.1.3,Bread (bakery),item,0.20707
+01.1.1.4,01.1.1,Breakfast cereals,subclass,
+01.1.1.4.1.01,01.1.1.4,Breakfast cereals,item,0.09012
+01.1.1.4.1.02,01.1.1.4,Muri,item,0.08793
+01.1.1.4.1.03,01.1.1.4,Other rice products,item,0.01682
+01.1.1.5,01.1.1,"Macaroni, noodles, couscous and similar pasta products",subclass,
+01.1.1.5.1.01,01.1.1.5,Noodles,item,0.23006
+01.1.1.5.1.02,01.1.1.5,Vermicelli (sewai),item,0.03082
+01.1.1.9,01.1.1,Other milled cereal and grain products,subclass,
+01.1.1.9.1.01,01.1.1.9,"Suji, rawa",item,0.08968
+01.1.1.9.1.02,01.1.1.9,Chidwa,item,0.08451
+01.1.2,01.1,"Meat, fresh, chilled or frozen",class,
+01.1.2.2,01.1.2,"Meat, fresh, chilled or frozen",subclass,
+01.1.2.2.1.01,01.1.2.2,Chicken,item,1.57516
+01.1.2.2.1.02,01.1.2.2,Goat meat/ mutton,item,0.68247
+01.1.2.2.1.03,01.1.2.2,Beef/ buffalo meat,item,0.18304
+01.1.2.2.1.04,01.1.2.2,Pork,item,0.0582
+01.1.2.2.1.05,01.1.2.2,"Others: birds, crab,oyster, etc.",item,0.01668
+01.1.3,01.1,Fish and other seafood,class,
+01.1.3.1,01.1.3,Fish and prawn,subclass,
+01.1.3.1.1.01,01.1.3.1,Fish and prawn,item,1.02232
+01.1.4,01.1,"Milk, other dairy products and eggs",class,
+01.1.4.1,01.1.4,Milk: liquid,subclass,
+01.1.4.1.1.01,01.1.4.1,Milk: liquid,item,5.25517
+01.1.4.3,01.1.4,Milk: condensed/ powder,subclass,
+01.1.4.3.1.01,01.1.4.3,Milk: condensed/ powder,item,0.04758
+01.1.4.5,01.1.4,Cheese,subclass,
+01.1.4.5.1.01,01.1.4.5,Paneer,item,0.26567
+01.1.4.5.1.02,01.1.4.5,Cheese,item,0.00279
+01.1.4.6,01.1.4,"Curd, Yoghurt and similar products",subclass,
+01.1.4.6.1.01,01.1.4.6,"Curd, yogurt",item,0.25081
+01.1.4.6.1.02,01.1.4.6,Butter milk,item,0.04791
+01.1.4.6.1.03,01.1.4.6,Lassi,item,0.03892
+01.1.4.7,01.1.4,Milk-based dessert and beverages,subclass,
+01.1.4.7.1.01,01.1.4.7,Tea: cups,item,0.54205
+01.1.4.7.1.02,01.1.4.7,Prepared sweets- milk based,item,0.28571
+01.1.4.7.1.03,01.1.4.7,Coffee: cups,item,0.04393
+01.1.4.8,01.1.4,Eggs,subclass,
+01.1.4.8.1.01,01.1.4.8,Eggs,item,0.49383
+01.1.4.9,01.1.4,Other dairy products,subclass,
+01.1.4.9.1.01,01.1.4.9,Other milk products,item,0.00776
+01.1.5,01.1,Oils and fats,class,
+01.1.5.1,01.1.5,Vegetable oils,subclass,
+01.1.5.1.1.01,01.1.5.1,Refined oil,item,1.04699
+01.1.5.1.1.02,01.1.5.1,Mustard oil,item,0.96054
+01.1.5.1.1.03,01.1.5.1,Groundnut oil,item,0.08378
+01.1.5.1.1.04,01.1.5.1,Coconut oil,item,0.05788
+01.1.5.1.1.05,01.1.5.1,Edible oil,item,0.01325
+01.1.5.1.1.06,01.1.5.1,Edible oil PDS,item,0.02229
+01.1.5.2,01.1.5,Butter and other oils and fats derived from milk,subclass,
+01.1.5.2.1.01,01.1.5.2,Ghee,item,0.51801
+01.1.5.2.1.02,01.1.5.2,Butter,item,0.03199
+01.1.5.3,01.1.5,Margarine and similar preparations,subclass,
+01.1.5.3.1.01,01.1.5.3,Vanaspati and margarine,item,0.00818
+01.1.6,01.1,Fruits and nuts,class,
+01.1.6.1,01.1.6,"Dates, figs and tropical fruits, fresh",subclass,
+01.1.6.1.1.01,01.1.6.1,Banana,item,0.46542
+01.1.6.1.1.02,01.1.6.1,Mango,item,0.30646
+01.1.6.1.1.03,01.1.6.1,Green coconut,item,0.13717
+01.1.6.1.1.04,01.1.6.1,Coconut,item,0.19311
+01.1.6.1.1.05,01.1.6.1,Papaya,item,0.1096
+01.1.6.1.1.06,01.1.6.1,Guava,item,0.10104
+01.1.6.1.1.07,01.1.6.1,Pineapple,item,0.01425
+01.1.6.1.1.08,01.1.6.1,Fig: anjeer,item,0.00507
+01.1.6.2,01.1.6,"Citrus fruits, fresh",subclass,
+01.1.6.2.1.01,01.1.6.2,Orange and sweet lime (mausami),item,0.14425
+01.1.6.2.1.02,01.1.6.2,Lemon,item,0.13672
+01.1.6.3,01.1.6,"Stone fruits and pome fruits, fresh",subclass,
+01.1.6.3.1.01,01.1.6.3,Apple,item,0.56153
+01.1.6.3.1.02,01.1.6.3,Litchi,item,0.01017
+01.1.6.3.1.03,01.1.6.3,Pears/ nashpati,item,0.00485
+01.1.6.3.1.04,01.1.6.3,Apricot,item,0.00111
+01.1.6.4,01.1.6,"Berries, fresh",subclass,
+01.1.6.4.1.01,01.1.6.4,Berries,item,0.00249
+01.1.6.5,01.1.6,"Other fruits, fresh",subclass,
+01.1.6.5.1.01,01.1.6.5,Grapes,item,0.15741
+01.1.6.5.1.02,01.1.6.5,Watermelon,item,0.12954
+01.1.6.5.1.03,01.1.6.5,Kharbooza,item,0.03258
+01.1.6.5.1.04,01.1.6.5,Singara,item,0.0091
+01.1.6.5.1.05,01.1.6.5,Other fresh fruits,item,0.06011
+01.1.6.7,01.1.6,"Fruits, dried and dehydrated",subclass,
+01.1.6.7.1.01,01.1.6.7,Dates,item,0.13954
+01.1.6.7.1.02,01.1.6.7,Raisin (kishmish) and monacca,item,0.16392
+01.1.6.7.1.03,01.1.6.7,Coconut: copra,item,0.08539
+01.1.6.7.1.04,01.1.6.7,Other dry fruits,item,0.01277
+01.1.6.8,01.1.6,"Nuts, in shell or shelled",subclass,
+01.1.6.8.1.01,01.1.6.8,Groundnut,item,0.31725
+01.1.6.8.1.02,01.1.6.8,Cashew nut,item,0.17677
+01.1.6.8.1.03,01.1.6.8,Other nuts,item,0.22382
+01.1.7,01.1,"Vegetables, tubers, plantains, cooking bananas and pulses",class,
+01.1.7.1,01.1.7,"Leafy or stem vegetables, fresh or chilled",subclass,
+01.1.7.1.1.01,01.1.7.1,Cauliflower,item,0.233
+01.1.7.1.1.02,01.1.7.1,Cabbage,item,0.15184
+01.1.7.1.1.03,01.1.7.1,Palak and other leafy vegetables,item,0.30822
+01.1.7.2,01.1.7,"Fruit-bearing vegetables, fresh or chilled",subclass,
+01.1.7.2.1.01,01.1.7.2,Tomato,item,0.49606
+01.1.7.2.1.02,01.1.7.2,Lady's finger,item,0.24878
+01.1.7.2.1.03,01.1.7.2,Brinjal,item,0.2912
+01.1.7.2.1.04,01.1.7.2,Green chillies,item,0.23789
+01.1.7.2.1.05,01.1.7.2,"Gourd, pumpkin",item,0.20344
+01.1.7.2.1.06,01.1.7.2,Parwal/patal and Kundru,item,0.12345
+01.1.7.3,01.1.7,"Green leguminous vegetables, fresh or chilled",subclass,
+01.1.7.3.1.01,01.1.7.3,Beans and Barbati,item,0.16339
+01.1.7.3.1.02,01.1.7.3,Peas,item,0.12543
+01.1.7.4,01.1.7,"Other vegetables, fresh or chilled",subclass,
+01.1.7.4.1.01,01.1.7.4,Onion,item,0.70056
+01.1.7.4.1.02,01.1.7.4,Garlic,item,0.37381
+01.1.7.4.1.03,01.1.7.4,Carrot,item,0.12177
+01.1.7.4.1.04,01.1.7.4,Radish,item,0.06564
+01.1.7.4.1.05,01.1.7.4,Jackfruit,item,0.00927
+01.1.7.4.1.06,01.1.7.4,Other vegetables,item,0.47941
+01.1.7.5,01.1.7,"Tubers, plantains and cooking bananas, fresh or chilled",subclass,
+01.1.7.5.1.01,01.1.7.5,Potato,item,0.75494
+01.1.7.6,01.1.7,Pulses,subclass,
+01.1.7.6.1.01,01.1.7.6,"Arhar, tur",item,0.53334
+01.1.7.6.1.02,01.1.7.6,Moong,item,0.23884
+01.1.7.6.1.03,01.1.7.6,Urd,item,0.18431
+01.1.7.6.1.04,01.1.7.6,Masur,item,0.20307
+01.1.7.6.1.05,01.1.7.6,Gram: split,item,0.11506
+01.1.7.6.1.06,01.1.7.6,Gram: whole,item,0.08854
+01.1.7.6.1.07,01.1.7.6,"Peas, chickpeas",item,0.05161
+01.1.7.6.1.08,01.1.7.6,Other pulses,item,0.04733
+01.1.7.6.1.09,01.1.7.6,Pulses PDS,item,0.01258
+01.1.7.9,01.1.7,"Vegetables, tubers, plantains, cooking bananas and pulses ground, and in other preparations",subclass,
+01.1.7.9.1.01,01.1.7.9,Besan and Gram products,item,0.12386
+01.1.7.9.1.02,01.1.7.9,Pickles,item,0.08583
+01.1.7.9.1.03,01.1.7.9,Other pulse products,item,0.04591
+01.1.8,01.1,"Sugar, confectionery and desserts",class,
+01.1.8.1,01.1.8,Cane sugar and beet sugar,subclass,
+01.1.8.1.1.01,01.1.8.1,Sugar,item,0.49661
+01.1.8.1.1.02,01.1.8.1,Jaggery (gur),item,0.08096
+01.1.8.1.1.03,01.1.8.1,Sugar PDS,item,0.01745
+01.1.8.3,01.1.8,"Jams, marmalades, fruit jellies, purées and pastes, and honey",subclass,
+01.1.8.3.1.01,01.1.8.3,Jam/ jelly,item,0.01188
+01.1.8.3.1.02,01.1.8.3,Honey,item,0.01241
+01.1.8.5,01.1.8,"Chocolate, cocoa and cocoa-based food products",subclass,
+01.1.8.5.1.01,01.1.8.5,"Chocolates, etc.",item,0.21143
+01.1.8.6,01.1.8,"Ice, ice cream and sorbets",subclass,
+01.1.8.6.1.01,01.1.8.6,Ice-cream,item,0.29621
+01.1.8.9,01.1.8,Other sugar confectionery and desserts,subclass,
+01.1.8.9.1.01,01.1.8.9,Prepared sweets - non milk based,item,0.28571
+01.1.8.9.1.02,01.1.8.9,"Candy, misri",item,0.00698
+01.1.9,01.1,Ready-made food and other food products,class,
+01.1.9.1,01.1.9,Ready-made food,subclass,
+01.1.9.1.1.01,01.1.9.1,Other served processed food,item,0.20136
+01.1.9.1.1.02,01.1.9.1,Other packaged processed food,item,0.12103
+01.1.9.2,01.1.9,Baby food,subclass,
+01.1.9.2.1.01,01.1.9.2,Baby food,item,0.12483
+01.1.9.3,01.1.9,"Salt, condiments and sauces",subclass,
+01.1.9.3.1.01,01.1.9.3,Salt,item,0.0823
+01.1.9.3.1.02,01.1.9.3,Sauce and Mayonnaise,item,0.01189
+01.1.9.3.1.03,01.1.9.3,Salt PDS,item,0.00036
+01.1.9.4,01.1.9,"Spices, culinary herbs and seeds",subclass,
+01.1.9.4.1.01,01.1.9.4,Dry chillies,item,0.40498
+01.1.9.4.1.02,01.1.9.4,Cumin (jeera),item,0.36551
+01.1.9.4.1.03,01.1.9.4,Coriander (dhania),item,0.29851
+01.1.9.4.1.04,01.1.9.4,Ginger,item,0.2556
+01.1.9.4.1.05,01.1.9.4,Turmeric,item,0.26151
+01.1.9.4.1.06,01.1.9.4,Curry powder,item,0.17078
+01.1.9.4.1.07,01.1.9.4,Black pepper,item,0.11503
+01.1.9.4.1.08,01.1.9.4,Tamarind,item,0.06129
+01.1.9.4.1.09,01.1.9.4,Oilseeds,item,0.0644
+01.1.9.4.1.10,01.1.9.4,Poppy seeds,item,0.02725
+01.1.9.4.1.11,01.1.9.4,Other spices,item,0.24946
+01.1.9.9,01.1.9,Other food products n.e.c.,subclass,
+01.1.9.9.1.01,01.1.9.9,"Papad, bhujia, namkeen, mixture and chanachur",item,0.47514
+01.1.9.9.1.02,01.1.9.9,Health supplements (probiotic tablet and drinks),item,0.03843
+01.2,01,Beverages,group,
+01.2.1,01.2,Fruit and vegetable juices,class,
+01.2.1.0,01.2.1,Fruit and vegetable juices,subclass,
+01.2.1.0.1.01,01.2.1.0,Fruit juice,item,0.51906
+01.2.2,01.2,Coffee and coffee substitutes,class,
+01.2.2.0,01.2.2,Coffee: powder,subclass,
+01.2.2.0.1.01,01.2.2.0,Coffee: powder,item,0.04522
+01.2.3,01.2,"Tea, maté and other plant-derived products for infusion",class,
+01.2.3.0,01.2.3,Tea: leaf,subclass,
+01.2.3.0.1.01,01.2.3.0,Tea: leaf,item,0.67416
+01.2.4,01.2,Cocoa drinks,class,
+01.2.4.0,01.2.4,Cocoa drinks,subclass,
+01.2.4.0.1.01,01.2.4.0,Beverages: cocoa and chocolate drink,item,0.10157
+01.2.5,01.2,Water,class,
+01.2.5.0,01.2.5,Packaged water,subclass,
+01.2.5.0.1.01,01.2.5.0,Packaged water,item,0.07882
+01.2.6,01.2,Soft drinks,class,
+01.2.6.0,01.2.6,Soda drinks,subclass,
+01.2.6.0.1.01,01.2.6.0,Soda drinks,item,0.06631
+01.2.9,01.2,Other beverages,class,
+01.2.9.0,01.2.9,Other beverages,subclass,
+01.2.9.0.1.01,01.2.9.0,Health supplements (protein powder),item,0.03862
+01.2.9.0.1.02,01.2.9.0,Health drinks,item,0.10184
+01.2.9.0.1.03,01.2.9.0,Other cold beverages,item,0.14682
+01.3,01,Services for processing primary goods for food,group,
+01.3.0,01.3,Services for processing primary goods for food,class,
+01.3.0.0,01.3.0,Services for processing primary goods for food,subclass,
+01.3.0.0.2.01,01.3.0.0,Grinding/ husking charges,item,0.20297
+02,all,"Paan, tobacco and intoxicants",division,
+02.1,02,Alcoholic beverages,group,
+02.1.1,02.1,Spirits and liquors,class,
+02.1.1.0,02.1.1,Spirits and liquors,subclass,
+02.1.1.0.1.01,02.1.1.0,Foreign/refined liquor or wine,item,0.63781
+02.1.1.0.1.02,02.1.1.0,Country liquor,item,0.39585
+02.1.2,02.1,Wine,class,
+02.1.2.2,02.1.2,Wine from other sources,subclass,
+02.1.2.2.1.01,02.1.2.2,Toddy,item,0.06301
+02.1.3,02.1,Beer,class,
+02.1.3.0,02.1.3,Beer,subclass,
+02.1.3.0.1.01,02.1.3.0,Beer,item,0.31059
+02.1.9,02.1,Other alcoholic beverages,class,
+02.1.9.0,02.1.9,Other alcoholic beverages,subclass,
+02.1.9.0.1.01,02.1.9.0,Other intoxicants,item,0.03858
+02.3,02,Paan and tobacco,group,
+02.3.0,02.3,Paan and other tobacco products,class,
+02.3.0.1,02.3.0,Cigarettes,subclass,
+02.3.0.1.1.01,02.3.0.1,Cigarettes,item,0.3105
+02.3.0.2,02.3.0,Cigars,subclass,
+02.3.0.2.1.01,02.3.0.2,Cheroot,item,0.00122
+02.3.0.9,02.3.0,Paan and other tobacco products,subclass,
+02.3.0.9.1.01,02.3.0.9,"Gutka, zarda, kimam, surti",item,0.43371
+02.3.0.9.1.02,02.3.0.9,Paan: finished,item,0.21839
+02.3.0.9.1.03,02.3.0.9,Bidi,item,0.20205
+02.3.0.9.1.04,02.3.0.9,Ingredients for paan,item,0.11094
+02.3.0.9.1.05,02.3.0.9,Leaf tobacco,item,0.10191
+02.3.0.9.1.06,02.3.0.9,Paan: leaf,item,0.05468
+02.3.0.9.1.07,02.3.0.9,Hookah tobacco,item,0.00832
+02.3.0.9.1.08,02.3.0.9,Snuff,item,0.00166
+02.3.0.9.1.09,02.3.0.9,Other tobacco products,item,0.10023
+03,all,Clothing and footwear,division,
+03.1,03,Clothing,group,
+03.1.1,03.1,Clothing materials,class,
+03.1.1.0,03.1.1,Clothing materials,subclass,
+03.1.1.0.1.01,03.1.1.0,Clothing materials,item,0.29872
+03.1.2,03.1,Garments,class,
+03.1.2.1,03.1.2,Garments for men or boys,subclass,
+03.1.2.1.1.01,03.1.2.1,"Shirts, T-shirts, Kurta (gents)",item,0.67663
+03.1.2.1.1.02,03.1.2.1,"Trousers, jeans, track pant, shorts (gents)",item,0.49594
+03.1.2.1.1.03,03.1.2.1,"Coat, jacket, blazer, sweater, sweatshirts and windcheater (gents)",item,0.12526
+03.1.2.1.1.04,03.1.2.1,Dhoti/ Lungi,item,0.09736
+03.1.2.1.1.05,03.1.2.1,Other garments for men or boys,item,0.27543
+03.1.2.2,03.1.2,Garments for women or girls,subclass,
+03.1.2.2.1.01,03.1.2.2,Saree,item,0.52813
+03.1.2.2.1.02,03.1.2.2,"Tops, shrugs, kurti (ladies)",item,0.30634
+03.1.2.2.1.03,03.1.2.2,"Trousers, jeans, slawars, Skirts (ladies)",item,0.51563
+03.1.2.2.1.04,03.1.2.2,"Coat, jacket, blazer, sweater, sweatshirts and windcheater (ladies)",item,0.10501
+03.1.2.2.1.05,03.1.2.2,Other garments for women or girls,item,0.61865
+03.1.2.3,03.1.2,Garments for infants (under 2 years of age),subclass,
+03.1.2.3.1.01,03.1.2.3,Garments for infants,item,0.04374
+03.1.2.4,03.1.2,School uniforms,subclass,
+03.1.2.4.1.01,03.1.2.4,School uniforms,item,0.19421
+03.1.3,03.1,Other articles of clothing and clothing accessories,class,
+03.1.3.1,03.1.3,Other articles of clothing,subclass,
+03.1.3.1.1.01,03.1.3.1,"Gamchha, towel and handkerchief",item,0.11738
+03.1.3.1.1.02,03.1.3.1,Shawl and chaddar,item,0.06426
+03.1.3.1.1.03,03.1.3.1,Other articles of clothing (including knitting wool),item,0.0962
+03.1.4,03.1,"Cleaning, ironing, dry cleaning, dyeing, repair, tailoring and hire of clothing",class,
+03.1.4.1,03.1.4,"Cleaning, ironing, dry cleaning and dyeing of clothing",subclass,
+03.1.4.1.2.01,03.1.4.1,"Washerman, laundry, ironing, dry cleaning and dyeing",item,0.10529
+03.1.4.2,03.1.4,"Repair, tailoring and hire of clothing",subclass,
+03.1.4.2.2.01,03.1.4.2,Tailor,item,0.86743
+03.2,03,Footwear,group,
+03.2.1,03.2,Shoes and other footwear,class,
+03.2.1.1,03.2.1,Footwear for men,subclass,
+03.2.1.1.1.01,03.2.1.1,Footwear for men,item,0.30555
+03.2.1.2,03.2.1,Footwear for women,subclass,
+03.2.1.2.1.01,03.2.1.2,Footwear for women,item,0.29102
+03.2.1.3,03.2.1,Footwear for infants and children,subclass,
+03.2.1.3.1.01,03.2.1.3,Footwear for infants and children,item,0.25509
+04,all,"Housing, water, electricity, gas and other fuels",division,
+04.1,04,Actual rental payments made for housing,group,
+04.1.1,04.1,Actual rental payments made by tenants for main residence,class,
+04.1.1.0,04.1.1,Actual rental payments made by tenants for main residence,subclass,
+04.1.1.0.2.01,04.1.1.0,House Rent,item,10.88497
+04.3,04,"Maintenance, repair and security of the dwelling",group,
+04.3.1,04.3,Security equipment and materials for dwelling maintenance and repair,class,
+04.3.1.1,04.3.1,Materials for the maintenance and repair of the dwelling,subclass,
+04.3.1.1.1.01,04.3.1.1,"Plugs, switches and other electrical fittings",item,0.09477
+04.3.2,04.3,"Services for the maintenance, repair and security of the dwelling",class,
+04.3.2.0,04.3.2,"Services for the maintenance, repair and security of the dwelling",subclass,
+04.3.2.0.2.01,04.3.2.0,Residential building and land (minor repairs),item,0.77964
+04.3.2.0.2.02,04.3.2.0,"Repair charges for non-durables (electricity charges, plumbing charges etc.)",item,0.19609
+04.3.2.0.2.03,04.3.2.0,Watchmen/security guard,item,0.01434
+04.3.2.0.2.04,04.3.2.0,Other consumer rent,item,0.10388
+04.4,04,Water supply and miscellaneous services relating to the dwelling,group,
+04.4.1,04.4,Water supply,class,
+04.4.1.1,04.4.1,Water charges,subclass,
+04.4.1.1.2.01,04.4.1.1,Water charges,item,0.17552
+04.4.4,04.4,Other services related to the dwelling,class,
+04.4.4.9,04.4.4,Other services related to the dwelling n.e.c.,subclass,
+04.4.4.9.2.01,04.4.4.9,Sweeper,item,0.05393
+04.5,04,"Electricity, gas and other fuels",group,
+04.5.1,04.5,Electricity,class,
+04.5.1.0,04.5.1,Electricity,subclass,
+04.5.1.0.2.01,04.5.1.0,Electricity charges,item,2.3277
+04.5.2,04.5,Gas,class,
+04.5.2.2,04.5.2,LPG Cylinders and Piped natural gas,subclass,
+04.5.2.2.1.01,04.5.2.2,LPG cylinder and piped natural gas,item,1.98137
+04.5.3,04.5,Liquid fuels,class,
+04.5.3.0,04.5.3,Liquid fuels,subclass,
+04.5.3.0.1.01,04.5.3.0,Kerosene,item,0.0053
+04.5.3.0.1.02,04.5.3.0,Kerosene PDS,item,0.00442
+04.5.4,04.5,Solid fuels,class,
+04.5.4.1,04.5.4,Coal,subclass,
+04.5.4.1.1.01,04.5.4.1,Coal,item,0.00743
+04.5.4.2,04.5.4,Firewood and chips,subclass,
+04.5.4.2.1.01,04.5.4.2,Firewood and chips,item,0.87183
+04.5.4.3,04.5.4,Charcoal,subclass,
+04.5.4.3.1.01,04.5.4.3,Charcoal,item,0.0028
+04.5.4.9,04.5.4,Other solid fuels,subclass,
+04.5.4.9.1.01,04.5.4.9,Dung cake,item,0.14686
+04.5.4.9.1.02,04.5.4.9,Fuel (biogas and gobar gas),item,0.01373
+05,all,"Furnishings, household equipment and routine household maintenance",division,
+05.1,05,"Furniture, furnishings, and loose carpets",group,
+05.1.1,05.1,"Furniture, furnishings and loose carpets",class,
+05.1.1.1,05.1.1,Household furniture,subclass,
+05.1.1.1.1.01,05.1.1.1,"Chair, stool, bench and table",item,0.10698
+05.1.1.1.1.02,05.1.1.1,Almirah and dressing table,item,0.05508
+05.1.1.1.1.03,05.1.1.1,Bedstead,item,0.06527
+05.1.1.1.1.04,05.1.1.1,Other furniture and fixtures,item,0.04531
+05.1.1.3,05.1.1,Lighting equipment,subclass,
+05.1.1.3.1.01,05.1.1.3,"Lantern, lamp, electric lampshade and emergency light",item,0.0216
+05.1.1.3.1.02,05.1.1.3,"Other electric bulb, tubelight and decorative lights",item,0.09294
+05.1.1.4,05.1.1,"Furnishings, loose carpets and rugs",subclass,
+05.1.1.4.1.01,05.1.1.4,"Carpet, daree and other floor mattings",item,0.03548
+05.1.1.4.1.02,05.1.1.4,"Paintings, drawings and engravings",item,0.00838
+05.2,05,Household textiles,group,
+05.2.1,05.2,Household textiles,class,
+05.2.1.1,05.2.1,Furnishing fabrics and curtains,subclass,
+05.2.1.1.1.01,05.2.1.1,"Cloth for upholstery, curtains, tablecloth etc.",item,0.01435
+05.2.1.2,05.2.1,Bed linen and bedding,subclass,
+05.2.1.2.1.01,05.2.1.2,Bed sheet and bed cover,item,0.14366
+05.2.1.2.1.02,05.2.1.2,Rug and blanket,item,0.10116
+05.2.1.2.1.03,05.2.1.2,Pillow and cushion,item,0.02776
+05.2.1.2.1.04,05.2.1.2,Quilt and mattress,item,0.02905
+05.2.1.2.1.05,05.2.1.2,Mosquito net,item,0.03196
+05.2.1.2.1.06,05.2.1.2,Bedding,item,0.00808
+05.3,05,Household appliances,group,
+05.3.1,05.3,Major electric and other household appliances,class,
+05.3.1.1,05.3.1,Major kitchen appliances,subclass,
+05.3.1.1.1.01,05.3.1.1,Refrigerator/freezers,item,0.08492
+05.3.1.1.1.02,05.3.1.1,"stove, gas burner and induction",item,0.04629
+05.3.1.2,05.3.1,Major laundry appliances,subclass,
+05.3.1.2.1.01,05.3.1.2,Washing machine,item,0.04992
+05.3.1.3,05.3.1,Heaters and air conditioners,subclass,
+05.3.1.3.1.01,05.3.1.3,Air conditioner,item,0.0446
+05.3.1.3.1.02,05.3.1.3,Air cooler,item,0.06523
+05.3.1.3.1.03,05.3.1.3,Geysers and sterilizers,item,0.01287
+05.3.1.3.1.04,05.3.1.3,Electric air heaters and blowers,item,0.00495
+05.3.1.3.1.05,05.3.1.3,"Ventilation system such as exhaust, chimney, etc.",item,0.00242
+05.3.1.9,05.3.1,Other major household appliances,subclass,
+05.3.1.9.1.01,05.3.1.9,Water purifier,item,0.0214
+05.3.1.9.1.02,05.3.1.9,"Inverter, generators and stabilizers",item,0.02052
+05.3.1.9.1.03,05.3.1.9,Sewing machine,item,0.01249
+05.3.1.9.1.04,05.3.1.9,Air purifier,item,0.00158
+05.3.1.9.1.05,05.3.1.9,Other machines for household work,item,0.00528
+05.3.1.9.1.06,05.3.1.9,Other durables,item,0.03005
+05.3.2,05.3,Small household appliances,class,
+05.3.2.1,05.3.2,Small appliances for the cooking and processing of food,subclass,
+05.3.2.1.1.01,05.3.2.1,"Mixer/grinder, juicer and food processor",item,0.06304
+05.3.2.1.1.02,05.3.2.1,Other cooking/ household appliances,item,0.02357
+05.3.2.9,05.3.2,Other small household appliances,subclass,
+05.3.2.9.1.01,05.3.2.9,Electric fan,item,0.14948
+05.3.2.9.1.02,05.3.2.9,Bathroom and sanitary equipment,item,0.06858
+05.3.2.9.1.03,05.3.2.9,"Electric iron, heater, toaster, micro-oven, electric kettle, vacuum cleaner and other electric heating appliances",item,0.03471
+05.4,05,"Glassware, tableware and household utensils",group,
+05.4.0,05.4,"Glassware, tableware and household utensils",class,
+05.4.0.1,05.4.0,"Glassware, crystal ware, ceramic ware and china ware",subclass,
+05.4.0.1.1.01,05.4.0.1,Glassware,item,0.02463
+05.4.0.3,05.4.0,Kitchen utensils and articles,subclass,
+05.4.0.3.1.01,05.4.0.3,Bucket and other plastic goods,item,0.19518
+05.4.0.3.1.02,05.4.0.3,Stainless steel utensils,item,0.1537
+05.4.0.3.1.03,05.4.0.3,Water bottle/feeding bottle,item,0.0281
+05.4.0.3.1.04,05.4.0.3,"Casseroles, thermos, flask and thermoware",item,0.01679
+05.4.0.3.1.05,05.4.0.3,"Other metal utensils (non-stick cookware, etc.)",item,0.03363
+05.4.0.3.1.06,05.4.0.3,Other crockery and utensils,item,0.04814
+05.4.0.3.1.07,05.4.0.3,Pressure cooker/ pressure pan,item,0.05692
+05.5,05,Tools and equipment for house and garden,group,
+05.5.2,05.5,Non-motorized tools and miscellaneous accessories,class,
+05.5.2.2,05.5.2,Miscellaneous accessories,subclass,
+05.5.2.2.1.01,05.5.2.2,"LED bulb, CFL bulbs",item,0.17387
+05.5.2.2.1.02,05.5.2.2,Electric batteries,item,0.03286
+05.5.2.2.1.03,05.5.2.2,Other minor durable-type goods,item,0.03157
+05.6,05,Goods and services for routine household maintenance,group,
+05.6.1,05.6,Non-durable household goods,class,
+05.6.1.1,05.6.1,Household cleaning and maintenance products,subclass,
+05.6.1.1.1.01,05.6.1.1,Washing soap/soda/powder/liquid detergent,item,0.57813
+05.6.1.1.1.02,05.6.1.1,"Floor cleaner, toilet cleaner",item,0.19196
+05.6.1.1.1.03,05.6.1.1,Other washing requisites,item,0.08273
+05.6.1.9,05.6.1,Other non-durable household goods,subclass,
+05.6.1.9.1.01,05.6.1.9,Incense (agarbatti) and room freshener,item,0.16634
+05.6.1.9.1.02,05.6.1.9,"Mosquito repellent, insecticide, anti-rodent, etc.",item,0.13976
+05.6.1.9.1.03,05.6.1.9,"Earthenware, paperware, thermocol plates, etc.",item,0.04171
+05.6.1.9.1.04,05.6.1.9,Matchbox,item,0.0338
+05.6.1.9.1.05,05.6.1.9,Candle,item,0.0242
+05.6.1.9.1.06,05.6.1.9,Other petty articles,item,0.24034
+05.6.2,05.6,Domestic services and household services,class,
+05.6.2.1,05.6.2,Domestic services provided by paid staff,subclass,
+05.6.2.1.2.01,05.6.2.1,Domestic helper/cook,item,0.14838
+05.6.2.1.2.02,05.6.2.1,Driver,item,0.02606
+05.6.2.1.2.03,05.6.2.1,"Attendant, babysitter",item,0.00519
+05.6.2.9,05.6.2,Other consumer services excluding conveyance,subclass,
+05.6.2.9.2.01,05.6.2.9,Other consumer services excluding conveyance,item,0.46643
+06,all,Health,division,
+06.1,06,Medicines and health products,group,
+06.1.1,06.1,Medicines,class,
+06.1.1.1,06.1.1,Medicines and vaccines,subclass,
+06.1.1.1.1.01,06.1.1.1,Medicine,item,3.72522
+06.1.1.2,06.1.1,Health supplements,subclass,
+06.1.1.2.1.01,06.1.1.2,Health supplements (chawanprash),item,0.03862
+06.1.2,06.1,Medical products,class,
+06.1.2.1,06.1.2,Medical diagnostic products,subclass,
+06.1.2.1.1.01,06.1.2.1,Other medical equipment,item,0.01963
+06.1.2.2,06.1.2,Family planning devices,subclass,
+06.1.2.2.1.01,06.1.2.2,Family planning devices,item,0.01854
+06.1.2.3,06.1.2,Treatment devices for personal use,subclass,
+06.1.2.3.1.01,06.1.2.3,Nebulizer,item,0.00492
+06.1.3,06.1,Assistive products,class,
+06.1.3.1,06.1.3,Assistive products for vision,subclass,
+06.1.3.1.1.01,06.1.3.1,"Spectacles/goggles, contact lenses",item,0.08
+06.1.3.2,06.1.3,Assistive products for hearing and communication,subclass,
+06.1.3.2.1.01,06.1.3.2,Hearing aids and orthopaedic equipment,item,0.0043
+06.1.3.3,06.1.3,Assistive products for mobility and daily living,subclass,
+06.1.3.3.1.01,06.1.3.3,Massager,item,0.00389
+06.1.3.3.1.02,06.1.3.3,Wheelchair,item,0.00163
+06.2,06,Outpatient care services,group,
+06.2.3,06.2,Other outpatient care services,class,
+06.2.3.1,06.2.3,Outpatient curative and rehabilitative services,subclass,
+06.2.3.1.2.01,06.2.3.1,Doctor's/surgeon's fee,item,0.87916
+06.2.3.1.2.02,06.2.3.1,Other medical expenses,item,0.21985
+06.3,06,Inpatient care services,group,
+06.3.1,06.3,Inpatient curative and rehabilitative services,class,
+06.3.1.0,06.3.1,Inpatient curative and rehabilitative services,subclass,
+06.3.1.0.2.01,06.3.1.0,Hospital and nursing home charges,item,0.4948
+06.4,06,Other health services,group,
+06.4.1,06.4,Diagnostic imaging services and medical laboratory services,class,
+06.4.1.0,06.4.1,Diagnostic imaging services and medical laboratory services,subclass,
+06.4.1.0.2.01,06.4.1.0,"X-ray, ECG and pathological test",item,0.6097
+07,all,Transport,division,
+07.1,07,Purchase of vehicles,group,
+07.1.1,07.1,Motor cars,class,
+07.1.1.1,07.1.1,Motor car and jeep,subclass,
+07.1.1.1.1.01,07.1.1.1,Motor car and jeep,item,0.46647
+07.1.2,07.1,Motorcycles,class,
+07.1.2.0,07.1.2,Motor cycle and scooter,subclass,
+07.1.2.0.1.01,07.1.2.0,Motor cycle and scooter,item,0.65811
+07.1.3,07.1,Bicycles,class,
+07.1.3.0,07.1.3,Bicycle,subclass,
+07.1.3.0.1.01,07.1.3.0,Bicycle,item,0.05988
+07.2,07,Operation of personal transport equipment,group,
+07.2.1,07.2,Parts and accessories for personal transport equipment,class,
+07.2.1.1,07.2.1,Tyres and tubes,subclass,
+07.2.1.1.1.01,07.2.1.1,Tyres and tubes,item,0.15367
+07.2.1.2,07.2.1,Parts for personal transport equipment,subclass,
+07.2.1.2.1.01,07.2.1.2,Other transport equipment,item,0.00471
+07.2.1.3,07.2.1,Accessories for personal transport equipment,subclass,
+07.2.1.3.1.01,07.2.1.3,Helmet,item,0.03312
+07.2.2,07.2,Fuels and lubricants for personal transport equipment,class,
+07.2.2.1,07.2.2,Diesel,subclass,
+07.2.2.1.1.01,07.2.2.1,Diesel,item,0.31671
+07.2.2.2,07.2.2,Petrol,subclass,
+07.2.2.2.1.01,07.2.2.2,Petrol,item,4.48877
+07.2.2.3,07.2.2,Other fuels for personal transport equipment,subclass,
+07.2.2.3.1.01,07.2.2.3,Other natural gas (CNG),item,0.04
+07.3,07,Passenger transport services,group,
+07.3.1,07.3,Passenger transport by railway,class,
+07.3.1.1,07.3.1,Passenger transport by train,subclass,
+07.3.1.1.2.01,07.3.1.1,Rail fare,item,0.1858
+07.3.1.2,07.3.1,Passenger transport by rapid transit and tram,subclass,
+07.3.1.2.2.01,07.3.1.2,Bus/tram fare: occasional,item,0.68374
+07.3.2,07.3,Passenger transport by road,class,
+07.3.2.1,07.3.2,Passenger transport by bus and coach,subclass,
+07.3.2.1.2.01,07.3.2.1,Bus/tram fare for commuting to work: daily,item,0.11772
+07.3.2.1.2.02,07.3.2.1,Bus fare for commuting to work: periodic,item,0.04027
+07.3.2.2,07.3.2,Passenger transport by taxi and hired vehicle with driver,subclass,
+07.3.2.2.2.01,07.3.2.2,Taxi fare,item,0.1136
+07.3.2.2.2.02,07.3.2.2,"Car/bus hired for ceremonial occasion, picnic, etc",item,0.07421
+07.3.2.3,07.3.2,Passenger transport for students to and from school,subclass,
+07.3.2.3.2.01,07.3.2.3,"Bus fare for school, college: periodic",item,0.38162
+07.3.2.3.2.02,07.3.2.3,"Bus /tram fare for school, college: daily",item,0.14826
+07.3.2.9,07.3.2,Other passenger transport by road,subclass,
+07.3.2.9.2.01,07.3.2.9,Auto-rickshaw/e-rickshaw fare,item,0.70077
+07.3.2.9.2.02,07.3.2.9,Rickshaw fare,item,0.01111
+07.3.2.9.2.03,07.3.2.9,Other conveyance expenses,item,0.07886
+07.3.3,07.3,Passenger transport by air,class,
+07.3.3.1,07.3.3,"Passenger transport by air, domestic",subclass,
+07.3.3.1.2.01,07.3.3.1,Airfare,item,0.02951
+07.3.4,07.3,Passenger transport by sea and inland waterway,class,
+07.3.4.0,07.3.4,Passenger transport by sea and inland waterway,subclass,
+07.3.4.0.2.01,07.3.4.0,"Steamer, boat fare",item,0.00155
+07.4,07,Transport services for goods,group,
+07.4.1,07.4,Postal and courier services,class,
+07.4.1.2,07.4.1,Courier and parcel delivery services,subclass,
+07.4.1.2.2.01,07.4.1.2,"Postage, couriers and money order",item,0.00766
+08,all,Information and communication,division,
+08.1,08,Information and communication equipment,group,
+08.1.1,08.1,Telephone instrument (landline),class,
+08.1.1.0,08.1.1,Telephone instrument (landline),subclass,
+08.1.1.0.1.01,08.1.1.0,Telephone instrument (landline),item,0.00102
+08.1.2,08.1,Mobile handset,class,
+08.1.2.0,08.1.2,Mobile handset,subclass,
+08.1.2.0.1.01,08.1.2.0,Mobile handset,item,0.56098
+08.1.3,08.1,Information processing equipment,class,
+08.1.3.1,08.1.3,"Computers, laptops and tablets including Software",subclass,
+08.1.3.1.1.01,08.1.3.1,PC/ Laptop/ tablet and other peripherals incl. software,item,0.03538
+08.1.4,08.1,Audio-visual devices,class,
+08.1.4.0,08.1.4,Audio-visual devices,subclass,
+08.1.4.0.1.01,08.1.4.0,Television,item,0.11134
+08.1.4.0.1.02,08.1.4.0,"Headphone, earphone, ear pod, airpod and bluetooth devices",item,0.0713
+08.1.5,08.1,Unrecorded recording media,class,
+08.1.5.0,08.1.5,Unrecorded recording media,subclass,
+08.1.5.0.1.01,08.1.5.0,Pen-drive and external hard disk,item,0.01056
+08.3,08,Information and communication services,group,
+08.3.3,08.3,Internet access provision services and online storage services,class,
+08.3.3.0,08.3.3,Internet expenses,subclass,
+08.3.3.0.2.01,08.3.3.0,Internet expenses,item,0.20441
+08.3.4,08.3,Telephone charges: mobile and landline,class,
+08.3.4.0,08.3.4,Telephone charges: mobile and landline,subclass,
+08.3.4.0.2.01,08.3.4.0,Telephone charges: mobile,item,1.92039
+08.3.4.0.2.02,08.3.4.0,Telephone charges: landline,item,0.0043
+08.3.9,08.3,Other information and communication services,class,
+08.3.9.2,08.3.9,Subscriptions to streaming services,subclass,
+08.3.9.2.1.01,08.3.9.2,Cable TV/DTH/set top box,item,0.64628
+08.3.9.2.2.02,08.3.9.2,Online media service provider/streaming services,item,0.04348
+09,all,"Recreation, sport and culture",division,
+09.1,09,Recreational durables,group,
+09.1.1,09.1,Photographic and cinematographic equipment and optical instruments,class,
+09.1.1.1,09.1.1,Camera and photographic equipment,subclass,
+09.1.1.1.1.01,09.1.1.1,Camera and photographic equipment,item,0.00277
+09.2,09,Other recreational goods,group,
+09.2.1,09.2,"Games, toys and hobby-related articles",class,
+09.2.1.1,09.2.1,Other goods for recreation,subclass,
+09.2.1.1.1.01,09.2.1.1,Other goods for recreation,item,0.02349
+09.2.2,09.2,"Sporting, camping and open-air recreation equipment",class,
+09.2.2.1,09.2.2,Sporting equipment,subclass,
+09.2.2.1.1.01,09.2.2.1,Sports goods,item,0.07853
+09.2.2.1.1.02,09.2.2.1,Exercise equipment,item,0.00463
+09.2.2.1.1.03,09.2.2.1,Other sports goods,item,0.01825
+09.3,09,Garden products and pets,group,
+09.3.1,09.3,"Garden products, plants and flowers",class,
+09.3.1.2,09.3.1,"Plants, seeds and flowers",subclass,
+09.3.1.2.1.01,09.3.1.2,Flower (fresh),item,0.11393
+09.3.2,09.3,Pets and pet products,class,
+09.3.2.1,09.3.2,Pets,subclass,
+09.3.2.1.1.01,09.3.2.1,Pet animals,item,0.04343
+09.4,09,Recreational services,group,
+09.4.6,09.4,Recreational and sporting services,class,
+09.4.6.1,09.4.6,Recreational and leisure services,subclass,
+09.4.6.1.2.01,09.4.6.1,"Other entertainment (mela, fair, picnic, etc.)",item,0.17967
+09.4.6.2,09.4.6,Services associated with the practice of sports,subclass,
+09.4.6.2.2.01,09.4.6.2,"Club, gym, swimming fees and other subscriptions",item,0.11024
+09.5,09,Cultural goods,group,
+09.5.1,09.5,Musical instruments,class,
+09.5.1.0,09.5.1,Musical instruments,subclass,
+09.5.1.0.1.01,09.5.1.0,Musical instruments,item,0.00881
+09.6,09,Cultural services,group,
+09.6.1,09.6,"Services provided by cinemas, theatres and concert venues",class,
+09.6.1.0,09.6.1,"Cinema, theatre",subclass,
+09.6.1.0.2.01,09.6.1.0,"Cinema, theatre",item,0.12822
+09.6.3,09.6,Photographic services,class,
+09.6.3.0,09.6.3,Photography,subclass,
+09.6.3.0.1.01,09.6.3.0,Photography,item,0.04195
+09.7,09,"Newspapers, books and stationery",group,
+09.7.1,09.7,Books,class,
+09.7.1.1,09.7.1,Educational books and textbooks,subclass,
+09.7.1.1.1.01,09.7.1.1,Books/ journals,item,0.45858
+09.7.2,09.7,Newspapers and periodicals,class,
+09.7.2.1,09.7.2,Newspapers and periodicals,subclass,
+09.7.2.1.1.01,09.7.2.1,Newspapers and periodicals,item,0.09012
+09.7.4,09.7,Stationery and drawing materials,class,
+09.7.4.0,09.7.4,Stationery and drawing materials,subclass,
+09.7.4.0.1.01,09.7.4.0,Stationery,item,0.2132
+10,all,Education services,division,
+10.1,10,Early childhood and primary education,group,
+10.1.0,10.1,Early childhood and primary education,class,
+10.1.0.2,10.1.0,Primary education,subclass,
+10.1.0.2.2.01,10.1.0.2,Tuition fees (Primary/Upper Primary class),item,1.58428
+10.2,10,Secondary education,group,
+10.2.0,10.2,Secondary education,class,
+10.2.0.0,10.2.0,Secondary education,subclass,
+10.2.0.0.2.01,10.2.0.0,Tuition fees (Secondary/Upper Secondary class),item,0.60478
+10.4,10,Higher education,group,
+10.4.0,10.4,Higher education,class,
+10.4.0.0,10.4.0,Higher education,subclass,
+10.4.0.0.2.01,10.4.0.0,Tuition fees (Higher education),item,0.50753
+10.5,10,Education not defined by level,group,
+10.5.0,10.5,Education not defined by level,class,
+10.5.0.1,10.5.0,Private tutor/ coaching centre and other educational expenses,subclass,
+10.5.0.1.2.01,10.5.0.1,Private tutor/ coaching centre,item,0.53668
+10.5.0.1.2.02,10.5.0.1,Other educational expenses,item,0.10004
+11,all,Restaurants and accommodation services,division,
+11.1,11,Food and beverage serving services,group,
+11.1.1,11.1,"Restaurants, cafés and the like",class,
+11.1.1.1,11.1.1,"Restaurants, cafés and the like – with full service",subclass,
+11.1.1.1.1.01,11.1.1.1,Cooked meals,item,1.20185
+11.1.1.2,11.1.1,"Restaurants, cafés and the like – with limited service",subclass,
+11.1.1.2.1.01,11.1.1.2,Cooked snacks,item,2.12781
+11.2,11,Accommodation services,group,
+11.2.0,11.2,Accommodation services,class,
+11.2.0.1,11.2.0,"Hotels, motels, inns and similar accommodation services",subclass,
+11.2.0.1.2.01,11.2.0.1,Hotel lodging charges,item,0.01786
+13,all,"Personal care, social protection and miscellaneous goods and services",division,
+13.1,13,Personal care,group,
+13.1.1,13.1,Appliances for personal care,class,
+13.1.1.1,13.1.1,Purchase of appliances for personal care,subclass,
+13.1.1.1.1.01,13.1.1.1,Other personal goods,item,0.021
+13.1.2,13.1,"Other appliances, articles and products for personal care",class,
+13.1.2.0,13.1.2,"Other appliances, articles and products for personal care",subclass,
+13.1.2.0.1.01,13.1.2.0,"Toilet soap, body-wash, hand-wash, shower gel and face-wash",item,0.50165
+13.1.2.0.1.02,13.1.2.0,"Perfume, body spray, deodorant and roll-ons",item,0.22698
+13.1.2.0.1.03,13.1.2.0,"Powder, cream, body lotion and moisturizers",item,0.28701
+13.1.2.0.1.04,13.1.2.0,"Toothpaste, mouthwash and toothbrush",item,0.28336
+13.1.2.0.1.05,13.1.2.0,Hair oil and hair colour,item,0.27819
+13.1.2.0.1.06,13.1.2.0,"Shampoo, conditioner, hair serum/gel and hair cream",item,0.21009
+13.1.2.0.1.07,13.1.2.0,Sanitary napkins,item,0.19717
+13.1.2.0.1.08,13.1.2.0,Baby products,item,0.07032
+13.1.2.0.1.09,13.1.2.0,"Shaving blades, shaving stick and razor",item,0.06981
+13.1.2.0.1.10,13.1.2.0,"Shaving cream, shaving foam, aftershave lotion and aftershave balm",item,0.05832
+13.1.2.0.1.11,13.1.2.0,Sanitizer,item,0.0085
+13.1.2.0.1.12,13.1.2.0,Weighing machine,item,0.00201
+13.1.2.0.1.13,13.1.2.0,Other beauty products,item,0.39084
+13.1.2.0.1.14,13.1.2.0,Other toilet articles,item,0.0756
+13.1.2.0.1.15,13.1.2.0,Other hair products,item,0.06408
+13.1.3,13.1,Hairdressing salons and personal grooming establishments,class,
+13.1.3.2,13.1.3,Personal grooming treatments,subclass,
+13.1.3.2.2.01,13.1.3.2,"Barber, beautician and spas",item,0.71539
+13.2,13,Other personal effects,group,
+13.2.1,13.2,Jewellery and watches,class,
+13.2.1.1,13.2.1,Purchase of jewellery and watches,subclass,
+13.2.1.1.1.01,13.2.1.1,Gold /diamond /platinum jewellery,item,0.62297
+13.2.1.1.1.02,13.2.1.1,Silver jewellery,item,0.31265
+13.2.1.1.1.03,13.2.1.1,"Clock, watch, smartwatch and fitness tracker",item,0.07132
+13.2.1.1.1.04,13.2.1.1,"Jewels, pearls, precious stones",item,0.01254
+13.2.1.1.1.05,13.2.1.1,Other jewellery and ornaments,item,0.18221
+13.2.9,13.2,Other personal effects n.e.c.,class,
+13.2.9.1,13.2.9,"Travel goods, baby articles and other personal effects n.e.c.",subclass,
+13.2.9.1.1.01,13.2.9.1,"Back-pack, handbags, vanity bags, purse and clutch",item,0.0936
+13.2.9.1.1.02,13.2.9.1,"Suitcase, trolley bag, duffle bag and trunk",item,0.06548
+13.2.9.1.1.03,13.2.9.1,Umbrella and Raincoat,item,0.03312
+13.9,13,Other services,group,
+13.9.0,13.9,Other services,class,
+13.9.0.2,13.9.0,Religious services,subclass,
+13.9.0.2.2.01,13.9.0.2,Priest,item,0.09682
+13.9.0.9,13.9.0,Other services n.e.c.,subclass,
+13.9.0.9.2.01,13.9.0.9,Photocopying charges,item,0.054
+13.9.0.9.2.02,13.9.0.9,Legal expenses,item,0.03269
