@@ -21,6 +21,9 @@ describe("a recipe", () => {
     ["flows", recipes.flows(12), "second", 12],
     ["tree", recipes.tree(9), "parent", 9],
     ["branches", recipes.branches(31), "node", 31],
+    ["leaves", recipes.leaves(31), "node", 31],
+    ["areas", recipes.areas(50), "area", 50],
+    ["stages", recipes.stages(5), "origin", 10],
     ["states", recipes.states(28), "state", 28],
     ["nodes", recipes.nodes(17), "node", 17],
   ])("%s holds as many as it says", (_, rows, field, count) => {
@@ -43,8 +46,33 @@ describe("a recipe", () => {
     const low = recipes.skewed(1000).filter((row) => row.value < 100);
     expect(low.length).toBeGreaterThan(500);
   });
+});
 
-  test("wide takes its rows, numbers and levels, with half of each when left out", () => {
+describe("a recipe whose fields relate", () => {
+  test("leaves holds a value on each node that is no parent, and on no other", () => {
+    const rows = recipes.leaves(31);
+    const parents = new Set(rows.map((row) => row.parent));
+    expect(rows.every((row) => (row.value === null) === parents.has(row.node))).toBe(true);
+    expect(rows.filter((row) => row.value !== null)).toHaveLength(16);
+  });
+
+  test("areas multiplies its width and its height", () => {
+    for (const { width, height, area } of recipes.areas(200))
+      expect(area).toBeCloseTo(width * height, 2);
+  });
+
+  test("stages passes on all that enters a middle node, at any size", () => {
+    for (const n of [2, 5, 12]) {
+      const rows = recipes.stages(n);
+      const sum = (side: "origin" | "destination", node: string) =>
+        rows.filter((row) => row[side] === node).reduce((total, row) => total + row.value, 0);
+      for (let i = 0; i < n; i++) expect(sum("destination", `b${i}`)).toBe(sum("origin", `b${i}`));
+    }
+  });
+});
+
+describe("the wide recipe", () => {
+  test("takes its rows, numbers and levels, with half of each when left out", () => {
     const [first = {}] = recipes.wide(50);
     expect(Object.values(first).filter((v) => typeof v === "number")).toHaveLength(25);
     const rows = recipes.wide(10, { rows: 2000, numbers: 6, levels: 30 });

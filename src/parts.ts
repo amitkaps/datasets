@@ -13,6 +13,7 @@
  * - [`level`]{#level}: one level of a category higher than the rest.
  * - [`split`]{#split}: one level pulled into two, half up and half down.
  * - [`one`]{#one}: one row higher than the rest.
+ * - [`product`]{#product}: other fields multiplied, as an area is a width times a height.
  */
 import type { Draw } from "./table.ts";
 
@@ -94,4 +95,14 @@ export function split(of: string, which: number, by: number): Part {
 export function one(by: number, at = 0): Part {
   return ({ rows }) =>
     Array.from({ length: rows }, (_, i) => (i === Math.floor(rows * at) ? by : 0));
+}
+
+/** The product of two fields or more, which neither shows alone. */
+export function product(...of: readonly [string, string, ...string[]]): Part {
+  return ({ rows, read }) => {
+    const columns = of.map((name) => read(name).codes);
+    return Array.from({ length: rows }, (_, i) =>
+      columns.reduce((so, codes) => so * (codes[i] ?? 0), 1),
+    );
+  };
 }
