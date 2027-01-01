@@ -10,6 +10,8 @@
 /** Each dataset's full citation, by its slug, where its `CREDIT` leaves something out. */
 export const CITATIONS: Readonly<Record<string, string>> = {
   alphabet: "Counted from six novels in the public domain, on Project Gutenberg.",
+  basket:
+    "Ministry of Statistics and Programme Implementation, Expert Group Report on Comprehensive Updation of Consumer Price Index, January 2026, Annexure 5.3. Adapted by adding up the states and rounding, so it isn't an official statistic.",
   censor:
     "CBFC Watch, by Diagram Chasing, from the Central Board of Film Certification's records, under the Open Database Licence.",
   census:

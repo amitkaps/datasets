@@ -592,6 +592,23 @@ India's languages and the mother tongues within each, as a tree with a size, in 
 
 **Verdict:** host as `tongues`, with `language`, `tongue` and `people`. Agreed.
 
+{#basket}
+
+### basket
+
+What India's consumer price index counts, as a tree six levels deep with a weight on each item. [`tongues`](#tongues) is a tree of two levels, and [`mughals`](#mughals) has no size. So this takes over from visframe's `flare`, where each row names its parent and the end rows carry an amount.
+
+- The source is Annexure 5.3 of the report that set the 2024 series, from the statistics ministry. It gives 358 items by state, rural and urban, under 12 divisions, 43 groups, 92 classes and 162 subclasses.
+- The source has no row for the whole country. Each item's weight is the sum of its shares over the states, and the items add up to the weights the source states for its groups.
+- [The ministry's copyright policy](https://www.mospi.gov.in/CopyrightPolicy) lets anyone share and adapt its Category A data, for any use, with credit. Its guidelines of 2019 list the consumer price index in that category. The final text of 2026, which the policy names, wasn't read.
+- The policy asks that adapted data says so and isn't called official, so the citation does.
+- The report's own tree names six items of ration grain with no weight, like ragi and barley. They aren't in the weights table, so they're left out.
+- The source ends most names of classes and subclasses with a mark like `(ND)`, for how long the goods last. The marks are dropped.
+- Of the 310 parents, 178 hold one child, since the UN's levels go deeper than India's items do. They're kept, as a hazard.
+- The split into rural, urban and states is left out, since a tree needs one size.
+
+**Verdict:** host as `basket`, with `code`, `parent`, `name`, `level` and `weight`. Agreed.
+
 {#mughals}
 
 ### mughals
