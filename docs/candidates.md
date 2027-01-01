@@ -346,6 +346,21 @@ The world's significant earthquakes from 1950 to 2025, in place of [`movies`](#m
 
 **Verdict:** host as `quakes`, with `id`, `date`, `region`, `country`, `place`, `latitude`, `longitude`, `depth`, `magnitude`, `intensity`, `tsunami`, `damage`, `cost`, `deaths`, `injuries`, `destroyed` and `damaged`. Agreed.
 
+{#countries}
+
+### countries
+
+How 217 countries and territories stand on 53 measures, grouped under the UN's 17 Sustainable Development Goals. It's the widest table here, at 58 fields, beside the untidy one in [`quakes`](#quakes).
+
+- The source is the World Bank's World Development Indicators. Its service states CC BY 4.0 for each of the 53, and the build stops if one doesn't.
+- The UN's own database has fewer gaps and the official indicators, but no terms for sharing it were found. So the goals are the UN's and the figures are the Bank's. Some indicators stand in for a goal, like resource rents for goal 12.
+- Each cell is a country's latest figure from 2015 to 2025, so a row mixes years. Each field says which year half its figures reach.
+- About 20% of the cells are empty, and they stay empty.
+- The Bank gives Venezuela's research spending and Somalia's taxes as thousands of times their economies, so both are left out. Zimbabwe's education spending, at 60% of GDP, looks wrong too, but can't be ruled out, so its field says so.
+- [`gapminder`](#gapminder) has three measures over 75 years, and this has many at one time.
+
+**Verdict:** host as `countries`, with `country`, `code`, `region`, `income`, `population` and the 53 measures, as [its source](../data/countries/source.ts) lists them by goal. Agreed.
+
 {#flights}
 
 ### flights

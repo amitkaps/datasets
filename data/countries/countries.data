@@ -1,0 +1,229 @@
+DATA
+  SOURCE countries.csv
+  LABEL Countries
+  ABOUT "How 217 countries and territories stand on 53 measures, two to four for each of the UN's 17 goals for 2030. Each cell is the latest figure from 2015 to 2025, so a row mixes years."
+  CREDIT "World Bank, World Development Indicators" at https://databank.worldbank.org/source/world-development-indicators
+  LICENSE CC-BY-4.0
+  FIELD country is geographic region of country ABOUT "In the World Bank's words, as in Korea, Rep."
+  FIELD code is identifier code ABOUT "Its three letters, by ISO 3166."
+  FIELD region is categorical nominal
+  FIELD income is categorical ordinal
+    LABEL "Income group"
+    ABOUT "The World Bank's, by income per person. Empty where it gives none."
+    ORDER Low, "Lower middle", "Upper middle", High
+  FIELD population is quantitative count ABOUT "In 2025."
+  FIELD poverty is quantitative fraction
+    LABEL "Below $3 a day"
+    ABOUT "Goal 1. People living on less than that, at 2021 prices. Half are from 2022 or later."
+    UNIT %
+    WEIGHT population
+  FIELD national_poverty is quantitative fraction
+    LABEL "Below the national poverty line"
+    ABOUT "Goal 1. Each country draws its own line, so countries don't compare. Half are from 2021 or later."
+    UNIT %
+    WEIGHT population
+  FIELD protected is quantitative fraction
+    LABEL "Covered by social protection"
+    ABOUT "Goal 1. People in a programme, by surveys. Half are from 2019 or later."
+    UNIT %
+    WEIGHT population
+  FIELD undernourished is quantitative fraction
+    ABOUT "Goal 2. The source gives 2.5 for anything lower. Half are from 2024 or later."
+    UNIT %
+    WEIGHT population
+  FIELD stunted is quantitative fraction
+    LABEL "Stunted children"
+    ABOUT "Goal 2. Children under 5 who are short for their age. Half are from 2020 or later."
+    UNIT %
+  FIELD overweight is quantitative fraction
+    LABEL "Overweight children"
+    ABOUT "Goal 2. Children under 5. Half are from 2020 or later."
+    UNIT %
+  FIELD maternal_deaths is quantitative rate
+    LABEL "Maternal deaths"
+    ABOUT "Goal 3. For each 100,000 live births, as modelled. All are from 2023."
+  FIELD child_deaths is quantitative rate
+    LABEL "Child deaths"
+    ABOUT "Goal 3. Before the age of 5, for each 1,000 live births. All are from 2024."
+  FIELD tobacco is quantitative fraction
+    LABEL "Tobacco use"
+    ABOUT "Goal 3. Adults who use it now. All are from 2024."
+    UNIT %
+  FIELD suicides is quantitative rate
+    ABOUT "Goal 3. For each 100,000 people. All are from 2021."
+    WEIGHT population
+  FIELD literacy is quantitative fraction
+    ABOUT "Goal 4. People aged 15 or more. Half are from 2022 or later."
+    UNIT %
+  FIELD primary_completion is quantitative rate
+    LABEL "Primary completion"
+    ABOUT "Goal 4. Of children at the age to finish. Above 100 where older or younger ones finish too. Half are from 2024 or later."
+    UNIT %
+  FIELD trained_teachers is quantitative fraction
+    LABEL "Trained teachers"
+    ABOUT "Goal 4. Primary teachers with the training their country asks for. Half are from 2025 or later."
+    UNIT %
+  FIELD education_spending is quantitative rate
+    LABEL "Education spending"
+    ABOUT "Goal 4. By government, of GDP. Zimbabwe's 60 is the Bank's figure and looks wrong. Half are from 2024 or later."
+    UNIT %
+  FIELD women_in_parliament is quantitative fraction
+    LABEL "Women in parliament"
+    ABOUT "Goal 5. Seats in the lower or only house. Half are from 2025 or later."
+    UNIT %
+  FIELD women_managers is quantitative fraction
+    LABEL "Women managers"
+    ABOUT "Goal 5. Of senior and middle managers. Half are from 2024 or later."
+    UNIT %
+  FIELD married_by_18 is quantitative fraction
+    LABEL "Married by 18"
+    ABOUT "Goal 5. Women aged 20 to 24. Half are from 2020 or later."
+    UNIT %
+  FIELD safe_water is quantitative fraction
+    LABEL "Safe drinking water"
+    ABOUT "Goal 6. At home, when needed and free of contamination. Half are from 2024 or later."
+    UNIT %
+    WEIGHT population
+  FIELD safe_toilets is quantitative fraction
+    LABEL "Safe toilets"
+    ABOUT "Goal 6. Not shared, with the waste treated. Half are from 2024 or later."
+    UNIT %
+    WEIGHT population
+  FIELD water_stress is quantitative rate
+    LABEL "Water stress"
+    ABOUT "Goal 6. Fresh water drawn, of what can be drawn. Above 100 where a country uses more, as in the Gulf. Half are from 2022 or later."
+    UNIT %
+  FIELD electricity is quantitative fraction
+    LABEL "Electricity access"
+    ABOUT "Goal 7. All are from 2024."
+    UNIT %
+    WEIGHT population
+  FIELD clean_cooking is quantitative fraction
+    LABEL "Clean cooking"
+    ABOUT "Goal 7. People who cook mainly with clean fuels. All are from 2024."
+    UNIT %
+    WEIGHT population
+  FIELD renewables is quantitative fraction
+    LABEL "Renewable energy"
+    ABOUT "Goal 7. Of all energy used, with firewood counted. Half are from 2021 or later."
+    UNIT %
+  FIELD growth is quantitative difference
+    LABEL "Growth per person"
+    ABOUT "Goal 8. Change in GDP per person over the year, after inflation. Half are from 2025 or later."
+    UNIT %
+  FIELD unemployment is quantitative fraction
+    ABOUT "Goal 8. Of those working or looking for work, as modelled. Half are from 2025 or later."
+    UNIT %
+  FIELD bank_account is quantitative fraction
+    LABEL "Bank account"
+    ABOUT "Goal 8. Aged 15 or more, with mobile money counted. Half are from 2024 or later."
+    UNIT %
+  FIELD manufacturing is quantitative fraction
+    ABOUT "Goal 9. Of GDP. Half are from 2025 or later."
+    UNIT %
+  FIELD research_spending is quantitative fraction
+    LABEL "Research spending"
+    ABOUT "Goal 9. Of GDP. Half are from 2023 or later."
+    UNIT %
+  FIELD researchers is quantitative rate
+    ABOUT "Goal 9. For each million people. Half are from 2023 or later."
+    WEIGHT population
+  FIELD gini is quantitative number
+    LABEL "Gini index"
+    ABOUT "Goal 10. Inequality, where 0 is everyone with the same and 100 is one person with it all. Half are from 2022 or later."
+  FIELD below_half_median is quantitative fraction
+    LABEL "Below half the median income"
+    ABOUT "Goal 10. Half are from 2022 or later."
+    UNIT %
+    WEIGHT population
+  FIELD top_tenth is quantitative fraction
+    LABEL "Income of the top tenth"
+    ABOUT "Goal 10. The share of all income that goes to them. Half are from 2022 or later."
+    UNIT %
+  FIELD slums is quantitative fraction
+    LABEL "Living in slums"
+    ABOUT "Goal 11. Of people in cities. Half are from 2022 or later."
+    UNIT %
+  FIELD fine_dust is quantitative rate
+    LABEL "Fine dust"
+    ABOUT "Goal 11. PM2.5 in the air that people breathe, over a year. All are from 2023."
+    UNIT µg/m³
+    WEIGHT population
+  FIELD largest_city is quantitative fraction
+    LABEL "In the largest city"
+    ABOUT "Goal 11. Of people in cities. All are from 2025."
+    UNIT %
+  FIELD depletion is quantitative fraction
+    LABEL "Resource depletion"
+    ABOUT "Goal 12. Forests, fuels and minerals used up, of national income. Half are from 2021 or later."
+    UNIT %
+  FIELD resource_rents is quantitative fraction
+    LABEL "Resource rents"
+    ABOUT "Goal 12. What oil, gas, coal, minerals and forests earn above their cost, of GDP. Half are from 2021 or later."
+    UNIT %
+  FIELD greenhouse_gases is quantitative rate
+    LABEL "Greenhouse gases per person"
+    ABOUT "Goal 13. In CO2's terms, without land use. All are from 2024."
+    UNIT t
+    WEIGHT population
+  FIELD carbon is quantitative rate
+    LABEL "CO2 per person"
+    ABOUT "Goal 13. Without land use. Palau's 83 is far above the rest. All are from 2024."
+    UNIT t
+    WEIGHT population
+  FIELD carbon_intensity is quantitative rate
+    LABEL "CO2 per dollar"
+    ABOUT "Goal 13. For each dollar of GDP, at 2021 prices that compare countries. Half are from 2024 or later."
+    UNIT kg
+  FIELD protected_seas is quantitative fraction
+    LABEL "Protected seas"
+    ABOUT "Goal 14. Of a country's own waters. All are from 2025."
+    UNIT %
+  FIELD fish_catch is quantitative amount
+    LABEL "Fish production"
+    ABOUT "Goal 14. Caught and farmed. Half are from 2024 or later."
+    UNIT t
+  FIELD threatened_fish is quantitative count
+    LABEL "Threatened fish"
+    ABOUT "Goal 14. Species. Many live in several countries, so they don't sum. All are from 2022."
+    SUMS none
+  FIELD forest is quantitative fraction
+    ABOUT "Goal 15. Of land. Half are from 2024 or later."
+    UNIT %
+  FIELD protected_land is quantitative fraction
+    LABEL "Protected land"
+    ABOUT "Goal 15. All are from 2025."
+    UNIT %
+  FIELD threatened_mammals is quantitative count
+    LABEL "Threatened mammals"
+    ABOUT "Goal 15. Species. Many live in several countries, so they don't sum. All are from 2022."
+    SUMS none
+  FIELD homicides is quantitative rate
+    ABOUT "Goal 16. For each 100,000 people. Half are from 2023 or later."
+    WEIGHT population
+  FIELD registered_births is quantitative fraction
+    LABEL "Registered births"
+    ABOUT "Goal 16. Children under 5 whose birth is registered. Half are from 2019 or later."
+    UNIT %
+  FIELD bribes is quantitative fraction
+    LABEL "Asked for a bribe"
+    ABOUT "Goal 16. Firms asked at least once. Half are from 2024 or later."
+    UNIT %
+  FIELD internet is quantitative fraction
+    LABEL "Internet use"
+    ABOUT "Goal 17. Half are from 2024 or later."
+    UNIT %
+    WEIGHT population
+  FIELD broadband is quantitative rate
+    LABEL "Fixed broadband"
+    ABOUT "Goal 17. Subscriptions for each 100 people. Half are from 2025 or later."
+    WEIGHT population
+  FIELD remittances is quantitative fraction
+    ABOUT "Goal 17. Money sent home from abroad, of GDP. Half are from 2025 or later."
+    UNIT %
+  FIELD tax_revenue is quantitative fraction
+    LABEL "Tax revenue"
+    ABOUT "Goal 17. To the central government, of GDP. Half are from 2024 or later."
+    UNIT %
+  KEY country
+  ROLLUP country to region

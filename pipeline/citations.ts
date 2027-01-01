@@ -14,6 +14,8 @@ export const CITATIONS: Readonly<Record<string, string>> = {
     "CBFC Watch, by Diagram Chasing, from the Central Board of Film Certification's records, under the Open Database Licence.",
   census:
     "Office of the Registrar General and Census Commissioner, India, Primary Census Abstract 2011, via data.gov.in.",
+  countries:
+    "World Bank, World Development Indicators, CC BY 4.0, read on 1 January 2027, with figures rounded to four digits and two wrong series left out.",
   cricket:
     "Cricsheet, ball-by-ball data of the Indian Premier League, under the Open Data Commons Attribution Licence.",
   diamonds: "The diamonds table of ggplot2 4.0.0. The 5,000 rows are drawn from its 53,940.",
