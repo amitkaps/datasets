@@ -1,6 +1,6 @@
 # Plan
 
-What's next, in order, and what works now. The next release is 0.5.0, which adds `basket`, a tree of what India's consumer price index counts.
+What's next, in order, and what works now. The next release is 0.6.0, which generates products, flows through stages, trees with values at their ends and messy cells.
 
 ## Next, in order
 
